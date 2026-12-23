@@ -2,7 +2,7 @@
 import { ICON } from './art.js';
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
-import { IPA } from './ipa.js';
+import { IPA, FIXED } from './ipa.js';
 import { loadDict, lookup, phraseAt, suggest, isVietnamese } from './dict.js';
 import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
@@ -12,8 +12,15 @@ import { app, h, button, link, iconButton, toast, persist, say, show, title, top
 
 const keyOf = w => tokens(w).join(' ');
 const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
-export const ipaOf = w => w.ipa || (Object.hasOwn(IPA, w.word) ? IPA[w.word] : '');
-export const ipaLine = w => ipaOf(w) && h('p.ipa', {}, `/${ipaOf(w)}/`);
+const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';
+/** Từ lưu từ trước có thể mang phiên âm cũ, nên bản sửa tay được ưu tiên. */
+export const ipaOf = w => (w.id?.startsWith('toi-') && own(FIXED, w.word.toLowerCase())) || w.ipa || own(IPA, w.word);
+/** Phiên âm. Nhiều cách đọc thì ghi kèm nghĩa: /kloʊs/ gần, /kloʊz/ đóng. front: mặt trước thẻ, giấu nghĩa để không lộ đáp án. */
+export function ipaText(w, front = false) {
+  const all = ipaOf(w).split(';').filter(Boolean).map(x => x.split('~'));
+  return all.map(([sound, note], i) => h('span', {}, `/${sound}/${all.length > 1 && note && (!front || note === 'lướt') ? ` ${note}` : ''}${i < all.length - 1 ? ',' : ''}`));
+}
+export const ipaLine = (w, front) => ipaOf(w) && h('p.ipa', {}, ipaText(w, front));
 
 /** Thêm vào Từ của tôi và lịch ôn. Trả 'co-roi' nếu đã có, null nếu chưa dùng được. */
 export function addOwn({ word, vi, en = '', ipa = '' }) {

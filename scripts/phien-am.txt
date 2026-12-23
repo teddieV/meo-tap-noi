@@ -1,0 +1,325 @@
+# Nguồn phiên âm sửa tay, dùng chung cho data/tu-dien.txt, data/tu-theo-bac.txt và js/ipa.js.
+# Sửa ở đây rồi chạy: python3 scripts/sua-phien-am.py
+# Mỗi dòng: từ|cách đọc~nghĩa;cách đọc~nghĩa|số thứ tự cách đọc hiện ở thẻ theo bậc (bỏ trống là hiện hết)
+# "lướt" là cách đọc khi từ nằm trong câu và không được nhấn.
+
+# Từ có cách đọc đầy đủ và cách đọc lướt
+to|tu;tə~lướt
+and|ænd;ənd~lướt
+of|ʌv;əv~lướt
+them|ðem;ðəm~lướt
+than|ðæn;ðən~lướt
+her|hɜr;hər~lướt
+can|kæn;kən~lướt
+at|æt;ət~lướt
+for|fɔr;fər~lướt
+from|frʌm;frəm~lướt
+as|æz;əz~lướt
+was|wʌz;wəz~lướt
+were|wɜr;wər~lướt
+the|ði;ðə~lướt
+a|eɪ;ə~lướt
+an|æn;ən~lướt
+am|æm;əm~lướt
+are|ɑr;ər~lướt
+do|du;də~lướt
+does|dʌz;dəz~lướt
+have|hæv;həv~lướt
+has|hæz;həz~lướt
+had|hæd;həd~lướt
+could|kʊd;kəd~lướt
+would|wʊd;wəd~lướt
+should|ʃʊd;ʃəd~lướt
+shall|ʃæl;ʃəl~lướt
+must|mʌst;məst~lướt
+but|bʌt;bət~lướt
+or|ɔr;ər~lướt
+that|ðæt;ðət~lướt
+some|sʌm;səm~lướt
+just|dʒʌst;dʒəst~lướt
+us|ʌs;əs~lướt
+you|ju;jə~lướt
+your|jɔr;jər~lướt
+there|ðer;ðər~lướt
+
+# Từ có nhiều cách đọc tùy nghĩa
+abstract|ˈæbstrækt~trừu tượng;æbˈstrækt~rút ra
+abuse|əˈbjus~sự lạm dụng;əˈbjuz~lạm dụng, ngược đãi|1
+addict|ˈædɪkt~người nghiện;əˈdɪkt~làm cho nghiện
+advocate|ˈædvəkət~người ủng hộ;ˈædvəkeɪt~ủng hộ
+affiliate|əˈfɪlieɪt~liên kết;əˈfɪliət~chi nhánh
+aged|eɪdʒd~ở độ tuổi;ˈeɪdʒɪd~cao tuổi|1
+aggregate|ˈægrəgət~tổng gộp;ˈægrəgeɪt~gộp lại
+ally|ˈælaɪ~đồng minh;əˈlaɪ~liên minh với|1
+alternate|ˈɔltərnət~luân phiên;ˈɔltərneɪt~thay phiên nhau|1
+animate|ˈænəmeɪt~làm sinh động;ˈænəmət~có sự sống
+annex|ˈæneks~tòa nhà phụ;əˈneks~sáp nhập|1
+appropriate|əˈproʊpriət~phù hợp;əˈproʊprieɪt~chiếm đoạt|1
+approximate|əˈprɑksəmət~gần đúng;əˈprɑksəmeɪt~ước chừng
+articulate|ɑrˈtɪkjələt~nói rõ ràng;ɑrˈtɪkjəleɪt~diễn đạt
+associate|əˈsoʊʃieɪt~liên tưởng, liên kết;əˈsoʊʃiət~cộng sự|1
+attribute|ˈætrəbjut~thuộc tính;əˈtrɪbjut~cho là do
+bases|ˈbeɪsiz~nền tảng;ˈbeɪsɪz~căn cứ
+bass|beɪs~giọng trầm;bæs~cá vược
+blessed|blest~được ban phước;ˈblesɪd~thiêng liêng
+bow|baʊ~cúi chào;boʊ~cái cung, cái nơ|2
+bowed|baʊd~cúi chào;boʊd~cong
+buffet|bəˈfeɪ~tiệc tự chọn;ˈbʌfət~xô đập
+close|kloʊs~gần;kloʊz~đóng
+combine|kəmˈbaɪn~kết hợp;ˈkɑmbaɪn~máy gặt đập|1
+commune|ˈkɑmjun~công xã;kəˈmjun~trò chuyện thân mật
+compact|kəmˈpækt~nhỏ gọn;ˈkɑmpækt~hiệp ước
+compound|ˈkɑmpaʊnd~hợp chất;kəmˈpaʊnd~pha trộn, làm nặng thêm
+compress|kəmˈpres~nén;ˈkɑmpres~gạc
+conduct|kənˈdʌkt~tiến hành;ˈkɑndʌkt~cách cư xử|2
+confederate|kənˈfedərət~đồng minh;kənˈfedəreɪt~liên kết
+conflict|ˈkɑnflɪkt~sự xung đột;kənˈflɪkt~mâu thuẫn với|1
+conjugate|ˈkɑndʒəgeɪt~chia động từ;ˈkɑndʒəgət~liên hợp
+console|kənˈsoʊl~an ủi;ˈkɑnsoʊl~bảng điều khiển|1
+consort|ˈkɑnsɔrt~vợ hoặc chồng của vua, nữ hoàng;kənˈsɔrt~giao du
+construct|kənˈstrʌkt~xây dựng;ˈkɑnstrʌkt~khái niệm|1
+consummate|ˈkɑnsəmət~tài giỏi;ˈkɑnsəmeɪt~hoàn thành
+content|ˈkɑntent~nội dung;kənˈtent~hài lòng|2
+contest|ˈkɑntest~cuộc thi;kənˈtest~tranh cãi|1
+contract|ˈkɑntrækt~hợp đồng;kənˈtrækt~co lại, mắc bệnh|1
+contrast|ˈkɑntræst~sự tương phản;kənˈtræst~đối chiếu|1
+converse|kənˈvɜrs~nói chuyện;ˈkɑnvɜrs~điều ngược lại
+convert|kənˈvɜrt~chuyển đổi;ˈkɑnvɜrt~người cải đạo|1
+convict|kənˈvɪkt~kết án;ˈkɑnvɪkt~tù nhân|1
+coordinate|koʊˈɔrdəneɪt~phối hợp;koʊˈɔrdənət~tọa độ
+correlate|ˈkɔrəleɪt~có tương quan;ˈkɔrələt~yếu tố tương quan
+decoy|ˈdikɔɪ~mồi nhử;dɪˈkɔɪ~nhử
+decrease|dɪˈkris~giảm;ˈdikris~sự giảm
+defect|ˈdifekt~khuyết điểm;dɪˈfekt~đào ngũ
+degenerate|dɪˈdʒenəreɪt~thoái hóa;dɪˈdʒenərət~suy đồi
+delegate|ˈdeləgət~đại biểu;ˈdeləgeɪt~ủy quyền
+deliberate|dɪˈlɪbərət~cố ý;dɪˈlɪbəreɪt~cân nhắc
+desert|ˈdezərt~sa mạc;dɪˈzɜrt~bỏ rơi|1
+desolate|ˈdesələt~hoang vắng;ˈdesəleɪt~tàn phá
+diffuse|dɪˈfjuz~khuếch tán;dɪˈfjus~lan tỏa, rườm rà|2
+digest|daɪˈdʒest~tiêu hóa;ˈdaɪdʒest~bản tóm tắt
+discharge|dɪsˈtʃɑrdʒ~thải ra;ˈdɪstʃɑrdʒ~sự thải ra
+document|ˈdɑkjəmənt~tài liệu;ˈdɑkjəment~ghi lại|1
+dove|dʌv~chim bồ câu;doʊv~đã lặn (quá khứ của dive)
+duplicate|ˈdupləkət~bản sao;ˈdupləkeɪt~sao lại
+elaborate|ɪˈlæbrət~công phu;ɪˈlæbəreɪt~nói rõ thêm|1
+entrance|ˈentrəns~lối vào;ɪnˈtræns~làm mê mẩn|1
+escort|ˈeskɔrt~người hộ tống;ɪˈskɔrt~hộ tống
+essay|ˈeseɪ~bài luận;eˈseɪ~thử làm|1
+estimate|ˈestəmət~con số ước tính;ˈestəmeɪt~ước tính|1
+excise|ˈeksaɪz~thuế tiêu thụ;ɪkˈsaɪz~cắt bỏ
+excuse|ɪkˈskjuz~thứ lỗi;ɪkˈskjus~cái cớ
+expatriate|eksˈpeɪtriət~người sống ở nước ngoài;eksˈpeɪtrieɪt~trục xuất
+exploit|ɪkˈsplɔɪt~khai thác;ˈeksplɔɪt~kỳ công
+export|ˈekspɔrt~hàng xuất khẩu;ɪkˈspɔrt~xuất khẩu|1
+extract|ˈekstrækt~đoạn trích;ɪkˈstrækt~chiết ra
+ferment|fərˈment~lên men;ˈfɜrment~sự xôn xao
+frequent|ˈfrikwənt~thường xuyên;friˈkwent~hay lui tới|1
+graduate|ˈgrædʒuət~người tốt nghiệp;ˈgrædʒueɪt~tốt nghiệp|1
+house|haʊs~ngôi nhà;haʊz~cho ở, chứa|1
+impact|ˈɪmpækt~sự tác động;ɪmˈpækt~tác động đến|1
+implant|ɪmˈplænt~cấy vào;ˈɪmplænt~vật cấy ghép
+import|ɪmˈpɔrt~nhập khẩu;ˈɪmpɔrt~hàng nhập khẩu|1
+imprint|ˈɪmprɪnt~dấu in;ɪmˈprɪnt~in dấu
+incarnate|ɪnˈkɑrnət~bằng xương bằng thịt;ɪnˈkɑrneɪt~hiện thân
+incense|ˈɪnsens~nhang;ɪnˈsens~làm tức giận
+incline|ɪnˈklaɪn~có xu hướng;ˈɪnklaɪn~con dốc
+increase|ɪnˈkris~tăng lên;ˈɪnkris~sự gia tăng|2
+initiate|ɪˈnɪʃieɪt~khởi xướng;ɪˈnɪʃiət~người mới gia nhập
+insert|ɪnˈsɜrt~chèn vào;ˈɪnsɜrt~tờ chèn
+insult|ɪnˈsʌlt~xúc phạm;ˈɪnsʌlt~lời xúc phạm
+intern|ˈɪntɜrn~thực tập sinh;ɪnˈtɜrn~giam giữ
+intimate|ˈɪntəmət~thân mật;ˈɪntəmeɪt~ngụ ý|1
+invalid|ɪnˈvæləd~không hợp lệ;ˈɪnvələd~người tàn tật
+laminate|ˈlæməneɪt~ép lớp;ˈlæmənət~tấm ép
+lead|lid~dẫn dắt;led~chì
+learned|ˈlɜrnɪd~uyên bác;lɜrnd~đã học
+legitimate|ləˈdʒɪtəmət~hợp pháp;ləˈdʒɪtəmeɪt~hợp pháp hóa|1
+lied|laɪd~đã nói dối;lid~bài ca Đức
+live|lɪv~sống;laɪv~trực tiếp|2
+lives|laɪvz~những cuộc đời;lɪvz~sống
+minute|ˈmɪnət~phút;maɪˈnut~rất nhỏ|1
+misuse|mɪsˈjus~sự dùng sai;mɪsˈjuz~dùng sai
+moderate|ˈmɑdərət~vừa phải;ˈmɑdəreɪt~điều tiết|1
+mouth|maʊθ~miệng;maʊð~mấp máy môi|1
+object|ˈɑbdʒekt~đồ vật;əbˈdʒekt~phản đối|1
+overflow|ˌoʊvərˈfloʊ~tràn ra;ˈoʊvərfloʊ~phần tràn ra
+overlap|ˌoʊvərˈlæp~chồng lên nhau;ˈoʊvərlæp~phần chồng lên nhau
+perfect|ˈpɜrfɪkt~hoàn hảo;pərˈfekt~hoàn thiện|1
+permit|pərˈmɪt~cho phép;ˈpɜrmɪt~giấy phép
+pervert|pərˈvɜrt~làm lệch lạc;ˈpɜrvɜrt~kẻ đồi trụy
+polish|ˈpɑlɪʃ~đánh bóng;ˈpoʊlɪʃ~Ba Lan|1
+predicate|ˈpredɪkət~vị ngữ;ˈpredɪkeɪt~khẳng định
+present|ˈprezənt~món quà, hiện tại;prɪˈzent~trình bày|1
+produce|prəˈdus~sản xuất;ˈproʊdus~nông sản|1
+progress|ˈprɑgres~sự tiến bộ;prəˈgres~tiến triển|1
+project|ˈprɑdʒekt~dự án;prəˈdʒekt~chiếu, dự đoán|1
+protest|ˈproʊtest~cuộc biểu tình, sự phản đối;prəˈtest~phản đối|1
+read|rid~đọc;red~đã đọc (quá khứ)
+rebel|ˈrebəl~người nổi loạn;rɪˈbel~nổi loạn|1
+recall|rɪˈkɔl~nhớ lại;ˈrikɔl~sự thu hồi|1
+record|ˈrekərd~bản ghi, kỷ lục;rɪˈkɔrd~ghi lại|1
+recreate|ˌrikriˈeɪt~tái tạo;ˈrekrieɪt~giải trí
+refill|riˈfɪl~làm đầy lại;ˈrifɪl~phần thêm
+refund|ˈrifʌnd~tiền hoàn lại;rɪˈfʌnd~hoàn tiền
+refuse|rɪˈfjuz~từ chối;ˈrefjus~rác thải|1
+reject|rɪˈdʒekt~từ chối;ˈridʒekt~hàng loại bỏ|1
+remake|ˈrimeɪk~bản làm lại;riˈmeɪk~làm lại
+resume|rɪˈzum~tiếp tục lại;ˈrezəmeɪ~sơ yếu lý lịch|1
+retake|riˈteɪk~làm lại;ˈriteɪk~lần làm lại
+reuse|riˈjuz~dùng lại;riˈjus~việc dùng lại
+row|roʊ~hàng, dãy;raʊ~cãi nhau|1
+separate|ˈseprət~riêng biệt;ˈsepəreɪt~tách ra|1
+sewer|ˈsuər~cống;ˈsoʊər~người may
+slough|slu~vũng lầy;slʌf~lột bỏ
+sow|soʊ~gieo hạt;saʊ~lợn nái
+subject|ˈsʌbdʒɪkt~môn học, chủ đề;səbˈdʒekt~bắt phải chịu|1
+subordinate|səˈbɔrdənət~cấp dưới;səˈbɔrdəneɪt~đặt xuống dưới|1
+supplement|ˈsʌpləmənt~phần bổ sung;ˈsʌpləment~bổ sung vào|1
+survey|ˈsɜrveɪ~cuộc khảo sát;sərˈveɪ~khảo sát|1
+suspect|səˈspekt~nghi ngờ;ˈsʌspekt~nghi phạm|2
+syndicate|ˈsɪndɪkət~tập đoàn;ˈsɪndɪkeɪt~cung cấp bài cho nhiều báo
+tear|tɪr~nước mắt;ter~xé|1
+torment|ˈtɔrment~sự giày vò;tɔrˈment~giày vò
+transfer|trænsˈfɜr~chuyển;ˈtrænsfər~sự chuyển giao|2
+transplant|trænsˈplænt~cấy ghép;ˈtrænsplænt~ca ghép
+transport|ˈtrænspɔrt~sự vận chuyển;trænsˈpɔrt~chuyên chở|1
+unused|ʌnˈjuzd~chưa dùng;ʌnˈjust~không quen
+update|ʌpˈdeɪt~cập nhật;ˈʌpdeɪt~bản cập nhật|2
+upgrade|ʌpˈgreɪd~nâng cấp;ˈʌpgreɪd~bản nâng cấp|2
+upset|ʌpˈset~buồn bực;ˈʌpset~sự đảo lộn|1
+use|juz~dùng;jus~cách dùng, công dụng|2
+used|juzd~đã qua sử dụng;just~quen với, đã từng
+wind|wɪnd~gió;waɪnd~quấn, lên dây|1
+wound|wund~vết thương;waʊnd~đã quấn
+
+# Từ chỉ có một cách đọc, sửa hoặc bổ sung
+dogged|ˈdɔgɪd
+proceeds|ˈproʊsidz
+a.m.|ˌeɪ ˈem
+all right|ˌɔl ˈraɪt
+arrive|əˈraɪv
+baseball|ˈbeɪsbɔl
+between|bɪˈtwin
+burger|ˈbɜrgər
+correct|kəˈrekt
+describe|dɪˈskraɪb
+dining room|ˈdaɪnɪŋ rum
+engineer|ˌendʒəˈnɪr
+everyday|ˈevrideɪ
+flower|ˈflaʊər
+glasses|ˈglæsɪz
+good afternoon|ˌgʊd æftərˈnun
+good morning|ˌgʊd ˈmɔrnɪŋ
+good night|ˌgʊd ˈnaɪt
+grandparent|ˈgrænperənt
+haircut|ˈherkʌt
+have to|ˈhæf tə
+hers|hɜrz
+his|hɪz
+hometown|ˈhoʊmtaʊn
+homework|ˈhoʊmwɜrk
+ice cream|ˈaɪs krim
+into|ˈɪntu
+job|dʒɑb
+last name|ˈlæst neɪm
+lion|ˈlaɪən
+living room|ˈlɪvɪŋ rum
+mobile phone|ˌmoʊbəl ˈfoʊn
+Mr.|ˈmɪstər
+Mrs.|ˈmɪsɪz
+nineteen|ˌnaɪnˈtin
+Olympics|əˈlɪmpɪks
+ours|ɑrz
+p.m.|ˌpi ˈem
+personal|ˈpɜrsənəl
+player|ˈpleɪər
+poem|ˈpoʊəm
+poor|pʊr
+quiet|ˈkwaɪət
+review|rɪˈvju
+rose|roʊz
+Saturday|ˈsætərdeɪ
+science|ˈsaɪəns
+seventeen|ˌsevənˈtin
+shower|ˈʃaʊər
+snowy|ˈsnoʊi
+T-shirt|ˈti ʃɜrt
+thirteen|ˌθɜrˈtin
+towel|ˈtaʊəl
+tower|ˈtaʊər
+tube|tub
+Tuesday|ˈtuzdeɪ
+TV|ˌtiˈvi
+umbrella|ʌmˈbrelə
+vase|veɪs
+yourself|jɔrˈself
+used to|ˈjus tə
+
+# Trong cụm từ: mặc định lấy cách đọc thứ nhất (transfer lấy thứ hai), các cụm dưới đây lấy cách khác.
+@transfer=2
+@bow-tie|bow=2
+@bow-legged|bow=2
+@cross-bow|bow=2
+@down-bow|bow=2
+@fiddle-bow|bow=2
+@fog-bow|bow=2
+@saddle-bow|bow=2
+@stone-bow|bow=2
+@sun-bow|bow=2
+@bass-relief|bass=2
+@sea-bass|bass=2
+@wind down|wind=2
+@wind on|wind=2
+@wind up|wind=2
+@wind-up|wind=2
+@close down|close=2
+@close-down|close=2
+@close in|close=2
+@close in on|close=2
+@close in upon|close=2
+@close off|close=2
+@close on|close=2
+@close out|close=2
+@close up|close=2
+@conduct-money|conduct=2
+@good-conduct|conduct=2
+@safe conduct|conduct=2
+@safe-conduct|conduct=2
+@console-mirror|console=2
+@console-radio|console=2
+@console-table|console=2
+@contract in|contract=2
+@contract out|contract=2
+@contract out of|contract=2
+@self-content|content=2
+@self-discharge|discharge=2
+@self-conjugate|conjugate=2
+@import duty|import=2
+@gold import point|import=2
+@lead-poisoning|lead=2
+@water-lead|lead=2
+@live wire|live=2
+@live music|live=2
+@mouth off|mouth=2
+@bad-mouth|mouth=2
+@oil-overflow|overflow=2
+@pre-record|record=2
+@tape-record|record=2
+@deep-read|read=2
+@well-read|read=2
+@refuse-collector|refuse=2
+@sow-thistle|sow=2
+@tear apart|tear=2
+@tear at|tear=2
+@tear away|tear=2
+@tear down|tear=2
+@tear into|tear=2
+@tear off|tear=2
+@tear out|tear=2
+@tear up|tear=2
+@on a tear|tear=2
+@come into use|use=2
+@get used to|used=2
+@graduate from|graduate=2
+@non-degenerate|degenerate=2

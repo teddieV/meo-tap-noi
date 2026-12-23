@@ -14,7 +14,7 @@ const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 const line = (x, n) => typeof x === 'string' ? x.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim().slice(0, n) : '';
 /** Từ người học tự thêm. Trả null nếu thiếu từ hoặc nghĩa. */
 export function cleanWord(w) {
-  const out = { id: w?.id, word: line(w?.word, 60), vi: line(w?.vi, 120), en: line(w?.en, 200) }, ipa = line(w?.ipa, 60);
+  const out = { id: w?.id, word: line(w?.word, 60), vi: line(w?.vi, 120), en: line(w?.en, 200) }, ipa = line(w?.ipa, 120);
   if (ipa) out.ipa = ipa;
   return /^toi-\d{1,6}$/.test(out.id) && tokens(out.word).length && out.vi ? out : null;
 }

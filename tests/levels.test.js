@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs';
 import { GRAMMAR, GRAMMAR_TASKS, LEVELS, TIERS, QUIZ } from '../js/ngu-phap.js'; import { useLevels, byLevel, packsOf, levelWord, TOTAL, KNOWN } from '../js/bac.js';
-import { SOUNDS, PAIRS } from '../js/am.js'; import { FORMULAS, VERBS } from '../js/cong-thuc.js'; import { clean, fresh, parseImport, exportText } from '../js/store.js';
+import { IPA, FIXED } from '../js/ipa.js'; import { SOUNDS, PAIRS } from '../js/am.js'; import { FORMULAS, VERBS } from '../js/cong-thuc.js'; import { clean, fresh, parseImport, exportText } from '../js/store.js';
 const LIST = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), 'utf8');
 test('ngữ pháp: đủ sáu bậc, mỗi mức đủ câu, không trùng', () => {
   assert.equal(GRAMMAR.length, 40); assert.equal(new Set(GRAMMAR.map(l => l.id)).size, 40); assert.equal(Object.keys(GRAMMAR_TASKS).length, 480);
@@ -50,5 +50,24 @@ test('nhận ra chữ tiếng Việt có dấu', async () => {
 test('bậc A1: đủ phiên âm, tối đa 3 nghĩa, khóa từ giữ nguyên', () => {
   const a1 = LIST.trim().split('\n').map(r => r.split('\t')).filter(r => r[0] === 'A1'); assert.equal(a1.length, 921);
   for (const [, word, ipa, , vi] of a1) { assert.ok(ipa, 'thiếu phiên âm: ' + word); assert.ok(vi.split(';').length <= 3, word); }
-  const get = w => a1.find(r => r[1] === w); assert.equal(get('wind')[2], 'wɪnd'); assert.match(get('still')[4], /^vẫn/); useLevels(LIST); assert.ok(levelWord('bac-miss')); assert.ok(levelWord('bac-may'));
+  const get = w => a1.find(r => r[1] === w); assert.equal(get('wind')[2], 'wɪnd~gió'); assert.match(get('still')[4], /^vẫn/); useLevels(LIST); assert.ok(levelWord('bac-miss')); assert.ok(levelWord('bac-may'));
 });
+/* ---------- Phiên âm ---------- */
+const DICT = readFileSync(new URL('../data/tu-dien.txt', import.meta.url), 'utf8'), SOURCE = readFileSync(new URL('../scripts/phien-am.txt', import.meta.url), 'utf8');
+const heard = new Map(); for (const r of DICT.split('\n')) { const [w, i] = r.split('\t'), k = w.toLowerCase(); if (!heard.has(k)) heard.set(k, i); }
+const LEVEL = LIST.trim().split('\n').map(r => r.split('\t'));
+test('cùng từ, cùng nghĩa thì phiên âm giống nhau ở thẻ bậc, từ điển và từ chủ đề', () => {
+  // Thẻ chỉ dạy một nghĩa thì ghi đúng một trong các cách đọc của từ điển, kèm nghĩa của nó.
+  const same = (word, ipa, where) => { const dict = heard.get(word.toLowerCase()); if (!dict || !ipa) return; const all = dict.split(';'); for (const x of ipa.split(';')) assert.ok(all.includes(x), `${where}: ${word} /${ipa}/ khác từ điển /${dict}/`); };
+  for (const [, word, ipa] of LEVEL) same(word, ipa, 'bậc');
+  for (const [word, ipa] of Object.entries(IPA)) same(word, ipa, 'chủ đề');
+  const topic = new Map(Object.entries(IPA).map(([w, i]) => [w.toLowerCase(), i]));
+  for (const [, word, ipa] of LEVEL) { const t = topic.get(word.toLowerCase()); if (t && !t.includes('~')) assert.equal(ipa, t, word); }
+});
+test('nguồn phiên âm chung đã được áp vào mọi file', () => {
+  const rows = SOURCE.split('\n').filter(l => l && !'#@'.includes(l[0])).map(l => l.split('|')); assert.equal(new Set(rows.map(r => r[0].toLowerCase())).size, rows.length);
+  for (const [word, ipa] of rows) { const key = word.toLowerCase(); assert.equal(FIXED[key], ipa, word); if (heard.has(key)) assert.equal(heard.get(key), ipa, 'từ điển: ' + word); const card = LEVEL.find(r => r[1].toLowerCase() === key); if (card) assert.ok(card[2] && card[2].split(';').every(x => ipa.split(';').includes(x)), 'bậc: ' + word); }
+  const several = [...heard.values(), ...LEVEL.map(r => r[2]), ...Object.values(IPA)].filter(i => i.includes(';'));
+  for (const i of several) { const parts = i.split(';').map(x => x.split('~')); assert.equal(new Set(parts.map(p => p[0])).size, parts.length, i); assert.ok(parts.every(p => p[1]) || (parts.length === 2 && !parts[0][1] && parts[1][1] === 'lướt'), i); }
+});
+test('phiên âm không nằm trong phần nghĩa của thẻ bậc', () => { for (const [, word, , , vi] of LEVEL) assert.doesNotMatch(vi, /\/[^/]*[ˈəɪʊæɑɔʌðθʃʒŋ][^/]*\//, word); });

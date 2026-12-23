@@ -5,7 +5,7 @@ import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
-import { ipaLine, ipaOf, meaningHints, findIpa, addOwn } from './look.js';
+import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.js';
 import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
@@ -78,7 +78,7 @@ function setScreen(key, set) {
   scenePage(set.name, set.level ? `#/bac/${set.level}` : HOME, h('article.the' + (face ? '' : '.het'), {}, face, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), act),
     known.length > 0 && h('section', {}, h('h2', {}, set.level ? 'Luyện các từ đã qua' : 'Luyện các từ đã học'), modeButtons(key)),
     shown.length > 0 && h('section', {}, h('h2', {}, set.topic ? 'Các từ trong bộ' : 'Danh sách từ'), h('ul.bank', {}, shown.map(id => { const w = wordOf(id); return h('li', {},
-      h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, w.word), ' ', ipaOf(w) && h('span.ipa', {}, `/${ipaOf(w)}/`), ' ', set.topic && learned(id) && (app.state.cards[id].due === KNOWN ? h('i.tick.inline.biet', {}, 'Đã biết') : h('i.tick.inline', {}, 'Đã học'))), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
+      h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, w.word), ' ', ipaOf(w) && h('span.ipa', {}, ipaText(w)), ' ', set.topic && learned(id) && (app.state.cards[id].due === KNOWN ? h('i.tick.inline.biet', {}, 'Đã biết') : h('i.tick.inline', {}, 'Đã học'))), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
         own && h('div.row', {}, link('Sửa', `${HOME}/them/${id}`, '.text'), button('Xóa', () => remove(w), '.text'))),
       iconButton(`Nghe “${w.word}”`, () => say(w.en ? `${w.word}. ${plain(w.en)}` : w.word), 'play')); }))));
 }
@@ -125,7 +125,7 @@ function choose(ids) {
   return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function flashCard(w, done) {
-  const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word))), bar = h('div.nut');
+  const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w, true), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
     card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes);
     bar.replaceChildren(button('Chưa nhớ', () => done(false), '.btn'), button('Nhớ', () => done(true), '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });

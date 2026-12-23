@@ -122,7 +122,7 @@ export function siftScreen(set, back) {
       return;
     }
     const w = levelWord(queue[i]), count = `${i + 1}/${total}`;
-    word.replaceChildren(wordHead(w.word, ipaLine(w), () => say(w.word)));
+    word.replaceChildren(wordHead(w.word, ipaLine(w, true), () => say(w.word)));
     peekButton.disabled = false; undoButton.disabled = i === 0;
     if (word.isConnected) setCount(count); else stage({ u: back, name: set.name, guide: 'Bạn biết từ này chưa?', count }, word, bar);
   };

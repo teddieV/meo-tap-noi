@@ -83,3 +83,4 @@ words = json.loads(subprocess.check_output(['node', '--input-type=module', '-e',
 table = {w: ipa(w) for w in words}
 print(len(rows), 'mục; thiếu phiên âm:', [w for w, i in table.items() if not i], sum(not r.split('\t')[1] for r in rows))
 open('js/ipa.js', 'w', encoding='utf8').write('// Tạo bởi scripts/build-dict.py, đừng sửa tay. Phiên âm giọng Mỹ từ ipa-dict (MIT).\nexport const IPA = ' + json.dumps(table, ensure_ascii=False, indent=1) + ';\n')
+subprocess.run([sys.executable, 'scripts/sua-phien-am.py'], check=True)  # áp phiên âm sửa tay

@@ -9,6 +9,7 @@ tự soạn thì bỏ, không lấy nghĩa máy móc trong từ điển.
 Mỗi dòng: bậc TAB từ TAB phiên âm TAB loại từ TAB nghĩa
 """
 import csv
+import subprocess
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -47,8 +48,8 @@ for lv in ('A1', 'A2', 'B1', 'B2', 'C1', 'C2'):
 fix = {}
 for line in (ROOT / 'scripts/bac/sua.txt').read_text('utf8').splitlines():
     if line and not line.startswith('#'):
-        w, p, i = line.split('|')
-        fix[w.lower()] = (w, p, i)
+        w, p = line.split('|')
+        fix[w.lower()] = (w, p)
 
 out, seen, used = defaultdict(list), set(), set()
 for r in rows:
@@ -63,8 +64,8 @@ for r in rows:
     else:
         vi = common.get(key, {}).get(pos)
     if vi:
-        name, p, i = fix.get(key, (word, '', ''))
-        out[lv].append((name, i or ipa.get(key, ''), p or pos, vi))
+        name, p = fix.get(key, (word, pos))
+        out[lv].append((name, ipa.get(key, ''), p, vi))
 
 lines = []
 for lv in sorted(out):
@@ -77,3 +78,4 @@ print('không có phiên âm:', sum(1 for l in lines if not l.split('\t')[2]))
 left = [k for k in own if k not in used]
 if left:
     print('nghĩa soạn mà không khớp:', left)
+subprocess.run([sys.executable, str(ROOT / 'scripts/sua-phien-am.py')], check=True)
