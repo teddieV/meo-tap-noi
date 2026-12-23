@@ -6,6 +6,7 @@ import { cat, SCENES, STOPS } from './art.js';
 import { app, h, button, link, toast, persist, say, show, title, top } from './ui.js';
 import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
 import { vocabScreen } from './words.js';
+import { lookupScreen, pasteScreen } from './look.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 
 const main = document.querySelector('main');
@@ -58,6 +59,7 @@ function mapScreen() {
 
 /* ---------- Cài đặt ---------- */
 function settingsScreen() {
+  const out = (name, href) => h('a', { href, target: '_blank', rel: 'noopener noreferrer' }, name);
   const select = (label, value, options, set) => h('label', {}, label, h('select.field', { onchange: e => { set(e.target.value); persist(); } }, options.map(([v, t]) => h('option', { value: v, selected: String(v) === String(value) }, t))));
   const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async e => {
     const f = e.target.files[0]; e.target.value = '';
@@ -93,7 +95,8 @@ function settingsScreen() {
       h('div.row', {}, button('Lưu file tiến độ', () => {
         const url = URL.createObjectURL(new Blob([exportText(app.state)], { type: 'application/json' }));
         h('a', { href: url, download: 'meo-tap-noi.json' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1e4);
-      }, '.btn'), button('Nhập từ file', () => file.click(), '.btn')), file)));
+      }, '.btn'), button('Nhập từ file', () => file.click(), '.btn')), file),
+    h('section', {}, h('h2', {}, 'Nguồn mở đã dùng'), h('p.small', {}, 'Từ điển: ', out('English-Vietnamese Dictionary', 'https://github.com/skypediacode/english-vietnamese-dictionary'), ' của Skypedia (CC BY-SA 4.0), đã rút gọn và chỉnh sửa. Phiên âm: ', out('ipa-dict', 'https://github.com/open-dict-data/ipa-dict'), ' (MIT). Soát lỗi viết: ', out('Harper', 'https://github.com/automattic/harper'), ' (Apache 2.0). Chữ: Manrope (OFL).'))));
 }
 
 /* ---------- Điều hướng ---------- */
@@ -105,6 +108,8 @@ app.route = () => {
     case 'hoc': return part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen();
     case 'tuvung': return vocabScreen(id, part);
+    case 'tra': return lookupScreen(id);
+    case 'docbai': return pasteScreen();
     case 'kho': return bankScreen();
     case 'them': return sourcesScreen();
     case 'caidat': return settingsScreen();

@@ -5,14 +5,15 @@ import { tokens } from './text.js';
 export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
 const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS].flatMap(Object.keys));
-export const fresh = () => ({ own: [], at: {}, parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
+export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false } });
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 
 const line = (x, n) => typeof x === 'string' ? x.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim().slice(0, n) : '';
 /** Từ người học tự thêm. Trả null nếu thiếu từ hoặc nghĩa. */
 export function cleanWord(w) {
-  const out = { id: w?.id, word: line(w?.word, 60), vi: line(w?.vi, 120), en: line(w?.en, 200) };
+  const out = { id: w?.id, word: line(w?.word, 60), vi: line(w?.vi, 120), en: line(w?.en, 200) }, ipa = line(w?.ipa, 60);
+  if (ipa) out.ipa = ipa;
   return /^toi-\d{1,6}$/.test(out.id) && tokens(out.word).length && out.vi ? out : null;
 }
 /** Chỉ giữ những gì app hiểu, để file lạ không làm hỏng app. */
@@ -39,6 +40,8 @@ export function clean(raw) {
     if (Object.hasOwn(PHRASES, id) && Array.isArray(m) && m.length <= 5 && m.every(x => typeof x === 'string')) s.mine[id] = m.map(x => x.slice(0, 80));
   if ([0.7, 0.85, 1].includes(set.rate)) s.settings.rate = set.rate;
   if (typeof set.voice === 'string') s.settings.voice = set.voice;
+  if (typeof r.text === 'string') s.text = r.text.slice(0, 20000);
+  if (set.deep === true) s.settings.deep = true;
   if (typeof set.mic === 'boolean') s.settings.mic = set.mic;
   return s;
 }
