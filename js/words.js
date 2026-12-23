@@ -7,25 +7,33 @@ import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { ipaLine, meaningHints, findIpa, addOwn } from './look.js';
-import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished } from './ui.js';
-import { wordOf, record, shuffle, frame, recallCard, learnWords } from './study.js';
+import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, frame } from './ui.js';
+import { wordOf, record, shuffle, recallCard, learnWords } from './study.js';
+
+import { byLevel, packsOf, isLevelId, KNOWN } from './bac.js';
+import { withLevels, siftScreen } from './home.js';
 
 const HOME = '#/tuvung', NEW = 5, ROUND = 10;
 const MODES = { the: 'Lật thẻ', go: 'Nhìn nghĩa, gõ từ', nghe: 'Nghe rồi gõ' };
 const learned = id => Object.hasOwn(app.state.cards, id);
 /** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
 function setOf(key) {
+  const pack = /^([ABC][12])-(\d+)$/.exec(key), list = pack && packsOf(pack[1]), n = pack && +pack[2];
+  if (pack) return list[n - 1] && { name: `${pack[1]}, bộ ${n}`, ids: list[n - 1].map(w => w.id), topic: true, level: pack[1], next: list[n] && `${HOME}/${pack[1]}-${n + 1}` };
   const own = app.state.own.map(w => w.id), topic = TOPICS.find(t => t.id === key);
   if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
   if (key === 'toi') return { name: 'Từ của tôi', ids: own };
   if (key === 'bai-hoc') return { name: 'Từ trong bài học', ids: Object.keys(WORDS) };
-  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS)] };
+  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isLevelId)] };
 }
 export function vocabScreen(key, mode) {
+  if (/^[ABC][12]-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
+  if (key === 'tat-ca' && !byLevel.A1 && Object.keys(app.state.cards).some(isLevelId)) return withLevels(() => vocabScreen(key, mode), HOME);
   if (!key) return homeScreen();
   if (key === 'them') return editScreen(mode);
   const set = setOf(key);
-  if (!set) return go(HOME);
+  if (!set) return go(/^[ABC][12]-/.test(key) ? '#/bac' : HOME);
+  if (mode === 'hoc' && set.level) return siftScreen(set, `${HOME}/${key}`);
   if (mode === 'hoc' && set.topic) return learnScreen(key, set);
   if (Object.hasOwn(MODES, mode ?? '')) return practiceScreen(key, set, mode);
   return setScreen(key, set);
@@ -35,13 +43,13 @@ const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, 
 
 function homeScreen() {
   const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length;
-  show(top('Từ vựng'), h('div.lesson', {},
-    h('div.row', {}, link('Thêm từ của tôi', `${HOME}/them`, '.btn.main'), link('Tra từ', '#/tra', '.btn'), all.length > 0 && link('Tìm từ đã học', '#/kho', '.btn')),
+  show(top('Từ vựng theo chủ đề'), h('div.lesson.wide', {},
     all.length > 0 && h('section.gap', {}, h('h2.sub', {}, 'Luyện các từ đã học'), modeButtons('tat-ca')),
+    h('ul.tiles', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length, all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, h('div.art', { html: TOPIC_ART[t.id] }), h('b', {}, t.name), h('span', {}, n === all ? 'Đã học hết' : `Đã học ${n}/${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` })))); })),
+    h('h2.sub.gap', {}, 'Từ bạn tự lưu'),
     h('ul.list', {}, row(`${HOME}/toi`, 'Từ của tôi', app.state.own.length ? `${app.state.own.length} từ` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
       row(`${HOME}/bai-hoc`, 'Từ trong bài học', fromLessons ? `Đã học ${fromLessons} từ` : 'Có khi bạn học bài đầu tiên')),
-    h('h2.sub.gap', {}, 'Từ theo chủ đề'),
-    h('ul.tiles', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length, all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, h('div.art', { html: TOPIC_ART[t.id] }), h('b', {}, t.name), h('span', {}, n === all ? 'Đã học hết' : `Đã học ${n}/${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` })))); }))));
+    h('div.row.gap', {}, link('Thêm từ của tôi', `${HOME}/them`, '.btn'), all.length > 0 && link('Tìm từ đã học', '#/kho', '.btn'))));
 }
 
 function setScreen(key, set) {
@@ -52,9 +60,9 @@ function setScreen(key, set) {
     app.state.own = app.state.own.filter(x => x.id !== w.id); delete app.state.cards[w.id];
     persist(); app.route();
   };
-  show(top(set.name, HOME), h('div.lesson', {},
+  show(top(set.name, set.level ? `#/bac/${set.level}` : HOME), h('div.lesson', {},
     own && h('div.row', {}, link('Thêm từ', `${HOME}/them`, '.btn.main')),
-    set.topic && left > 0 && h('div.row', {}, link(`Học ${Math.min(NEW, left)} từ mới`, `${HOME}/${key}/hoc`, '.btn.main')),
+    set.topic && left > 0 && h('div.row', {}, link(set.level ? left === set.ids.length ? 'Bắt đầu lọc' : `Lọc tiếp ${left} từ` : `Học ${Math.min(NEW, left)} từ mới`, `${HOME}/${key}/hoc`, '.btn.main')),
     known.length > 0 && h('section.gap', {}, h('h2.sub', {}, 'Luyện từ đã học'), modeButtons(key)),
     !shown.length && h('p.gap', {}, own ? 'Chưa có từ nào. Gặp từ hay khi đọc hoặc xem phim thì lưu vào đây.' : 'Học phần “Từ mới” của bài đầu tiên thì từ sẽ hiện ở đây.'),
     h('ul.bank', {}, shown.map(id => { const w = wordOf(id); return h('li', {},
@@ -96,11 +104,11 @@ function editScreen(id) {
 function learnScreen(key, set) {
   const ids = set.ids.filter(id => !learned(id)).slice(0, NEW);
   if (!ids.length) return go(`${HOME}/${key}`);
-  learnWords(`${HOME}/${key}`, set.name, ids, text => finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', link('Về bản đồ', '#/', '.btn')));
+  learnWords(`${HOME}/${key}`, set.name, ids, text => finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', link('Về trang chính', '#/', '.btn')));
 }
 /** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */
 function choose(ids) {
-  const today = dayKey(), c = app.state.cards, rank = id => c[id].due <= today ? 0 : c[id].lapses ? 1 : 2;
+  const today = dayKey(), c = app.state.cards, rank = id => c[id].due <= today ? 0 : c[id].due === KNOWN ? 3 : c[id].lapses ? 1 : 2;
   return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function flashCard(w, done) {

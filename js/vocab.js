@@ -1,3 +1,4 @@
+import MORE from './vocab-more.js';
 // Từ theo chủ đề, tự soạn. {dạng cần điền} trong ví dụ. Không đổi id bộ và thứ tự từ, vì tiến độ lưu theo đó.
 const T = (id, name, rows) => ({ id, name, words: rows.map(([word, vi, en, exVi], i) => ({ id: `cd-${id}-${i + 1}`, word, vi, en, exVi })) });
 export const TOPICS = [
@@ -103,5 +104,6 @@ export const TOPICS = [
     ['give me a ride', 'cho tôi đi nhờ xe', 'Could you {give me a ride} home?', 'Bạn cho tôi đi nhờ xe về nhà được không?'],
     ['shortcut', 'đường tắt', 'I know a {shortcut} to the station.', 'Tôi biết một đường tắt ra ga.'],
   ]),
+  ...MORE.map(([id, name, rows]) => T(id, name, rows.trim().split('\n').map(r => { const [head, en, exVi] = r.split(' | '), [word, vi] = head.split(' = '); return [word, vi, en, exVi]; }))),
 ];
 export const TOPIC_WORDS = Object.fromEntries(TOPICS.flatMap(t => t.words.map(w => [w.id, w])));

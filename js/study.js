@@ -2,13 +2,16 @@
 import { UNITS, PARTS, WORDS, TASKS, SOURCES } from './course.js';
 import { PHRASES } from './lessons.js';
 import { TOPIC_WORDS } from './vocab.js';
+import { GRAMMAR_TASKS } from './ngu-phap.js';
+import { loadLevels, levelWord, isLevelId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { review, pick } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { cat } from './art.js';
+import { picture } from './story-art.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
 import { ipaLine, tappable, tapTip, aloud } from './look.js';
-import { app, h, button, iconButton, link, persist, go, say, show, top, slots, finished } from './ui.js';
+import { app, h, button, iconButton, link, persist, go, say, show, top, slots, finished, frame } from './ui.js';
 import { colored, listenButtons } from './talk.js';
 
 /** Từ người học thêm: nếu câu ví dụ có chứa từ đó thì khoét chỗ trống như từ có sẵn. */
@@ -22,6 +25,7 @@ export function ownWord(w) {
 export function wordOf(id) {
   if (Object.hasOwn(WORDS, id)) return WORDS[id];
   if (Object.hasOwn(TOPIC_WORDS, id)) return TOPIC_WORDS[id];
+  if (isLevelId(id)) return levelWord(id);
   const own = app.state.own.find(w => w.id === id);
   return own && ownWord(own);
 }
@@ -41,17 +45,19 @@ const mark = (u, part, i, right) => { app.state.at[`${u.id}/${part}`] = { i, rig
 /* ---------- Trang của một bài ---------- */
 export function unitScreen(id) {
   const u = UNITS.find(x => x.id === id);
-  if (!u) return go('#/');
-  const done = app.state.parts[id] ?? [], next = nextPart(id);
-  show(top(u.title, '#/', null), h('div.lesson', {},
+  if (!u) return go('#/bando');
+  const done = app.state.parts[id] ?? [], next = nextPart(id), story = id === 'mot-ngay', fresh = story && !(done.includes('tu') && done.includes('ngu-phap'));
+  show(top(u.title, '#/bando'), h('div.lesson', {},
     h('p', {}, done.length === 0 ? 'Mỗi phần chỉ vài phút. Dừng lúc nào cũng được.' : next ? `Đã xong ${done.length}/${PARTS.length} phần.` : 'Bài này đã xong. Học lại phần nào cũng được.'),
+    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Bản thử mới: theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
     h('ol.trail', {}, PARTS.map(([p, name, time], i) => h('li' + (next?.[0] === p ? '.now' : done.includes(p) ? '.past' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('i.num', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'), next?.[0] === p && h('div.sitter', { html: cat() }))))),
-    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, '.btn.main')),
+    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học kiểu cũ' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
+    story && !fresh && h('p.small.gap', {}, h('a', { href: `#/hoc/${id}/truyen` }, 'Đọc lại truyện của bài này')),
     h('p.small.gap', {}, 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.')));
 }
 export function partScreen(id, part) {
   const u = UNITS.find(x => x.id === id), info = PARTS.find(p => p[0] === part);
-  if (!u || !info) return go('#/');
+  if (!u || !info) return go('#/bando');
   const done = text => {
     stopAll();
     const before = unitDone(id), was = nextUnit()?.id, list = app.state.parts[id] ??= [];
@@ -60,15 +66,13 @@ export function partScreen(id, part) {
     persist();
     if (!before && unitDone(id)) {
       if (was === id) app.walkFrom = id;
-      return finished(`Xong bài “${u.title}”`, 'Mèo đi tiếp một chặng rồi. Từ và câu hay sai sẽ quay lại khi bạn bấm “Chỉ 5 phút”.', '#/', 'Về bản đồ', link('Luyện nói (tùy chọn)', `#/bai/${u.talk}`, '.btn'));
+      return finished(`Xong bài “${u.title}”`, 'Mèo đi tiếp một chặng rồi. Từ và câu hay sai sẽ quay lại khi bạn bấm “Chỉ 5 phút”.', '#/bando', 'Về bản đồ', link('Luyện nói (tùy chọn)', `#/bai/${u.talk}`, '.btn'));
     }
     const next = nextPart(id);
-    finished(`Xong phần ${info[1].toLowerCase()}`, text ?? 'Nghỉ ở đây cũng được, lần sau học tiếp.', next ? `#/hoc/${id}/${next[0]}` : `#/hoc/${id}`, next ? `Học tiếp: ${next[1]}` : 'Về bài học', link('Về bản đồ', '#/', '.btn'));
+    finished(`Xong phần ${info[1].toLowerCase()}`, text ?? 'Nghỉ ở đây cũng được, lần sau học tiếp.', next ? `#/hoc/${id}/${next[0]}` : `#/hoc/${id}`, next ? `Học tiếp: ${next[1]}` : 'Về bài học', link('Về bản đồ', '#/bando', '.btn'));
   };
   ({ tu: wordsPart, 'ngu-phap': grammarPart, doc: readingPart, nghe: dictationPart, viet: writingPart })[part](u, done);
 }
-/** Khung chung: tên phần, hướng dẫn, số thứ tự. */
-export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 
 /* ---------- Ô trả lời dùng chung ---------- */
 export function typeBox({ label, check }) {
@@ -85,7 +89,7 @@ export function typeBox({ label, check }) {
   setTimeout(() => { if (input.isConnected) input.focus({ preventScroll: true }); }, 50);
   return h('div.answer', {}, h('p.label', {}, label), input, row, out);
 }
-function choices(options, done) {
+export function choices(options, done) {
   const right = options[0], out = h('div.result', { 'aria-live': 'polite' });
   const all = shuffle(options).map(o => button(o, e => {
     for (const b of all) { b.disabled = true; if (b.textContent === right) b.classList.add('right'); }
@@ -107,7 +111,7 @@ export function recallCard(w, done, listen = false) {
     : [h('p.vi.big', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), gap && w.exVi && h('p.vi', {}, w.exVi)];
   if (listen) say(want);
   return h('div.card', {}, clue,
-    typeBox({ label: listen ? 'Bạn nghe được từ gì?' : want.includes(' ') ? `Gõ cả cụm (${first})` : `Gõ từ còn thiếu (${first})`, check(text, out) {
+    typeBox({ label: listen ? 'Bạn nghe được từ gì?' : want.includes(' ') ? `Gõ cả cụm (${first})` : gap ? `Gõ từ còn thiếu (${first})` : `Gõ từ (${first}, ${want.length} chữ cái)`, check(text, out) {
       const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
       out.append(verdict(ok, exact ? 'Đúng rồi!' : base ? `Đúng từ. Trong câu này viết là “${want}”.` : text ? 'Chưa đúng.' : 'Không sao, xem lại nhé.'),
         listen && h('p', {}, h('b', { lang: 'en' }, want), `: ${w.vi}`), same(want, w.word) && ipaLine(w), gap ? h('p.en.small-en', { lang: 'en' }, slots(w.en)) : !listen && h('p.en.small-en', { lang: 'en' }, want), !ok && text && h('p.heard', {}, `Bạn gõ: “${text}”`),
@@ -130,7 +134,7 @@ export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {
     if (kind === 'xem') {
       frame(u, name, 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
         h('div.word-row.head', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton('Nghe từ', () => say(w.word), 'play')), h('p.vi.big', {}, w.vi),
-        h('div.word-row.example', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi)), iconButton('Nghe câu', () => say(plain(w.en)), 'play')), nextButton(step)));
+        w.en && h('div.word-row.example', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi)), iconButton('Nghe câu', () => say(plain(w.en)), 'play')), nextButton(step)));
       if (!noEnglishVoice()) say(w.word);
     } else frame(u, name, kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {
       if (kind === 'nho') { record(id, ok); if (!ok) wrong++; }
@@ -142,10 +146,20 @@ export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {
 }
 
 /* ---------- Ngữ pháp ---------- */
-function taskCard(t, done) {
+/** Ghép đáp án vào câu hỏi thành câu hoàn chỉnh. Câu tiếng Việt đi kèm thì bỏ. Không ghép được thì trả null. */
+export function fill(t, answer = t.options ? t.options[0] : t.answers[0]) {
+  if (answer.startsWith('(')) return null;
+  const source = t.q.split(/→|Sửa lại:|Viết lại:|Viết thành một câu:|Rào đón lại:/).at(-1);
+  if (/thành:|Từ nào/.test(source)) return null;
+  const q = source.trim().replace(/ \([^)]*\)/g, '').split(/(?<=[.?!”:])\s+/).filter(x => !/[àáảãạăằắẳẵặâầấẩẫậđèẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]/i.test(x)).join(' '), gaps = q.split('___').length - 1;
+  if (!gaps) return null;
+  const parts = gaps === 1 ? [answer] : answer.split(answer.includes(' … ') ? ' … ' : ' ');
+  const out = q.replace(/___/g, () => parts.shift() ?? '').replace(/ '(?!\s)/g, "'");
+  return out.replace(/(^|[.?!]”?\s+)(“?)(\p{Ll})/gu, (_, a, b, c) => a + b + c.toUpperCase());
+}
+export function taskCard(t, done) {
   const answer = t.options ? t.options[0] : t.answers[0];
-  let i = 0; const parts = answer.split(' '), gaps = t.q.split('___').length - 1;
-  const full = gaps === 0 || t.q.includes('→') && t.options === undefined ? null : t.q.replace(/ (Gõ|Viết|Dùng|Thực tế) .*$/, '').replace(/ \([^)]*\)/, '').replace(/___/g, () => gaps > 1 ? parts[i++] : answer).replace(/ '/g, "'");
+  const full = fill(t, answer);
   const tell = (ok, out) => out.append(verdict(ok, ok ? 'Đúng rồi!' : `Đáp án: ${answer}`), full && h('p.en.small-en', { lang: 'en' }, full), h('p', {}, t.why), nextButton(() => done(ok)));
   return h('div.card', {}, h('p.en.small-en', {}, t.q.replace(/___/g, '_____')),
     t.options ? choices(t.options, tell) : typeBox({ label: 'Câu trả lời', check: (text, out) => {
@@ -247,17 +261,19 @@ function writingPart(u, done) {
 }
 
 /* ---------- Chỉ 5 phút ---------- */
-export function quickScreen() {
-  const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id]) => wordOf(id) || Object.hasOwn(TASKS, id)));
+export async function quickScreen() {
+  const mine = app.view, bank = { ...TASKS, ...GRAMMAR_TASKS };
+  if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view) return; }
+  const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id, c]) => c.due !== KNOWN && (wordOf(id) || Object.hasOwn(bank, id))));
   const ids = pick(cards);
-  if (!ids.length) return go(`#/hoc/${UNITS[0].id}/tu`);
+  if (!ids.length) return go('#/bac');
   let i = 0, right = 0;
   const step = () => {
     stopAll(); app.view++;
-    if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về bản đồ', button('Ôn thêm', quickScreen, '.btn'));
+    if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về trang chính', button('Ôn thêm', quickScreen, '.btn'));
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
-    if (!TASKS[id]) frame(null, 'Chỉ 5 phút', 'Nhìn nghĩa, tự nhớ lại từ.', `${i + 1}/${ids.length}`, recallCard(wordOf(id), done));
-    else frame(null, 'Chỉ 5 phút', TASKS[id].about, `${i + 1}/${ids.length}`, taskCard(TASKS[id], done));
+    if (!bank[id]) frame(null, 'Chỉ 5 phút', 'Nhìn nghĩa, tự nhớ lại từ.', `${i + 1}/${ids.length}`, recallCard(wordOf(id), done));
+    else frame(null, 'Chỉ 5 phút', bank[id].about, `${i + 1}/${ids.length}`, taskCard(bank[id], done));
   };
   step();
 }
@@ -278,7 +294,7 @@ export function bankScreen() {
 }
 
 /* ---------- Đọc nghe thêm ---------- */
-export const sourcesScreen = () => show(top('Đọc nghe thêm'), h('div.lesson.settings', {},
+export const sourcesScreen = () => show(top('Đọc nghe thêm', '#/luyenthem'), h('div.lesson.settings', {},
   h('section', {}, h('h2', {}, 'Đọc bài của bạn'), h('p', {}, 'Dán bài tiếng Anh bất kỳ, chạm vào từ lạ để xem nghĩa.'), link(app.state.text ? 'Đọc tiếp bài đã dán' : 'Dán bài', '#/docbai', '.btn.main')),
   h('p.gap', {}, 'Bài trong app không đủ để giỏi. Mỗi tuần chọn vài bài ở đây, loại hiểu được phần lớn mà không cần tra từ. Khó quá thì đổi bài khác.'),
   SOURCES.map(([name, links]) => h('section', {}, h('h2', {}, name), links.map(([t, url, note]) => h('div', {}, h('a.out', { href: url, target: '_blank', rel: 'noopener noreferrer' }, t), h('p', {}, note)))))));

@@ -3,16 +3,20 @@ import { PHRASES } from './lessons.js';
 import { KEY, load, exportText, parseImport } from './store.js';
 import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
 import { cat, SCENES, STOPS } from './art.js';
-import { app, h, button, link, toast, persist, say, show, title, top } from './ui.js';
+import { app, h, button, link, toast, persist, say, show, top } from './ui.js';
 import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
+import { storyScreen } from './story.js';
 import { vocabScreen } from './words.js';
 import { lookupScreen, pasteScreen } from './look.js';
+import { homeScreen, moreScreen, levelsScreen } from './home.js';
+import { grammarScreen } from './grammar-screens.js';
+import { ipaScreen, formulaScreen } from './reference.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 
 const main = document.querySelector('main');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-/* ---------- Bản đồ ---------- */
+/* ---------- Bản đồ khóa 10 bài ---------- */
 function mapScreen() {
   const next = nextUnit(), at = next ?? UNITS.at(-1);
   const lands = COURSE.map(land => h('section.land', { 'aria-label': land.name },
@@ -23,13 +27,11 @@ function mapScreen() {
       return h('a.stop' + (done ? '.done' : '') + (l === next ? '.next' : ''), { href: `#/hoc/${l.id}`, 'data-i': i },
         h('b', {}, `Bài ${UNITS.indexOf(l) + 1}`), h('span', {}, l.title, h('small', {}, l.grammar.short)), h('i.sr', {}, done ? ', đã học' : l === next ? ', bài kế tiếp' : ''));
     })));
-  show(h('div.home', {},
-    h('div.hero', {}, title('Mèo Học Tiếng Anh'),
-      h('nav', { 'aria-label': 'Mục khác' }, link('Từ vựng', '#/tuvung'), link('Đọc nghe thêm', '#/them'), link('Luyện nói', '#/noi'), link('Cài đặt', '#/caidat'))),
+  show(h('div.home', {}, top('Khóa 10 bài', '#/luyenthem'),
     h('div.world', {}, lands),
     h('div.actions', {},
       h('div', {}, next ? link(app.state.parts[next.id]?.length ? 'Học tiếp' : 'Học bài tiếp', `#/hoc/${next.id}`, '.btn.main') : link('Ôn lại', '#/5phut', '.btn.main'),
-        next && link('Chỉ 5 phút', '#/5phut', '.btn')),
+        null),
       h('p', {}, next ? `Bài ${UNITS.indexOf(next) + 1}: ${next.title}, gồm 5 phần ngắn` : 'Mèo đã đi hết hai vùng đất. Bấm vào bài nào cũng học lại được.'))));
 
   const pointAt = (land, i) => {
@@ -96,18 +98,16 @@ function settingsScreen() {
         const url = URL.createObjectURL(new Blob([exportText(app.state)], { type: 'application/json' }));
         h('a', { href: url, download: 'meo-tap-noi.json' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1e4);
       }, '.btn'), button('Nhập từ file', () => file.click(), '.btn')), file),
-    h('section', {}, h('h2', {}, 'Nguồn mở đã dùng'), h('p.small', {}, 'Từ điển: ', out('English-Vietnamese Dictionary', 'https://github.com/skypediacode/english-vietnamese-dictionary'), ' của Skypedia (CC BY-SA 4.0), đã rút gọn và chỉnh sửa. Phiên âm: ', out('ipa-dict', 'https://github.com/open-dict-data/ipa-dict'), ' (MIT). Soát lỗi viết: ', out('Harper', 'https://github.com/automattic/harper'), ' (Apache 2.0). Chữ: Manrope và Baloo 2 (OFL).'))));
+    h('section', {}, h('h2', {}, 'Nguồn mở đã dùng'), h('p.small', {}, 'Từ điển: ', out('English-Vietnamese Dictionary', 'https://github.com/skypediacode/english-vietnamese-dictionary'), ' của Skypedia (CC BY-SA 4.0), đã rút gọn và chỉnh sửa. Phiên âm: ', out('ipa-dict', 'https://github.com/open-dict-data/ipa-dict'), ' (MIT). Soát lỗi viết: ', out('Harper', 'https://github.com/automattic/harper'), ' (Apache 2.0). Bậc của từ: The CEFR-J Wordlist Version 1.5, Yukio Tono, Tokyo University of Foreign Studies (lấy từ ', out('cefr-j.org', 'http://www.cefr-j.org/download.html'), ' ngày 1/20/2020) và ', out('Octanove Vocabulary Profile C1/C2', 'https://github.com/openlanguageprofiles/olp-en-cefrj'), ' (CC BY-SA 4.0). Chữ: Manrope (OFL).'))));
 }
 
 /* ---------- Điều hướng ---------- */
 app.route = () => {
-  if (stale && onMap()) return location.reload();
+  if (stale && onHome()) return location.reload();
   app.view++; stopAll();
   const [, page, id, part] = location.hash.split('/');
-  // Bài 6–10 và phần luyện nói ở trong rừng, còn lại ở làng.
-  document.body.dataset.land = ['noi', 'bai', 'onnoi', 'cau', 'kiemtra'].includes(page) || page === 'hoc' && COURSE[1].lessons.some(l => l.id === id) ? 'rung' : 'lang';
   switch (page) {
-    case 'hoc': return part ? partScreen(id, part) : unitScreen(id);
+    case 'hoc': return part === 'truyen' ? storyScreen(id) : part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen();
     case 'tuvung': return vocabScreen(id, part);
     case 'tra': return lookupScreen(id);
@@ -120,7 +120,13 @@ app.route = () => {
     case 'onnoi': return talkReview();
     case 'cau': return talkReview(Object.hasOwn(PHRASES, id) ? [id] : []);
     case 'kiemtra': return checkScreen();
-    default: mapScreen();
+    case 'bando': return mapScreen();
+    case 'luyenthem': return moreScreen();
+    case 'nguphap': return grammarScreen(id, part);
+    case 'bac': return levelsScreen(id);
+    case 'ipa': return ipaScreen(id);
+    case 'congthuc': return formulaScreen(id);
+    default: homeScreen();
   }
 };
 addEventListener('hashchange', app.route);
@@ -130,12 +136,12 @@ const sync = () => { try { if (localStorage.getItem(KEY)) app.state = load(); } 
 addEventListener('storage', e => { if (e.key === KEY) sync(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
 onVoices(() => { if (location.hash === '#/caidat') settingsScreen(); });
-// Có bản mới thì tự tải lại, nhưng chỉ khi đang ở bản đồ để không cắt ngang bài học.
+// Có bản mới thì tự tải lại, nhưng chỉ khi đang ở trang chính để không cắt ngang bài học.
 let stale = false;
-const onMap = () => ['', '#', '#/'].includes(location.hash);
+const onHome = () => ['', '#', '#/'].includes(location.hash);
 if ('serviceWorker' in navigator) {
   const had = Boolean(navigator.serviceWorker.controller);
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return; stale = true; if (onMap()) location.reload(); });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return; stale = true; if (onHome()) location.reload(); });
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
   }).catch(() => {});

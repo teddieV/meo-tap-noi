@@ -161,7 +161,7 @@ function questionCard(lesson, q, next) {
 const spoken = () => Object.fromEntries(Object.entries(app.state.cards).filter(([id]) => Object.hasOwn(PHRASES, id)));
 export function talkScreen() {
   const has = Object.keys(spoken()).length;
-  show(top('Luyện nói'), h('div.lesson', {}, h('p', {}, 'Phần này tùy chọn. Mỗi bài có 5 cụm câu để nói theo, rồi hai câu hỏi bất ngờ.'),
+  show(top('Luyện nói', '#/luyenthem'), h('div.lesson', {}, h('p', {}, 'Phần này tùy chọn. Mỗi bài có 5 cụm câu để nói theo, rồi hai câu hỏi bất ngờ.'),
     has > 0 && h('div.row.gap', {}, link('Ôn câu đã nói', '#/onnoi', '.btn.main')),
     h('ul.list', {}, LESSONS.map(l => h('li', {}, h('a', { href: `#/bai/${l.id}` }, h('b', {}, l.title), h('span', {}, l.scene), app.state.done.includes(l.id) && h('i.tick', {}, 'Đã học')))))));
 }

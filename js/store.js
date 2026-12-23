@@ -1,11 +1,13 @@
 import { LESSONS, PHRASES } from './lessons.js';
 import { UNITS, PARTS, WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
+import { GRAMMAR_IDS, GRAMMAR_TASKS, TIERS, QUIZ } from './ngu-phap.js';
 import { tokens } from './text.js';
 export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
-const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS].flatMap(Object.keys));
-export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false } });
+const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS, GRAMMAR_TASKS].flatMap(Object.keys));
+export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false } });
+const LEVEL_WORD = /^bac-[\p{L}' .-]{1,40}$/u;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 
@@ -27,13 +29,18 @@ export function clean(raw) {
     if (UNIT_IDS.has(id) && Array.isArray(p)) { const known = PART_IDS.filter(x => p.includes(x)); if (known.length) s.parts[id] = known; }
   // Chỗ đang dừng trong một phần: i là câu kế tiếp, right là số câu đúng (phần từ mới: số từ quên).
   for (const [key, a] of Object.entries(obj(r.at))) {
-    const [id, part] = key.split('/'), max = { tu: 4, 'ngu-phap': 5, doc: 3, nghe: 4 }[part];
+    const [id, part] = key.split('/'), max = { tu: 4, 'ngu-phap': 5, doc: 3, nghe: 4, truyen: 60 }[part];
     if (UNIT_IDS.has(id) && max && key === `${id}/${part}` && int(a?.i, 0, max) && int(a.right, 0, max)) s.at[key] = { i: a.i, right: a.right };
+  }
+  // Điểm cao nhất của từng mức trong bài kiểm tra ngữ pháp.
+  for (const [id, q] of Object.entries(obj(r.quiz))) {
+    const kept = TIERS.map(([t]) => [t, obj(q)[t]]).filter(([, n]) => int(n, 0, QUIZ));
+    if (GRAMMAR_IDS.has(id) && kept.length) s.quiz[id] = Object.fromEntries(kept);
   }
   for (const [id, t] of Object.entries(obj(r.writing)))
     if (UNIT_IDS.has(id) && typeof t === 'string' && t) s.writing[id] = t.slice(0, 3000);
   for (const [id, c] of Object.entries(obj(r.cards)))
-    if ((CARDS.has(id) || mine.has(id)) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
+    if ((CARDS.has(id) || mine.has(id) || LEVEL_WORD.test(id)) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
   for (const [id, p] of Object.entries(obj(r.progress)))
     if (IDS.has(id) && int(p?.step, 0, 3) && int(p.index, 0, p.step === 3 ? 1 : 4)) s.progress[id] = { step: p.step, index: p.index };
   for (const [id, m] of Object.entries(obj(r.mine)))

@@ -99,7 +99,7 @@ export function lookupScreen(first = '') {
     more.replaceChildren(...others.map(n => h('li', {}, button(n, () => { input.value = n; draw(); }, '.chip'))));
   };
   input.addEventListener('input', draw);
-  show(top('Tra từ', '#/tuvung'), h('div.lesson', {}, h('label', {}, 'Từ hoặc cụm từ tiếng Anh', input), h('div.gap', {}, out), more,
+  show(top('Tra từ'), h('div.lesson', {}, h('label', {}, 'Từ hoặc cụm từ tiếng Anh', input), h('div.gap', {}, out), more,
     h('p.small.gap', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.')));
   if (start) draw(); else input.focus({ preventScroll: true });
 }
@@ -109,14 +109,14 @@ export function pasteScreen(edit = false) {
   const text = app.state.text;
   if (text && !edit) {
     const paragraphs = text.split(/\n+/).map(p => p.replace(/[{}]/g, '').trim()).filter(Boolean);
-    return show(top('Bài của bạn', '#/them'), h('div.lesson', {}, tapTip(), h('div.passage.gap', { lang: 'en' }, tappable(paragraphs)), h('div.gap', {}, aloud(paragraphs)), h('div.row.gap', {}, button('Đổi bài khác', () => pasteScreen(true), '.btn'), link('Xem Từ của tôi', '#/tuvung/toi', '.btn'))));
+    return show(top('Bài của bạn', '#/luyenthem'), h('div.lesson', {}, tapTip(), h('div.passage.gap', { lang: 'en' }, tappable(paragraphs)), h('div.gap', {}, aloud(paragraphs)), h('div.row.gap', {}, button('Đổi bài khác', () => pasteScreen(true), '.btn'), link('Xem Từ của tôi', '#/tuvung/toi', '.btn'))));
   }
   const area = h('textarea.field', { rows: 10, maxLength: 20000, lang: 'en', value: text }), note = h('p.warn', { role: 'alert', hidden: true });
   const read = () => {
     if (!tokens(area.value).length) { note.textContent = 'Dán một đoạn tiếng Anh vào đây trước đã.'; note.hidden = false; return area.focus(); }
     app.state.text = area.value.trim(); if (persist()) pasteScreen();
   };
-  show(top('Đọc bài của bạn', '#/them'), h('div.lesson.form', {}, h('p', {}, 'Chép một bài báo, email hay lời bài hát tiếng Anh rồi dán vào đây. Khi đọc, chạm vào từ lạ để xem nghĩa.'),
+  show(top('Đọc bài của bạn', '#/luyenthem'), h('div.lesson.form', {}, h('p', {}, 'Chép một bài báo, email hay lời bài hát tiếng Anh rồi dán vào đây. Khi đọc, chạm vào từ lạ để xem nghĩa.'),
     h('label', {}, 'Bài tiếng Anh', area), note, h('div.row', {}, button('Đọc bài', read, '.btn.main')), h('p.small', {}, 'Bài chỉ nằm trên máy này. Dài nhất 20.000 ký tự.')));
 }
 

@@ -1,0 +1,311 @@
+// Mười bốn chủ đề hay gặp trong IELTS và khi đọc báo, tự soạn. Mỗi dòng: từ = nghĩa | ví dụ có {từ} | dịch. Không đổi id và thứ tự từ.
+export default [
+['giao-duc', 'Giáo dục', `
+curriculum = chương trình học | The school changed its {curriculum} last year. | Năm ngoái trường đổi chương trình học.
+tuition fees = học phí | Many families cannot afford {tuition fees}. | Nhiều gia đình không trả nổi học phí.
+scholarship = học bổng | She won a {scholarship} to study abroad. | Cô ấy giành được học bổng du học.
+assignment = bài tập được giao | The {assignment} is due on Friday. | Bài tập phải nộp vào thứ Sáu.
+academic = thuộc học thuật | His {academic} results are excellent. | Kết quả học tập của anh ấy rất tốt.
+lecture = bài giảng | The {lecture} lasted two hours. | Bài giảng kéo dài hai tiếng.
+qualification = bằng cấp, trình độ | You need a teaching {qualification} for this job. | Việc này cần bằng sư phạm.
+memorize = học thuộc | Do not just {memorize} the rules. | Đừng chỉ học thuộc quy tắc.
+drop out = bỏ học giữa chừng | He had to {drop out} because of money. | Anh ấy phải bỏ học vì tiền.
+literacy = khả năng đọc viết | {Literacy} is the first step out of poverty. | Biết đọc biết viết là bước đầu để thoát nghèo.
+discipline = kỷ luật | Learning alone takes {discipline}. | Tự học cần có kỷ luật.
+compulsory = bắt buộc | Maths is {compulsory} at this level. | Toán là môn bắt buộc ở cấp này.
+peer pressure = áp lực từ bạn bè | Teenagers often feel {peer pressure}. | Tuổi teen hay chịu áp lực từ bạn bè.
+distance learning = học từ xa | {Distance learning} saves travel time. | Học từ xa đỡ mất thời gian đi lại.
+assess = đánh giá | Teachers {assess} students in many ways. | Giáo viên đánh giá học sinh bằng nhiều cách.
+graduate from = tốt nghiệp từ | She will {graduate from} college in June. | Tháng Sáu cô ấy tốt nghiệp cao đẳng.
+theory = lý thuyết | The {theory} is easy, but practice is hard. | Lý thuyết thì dễ, thực hành mới khó.
+concentrate on = tập trung vào | I can’t {concentrate on} my work. | Tôi không tập trung vào việc được.
+encourage = khuyến khích | Good teachers {encourage} questions. | Giáo viên giỏi khuyến khích đặt câu hỏi.
+vocational training = đào tạo nghề | {Vocational training} leads to real jobs. | Đào tạo nghề giúp có việc làm thật.
+`],
+['cong-nghe', 'Công nghệ', `
+device = thiết bị | Turn off your {device} before bed. | Tắt thiết bị trước khi ngủ.
+artificial intelligence = trí tuệ nhân tạo | {Artificial intelligence} is changing many jobs. | Trí tuệ nhân tạo đang thay đổi nhiều nghề.
+software = phần mềm | This {software} is free. | Phần mềm này miễn phí.
+privacy = sự riêng tư | People worry about their {privacy} online. | Mọi người lo cho sự riêng tư trên mạng.
+data breach = vụ rò rỉ dữ liệu | The {data breach} affected millions of users. | Vụ rò rỉ dữ liệu ảnh hưởng tới hàng triệu người dùng.
+innovation = sự đổi mới | {Innovation} needs time and money. | Đổi mới cần thời gian và tiền bạc.
+user-friendly = dễ dùng | The new website is {user-friendly}. | Trang web mới rất dễ dùng.
+out of date = lỗi thời | My laptop is {out of date}. | Máy tính của tôi lỗi thời rồi.
+automate = tự động hóa | Factories {automate} simple tasks. | Nhà máy tự động hóa những việc đơn giản.
+password = mật khẩu | Never share your {password}. | Đừng bao giờ đưa mật khẩu cho ai.
+back up = sao lưu | Remember to {back up} your photos. | Nhớ sao lưu ảnh.
+addicted to = nghiện | He is {addicted to} his phone. | Cậu ấy nghiện điện thoại.
+screen time = thời gian nhìn màn hình | Parents limit their children’s {screen time}. | Bố mẹ giới hạn thời gian nhìn màn hình của con.
+update = cập nhật | You should {update} the app today. | Hôm nay bạn nên cập nhật ứng dụng.
+access = truy cập, tiếp cận | Not everyone can {access} the internet. | Không phải ai cũng truy cập được internet.
+breakthrough = bước đột phá | It was a {breakthrough} in medicine. | Đó là một bước đột phá trong y học.
+cutting-edge = tiên tiến nhất | They use {cutting-edge} equipment. | Họ dùng thiết bị tiên tiến nhất.
+replace = thay thế | Will robots {replace} drivers? | Robot có thay thế tài xế không?
+connect = kết nối | I can’t {connect} to the Wi-Fi. | Tôi không kết nối được Wi-Fi.
+crash = bị treo, sập (máy) | Old computers often {crash}. | Máy tính cũ hay bị treo.
+`],
+['moi-truong', 'Môi trường', `
+climate change = biến đổi khí hậu | {Climate change} affects farmers the most. | Biến đổi khí hậu ảnh hưởng tới nông dân nhiều nhất.
+pollution = sự ô nhiễm | Air {pollution} is worse in winter. | Ô nhiễm không khí nặng hơn vào mùa đông.
+recycle = tái chế | We {recycle} glass and paper. | Chúng tôi tái chế thủy tinh và giấy.
+renewable energy = năng lượng tái tạo | Wind is a form of {renewable energy}. | Gió là một dạng năng lượng tái tạo.
+fossil fuels = nhiên liệu hóa thạch | We still depend on {fossil fuels}. | Chúng ta vẫn phụ thuộc vào nhiên liệu hóa thạch.
+endangered species = loài có nguy cơ tuyệt chủng | Tigers are an {endangered species}. | Hổ là loài có nguy cơ tuyệt chủng.
+deforestation = nạn phá rừng | {Deforestation} causes floods. | Phá rừng gây ra lũ lụt.
+habitat = môi trường sống (của loài vật) | The road destroyed their natural {habitat}. | Con đường phá hủy môi trường sống tự nhiên của chúng.
+carbon footprint = lượng khí thải do mình gây ra | Flying less reduces your {carbon footprint}. | Bớt đi máy bay sẽ giảm lượng khí thải bạn gây ra.
+sustainable = bền vững | We need a more {sustainable} way of living. | Chúng ta cần lối sống bền vững hơn.
+single-use plastic = nhựa dùng một lần | Many shops banned {single-use plastic}. | Nhiều cửa hàng đã cấm nhựa dùng một lần.
+drought = hạn hán | The {drought} lasted six months. | Đợt hạn hán kéo dài sáu tháng.
+flood = lũ lụt | The {flood} damaged hundreds of houses. | Trận lũ làm hư hại hàng trăm ngôi nhà.
+protect = bảo vệ | We must {protect} the ocean. | Chúng ta phải bảo vệ đại dương.
+wildlife = động vật hoang dã | Noise frightens the {wildlife}. | Tiếng ồn làm động vật hoang dã sợ.
+emissions = khí thải | Cars produce harmful {emissions}. | Ô tô thải ra khí độc hại.
+eco-friendly = thân thiện với môi trường | These bags are {eco-friendly}. | Những chiếc túi này thân thiện với môi trường.
+global warming = sự nóng lên toàn cầu | {Global warming} is melting the ice. | Trái đất nóng lên đang làm băng tan.
+run out of = cạn kiệt, hết | We may {run out of} clean water. | Chúng ta có thể cạn kiệt nước sạch.
+raise awareness = nâng cao nhận thức | The film helped {raise awareness}. | Bộ phim giúp nâng cao nhận thức.
+`],
+['gia-dinh', 'Gia đình và quan hệ', `
+relative = họ hàng | A {relative} is staying with us. | Một người họ hàng đang ở chơi với chúng tôi.
+sibling = anh chị em ruột | Do you have a {sibling}? | Bạn có anh chị em ruột không?
+bring up = nuôi dạy | It’s hard to {bring up} children alone. | Nuôi con một mình rất vất vả.
+take after = giống (bố, mẹ…) | You really {take after} your mother. | Bạn giống mẹ thật.
+nuclear family = gia đình hai thế hệ | The {nuclear family} is common in cities. | Gia đình hai thế hệ phổ biến ở thành phố.
+extended family = đại gia đình | My {extended family} meets at Tet. | Đại gia đình tôi tụ họp dịp Tết.
+divorced = đã ly hôn | His parents are {divorced}. | Bố mẹ anh ấy đã ly hôn.
+engaged = đã đính hôn | They got {engaged} in May. | Họ đính hôn hồi tháng Năm.
+trust = tin tưởng | I {trust} my best friend. | Tôi tin bạn thân của mình.
+argue with = cãi nhau với | I never {argue with} my sister. | Tôi không bao giờ cãi nhau với chị.
+make up = làm lành | They always {make up} the next day. | Hôm sau họ luôn làm lành.
+generation gap = khoảng cách thế hệ | There is a {generation gap} between us. | Giữa chúng tôi có khoảng cách thế hệ.
+childhood = tuổi thơ | I had a happy {childhood}. | Tôi có tuổi thơ hạnh phúc.
+close to = thân với | She is very {close to} her grandma. | Cô ấy rất thân với bà.
+look up to = kính trọng, ngưỡng mộ | I {look up to} my older brother. | Tôi rất kính trọng anh trai.
+in common = điểm chung | We have a lot {in common}. | Chúng tôi có nhiều điểm chung.
+strict = nghiêm khắc | My father was very {strict}. | Bố tôi rất nghiêm khắc.
+support = hỗ trợ, ủng hộ | My family will always {support} me. | Gia đình sẽ luôn ủng hộ tôi.
+break up = chia tay | Why did they {break up}? | Sao họ lại chia tay?
+keep in touch = giữ liên lạc | Let’s {keep in touch} after graduation. | Tốt nghiệp xong mình giữ liên lạc nhé.
+`],
+['nha-o', 'Nhà ở', `
+rent = thuê nhà; tiền thuê | We {rent} a small room near the market. | Chúng tôi thuê một phòng nhỏ gần chợ.
+landlord = chủ nhà cho thuê | The {landlord} fixed the door. | Chủ nhà đã sửa cửa.
+tenant = người thuê nhà | The new {tenant} moves in today. | Người thuê mới dọn vào hôm nay.
+deposit = tiền đặt cọc | You must pay a {deposit} first. | Bạn phải đặt cọc trước.
+utility bills = hóa đơn điện nước | {Utility bills} are not included. | Chưa bao gồm tiền điện nước.
+furnished = có sẵn nội thất | The flat is fully {furnished}. | Căn hộ có đủ nội thất.
+spacious = rộng rãi | The kitchen is bright and {spacious}. | Bếp sáng và rộng rãi.
+household chores = việc nhà | We share the {household chores}. | Chúng tôi chia nhau việc nhà.
+do the laundry = giặt quần áo | I {do the laundry} on Sundays. | Chủ nhật tôi giặt quần áo.
+tidy up = dọn dẹp | Please {tidy up} your room. | Dọn phòng của con đi.
+leak = rò rỉ, dột | Old roofs often {leak}. | Mái nhà cũ hay bị dột.
+appliance = đồ điện gia dụng | Unplug every {appliance} before you go. | Rút phích mọi đồ điện trước khi đi.
+neighborhood = khu phố | It’s a quiet {neighborhood}. | Khu phố này yên tĩnh.
+move out = dọn đi | They have to {move out} next week. | Tuần sau họ phải dọn đi.
+balcony = ban công | I grow herbs on the {balcony}. | Tôi trồng rau thơm ngoài ban công.
+blanket = cái chăn | I need another {blanket}. | Tôi cần thêm một cái chăn.
+decorate = trang trí | We {decorate} the house for Tet. | Chúng tôi trang trí nhà đón Tết.
+get rid of = bỏ đi, tống khứ | Let’s {get rid of} that old sofa. | Bỏ cái ghế sofa cũ đó đi.
+mortgage = khoản vay mua nhà | Their {mortgage} lasts twenty years. | Khoản vay mua nhà của họ kéo dài hai mươi năm.
+renovate = sửa sang, cải tạo | They will {renovate} the old kitchen. | Họ sẽ cải tạo căn bếp cũ.
+`],
+['the-thao', 'Thể thao và giải trí', `
+match = trận đấu | We watched the {match} together. | Chúng tôi cùng xem trận đấu.
+opponent = đối thủ | Her {opponent} was much stronger. | Đối thủ của cô ấy mạnh hơn nhiều.
+draw = trận hòa | The game ended in a {draw}. | Trận đấu kết thúc với tỷ số hòa.
+referee = trọng tài | The {referee} stopped the game. | Trọng tài dừng trận đấu.
+coach = huấn luyện viên | The {coach} shouted from the side. | Huấn luyện viên hét từ ngoài sân.
+warm up = khởi động | Always {warm up} before you run. | Luôn khởi động trước khi chạy.
+take up = bắt đầu (một sở thích) | I want to {take up} yoga. | Tôi muốn bắt đầu tập yoga.
+teamwork = tinh thần đồng đội | Football teaches {teamwork}. | Bóng đá dạy tinh thần đồng đội.
+beat = thắng, đánh bại | Nobody can {beat} them at home. | Trên sân nhà không ai thắng được họ.
+championship = giải vô địch | They won the {championship} twice. | Họ hai lần giành chức vô địch.
+spectator = khán giả (thể thao) | One {spectator} ran onto the field. | Một khán giả chạy vào sân.
+keep fit = giữ dáng, giữ sức khỏe | I cycle to {keep fit}. | Tôi đạp xe để giữ sức khỏe.
+leisure time = thời gian rảnh | What do you do in your {leisure time}? | Thời gian rảnh bạn làm gì?
+hang out = đi chơi (với bạn) | We {hang out} at the cafe. | Chúng tôi hay ngồi chơi ở quán cà phê.
+board game = trò chơi trên bàn cờ | Let’s play a {board game} tonight. | Tối nay chơi cờ đi.
+outdoor = ngoài trời | I love {outdoor} activities. | Tôi thích hoạt động ngoài trời.
+endurance = sức bền | Swimming builds {endurance}. | Bơi lội rèn sức bền.
+sweat = đổ mồ hôi | I {sweat} a lot in the gym. | Tập gym tôi đổ nhiều mồ hôi.
+record = kỷ lục | She broke the world {record}. | Cô ấy phá kỷ lục thế giới.
+season = mùa giải | It was their best {season}. | Đó là mùa giải hay nhất của họ.
+`],
+['truyen-thong', 'Truyền thông', `
+headline = tiêu đề báo | The {headline} was shocking. | Tiêu đề báo gây sốc.
+fake news = tin giả | {Fake news} spreads very fast. | Tin giả lan rất nhanh.
+broadcast = phát sóng | They {broadcast} the news at seven. | Họ phát bản tin lúc bảy giờ.
+journalist = nhà báo | The {journalist} asked a hard question. | Nhà báo hỏi một câu khó.
+source = nguồn (tin) | Always check the {source}. | Luôn kiểm tra nguồn tin.
+reliable information = thông tin đáng tin | Where can I find {reliable information}? | Tôi tìm thông tin đáng tin ở đâu?
+go viral = lan truyền mạnh | Funny videos often {go viral}. | Video hài hay lan truyền mạnh.
+audience = khán giả, người xem | The show has a young {audience}. | Chương trình có khán giả trẻ.
+advertisement = quảng cáo | I skipped the {advertisement}. | Tôi bỏ qua quảng cáo.
+subscribe to = đăng ký theo dõi | I {subscribe to} three channels. | Tôi đăng ký theo dõi ba kênh.
+influence = ảnh hưởng | Celebrities {influence} what we buy. | Người nổi tiếng ảnh hưởng tới thứ chúng ta mua.
+biased = thiên vị | That article is {biased}. | Bài báo đó thiên vị.
+censorship = sự kiểm duyệt | They wrote a report on film {censorship}. | Họ viết báo cáo về kiểm duyệt phim.
+follower = người theo dõi | Every new {follower} gets a free guide. | Mỗi người theo dõi mới được tặng một cuốn hướng dẫn.
+comment on = bình luận về | Many people {comment on} his posts. | Nhiều người bình luận bài đăng của anh ấy.
+up to date = cập nhật | This page is always {up to date}. | Trang này luôn được cập nhật.
+coverage = sự đưa tin | The {coverage} of the storm was good. | Tin về cơn bão được đưa rất tốt.
+documentary = phim tài liệu | We watched a {documentary} about bees. | Chúng tôi xem phim tài liệu về loài ong.
+misleading = gây hiểu lầm | The title is {misleading}. | Tiêu đề gây hiểu lầm.
+according to = theo (nguồn nào) | {According to} the report, sales fell. | Theo báo cáo, doanh số giảm.
+`],
+['phap-luat', 'Pháp luật và tội phạm', `
+crime = tội phạm | {Crime} is low in this town. | Thị trấn này ít tội phạm.
+commit = phạm (tội) | Why do people {commit} crimes? | Vì sao người ta phạm tội?
+witness = nhân chứng | The {witness} saw everything. | Nhân chứng thấy hết mọi chuyện.
+evidence = bằng chứng | There is no {evidence} against him. | Không có bằng chứng chống lại anh ta.
+arrest = bắt giữ | The police will {arrest} the thief. | Cảnh sát sẽ bắt tên trộm.
+innocent = vô tội | She says she is {innocent}. | Cô ấy nói mình vô tội.
+guilty = có tội | The court found him {guilty}. | Tòa tuyên anh ta có tội.
+sentence = kết án | The judge will {sentence} them today. | Hôm nay thẩm phán sẽ kết án họ.
+fine = tiền phạt | I paid a {fine} for parking there. | Tôi bị phạt tiền vì đỗ xe ở đó.
+prison = nhà tù | He spent two years in {prison}. | Anh ta ở tù hai năm.
+break the law = phạm luật | Drivers who {break the law} must pay. | Lái xe phạm luật phải nộp phạt.
+victim = nạn nhân | The {victim} is safe now. | Nạn nhân giờ đã an toàn.
+theft = tội trộm cắp | Bike {theft} is common here. | Ở đây hay mất trộm xe đạp.
+fraud = lừa đảo | Be careful of online {fraud}. | Cẩn thận lừa đảo trên mạng.
+lawyer = luật sư | You should talk to a {lawyer}. | Bạn nên nói chuyện với luật sư.
+investigate = điều tra | Police {investigate} every report. | Cảnh sát điều tra mọi tin báo.
+suspect = nghi phạm | The {suspect} ran away. | Nghi phạm bỏ chạy.
+punishment = hình phạt | The {punishment} was too light. | Hình phạt quá nhẹ.
+illegal = bất hợp pháp | It is {illegal} to sell this. | Bán thứ này là bất hợp pháp.
+prevent = ngăn chặn | Good lighting can {prevent} crime. | Đèn đường tốt có thể ngăn tội phạm.
+`],
+['tien-bac', 'Tiền bạc và kinh doanh', `
+profit = lợi nhuận | The shop made a small {profit}. | Cửa hàng có chút lợi nhuận.
+invest in = đầu tư vào | They want to {invest in} land. | Họ muốn đầu tư vào đất.
+loan = khoản vay | I took out a {loan} to study. | Tôi vay tiền để đi học.
+debt = nợ | He is deep in {debt}. | Anh ấy nợ ngập đầu.
+client = khách hàng (dịch vụ) | Our biggest {client} is a hotel. | Khách hàng lớn nhất của chúng tôi là một khách sạn.
+income = thu nhập | Her {income} went up this year. | Năm nay thu nhập của cô ấy tăng.
+expense = khoản chi | Rent is my biggest {expense}. | Tiền nhà là khoản chi lớn nhất của tôi.
+interest rate = lãi suất | The bank raised the {interest rate}. | Ngân hàng tăng lãi suất.
+launch = ra mắt | They will {launch} a new product. | Họ sẽ ra mắt sản phẩm mới.
+competitor = đối thủ cạnh tranh | Our main {competitor} lowered prices. | Đối thủ chính của chúng tôi đã giảm giá.
+bankrupt = phá sản | The company went {bankrupt}. | Công ty bị phá sản.
+tax = thuế | We pay {tax} every month. | Chúng tôi đóng thuế hằng tháng.
+inflation = lạm phát | {Inflation} makes food more expensive. | Lạm phát làm đồ ăn đắt hơn.
+savings = tiền tiết kiệm | I used my {savings} to open a shop. | Tôi dùng tiền tiết kiệm mở cửa hàng.
+negotiate = thương lượng | You can {negotiate} the price. | Bạn có thể thương lượng giá.
+contract = hợp đồng | Read the {contract} before you sign. | Đọc hợp đồng trước khi ký.
+entrepreneur = người khởi nghiệp | He is a young {entrepreneur}. | Anh ấy là một người khởi nghiệp trẻ.
+demand = nhu cầu | {Demand} for rice is rising. | Nhu cầu về gạo đang tăng.
+run a business = điều hành việc kinh doanh | It’s not easy to {run a business}. | Kinh doanh không dễ.
+financial = thuộc tài chính | She gave me {financial} advice. | Cô ấy cho tôi lời khuyên tài chính.
+`],
+['khoa-hoc', 'Khoa học', `
+experiment = thí nghiệm | The {experiment} failed twice. | Thí nghiệm thất bại hai lần.
+research = nghiên cứu | More {research} is needed. | Cần nghiên cứu thêm.
+discover = khám phá ra | Scientists {discover} new species every year. | Mỗi năm các nhà khoa học tìm ra loài mới.
+invention = phát minh | The wheel was a great {invention}. | Bánh xe là một phát minh vĩ đại.
+laboratory = phòng thí nghiệm | They work in a {laboratory}. | Họ làm việc trong phòng thí nghiệm.
+cure = chữa khỏi; thuốc chữa | There is no {cure} for a cold. | Không có thuốc chữa khỏi cảm lạnh.
+vaccine = vắc-xin | The {vaccine} saved millions of lives. | Vắc-xin cứu hàng triệu mạng sống.
+hypothesis = giả thuyết | We need to test this {hypothesis}. | Chúng ta cần kiểm chứng giả thuyết này.
+analyze = phân tích | They {analyze} the data every night. | Tối nào họ cũng phân tích dữ liệu.
+space exploration = thám hiểm vũ trụ | {Space exploration} costs a lot. | Thám hiểm vũ trụ rất tốn kém.
+planet = hành tinh | Is there life on another {planet}? | Có sự sống trên hành tinh khác không?
+gravity = trọng lực | {Gravity} pulls things down. | Trọng lực kéo mọi thứ xuống.
+gene = gen | This {gene} controls eye color. | Gen này quyết định màu mắt.
+accurate = chính xác | We need more {accurate} results. | Chúng ta cần kết quả chính xác hơn.
+prove = chứng minh | Can you {prove} it? | Bạn chứng minh được không?
+conclusion = kết luận | We reached the same {conclusion}. | Chúng tôi đi đến cùng một kết luận.
+carry out = tiến hành | They {carry out} tests on water. | Họ tiến hành kiểm tra nước.
+cause = nguyên nhân | What is the {cause} of the problem? | Nguyên nhân của vấn đề là gì?
+effect = tác động | Sleep has an {effect} on memory. | Giấc ngủ có tác động tới trí nhớ.
+measure = đo lường | How do you {measure} happiness? | Làm sao đo được hạnh phúc?
+`],
+['van-hoa', 'Du lịch và văn hóa', `
+custom = phong tục | It’s a local {custom}. | Đó là phong tục địa phương.
+tradition = truyền thống | We keep this {tradition} every year. | Năm nào chúng tôi cũng giữ truyền thống này.
+heritage site = di sản | Hoi An is a world {heritage site}. | Hội An là di sản thế giới.
+tourist attraction = điểm du lịch | The bridge is a {tourist attraction}. | Cây cầu là một điểm du lịch.
+souvenir = quà lưu niệm | I bought a {souvenir} for my mom. | Tôi mua quà lưu niệm cho mẹ.
+festival = lễ hội | The {festival} lasts three days. | Lễ hội kéo dài ba ngày.
+culture shock = sốc văn hóa | I had {culture shock} at first. | Lúc đầu tôi bị sốc văn hóa.
+book a room = đặt phòng | I’d like to {book a room} for two. | Tôi muốn đặt một phòng cho hai người.
+accommodation = chỗ ở | {Accommodation} is cheap here. | Chỗ ở đây rẻ.
+itinerary = lịch trình chuyến đi | Our {itinerary} is very full. | Lịch trình của chúng tôi kín lắm.
+sightseeing = ngắm cảnh | We went {sightseeing} in the old town. | Chúng tôi đi ngắm cảnh phố cổ.
+abroad = ở nước ngoài | She has never been {abroad}. | Cô ấy chưa từng ra nước ngoài.
+breathtaking = đẹp ngỡ ngàng | The view was {breathtaking}. | Khung cảnh đẹp ngỡ ngàng.
+off the beaten track = nơi ít người biết | We like places {off the beaten track}. | Chúng tôi thích những nơi ít người biết.
+hospitality = lòng hiếu khách | Thank you for your {hospitality}. | Cảm ơn lòng hiếu khách của bạn.
+check in = làm thủ tục nhận phòng, lên máy bay | We can {check in} after two. | Sau hai giờ mình nhận phòng được.
+diverse = đa dạng | The city is very {diverse}. | Thành phố rất đa dạng.
+respect = tôn trọng | {Respect} the local rules. | Hãy tôn trọng quy định địa phương.
+travel light = mang ít hành lý | I always {travel light}. | Tôi luôn mang ít hành lý.
+peak season = mùa cao điểm | Prices go up in {peak season}. | Mùa cao điểm giá tăng.
+`],
+['thanh-pho', 'Thành phố và nông thôn', `
+urban = thuộc đô thị | {Urban} areas are growing fast. | Các khu đô thị phát triển nhanh.
+rural = thuộc nông thôn | I grew up in a {rural} area. | Tôi lớn lên ở vùng nông thôn.
+infrastructure = cơ sở hạ tầng | The city needs better {infrastructure}. | Thành phố cần hạ tầng tốt hơn.
+public transport = phương tiện công cộng | {Public transport} is cheap here. | Phương tiện công cộng ở đây rẻ.
+rush hour = giờ cao điểm | Avoid the center at {rush hour}. | Tránh vào trung tâm giờ cao điểm.
+suburb = ngoại ô | They moved to a quiet {suburb}. | Họ chuyển ra một vùng ngoại ô yên tĩnh.
+skyscraper = tòa nhà chọc trời | That {skyscraper} has 80 floors. | Tòa nhà chọc trời đó có 80 tầng.
+cost of living = chi phí sinh hoạt | The {cost of living} is high. | Chi phí sinh hoạt cao.
+overcrowded = quá đông đúc | The buses are {overcrowded}. | Xe buýt quá đông.
+facilities = cơ sở vật chất | The park has good {facilities}. | Công viên có cơ sở vật chất tốt.
+pedestrian = người đi bộ | Slow down for the {pedestrian}. | Đi chậm lại nhường người đi bộ.
+migrate = di cư | Many people {migrate} to big cities. | Nhiều người di cư tới thành phố lớn.
+agriculture = nông nghiệp | {Agriculture} is important here. | Nông nghiệp quan trọng ở đây.
+livestock = gia súc | Farmers keep {livestock} near the river. | Nông dân nuôi gia súc gần sông.
+noise = tiếng ồn | I can’t sleep with that {noise}. | Ồn thế này tôi không ngủ được.
+community = cộng đồng | It’s a small, friendly {community}. | Đó là một cộng đồng nhỏ và thân thiện.
+slum = khu ổ chuột | The film is set in a {slum}. | Bộ phim lấy bối cảnh khu ổ chuột.
+convenient = tiện lợi | Living downtown is {convenient}. | Sống ở trung tâm rất tiện.
+pace of life = nhịp sống | I prefer a slower {pace of life}. | Tôi thích nhịp sống chậm hơn.
+green space = không gian xanh | Cities need more {green space}. | Thành phố cần thêm không gian xanh.
+`],
+['nghe-thuat', 'Nghệ thuật', `
+exhibition = cuộc triển lãm | The {exhibition} opens tomorrow. | Triển lãm mở cửa ngày mai.
+sculpture = tác phẩm điêu khắc | The {sculpture} is made of stone. | Tác phẩm điêu khắc làm bằng đá.
+masterpiece = kiệt tác | This painting is a {masterpiece}. | Bức tranh này là một kiệt tác.
+performance = buổi biểu diễn | The {performance} starts at eight. | Buổi biểu diễn bắt đầu lúc tám giờ.
+creative = sáng tạo | Children are naturally {creative}. | Trẻ con vốn sáng tạo.
+inspire = truyền cảm hứng | Her songs {inspire} me. | Bài hát của cô ấy truyền cảm hứng cho tôi.
+novel = tiểu thuyết | I read the {novel} in one day. | Tôi đọc cuốn tiểu thuyết trong một ngày.
+plot = cốt truyện | The {plot} is hard to follow. | Cốt truyện khó theo dõi.
+character = nhân vật | The main {character} is a cat. | Nhân vật chính là một con mèo.
+lyrics = lời bài hát | I don’t know the {lyrics}. | Tôi không thuộc lời bài hát.
+live music = nhạc sống | That bar has {live music}. | Quán đó có nhạc sống.
+contemporary = đương đại | He likes {contemporary} art. | Anh ấy thích nghệ thuật đương đại.
+audition = buổi thử vai | She has an {audition} on Monday. | Thứ Hai cô ấy có buổi thử vai.
+review = bài đánh giá, phê bình | I read a good {review} of the film. | Tôi đọc một bài khen bộ phim.
+talent = tài năng | He has a real {talent} for drawing. | Cậu ấy thật sự có tài vẽ.
+applause = tiếng vỗ tay | The {applause} lasted five minutes. | Tiếng vỗ tay kéo dài năm phút.
+stage = sân khấu | She looked small on the big {stage}. | Trên sân khấu lớn trông cô ấy thật nhỏ.
+handmade = làm bằng tay | These bowls are {handmade}. | Những cái bát này làm bằng tay.
+gallery = phòng tranh | The {gallery} is free on Sundays. | Chủ nhật vào phòng tranh miễn phí.
+appreciate = thưởng thức, trân trọng | You need time to {appreciate} jazz. | Cần thời gian để cảm được nhạc jazz.
+`],
+['xa-hoi', 'Xã hội và chính quyền', `
+government = chính phủ | The {government} built a new school. | Chính phủ xây một trường mới.
+policy = chính sách | The new {policy} helps farmers. | Chính sách mới giúp nông dân.
+election = cuộc bầu cử | The {election} is in November. | Cuộc bầu cử diễn ra vào tháng Mười Một.
+citizen = công dân | Every {citizen} has rights. | Mọi công dân đều có quyền.
+inequality = sự bất bình đẳng | {Inequality} is a serious problem. | Bất bình đẳng là vấn đề nghiêm trọng.
+poverty = nghèo đói | Education can reduce {poverty}. | Giáo dục có thể giảm nghèo.
+unemployment = tình trạng thất nghiệp | {Unemployment} fell last year. | Năm ngoái tỷ lệ thất nghiệp giảm.
+charity = tổ chức từ thiện | She works for a {charity}. | Cô ấy làm cho một tổ chức từ thiện.
+volunteer = làm tình nguyện | I {volunteer} at an animal shelter. | Tôi làm tình nguyện ở trạm cứu hộ động vật.
+homeless = vô gia cư | They cook for {homeless} people. | Họ nấu ăn cho người vô gia cư.
+aging population = dân số già hóa | Japan has an {aging population}. | Nhật Bản có dân số già hóa.
+gender equality = bình đẳng giới | The country improved {gender equality}. | Đất nước đã cải thiện bình đẳng giới.
+discrimination = sự phân biệt đối xử | {Discrimination} at work is wrong. | Phân biệt đối xử ở chỗ làm là sai.
+human rights = nhân quyền | They fight for {human rights}. | Họ đấu tranh cho nhân quyền.
+tackle = giải quyết (vấn đề) | How can we {tackle} this issue? | Làm sao để giải quyết vấn đề này?
+responsibility = trách nhiệm | It’s our shared {responsibility}. | Đó là trách nhiệm chung của chúng ta.
+welfare = phúc lợi | The state spends a lot on {welfare}. | Nhà nước chi nhiều cho phúc lợi.
+minority = thiểu số | Only a {minority} agreed. | Chỉ một thiểu số đồng ý.
+debate = cuộc tranh luận | The {debate} went on for hours. | Cuộc tranh luận kéo dài hàng giờ.
+vote for = bỏ phiếu cho | Who will you {vote for}? | Bạn sẽ bỏ phiếu cho ai?
+`],
+];
