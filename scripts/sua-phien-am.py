@@ -38,7 +38,15 @@ def fix(name, old):
                 n = phrase.get(key, {}).get(p, default.get(p, 1))
                 sounds[k] = bare(words[p][min(n, len(words[p])) - 1])
     out = ' '.join(sounds)
+    if len(parts) == 1 and 'ˈ' not in out and ';' not in out:          # power, giant: hai âm tiết mà nguồn quên dấu nhấn
+        out = re.sub('^([^ɑæʌɔəeɪiʊuɜoa]*)(aʊ|aɪ|ɔɪ|eɪ|oʊ|i|u)(?=[əɪɑæ])', r'ˈ\1\2', out)
     return out.replace('hw', 'w') if 'wh' in key else out
+
+
+def compose(name):
+    """Cụm chưa có phiên âm thì ghép từ phiên âm của từng từ. Thiếu một từ thì để trống."""
+    each = [sound.get(p, '').split(';') for p in re.split('[ -]', name.lower())]
+    return ' '.join(bare(x[1] if p in weak and len(x) > 1 else x[0]) for p, x in zip(re.split('[ -]', name.lower()), each)) if len(each) > 1 and all(x[0] for x in each) else ''
 
 
 def taught(name, full, n=None):
@@ -67,7 +75,7 @@ path.write_text(text.split('export const IPA')[0] + 'export const IPA = ' + json
 path = ROOT / 'data/tu-theo-bac.txt'
 rows = [r.split('\t') for r in path.read_text('utf8').splitlines()]
 for r in rows:
-    r[2] = taught(r[1], fix(r[1], r[2] or sound.get(r[1].lower(), '') or table.get(r[1], '')))
+    r[2] = taught(r[1], fix(r[1], r[2] or sound.get(r[1].lower(), '') or table.get(r[1], '') or compose(r[1])))
 path.write_text('\n'.join('\t'.join(r) for r in rows) + '\n', 'utf8')
 path = ROOT / 'js/nen-tang.js'
 BASIC = {'live': 1, 'use': 1}                                        # dạy “sống” và “dùng”, khác thẻ bậc cao

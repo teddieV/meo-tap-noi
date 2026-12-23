@@ -250,7 +250,7 @@ A1	form	fɔrm	n	mẫu đơn; hình dạng
 A1	heart	hɑrt	n	trái tim
 A1	yourself	jɔrˈself	o	chính bạn, tự bạn
 A1	child	tʃaɪld	n	đứa trẻ; con
-A1	fire	faɪər	n	lửa; vụ cháy
+A1	fire	ˈfaɪər	n	lửa; vụ cháy
 A1	fun	fʌn	a	vui
 A1	living	ˈlɪvɪŋ	a	còn sống
 A1	phone	foʊn	n	điện thoại
@@ -307,7 +307,7 @@ A1	player	ˈpleɪər	n	người chơi, cầu thủ
 A1	star	stɑr	n	ngôi sao
 A1	test	test	n	bài kiểm tra
 A1	event	ɪˈvent	n	sự kiện
-A1	hour	aʊər	n	giờ
+A1	hour	ˈaʊər	n	giờ
 A1	middle	ˈmɪdəl	a	ở giữa
 A1	result	rɪˈzʌlt	n	kết quả
 A1	sorry	ˈsɑri	a	xin lỗi; lấy làm tiếc
@@ -585,7 +585,7 @@ A1	bear	ber	n	con gấu
 A1	boat	boʊt	n	thuyền
 A1	rain	reɪn	n	mưa
 A1	terrible	ˈterəbəl	a	kinh khủng, rất tệ
-A1	tired	taɪərd	a	mệt
+A1	tired	ˈtaɪərd	a	mệt
 A1	warm	wɔrm	a	ấm
 A1	afraid	əˈfreɪd	a	sợ
 A1	good afternoon	ˌgʊd æftərˈnun	i	chào buổi chiều
@@ -922,13 +922,13 @@ A1	grandparent	ˈgrænperənt	n	ông hoặc bà
 A2	as	æz;əz~lướt	c	khi; vì
 A2	so	soʊ	r	rất, đến mức
 A2	up	ʌp	r	lên, ở trên
-A2	out of		p	ra khỏi
-A2	no one		o	không ai
+A2	out of	aʊt əv	p	ra khỏi
+A2	no one	ˈnoʊ wʌn	o	không ai
 A2	over	ˈoʊvər	r	kết thúc, xong
 A2	most	moʊst	r	nhất, hầu hết
-A2	being	biɪŋ	n	sự tồn tại; con người
-A2	make-up	meɪk ʌp	n	đồ trang điểm
-A2	while	waɪl	c	trong khi
+A2	being	ˈbiɪŋ	n	con người, sinh vật (human being); sự tồn tại
+A2	make-up	ˈmeɪk ʌp	n	đồ trang điểm
+A2	while	waɪl	c	trong khi; một lúc (a while)
 A2	such	sʌtʃ	o	như vậy, như thế
 A2	home	hoʊm	r	nhà; về nhà, ở nhà
 A2	use	jus~cách dùng, công dụng	n	cách dùng, công dụng
@@ -952,15 +952,15 @@ A2	government	ˈgʌvərnmənt	n	chính phủ
 A2	system	ˈsɪstəm	n	hệ thống
 A2	enough	iˈnʌf	r	đủ
 A2	mean	min	a	xấu tính, keo kiệt
-A2	support	səˈpɔrt	n	sự ủng hộ, hỗ trợ
-A2	power	paʊər	n	sức mạnh; điện; quyền lực
+A2	support	səˈpɔrt	n	ủng hộ, hỗ trợ; sự ủng hộ
+A2	power	ˈpaʊər	n	sức mạnh; quyền lực; điện
 A2	national	ˈnæʃnəl	a	thuộc quốc gia
 A2	actually	ˈæktʃuəli	r	thật ra, thực sự
-A2	first name		n	tên (không gồm họ)
+A2	first name	fɜrst neɪm	n	tên (không gồm họ)
 A2	less	les	r	ít hơn
 A2	country	ˈkʌntri	n	đất nước; miền quê
 A2	area	ˈeriə	n	khu vực; diện tích
-A2	good-looking	gʊd ˈlʊkɪŋ	a	ưa nhìn
+A2	good-looking	ˌgʊd ˈlʊkɪŋ	a	ưa nhìn
 A2	law	lɔ	n	luật
 A2	whole	hoʊl	a	toàn bộ
 A2	kind	kaɪnd	a	tử tế
@@ -970,11 +970,11 @@ A2	high school	haɪ skul	n	trường cấp ba
 A2	local	ˈloʊkəl	a	địa phương
 A2	court	kɔrt	n	tòa án; sân (tennis, bóng rổ)
 A2	fact	fækt	n	sự thật
-A2	single	ˈsɪŋgəl	a	độc thân; đơn
-A2	control	kənˈtroʊl	n	sự kiểm soát
+A2	single	ˈsɪŋgəl	a	một, đơn; độc thân
+A2	control	kənˈtroʊl	n	kiểm soát, điều khiển; sự kiểm soát
 A2	death	deθ	n	cái chết
 A2	south	saʊθ	a	phía nam
-A2	lost		a	bị lạc; bị mất
+A2	lost	lɔst	a	bị lạc; bị mất
 A2	research	riˈsɜrtʃ	n	nghiên cứu
 A2	several	ˈsevrəl	o	vài, một số
 A2	university	junəˈvɜrsəti	n	trường đại học
@@ -984,29 +984,29 @@ A2	probably	ˈprɑbəbli	r	có lẽ
 A2	understand	əndərˈstænd	v	hiểu
 A2	international	ɪntərˈnæʃənəl	a	quốc tế
 A2	possible	ˈpɑsəbəl	a	có thể
-A2	human	ˈhjumən	a	thuộc con người
+A2	human	ˈhjumən	a	con người; thuộc con người
 A2	north	nɔrθ	a	phía bắc
 A2	low	loʊ	a	thấp
 A2	million	ˈmɪljən	m	triệu
 A2	police	pəˈlis	n	cảnh sát
 A2	deal	dil	n	thỏa thuận; món hời
-A2	rather	ˈræðər	r	hơn là; khá
+A2	rather	ˈræðər	r	khá; thà … hơn (would rather); hơn là (rather than)
 A2	report	rɪˈpɔrt	n	báo cáo
 A2	third	θɜrd	a	thứ ba
 A2	among	əˈmʌŋ	p	giữa, trong số
 A2	further	ˈfɜrðər	a	xa hơn; thêm
 A2	myself	maɪˈself	o	chính tôi
-A2	act	ækt	n	hành động
+A2	act	ækt	n	hành động; diễn (kịch, phim)
 A2	although	ɔlˈðoʊ	c	mặc dù
 A2	major	ˈmeɪdʒər	a	lớn, quan trọng
-A2	right-hand	raɪt hænd	a	bên phải
-A2	well-known	wel noʊn	a	nổi tiếng
+A2	right-hand	ˌraɪt ˈhænd	a	bên phải
+A2	well-known	ˌwel ˈnoʊn	a	nổi tiếng
 A2	market	ˈmɑrkɪt	n	chợ; thị trường
 A2	political	pəˈlɪtɪkəl	a	thuộc chính trị
 A2	quite	kwaɪt	r	khá
 A2	west	west	a	phía tây
 A2	education	edʒjuˈkeɪʃən	n	giáo dục
-A2	final	ˈfaɪnəl	a	cuối cùng
+A2	final	ˈfaɪnəl	a	cuối cùng; trận chung kết
 A2	experience	ɪkˈspɪriəns	n	kinh nghiệm; trải nghiệm
 A2	chance	tʃæns	n	cơ hội; khả năng xảy ra
 A2	study	ˈstʌdi	n	học; việc học; bài nghiên cứu
@@ -1014,33 +1014,33 @@ A2	across	əˈkrɔs	r	ngang qua
 A2	clear	klɪr	a	rõ ràng; trong
 A2	himself	hɪmˈself	o	chính anh ấy
 A2	video game	ˈvɪdioʊ geɪm	n	trò chơi điện tử
-A2	cost	kɑst	n	chi phí
+A2	cost	kɑst	n	có giá là, tốn; chi phí
 A2	instead	ɪnˈsted	r	thay vào đó
 A2	road	roʊd	n	con đường
-A2	force	fɔrs	n	lực, sức mạnh
-A2	issue	ˈɪʃu	n	vấn đề
+A2	force	fɔrs	n	lực, sức mạnh; ép buộc
+A2	issue	ˈɪʃu	n	vấn đề; số (báo, tạp chí)
 A2	running	ˈrʌnɪŋ	n	việc chạy bộ
-A2	space	speɪs	n	không gian; chỗ trống
-A2	shot	ʃɑt	n	phát bắn; cú sút
+A2	space	speɪs	n	không gian; chỗ trống; vũ trụ
+A2	shot	ʃɑt	n	phát bắn; cú sút; mũi tiêm
 A2	account	əˈkaʊnt	n	tài khoản
 A2	especially	əˈspeʃli	r	đặc biệt là
 A2	include	ɪnˈklud	v	bao gồm
 A2	position	pəˈzɪʃən	n	vị trí; chức vụ
 A2	similar	ˈsɪmələr	a	tương tự
 A2	common	ˈkɑmən	a	phổ biến; chung
-A2	film	fɪlm	n	phim
-A2	left-hand	left hænd	a	bên trái
+A2	film	fɪlm	n	phim (Anh-Anh, ở Mỹ nói movie)
+A2	left-hand	ˌleft ˈhænd	a	bên trái
 A2	likely	ˈlaɪkli	a	có khả năng xảy ra
 A2	military	ˈmɪləteri	a	thuộc quân đội
 A2	perfect	ˈpɜrfɪkt~hoàn hảo	a	hoàn hảo
-A2	share	ʃer	n	phần; cổ phần
+A2	share	ʃer	n	chia sẻ, dùng chung; phần; cổ phần
 A2	center	ˈsentər	n	trung tâm
 A2	couple	ˈkʌpəl	n	một vài; cặp đôi
 A2	dead	ded	a	chết, đã chết
 A2	online	ˈɔnlaɪn	a	trực tuyến
 A2	private	ˈpraɪvət	a	riêng tư
-A2	return	rɪˈtɜrn	n	sự trở về; việc trả lại
-A2	sense	sens	n	giác quan; ý nghĩa
+A2	return	rɪˈtɜrn	n	trở về; trả lại; sự trở về
+A2	sense	sens	n	giác quan; ý nghĩa (make sense: hợp lý)
 A2	view	vju	n	quang cảnh; quan điểm
 A2	break	breɪk	n	giờ nghỉ
 A2	member	ˈmembər	n	thành viên
@@ -1063,7 +1063,7 @@ A2	provide	prəˈvaɪd	v	cung cấp
 A2	source	sɔrs	n	nguồn
 A2	value	ˈvælju	n	giá trị
 A2	evidence	ˈevədəns	n	bằng chứng
-A2	follow	ˈfɑloʊ	v	đi theo; làm theo
+A2	follow	ˈfɑloʊ	v	đi theo; làm theo; theo dõi
 A2	official	əˈfɪʃəl	a	chính thức
 A2	production	prəˈdʌkʃən	n	sự sản xuất
 A2	rate	reɪt	n	tỉ lệ; mức giá
@@ -1077,17 +1077,17 @@ A2	range	reɪndʒ	n	phạm vi; loạt
 A2	trade	treɪd	n	thương mại, buôn bán
 A2	attention	əˈtenʃən	n	sự chú ý
 A2	natural	ˈnætʃrəl	a	tự nhiên
-A2	post office		n	bưu điện
+A2	post office	poʊst ˈɔfɪs	n	bưu điện
 A2	send	send	v	gửi
 A2	style	staɪl	n	phong cách, kiểu
 A2	blood	blʌd	n	máu
-A2	complete	kəmˈplit	a	đầy đủ, hoàn chỉnh
+A2	complete	kəmˈplit	a	đầy đủ, hoàn chỉnh; hoàn thành
 A2	itself	ɪtˈself	o	chính nó
 A2	oil	ɔɪl	n	dầu
 A2	title	ˈtaɪtəl	n	tiêu đề; chức danh
-A2	attack	əˈtæk	n	cuộc tấn công
+A2	attack	əˈtæk	n	tấn công; cuộc tấn công
 A2	perhaps	pərˈhæps	r	có lẽ
-A2	release	riˈlis	n	sự phát hành
+A2	release	riˈlis	n	phát hành; thả ra; sự phát hành
 A2	situation	sɪtʃuˈeɪʃən	n	tình huống
 A2	website	ˈwebsaɪt	n	trang web
 A2	choice	tʃɔɪs	n	sự lựa chọn
@@ -1100,7 +1100,7 @@ A2	staff	stæf	n	nhân viên
 A2	crazy	ˈkreɪzi	a	điên rồ
 A2	daily	ˈdeɪli	a	hằng ngày
 A2	die	daɪ	v	chết
-A2	figure	ˈfɪgjər	n	con số; hình
+A2	figure	ˈfɪgjər	n	con số; hình dáng; nhân vật
 A2	modern	ˈmɑdərn	a	hiện đại
 A2	popular	ˈpɑpjələr	a	phổ biến, được ưa thích
 A2	safe	seɪf	a	an toàn
@@ -1111,13 +1111,13 @@ A2	success	səkˈses	n	sự thành công
 A2	base	beɪs	n	nền tảng, cơ sở
 A2	mark	mɑrk	n	điểm số; dấu
 A2	missing	ˈmɪsɪŋ	a	bị mất, còn thiếu
-A2	offer	ˈɔfər	n	lời đề nghị
-A2	pass	pæs	n	vé, thẻ ra vào
+A2	offer	ˈɔfər	n	đề nghị, mời; lời đề nghị
+A2	pass	pæs	n	đi qua; đỗ (kỳ thi); vé, thẻ ra vào
 A2	professional	prəˈfeʃənəl	a	chuyên nghiệp
 A2	truth	truθ	n	sự thật
 A2	recent	ˈrisənt	a	gần đây
 A2	straight	streɪt	a	thẳng
-A2	main course		n	món chính
+A2	main course	meɪn kɔrs	n	món chính
 A2	married	ˈmerid	a	đã kết hôn
 A2	response	rɪˈspɑns	n	câu trả lời, phản hồi
 A2	rock	rɑk	n	đá; nhạc rock
@@ -1138,8 +1138,8 @@ A2	capital	ˈkæpətəl	n	thủ đô; vốn
 A2	committee	kəˈmɪti	n	ủy ban
 A2	double	ˈdʌbəl	a	gấp đôi
 A2	expect	ɪkˈspekt	v	mong đợi; dự kiến
-A2	gas	gæs	n	khí; xăng (Mỹ)
-A2	half-price	hæf praɪs	a	giảm nửa giá
+A2	gas	gæs	n	xăng (Mỹ, ở Anh nói petrol); khí
+A2	half-price	ˌhæf ˈpraɪs	a	giảm nửa giá
 A2	normal	ˈnɔrməl	a	bình thường
 A2	population	pɑpjəˈleɪʃən	n	dân số
 A2	pressure	ˈpreʃər	n	áp lực
@@ -1152,12 +1152,12 @@ A2	nearly	ˈnɪrli	r	gần như, suýt
 A2	speed	spid	n	tốc độ
 A2	travel	ˈtrævəl	n	đi du lịch, đi lại; việc đi lại
 A2	consider	kənˈsɪdər	v	cân nhắc; coi là
-A2	contact	ˈkɑntækt	n	sự liên lạc
+A2	contact	ˈkɑntækt	n	liên lạc; sự liên lạc
 A2	drop	drɑp	n	giọt; sự giảm
 A2	tour	tʊr	n	chuyến tham quan
 A2	additional	əˈdɪʃənəl	a	thêm, bổ sung
 A2	beyond	bɪˈɑnd	p	vượt quá, bên kia
-A2	car park		n	bãi đỗ xe
+A2	car park	kɑr pɑrk	n	bãi đỗ xe (Anh-Anh, ở Mỹ nói parking lot)
 A2	extra	ˈekstrə	a	thêm, phụ
 A2	nature	ˈneɪtʃər	n	thiên nhiên
 A2	quick	kwɪk	a	nhanh
@@ -1169,22 +1169,22 @@ A2	statement	ˈsteɪtmənt	n	lời tuyên bố; bản sao kê
 A2	ability	əˈbɪləti	n	khả năng
 A2	gun	gʌn	n	khẩu súng
 A2	knowledge	ˈnɑlɪdʒ	n	kiến thức
-A2	search	sɜrtʃ	n	sự tìm kiếm
+A2	search	sɜrtʃ	n	tìm kiếm; sự tìm kiếm
 A2	wide	waɪd	a	rộng
 A2	author	ˈɔθər	n	tác giả
-A2	developed		a	phát triển
+A2	developed	dɪˈveləpt	a	phát triển
 A2	fear	fɪr	n	nỗi sợ
-A2	fit	fɪt	a	khỏe mạnh, cân đối
+A2	fit	fɪt	a	khỏe mạnh, cân đối; vừa (quần áo)
 A2	material	məˈtɪriəl	n	vật liệu, chất liệu; tài liệu
 A2	nobody	ˈnoʊbədi	o	không ai
 A2	opportunity	ɑpərˈtunəti	n	cơ hội
 A2	product	ˈprɑdəkt	n	sản phẩm
 A2	regular	ˈregjələr	a	thường xuyên, đều đặn
 A2	secretary	ˈsekrəteri	n	thư ký
-A2	unit	ˈjunɪt	n	đơn vị
+A2	unit	ˈjunɪt	n	đơn vị; bài (trong sách học)
 A2	anymore	eniˈmɔr	r	nữa (không … nữa)
 A2	degree	dɪˈgri	n	bằng cấp; độ
-A2	fast food		n	đồ ăn nhanh
+A2	fast food	fæst fud	n	đồ ăn nhanh
 A2	image	ˈɪmɪdʒ	n	hình ảnh
 A2	opinion	əˈpɪnjən	n	ý kiến
 A2	physical	ˈfɪzɪkəl	a	thuộc cơ thể, thể chất
@@ -1204,10 +1204,10 @@ A2	direct	dərˈekt	a	trực tiếp
 A2	easily	ˈizəli	r	một cách dễ dàng
 A2	necessary	ˈnesəseri	a	cần thiết
 A2	doubt	daʊt	n	sự nghi ngờ
-A2	notice	ˈnoʊtɪs	n	thông báo
+A2	notice	ˈnoʊtɪs	n	để ý, nhận thấy; thông báo
 A2	basic	ˈbeɪsɪk	a	cơ bản
 A2	captain	ˈkæptən	n	đội trưởng; thuyền trưởng
-A2	crime	kraɪm	n	tội phạm
+A2	crime	kraɪm	n	tội ác, hành vi phạm tội
 A2	explain	ɪksˈpleɪn	v	giải thích
 A2	fully	ˈfʊli	r	hoàn toàn, đầy đủ
 A2	plant	plænt	n	cây; nhà máy
@@ -1234,24 +1234,24 @@ A2	walking	ˈwɔkɪŋ	n	việc đi bộ
 A2	accept	əkˈsept	v	chấp nhận, đồng ý
 A2	appear	əˈpɪr	v	xuất hiện; có vẻ
 A2	attempt	əˈtempt	n	nỗ lực, lần thử
-A2	exchange	ɪksˈtʃeɪndʒ	n	sự trao đổi
-A2	mobile	ˈmoʊbəl	a	di động; điện thoại di động
-A2	police officer		n	cảnh sát
+A2	exchange	ɪksˈtʃeɪndʒ	n	trao đổi, đổi; sự trao đổi
+A2	mobile	ˈmoʊbəl	a	di động; điện thoại di động (Anh-Anh, ở Mỹ nói cell phone)
+A2	police officer	pəˈlis ˈɔfɪsər	n	cảnh sát
 A2	powerful	ˈpaʊərfəl	a	mạnh mẽ, quyền lực
 A2	receive	rɪˈsiv	v	nhận
-A2	royal	rɔɪəl	a	thuộc hoàng gia
+A2	royal	ˈrɔɪəl	a	thuộc hoàng gia
 A2	screen	skrin	n	màn hình
 A2	serve	sɜrv	v	phục vụ
 A2	traffic	ˈtræfɪk	n	giao thông
 A2	whom	hum	o	ai (tân ngữ)
-A2	police station		n	đồn cảnh sát
+A2	police station	pəˈlis ˈsteɪʃən	n	đồn cảnh sát
 A2	solution	səˈluʃən	n	giải pháp
-A2	square	skwer	a	vuông
+A2	square	skwer	a	vuông; hình vuông; quảng trường
 A2	structure	ˈstrʌktʃər	n	cấu trúc
 A2	traditional	trəˈdɪʃənəl	a	truyền thống
 A2	twice	twaɪs	r	hai lần
 A2	brand	brænd	n	thương hiệu
-A2	cent	sent	n	đồng xu (1/100 đô)
+A2	cent	sent	n	xu (1/100 đô la)
 A2	fresh	freʃ	a	tươi, mới
 A2	lake	leɪk	n	hồ
 A2	mostly	ˈmoʊstli	r	phần lớn, chủ yếu
@@ -1269,12 +1269,12 @@ A2	target	ˈtɑrgət	n	mục tiêu
 A2	village	ˈvɪlɪdʒ	n	ngôi làng
 A2	agent	ˈeɪdʒənt	n	người đại diện, nhân viên đại lý
 A2	apply	əˈplaɪ	v	nộp đơn; áp dụng
-A2	department store		n	cửa hàng bách hóa
+A2	department store	dɪˈpɑrtmənt stɔr	n	cửa hàng bách hóa
 A2	draw	drɔ	n	trận hòa
 A2	enter	ˈentər	v	đi vào; nhập (thông tin)
 A2	ring	rɪŋ	n	chiếc nhẫn
-A2	silver	ˈsɪlvər	a	bằng bạc; màu bạc
-A2	adult	ˈædəlt	a	trưởng thành
+A2	silver	ˈsɪlvər	a	bạc; bằng bạc; màu bạc
+A2	adult	ˈædəlt	a	người lớn; trưởng thành
 A2	apparently	əˈperəntli	r	nghe nói, hình như
 A2	chairman	ˈtʃermən	n	chủ tịch
 A2	method	ˈmeθəd	n	phương pháp
@@ -1304,16 +1304,16 @@ A2	possibly	ˈpɑsəbli	r	có lẽ, có thể
 A2	software	ˈsɔftwer	n	phần mềm
 A2	alive	əˈlaɪv	a	còn sống
 A2	boss	bɑs	n	sếp
-A2	magic	ˈmædʒɪk	a	kỳ diệu, có phép thuật
+A2	magic	ˈmædʒɪk	a	phép thuật; kỳ diệu
 A2	request	rɪˈkwest	n	yêu cầu
 A2	beauty	ˈbjuti	n	vẻ đẹp
-A2	bus stop		n	trạm xe buýt
+A2	bus stop	bʌs stɑp	n	trạm xe buýt
 A2	develop	dɪˈveləp	v	phát triển
 A2	frank	fræŋk	a	thẳng thắn
 A2	raise	reɪz	v	nâng lên; nuôi dạy
-A2	roll	roʊl	n	cuộn; ổ bánh mì nhỏ
-A2	sitting room		n	phòng khách
-A2	sports center		n	trung tâm thể thao
+A2	roll	roʊl	n	lăn, cuộn; ổ bánh mì nhỏ
+A2	sitting room	ˈsɪtɪŋ rum	n	phòng khách (Anh-Anh, ở Mỹ nói living room)
+A2	sports center	spɔrts ˈsentər	n	trung tâm thể thao
 A2	suggest	səˈdʒest	v	đề xuất, gợi ý
 A2	youth	juθ	n	tuổi trẻ; thanh niên
 A2	appreciate	əˈpriʃieɪt	v	trân trọng, biết ơn
@@ -1327,14 +1327,14 @@ A2	audience	ˈɔdiəns	n	khán giả
 A2	bay	beɪ	n	vịnh
 A2	description	dɪsˈkrɪpʃən	n	sự mô tả
 A2	exist	ɪgˈzɪst	v	tồn tại
-A2	guard	gɑrd	n	bảo vệ
+A2	guard	gɑrd	n	bảo vệ, lính gác; canh gác
 A2	shoot	ʃut	v	bắn; quay phim
 A2	traffic light	ˈtræfɪk laɪt	n	đèn giao thông
-A2	assistant	əˈsɪstənt	a	phụ tá, trợ lý
+A2	assistant	əˈsɪstənt	a	trợ lý, người phụ tá
 A2	classic	ˈklæsɪk	a	kinh điển
 A2	electric	ɪˈlektrɪk	a	chạy bằng điện
 A2	emergency	ɪˈmɜrdʒənsi	n	tình huống khẩn cấp
-A2	ill	ɪl	a	ốm
+A2	ill	ɪl	a	ốm (ở Mỹ hay nói sick)
 A2	plenty	ˈplenti	n	nhiều, dư dả (plenty of)
 A2	proper	ˈprɑpər	a	đúng, phù hợp
 A2	shape	ʃeɪp	n	hình dạng
@@ -1351,13 +1351,13 @@ A2	fantastic	fænˈtæstɪk	a	tuyệt vời
 A2	hundred	ˈhʌndrəd	m	trăm
 A2	museum	mjuˈziəm	n	bảo tàng
 A2	path	pæθ	n	con đường nhỏ
-A2	promise	ˈprɑməs	n	lời hứa
+A2	promise	ˈprɑməs	n	hứa; lời hứa
 A2	beer	bɪr	n	bia
 A2	crowd	kraʊd	n	đám đông
 A2	forest	ˈfɔrɪst	n	khu rừng
 A2	intelligence	ɪnˈtelədʒəns	n	trí thông minh; tình báo
-A2	suit	sut	n	bộ com-lê
-A2	text message		n	tin nhắn
+A2	suit	sut	n	bộ com-lê; hợp với
+A2	text message	tekst ˈmesɪdʒ	n	tin nhắn
 A2	appearance	əˈpɪrəns	n	vẻ ngoài; sự xuất hiện
 A2	behavior	bɪˈheɪvjər	n	hành vi, cách cư xử
 A2	honor	ˈɑnər	n	vinh dự
@@ -1369,10 +1369,10 @@ A2	communication	kəmjunəˈkeɪʃən	n	giao tiếp, truyền thông
 A2	email	iˈmeɪl	v	thư điện tử; gửi thư điện tử
 A2	ending	ˈendɪŋ	n	phần kết
 A2	exercise	ˈeksərsaɪz	n	tập thể dục; việc tập thể dục; bài tập
-A2	express	ɪksˈpres	n	tàu tốc hành
+A2	express	ɪksˈpres	n	bày tỏ, diễn đạt; nhanh, tốc hành
 A2	hero	ˈhɪroʊ	n	anh hùng
 A2	illegal	ɪˈligəl	a	bất hợp pháp
-A2	joke	dʒoʊk	n	câu nói đùa
+A2	joke	dʒoʊk	n	câu nói đùa; nói đùa
 A2	planet	ˈplænət	n	hành tinh
 A2	soft	sɑft	a	mềm
 A2	surprised	səˈpraɪzd	a	ngạc nhiên
@@ -1384,10 +1384,10 @@ A2	schedule	ˈskedʒul	n	lịch trình
 A2	scientific	saɪənˈtɪfɪk	a	thuộc khoa học
 A2	comfortable	ˈkʌmfərtəbəl	a	thoải mái
 A2	concern	kənˈsɜrn	n	mối lo, mối quan tâm
-A2	pack	pæk	n	gói, bộ
+A2	pack	pæk	n	đóng gói, xếp đồ; gói, bộ
 A2	perform	pərˈfɔrm	v	biểu diễn; thực hiện
 A2	storm	stɔrm	n	cơn bão
-A2	strike	straɪk	n	cuộc đình công
+A2	strike	straɪk	n	cuộc đình công; đánh, đập
 A2	weak	wik	a	yếu
 A2	apartment	əˈpɑrtmənt	n	căn hộ
 A2	chain	tʃeɪn	n	dây xích; chuỗi
@@ -1396,8 +1396,8 @@ A2	journey	ˈdʒɜrni	n	hành trình
 A2	task	tæsk	n	nhiệm vụ, việc cần làm
 A2	argument	ˈɑrgjəmənt	n	cuộc tranh cãi; lập luận
 A2	debate	dəˈbeɪt	n	cuộc tranh luận
-A2	escape	ɪˈskeɪp	n	sự trốn thoát
-A2	fault	fɔlt	n	lỗi
+A2	escape	ɪˈskeɪp	n	trốn thoát; sự trốn thoát
+A2	fault	fɔlt	n	lỗi (do ai gây ra)
 A2	talent	ˈtælənt	n	tài năng
 A2	temperature	ˈtemprətʃər	n	nhiệt độ
 A2	thousand	ˈθaʊzənd	m	nghìn
@@ -1415,8 +1415,8 @@ A2	opposite	ˈɑpəzət	a	đối diện, ngược lại
 A2	ourselves	aʊərˈselvz	o	chính chúng tôi, tự chúng tôi
 A2	unfortunately	ənˈfɔrtʃənətli	r	tiếc là, không may
 A2	usual	ˈjuʒuəl	a	thường lệ
-A2	wave	weɪv	n	con sóng
-A2	bus station		n	bến xe buýt
+A2	wave	weɪv	n	con sóng; vẫy tay
+A2	bus station	bʌs ˈsteɪʃən	n	bến xe buýt
 A2	customer	ˈkʌstəmər	n	khách hàng
 A2	fail	feɪl	v	thất bại; trượt (kỳ thi)
 A2	familiar	fəˈmɪljər	a	quen thuộc
@@ -1434,7 +1434,7 @@ A2	danger	ˈdeɪndʒər	n	sự nguy hiểm
 A2	empty	ˈempti	a	trống, rỗng
 A2	gender	ˈdʒendər	n	giới tính
 A2	singing	ˈsɪŋɪŋ	n	việc ca hát
-A2	web page		n	trang web
+A2	web page	web peɪdʒ	n	trang web
 A2	admit	ədˈmɪt	v	thừa nhận; nhận vào
 A2	attitude	ˈætətud	n	thái độ
 A2	branch	bræntʃ	n	chi nhánh; cành cây
@@ -1443,13 +1443,13 @@ A2	favor	ˈfeɪvər	n	sự giúp đỡ, ân huệ
 A2	frame	freɪm	n	khung
 A2	independence	ɪndɪˈpendəns	n	sự độc lập
 A2	load	loʊd	n	vật nặng, khối lượng
-A2	rent	rent	n	tiền thuê
+A2	rent	rent	n	thuê; tiền thuê
 A2	replace	riˈpleɪs	v	thay thế
 A2	represent	reprɪˈzent	v	đại diện cho
 A2	achieve	əˈtʃiv	v	đạt được
-A2	chemical	ˈkemɪkəl	a	thuộc hóa học
+A2	chemical	ˈkemɪkəl	a	thuộc hóa học; hóa chất
 A2	detail	ˈditeɪl	n	chi tiết
-A2	diet	daɪət	n	chế độ ăn
+A2	diet	ˈdaɪət	n	chế độ ăn
 A2	lane	leɪn	n	làn đường
 A2	prefer	prɪˈfɜr	v	thích hơn
 A2	unlike	ənˈlaɪk	a	không giống
@@ -1458,7 +1458,7 @@ A2	crown	kraʊn	n	vương miện
 A2	golf	gɑlf	n	môn gôn
 A2	importance	ɪmˈpɔrtəns	n	tầm quan trọng
 A2	brilliant	ˈbrɪljənt	a	xuất sắc, tuyệt vời
-A2	digital camera		n	máy ảnh kỹ thuật số
+A2	digital camera	ˈdɪdʒɪtəl ˈkæmrə	n	máy ảnh kỹ thuật số
 A2	error	ˈerər	n	lỗi, sai sót
 A2	expression	ɪksˈpreʃən	n	cách diễn đạt; nét mặt
 A2	joy	dʒɔɪ	n	niềm vui
@@ -1468,7 +1468,7 @@ A2	plate	pleɪt	n	cái đĩa
 A2	prepare	priˈper	v	chuẩn bị
 A2	roof	ruf	n	mái nhà
 A2	tip	tɪp	n	tiền boa; mẹo
-A2	tour guide		n	hướng dẫn viên du lịch
+A2	tour guide	tʊr gaɪd	n	hướng dẫn viên du lịch
 A2	advertising	ˈædvərtaɪzɪŋ	n	ngành quảng cáo
 A2	championship	ˈtʃæmpiənʃɪp	n	giải vô địch
 A2	heavily	ˈhevəli	r	nặng nề; nhiều
@@ -1477,9 +1477,9 @@ A2	wet	wet	a	ướt
 A2	widely	ˈwaɪdli	r	rộng rãi
 A2	anniversary	ænəˈvɜrsəri	n	ngày kỷ niệm
 A2	attractive	əˈtræktɪv	a	hấp dẫn, thu hút
-A2	burn	bɜrn	n	vết bỏng
+A2	burn	bɜrn	n	cháy, đốt; làm bỏng; vết bỏng
 A2	hardly	ˈhɑrdli	r	hầu như không
-A2	PC	ˈpiˈsi	n	máy tính cá nhân
+A2	PC	ˌpiˈsi	n	máy tính cá nhân
 A2	raw	rɑ	a	sống, chưa nấu
 A2	sample	ˈsæmpəl	n	mẫu thử
 A2	unknown	ənˈnoʊn	a	không được biết đến
@@ -1487,50 +1487,50 @@ A2	automatically	ɔtəˈmætɪkli	r	một cách tự động
 A2	battery	ˈbætəri	n	pin, ắc quy
 A2	chest	tʃest	n	ngực; cái rương
 A2	destroy	dɪˈstrɔɪ	v	phá hủy
-A2	license	ˈlaɪsəns	v	cấp phép
+A2	license	ˈlaɪsəns	v	giấy phép, bằng; cấp phép
 A2	pilot	ˈpaɪlət	n	phi công
-A2	principal	ˈprɪnsəpəl	a	chính, chủ yếu
+A2	principal	ˈprɪnsəpəl	a	chính, chủ yếu; hiệu trưởng (Mỹ)
 A2	regularly	ˈregjələrli	r	thường xuyên, đều đặn
 A2	survive	sərˈvaɪv	v	sống sót
 A2	campus	ˈkæmpəs	n	khuôn viên trường
 A2	childhood	ˈtʃaɪldhʊd	n	tuổi thơ
 A2	fee	fi	n	lệ phí
-A2	lock	lɑk	n	ổ khóa
+A2	lock	lɑk	n	khóa lại; ổ khóa
 A2	musical	ˈmjuzɪkəl	a	thuộc âm nhạc
 A2	organized	ˈɔrgənaɪzd	a	ngăn nắp, có tổ chức
 A2	plastic	ˈplæstɪk	a	bằng nhựa
-A2	tie	taɪ	n	cà vạt
+A2	tie	taɪ	n	cà vạt; buộc, thắt
 A2	wealth	welθ	n	sự giàu có
 A2	wise	waɪz	a	khôn ngoan
 A2	aged	eɪdʒd~ở độ tuổi	a	ở độ tuổi
 A2	fairly	ˈferli	r	khá; một cách công bằng
 A2	inner	ˈɪnər	a	bên trong
-A2	operate	ˈɑpəreɪt	v	vận hành; phẫu thuật
+A2	operate	ˈɑpəreɪt	v	vận hành; phẫu thuật (operate on)
 A2	permission	pərˈmɪʃən	n	sự cho phép
-A2	reply	rɪˈplaɪ	n	câu trả lời
+A2	reply	rɪˈplaɪ	n	trả lời; câu trả lời
 A2	tradition	trəˈdɪʃən	n	truyền thống
 A2	appointment	əˈpɔɪntmənt	n	cuộc hẹn
 A2	bush	bʊʃ	n	bụi cây
 A2	gallery	ˈgæləri	n	phòng tranh
-A2	highway	ˈhaɪweɪ	n	đường cao tốc
+A2	highway	ˈhaɪweɪ	n	đường cao tốc, quốc lộ (Mỹ)
 A2	inch	ɪntʃ	n	đơn vị khoảng 2,54 cm
 A2	junior	ˈdʒunjər	a	cấp dưới; ít tuổi hơn
 A2	pride	praɪd	n	niềm tự hào
-A2	shop assistant		n	nhân viên bán hàng
+A2	shop assistant	ʃɑp əˈsɪstənt	n	nhân viên bán hàng (Anh-Anh, ở Mỹ nói salesperson)
 A2	speaker	ˈspikər	n	người nói; cái loa
 A2	tone	toʊn	n	giọng điệu
 A2	earn	ɜrn	v	kiếm (tiền)
-A2	rush	rʌʃ	n	sự vội vã
-A2	soft drink		n	nước ngọt
+A2	rush	rʌʃ	n	vội, lao nhanh; sự vội vã
+A2	soft drink	sɑft drɪŋk	n	nước ngọt
 A2	trick	trɪk	n	mẹo; trò lừa
 A2	audio	ˈɑdioʊ	a	thuộc âm thanh
 A2	chart	tʃɑrt	n	biểu đồ
 A2	confused	kənˈfjuzd	a	bối rối, không hiểu
 A2	gate	geɪt	n	cổng
-A2	ID card		n	thẻ căn cước
+A2	ID card	ˌaɪ ˈdi kɑrd	n	thẻ căn cước
 A2	killer	ˈkɪlər	n	kẻ giết người
 A2	mirror	ˈmɪrər	n	cái gương
-A2	strongly		r	một cách mạnh mẽ
+A2	strongly	ˈstrɔŋli	r	một cách mạnh mẽ
 A2	adventure	ədˈventʃər	n	cuộc phiêu lưu
 A2	argue	ˈɑrgju	v	tranh cãi; lập luận
 A2	awful	ˈɔfəl	a	rất tệ, kinh khủng
@@ -1551,7 +1551,7 @@ A2	encourage	enˈkɜrɪdʒ	v	khuyến khích, động viên
 A2	mystery	ˈmɪstəri	n	điều bí ẩn
 A2	photography	fəˈtɑgrəfi	n	nhiếp ảnh
 A2	rating	ˈreɪtɪŋ	n	mức đánh giá
-A2	refer	rɪˈfɜr	v	nhắc đến, tham khảo (refer to)
+A2	refer	rɪˈfɜr	v	nhắc đến; tham khảo (refer to)
 A2	successfully	səkˈsesfəli	r	một cách thành công
 A2	unusual	ənˈjuʒuəl	a	khác thường
 A2	badly	ˈbædli	r	một cách tồi tệ
@@ -1563,34 +1563,34 @@ A2	mood	mud	n	tâm trạng
 A2	pleased	plizd	a	hài lòng
 A2	retired	rɪˈtaɪrd	a	đã nghỉ hưu
 A2	shadow	ˈʃædoʊ	n	cái bóng
-A2	tape	teɪp	n	băng dính
+A2	tape	teɪp	n	băng dính; băng ghi âm
 A2	commitment	kəˈmɪtmənt	n	sự cam kết
 A2	confident	ˈkɑnfədənt	a	tự tin
 A2	custom	ˈkʌstəm	n	phong tục
 A2	helpful	ˈhelpfəl	a	hữu ích, hay giúp đỡ
-A2	horror	ˈhɔrər	n	sự kinh hoàng
+A2	horror	ˈhɔrər	n	kinh dị (phim, truyện); nỗi kinh hoàng
 A2	reveal	rɪˈvil	v	tiết lộ
 A2	romantic	roʊˈmæntɪk	a	lãng mạn
 A2	alright	ɔlˈraɪt	a	ổn, được
 A2	architecture	ˈɑrkətektʃər	n	kiến trúc
 A2	belt	belt	n	thắt lưng
-A2	comic	ˈkɑmɪk	a	hài hước
+A2	comic	ˈkɑmɪk	a	truyện tranh; hài hước
 A2	diamond	ˈdaɪmənd	n	kim cương
 A2	disappointed	dɪsəˈpɔɪntɪd	a	thất vọng
-A2	dressed		a	đã mặc quần áo
+A2	dressed	drest	a	mặc quần áo rồi (get dressed: mặc đồ)
 A2	kit	kɪt	n	bộ dụng cụ
 A2	nervous	ˈnɜrvəs	a	hồi hộp, lo lắng
 A2	stomach	ˈstʌmək	n	dạ dày, bụng
 A2	dust	dʌst	n	bụi
 A2	inspiration	ɪnspərˈeɪʃən	n	nguồn cảm hứng
 A2	remote	rɪˈmoʊt	a	xa xôi, hẻo lánh
-A2	repair	rɪˈper	n	sự sửa chữa
+A2	repair	rɪˈper	n	sửa chữa; sự sửa chữa
 A2	root	rut	n	rễ cây; gốc rễ
 A2	steal	stil	v	ăn trộm
 A2	annoying	əˈnɔɪɪŋ	a	gây khó chịu
-A2	delay	dɪˈleɪ	n	sự chậm trễ
+A2	delay	dɪˈleɪ	n	hoãn, làm chậm; sự chậm trễ
 A2	desert	ˈdezərt~sa mạc	n	sa mạc
-A2	downtown	ˈdaʊnˈtaʊn	r	ở trung tâm thành phố
+A2	downtown	ˌdaʊnˈtaʊn	r	ở trung tâm thành phố (Mỹ, ở Anh nói city centre)
 A2	marry	ˈmeri	v	kết hôn với
 A2	rugby	ˈrʌgbi	n	bóng bầu dục
 A2	smooth	smuð	a	mượt, trơn tru
@@ -1607,7 +1607,7 @@ A2	pan	pæn	n	cái chảo
 A2	reflect	rɪˈflekt	v	phản chiếu; suy ngẫm
 A2	shell	ʃel	n	vỏ (sò, trứng)
 A2	silly	ˈsɪli	a	ngớ ngẩn
-A2	belong	bɪˈlɔŋ	v	thuộc về
+A2	belong	bɪˈlɔŋ	v	thuộc về (belong to)
 A2	passenger	ˈpæsəndʒər	n	hành khách
 A2	suitable	ˈsutəbəl	a	phù hợp
 A2	exhibition	eksəˈbɪʃən	n	cuộc triển lãm
@@ -1625,40 +1625,40 @@ A2	banking	ˈbæŋkɪŋ	n	ngành ngân hàng
 A2	fancy	ˈfænsi	a	cầu kỳ, sang trọng
 A2	grateful	ˈgreɪtfəl	a	biết ơn
 A2	indicate	ˈɪndəkeɪt	v	chỉ ra, cho thấy
-A2	knock	nɑk	n	tiếng gõ cửa
-A2	leather	ˈleðər	n	da thuộc
+A2	knock	nɑk	n	gõ (cửa); tiếng gõ cửa
+A2	leather	ˈleðər	n	da (để làm giày, túi)
 A2	rob	rɑb	v	cướp
 A2	tear	tɪr~nước mắt	n	nước mắt
-A2	terrorist	ˈterərɪst	a	khủng bố
+A2	terrorist	ˈterərɪst	a	kẻ khủng bố; thuộc khủng bố
 A2	flood	flʌd	n	lũ lụt
 A2	instant	ˈɪnstənt	a	ngay lập tức
 A2	liberty	ˈlɪbərti	n	quyền tự do
 A2	progressive	prəˈgresɪv	a	tiến bộ
 A2	brave	breɪv	a	dũng cảm
-A2	column	ˈkɑləm	n	cột
+A2	column	ˈkɑləm	n	cột; chuyên mục (báo)
 A2	difficulty	ˈdɪfɪkəlti	n	sự khó khăn
 A2	greatly	ˈgreɪtli	r	rất nhiều
 A2	shore	ʃɔr	n	bờ (biển, hồ)
 A2	trap	træp	n	cái bẫy
-A2	uniform	ˈjunəfɔrm	a	đồng đều
+A2	uniform	ˈjunəfɔrm	a	đồng phục; đồng đều
 A2	wooden	ˈwʊdən	a	bằng gỗ
 A2	complaint	kəmˈpleɪnt	n	lời phàn nàn
 A2	fighter	ˈfaɪtər	n	võ sĩ, chiến binh
 A2	purple	ˈpɜrpəl	a	màu tím
 A2	romance	roʊˈmæns	n	chuyện tình lãng mạn
-A2	bite	baɪt	n	miếng cắn; vết cắn
+A2	bite	baɪt	n	cắn; miếng cắn; vết cắn
 A2	explore	ɪksˈplɔr	v	khám phá
 A2	midnight	ˈmɪdnaɪt	n	nửa đêm
 A2	slave	sleɪv	n	nô lệ
 A2	symbol	ˈsɪmbəl	n	biểu tượng
-A2	affair	əˈfer	n	việc, vụ việc
+A2	affair	əˈfer	n	việc, vụ việc; chuyện ngoại tình
 A2	calendar	ˈkæləndər	n	cuốn lịch
 A2	fortune	ˈfɔrtʃun	n	vận may; gia tài
 A2	invite	ɪnˈvaɪt	v	mời
 A2	partly	ˈpɑrtli	r	một phần
 A2	physically	ˈfɪzɪkəli	r	về mặt thể chất
 A2	sauce	sɔs	n	nước sốt
-A2	slide	slaɪd	n	cầu trượt; trang trình chiếu
+A2	slide	slaɪd	n	trượt; trang trình chiếu; cầu trượt
 A2	wisdom	ˈwɪzdəm	n	sự khôn ngoan
 A2	fool	ful	n	kẻ ngốc
 A2	furniture	ˈfɜrnɪtʃər	n	đồ nội thất
@@ -1668,15 +1668,15 @@ A2	mall	mɔl	n	trung tâm mua sắm
 A2	relax	rɪˈlæks	v	thư giãn
 A2	succeed	səkˈsid	v	thành công
 A2	alarm	əˈlɑrm	n	chuông báo động
-A2	globe	gloʊb	n	quả địa cầu
+A2	globe	gloʊb	n	quả địa cầu; trái đất
 A2	peaceful	ˈpisfəl	a	yên bình
 A2	photographer	fəˈtɑgrəfər	n	nhiếp ảnh gia
 A2	stranger	ˈstreɪndʒər	n	người lạ
 A2	surprising	səˈpraɪzɪŋ	a	gây ngạc nhiên
-A2	tap	tæp	n	vòi nước
+A2	tap	tæp	n	vòi nước (Anh-Anh, ở Mỹ nói faucet); gõ nhẹ, chạm
 A2	acceptable	əkˈseptəbəl	a	chấp nhận được
 A2	passage	ˈpæsɪdʒ	n	đoạn văn; lối đi
-A2	table tennis		n	bóng bàn
+A2	table tennis	ˈteɪbəl ˈtenɪs	n	bóng bàn
 A2	tune	tun	n	giai điệu
 A2	exam	ɪgˈzæm	n	kỳ thi
 A2	instrument	ˈɪnstrəmənt	n	nhạc cụ; dụng cụ
@@ -1685,10 +1685,10 @@ A2	menu	ˈmenju	n	thực đơn
 A2	panic	ˈpænɪk	n	sự hoảng loạn
 A2	pursue	pərˈsu	v	theo đuổi
 A2	enormous	ɪˈnɔrməs	a	khổng lồ
-A2	garage	gərˈɑʒ	n	ga-ra
+A2	garage	gərˈɑʒ	n	ga-ra; xưởng sửa xe
 A2	screw	skru	n	đinh vít
 A2	artificial	ɑrtəˈfɪʃəl	a	nhân tạo
-A2	classical music		n	nhạc cổ điển
+A2	classical music	ˈklæsɪkəl ˈmjuzɪk	n	nhạc cổ điển
 A2	gather	ˈgæðər	v	tụ họp; thu thập
 A2	chef	ʃef	n	bếp trưởng
 A2	complain	kəmˈpleɪn	v	phàn nàn
@@ -1704,7 +1704,7 @@ A2	correctly	kərˈektli	r	một cách chính xác
 A2	duck	dʌk	n	con vịt
 A2	fence	fens	n	hàng rào
 A2	gradually	ˈgrædʒuəli	r	dần dần
-A2	sink	sɪŋk	n	bồn rửa
+A2	sink	sɪŋk	n	bồn rửa; chìm
 A2	bored	bɔrd	a	thấy chán
 A2	bug	bʌg	n	con bọ; lỗi phần mềm
 A2	communicate	kəmˈjunəkeɪt	v	giao tiếp
@@ -1727,7 +1727,7 @@ A2	jam	dʒæm	n	mứt; sự tắc nghẽn
 A2	mysterious	mɪˈstɪriəs	a	bí ẩn
 A2	shine	ʃaɪn	v	tỏa sáng
 A2	treasure	ˈtreʒər	n	kho báu
-A2	unfair	ˈʌnˈfer	a	không công bằng
+A2	unfair	ˌʌnˈfer	a	không công bằng
 A2	apologize	əˈpɑlədʒaɪz	v	xin lỗi
 A2	creature	ˈkritʃər	n	sinh vật
 A2	shade	ʃeɪd	n	bóng râm
@@ -1740,12 +1740,12 @@ A2	wallet	ˈwɔlət	n	cái ví
 A2	logical	ˈlɑdʒɪkəl	a	hợp lý
 A2	pepper	ˈpepər	n	hạt tiêu; ớt chuông
 A2	pile	paɪl	n	chồng, đống
-A2	scream	skrim	n	tiếng hét
+A2	scream	skrim	n	hét lên; tiếng hét
 A2	teenage	ˈtineɪdʒ	a	ở tuổi thiếu niên
 A2	fascinating	ˈfæsəneɪtɪŋ	a	rất lôi cuốn
 A2	lip	lɪp	n	môi
 A2	precise	prɪˈsaɪs	a	chính xác
-A2	ski	ski	n	ván trượt tuyết
+A2	ski	ski	n	trượt tuyết; ván trượt tuyết
 A2	climbing	ˈklaɪmɪŋ	n	môn leo núi
 A2	ham	hæm	n	giăm bông
 A2	rap	ræp	n	nhạc rap
@@ -1753,7 +1753,7 @@ A2	athlete	ˈæθlit	n	vận động viên
 A2	freeze	friz	v	đóng băng
 A2	happily	ˈhæpəli	r	một cách vui vẻ
 A2	harmony	ˈhɑrməni	n	sự hòa hợp
-A2	noon	nun	n	buổi trưa
+A2	noon	nun	n	12 giờ trưa
 A2	nowadays	ˈnaʊədeɪz	r	ngày nay
 A2	stamp	stæmp	n	con tem
 A2	belly	ˈbeli	n	bụng
@@ -1785,15 +1785,15 @@ A2	curse	kɜrs	n	lời nguyền
 A2	toe	toʊ	n	ngón chân
 A2	cheer	tʃɪr	v	cổ vũ, reo hò
 A2	cigarette	sɪgərˈet	n	điếu thuốc lá
-A2	fried		a	chiên, rán
+A2	fried	fraɪd	a	chiên, rán
 A2	rope	roʊp	n	dây thừng
-A2	shout	ʃaʊt	n	tiếng la
+A2	shout	ʃaʊt	n	hét, la; tiếng la
 A2	unhappy	ənˈhæpi	a	không vui
-A2	washing machine		n	máy giặt
-A2	alarm clock		n	đồng hồ báo thức
+A2	washing machine	ˈwɑʃɪŋ məˈʃin	n	máy giặt
+A2	alarm clock	əˈlɑrm klɑk	n	đồng hồ báo thức
 A2	beg	beg	v	cầu xin
 A2	lamp	læmp	n	cái đèn
-A2	olive oil		n	dầu ô liu
+A2	olive oil	ˈɑləv ɔɪl	n	dầu ô liu
 A2	oven	ˈʌvən	n	lò nướng
 A2	retire	rɪˈtaɪr	v	nghỉ hưu
 A2	rhythm	ˈrɪðəm	n	nhịp điệu
@@ -1811,21 +1811,21 @@ A2	semester	səˈmestər	n	học kỳ
 A2	convenience	kənˈvinjəns	n	sự tiện lợi
 A2	disappointing	dɪsəˈpɔɪntɪŋ	a	gây thất vọng
 A2	fridge	frɪdʒ	n	tủ lạnh
-A2	mineral water		n	nước khoáng
+A2	mineral water	ˈmɪnərəl ˈwɔtər	n	nước khoáng
 A2	creativity	krieɪˈtɪvəti	n	óc sáng tạo
-A2	grocery store		n	cửa hàng tạp hóa
+A2	grocery store	ˈgroʊsəri stɔr	n	cửa hàng tạp hóa
 A2	relaxed	rɪˈlækst	a	thư giãn, thoải mái
 A2	visitor	ˈvɪzɪtər	n	khách tham quan
 A2	camping	ˈkæmpɪŋ	n	việc cắm trại
 A2	chin	tʃɪn	n	cằm
-A2	clerk	klɜrk	n	nhân viên văn phòng
-A2	flour	flaʊər	n	bột mì
+A2	clerk	klɜrk	n	nhân viên văn phòng; nhân viên bán hàng (Mỹ)
+A2	flour	ˈflaʊər	n	bột mì
 A2	slice	slaɪs	n	lát, miếng mỏng
 A2	dancer	ˈdænsər	n	vũ công
 A2	pal	pæl	n	bạn thân
 A2	sailing	ˈseɪlɪŋ	n	môn chèo thuyền buồm
 A2	uncertain	ənˈsɜrtən	a	không chắc chắn
-A2	weigh	weɪ	v	cân nặng; cân
+A2	weigh	weɪ	v	nặng (bao nhiêu); cân
 A2	crowded	ˈkraʊdɪd	a	đông đúc
 A2	organize	ˈɔrgənaɪz	v	tổ chức, sắp xếp
 A2	pity	ˈpɪti	n	điều đáng tiếc
@@ -1839,13 +1839,13 @@ A2	steak	steɪk	n	bít tết
 A2	cheek	tʃik	n	má
 A2	curry	ˈkʌri	n	món cà ri
 A2	prediction	priˈdɪkʃən	n	lời dự đoán
-A2	theirs		o	cái của họ
-A2	toast	toʊst	n	bánh mì nướng
+A2	theirs	ðerz	o	cái của họ
+A2	toast	toʊst	n	bánh mì nướng; nâng ly chúc mừng
 A2	bargain	ˈbɑrgən	n	món hời
 A2	brake	breɪk	n	cái phanh
 A2	businessman	ˈbɪznəsmæn	n	doanh nhân
 A2	cab	kæb	n	xe taxi
-A2	elevator	ˈeləveɪtər	n	thang máy
+A2	elevator	ˈeləveɪtər	n	thang máy (Mỹ, ở Anh nói lift)
 A2	hike	haɪk	n	chuyến đi bộ đường dài
 A2	chess	tʃes	n	cờ vua
 A2	consist	kənˈsɪst	v	gồm có (consist of)
@@ -1878,7 +1878,7 @@ A2	mosque	mɑsk	n	nhà thờ Hồi giáo
 A2	onion	ˈʌnjən	n	củ hành tây
 A2	spoon	spun	n	cái thìa
 A2	thief	θif	n	tên trộm
-A2	hiking		n	môn đi bộ đường dài
+A2	hiking	ˈhaɪkɪŋ	n	môn đi bộ đường dài
 A2	swallow	ˈswɑloʊ	v	nuốt
 A2	breeze	briz	n	làn gió nhẹ
 A2	dentist	ˈdentɪst	n	nha sĩ
@@ -1886,14 +1886,14 @@ A2	endangered	enˈdeɪndʒərd	a	có nguy cơ tuyệt chủng
 A2	envelope	ˈenvəloʊp	n	phong bì
 A2	lively	ˈlaɪvli	a	sôi động
 A2	sunlight	ˈsʌnlaɪt	n	ánh sáng mặt trời
-A2	wheelchair		n	xe lăn
+A2	wheelchair	ˈwiltʃer	n	xe lăn
 A2	composer	kəmˈpoʊzər	n	nhà soạn nhạc
 A2	grandson	ˈgrændsən	n	cháu trai (của ông bà)
 A2	advertisement	ædˈvɜrtəzmənt	n	mẩu quảng cáo
 A2	daylight	ˈdeɪlaɪt	n	ánh sáng ban ngày
 A2	envy	ˈenvi	n	sự ghen tị
 A2	skating	ˈskeɪtɪŋ	n	môn trượt băng
-A2	skiing	skiɪŋ	n	môn trượt tuyết
+A2	skiing	ˈskiɪŋ	n	môn trượt tuyết
 A2	spill	spɪl	v	làm đổ, làm tràn
 A2	boil	bɔɪl	v	đun sôi, luộc
 A2	dessert	dɪˈzɜrt	n	món tráng miệng
@@ -1901,7 +1901,7 @@ A2	superstar	supərˈstɑr	n	siêu sao
 A2	quiz	kwɪz	n	bài đố, bài kiểm tra ngắn
 A2	vocabulary	voʊˈkæbjəleri	n	vốn từ vựng
 A2	barber	ˈbɑrbər	n	thợ cắt tóc nam
-A2	colorful		a	nhiều màu sắc
+A2	colorful	ˈkʌlərfəl	a	nhiều màu sắc
 A2	psychologist	saɪˈkɑlədʒəst	n	nhà tâm lý học
 A2	sausage	ˈsɔsɪdʒ	n	xúc xích
 A2	unpleasant	ənˈplezənt	a	khó chịu
@@ -1911,7 +1911,7 @@ A2	balcony	ˈbælkəni	n	ban công
 A2	drawer	drɔr	n	ngăn kéo
 A2	sweater	ˈswetər	n	áo len
 A2	dinosaur	ˈdaɪnəsɔr	n	khủng long
-A2	jelly	ˈdʒeli	n	thạch
+A2	jelly	ˈdʒeli	n	thạch; mứt (Mỹ)
 A2	softly	ˈsɔftli	r	một cách nhẹ nhàng
 A2	symphony	ˈsɪmfəni	n	bản giao hưởng
 A2	textbook	ˈtekstbʊk	n	sách giáo khoa
@@ -1921,7 +1921,7 @@ A2	greedy	ˈgridi	a	tham lam
 A2	perfume	pərfˈjum	n	nước hoa
 A2	pleasing	ˈplizɪŋ	a	dễ chịu
 A2	amusement	əmˈjuzmənt	n	sự vui chơi, giải trí
-A2	cereal	ˈsɪriəl	n	ngũ cốc
+A2	cereal	ˈsɪriəl	n	ngũ cốc (ăn sáng)
 A2	cola	ˈkoʊlə	n	nước cola
 A2	folder	ˈfoʊldər	n	thư mục; bìa hồ sơ
 A2	frightened	ˈfraɪtənd	a	hoảng sợ
@@ -1936,21 +1936,21 @@ A2	glove	glʌv	n	găng tay
 A2	rumor	ˈrumər	n	tin đồn
 A2	aisle	aɪl	n	lối đi giữa hai hàng
 A2	atom	ˈætəm	n	nguyên tử
-A2	petrol	ˈpetroʊl	n	xăng
+A2	petrol	ˈpetrəl	n	xăng (Anh-Anh, ở Mỹ nói gas)
 A2	sunglasses	ˈsʌnglæsɪz	n	kính râm
 A2	surfing	ˈsɜrfɪŋ	n	môn lướt sóng
 A2	unhealthy	ənˈhelθi	a	không tốt cho sức khỏe
 A2	verb	vɜrb	n	động từ
 A2	disadvantage	dɪsədˈvæntɪdʒ	n	điểm bất lợi
-A2	driver's license		n	bằng lái xe
+A2	driver's license	ˈdraɪvərz ˌlaɪsəns	n	bằng lái xe
 A2	energetic	enərˈdʒetɪk	a	tràn đầy năng lượng
 A2	grilled	grɪld	a	nướng (vỉ)
 A2	mug	mʌg	n	cốc có quai
-A2	stove		n	bếp lò
-A2	petrol station		n	trạm xăng
+A2	stove	stoʊv	n	bếp nấu
+A2	petrol station	ˈpetrəl ˈsteɪʃən	n	trạm xăng (Anh-Anh, ở Mỹ nói gas station)
 A2	feather	ˈfeðər	n	lông chim
-A2	footballer	ˈfʊtbɔːlə(r)	n	cầu thủ bóng đá
-A2	boiled		a	đã luộc, đun sôi
+A2	footballer	ˈfʊtbɔlər	n	cầu thủ bóng đá (Anh-Anh, ở Mỹ nói soccer player)
+A2	boiled	bɔɪld	a	đã luộc, đun sôi
 A2	scarf	skɑrf	n	khăn quàng cổ
 A2	scenery	ˈsinəri	n	phong cảnh
 A2	sleepy	ˈslipi	a	buồn ngủ
@@ -1988,32 +1988,32 @@ A2	impatient	ɪmˈpeɪʃənt	a	thiếu kiên nhẫn
 A2	plural	ˈplʊrəl	n	số nhiều
 A2	suitcase	ˈsutkeɪs	n	va li
 A2	pea	pi	n	đậu Hà Lan
-A2	amused		a	thấy buồn cười
+A2	amused	əˈmjuzd	a	thấy buồn cười
 A2	playful	ˈpleɪfəl	a	hay đùa, tinh nghịch
 A2	tidy	ˈtaɪdi	a	gọn gàng
 A2	beginner	bɪˈgɪnər	n	người mới bắt đầu
 A2	comb	koʊm	n	cái lược
 A2	dishonest	dɪˈsɑnəst	a	không trung thực
 A2	pronunciation	prənənsiˈeɪʃən	n	cách phát âm
-A2	surname	ˈsɜrneɪm	n	họ (trong họ tên)
+A2	surname	ˈsɜrneɪm	n	họ, trong họ tên (ở Mỹ hay nói last name)
 A2	ancestor	ˈænsestər	n	tổ tiên
-A2	cheque	tʃek	n	tờ séc
+A2	cheque	tʃek	n	tờ séc (Anh-Anh, ở Mỹ viết check)
 A2	fisherman	ˈfɪʃərmən	n	ngư dân
 A2	unforgettable	ənfərˈgetəbəl	a	không thể quên
 A2	pear	per	n	quả lê
 A2	annoy	əˈnɔɪ	v	làm phiền, làm bực
 A2	liter	ˈlitər	n	lít
-A2	motorway	ˈməʊtəweɪ	n	đường cao tốc
-A2	tram	træm	n	tàu điện (trên phố)
+A2	motorway	ˈmoʊtərweɪ	n	đường cao tốc (Anh-Anh, ở Mỹ nói highway)
+A2	tram	træm	n	tàu điện trên phố (ở Mỹ nói streetcar)
 A2	sew	soʊ	v	may, khâu
 A2	uneasy	əˈnizi	a	bất an
 A2	cafeteria	kæfəˈtɪriə	n	nhà ăn tự phục vụ
-A2	cupboard	ˈkʌbərd	n	tủ đựng chén đĩa
-A2	lemonade	ˈleməˈneɪd	n	nước chanh
-A2	timetable	ˈtaɪmteɪbəl	n	thời khóa biểu
+A2	cupboard	ˈkʌbərd	n	tủ (đựng chén đĩa, đồ đạc)
+A2	lemonade	ˌleməˈneɪd	n	nước chanh
+A2	timetable	ˈtaɪmteɪbəl	n	thời khóa biểu; lịch tàu xe (ở Mỹ nói schedule)
 A2	dizzy	ˈdɪzi	a	chóng mặt
-A2	handbag	ˈhændbæg	n	túi xách tay
-A2	toothbrush		n	bàn chải đánh răng
+A2	handbag	ˈhændbæg	n	túi xách tay (ở Mỹ hay nói purse)
+A2	toothbrush	ˈtuθbrʌʃ	n	bàn chải đánh răng
 A2	midday	ˈmɪddeɪ	n	giữa trưa
 A2	spaceship	ˈspeɪsʃɪp	n	tàu vũ trụ
 A2	sunflower	ˈsʌnflaʊər	n	hoa hướng dương
@@ -2021,10 +2021,10 @@ A2	learner	ˈlɜrnər	n	người học
 A2	recycle	riˈsaɪkəl	v	tái chế
 A2	adjective	ˈædʒɪktɪv	n	tính từ
 A2	angrily	ˈæŋgrəli	r	một cách tức giận
-A2	cooker	ˈkʊkər	n	bếp, nồi nấu
+A2	cooker	ˈkʊkər	n	bếp nấu (Anh-Anh, ở Mỹ nói stove)
 A2	lunchtime	ˈlʌntʃtaɪm	n	giờ ăn trưa
 A2	racket	ˈrækɪt	n	cây vợt
-A2	roundabout	ˈraʊndəbaʊt	n	vòng xoay, bùng binh
+A2	roundabout	ˈraʊndəbaʊt	n	vòng xoay, bùng binh (ở Mỹ nói traffic circle)
 A2	melon	ˈmelən	n	dưa lưới, dưa gang
 A2	weekday	ˈwikdeɪ	n	ngày trong tuần
 A2	headphone	ˈhedfoʊn	n	tai nghe
@@ -2042,34 +2042,34 @@ A2	sleepless	ˈslipləs	a	mất ngủ
 A2	laziness	ˈleɪzinəs	n	sự lười biếng
 A2	napkin	ˈnæpkɪn	n	khăn ăn
 A2	skateboarding	ˈskeɪtbɔrdɪŋ	n	môn trượt ván
-A2	snowboarding		n	môn trượt ván tuyết
-A2	tablespoon		n	thìa canh
-A2	sightseeing	ˈsaɪtˈsiɪŋ	n	việc ngắm cảnh
+A2	snowboarding	ˈsnoʊbɔrdɪŋ	n	môn trượt ván tuyết
+A2	tablespoon	ˈteɪbəlspun	n	thìa canh
+A2	sightseeing	ˈsaɪtsiɪŋ	n	việc ngắm cảnh
 A2	grandchild	ˈgræntʃaɪld	n	cháu (của ông bà)
-A2	bookshop	ˈbʊkʃɑp	n	hiệu sách
+A2	bookshop	ˈbʊkʃɑp	n	hiệu sách (Anh-Anh, ở Mỹ nói bookstore)
 A2	earring	ˈɪrɪŋ	n	khuyên tai
 A2	frighten	ˈfraɪtən	v	làm hoảng sợ
-A2	drugstore	ˈdrʌgstɔr	n	hiệu thuốc
+A2	drugstore	ˈdrʌgstɔr	n	hiệu thuốc (Mỹ, ở Anh nói chemist's)
 A2	blackboard	ˈblækbɔrd	n	bảng đen
 A2	escalator	ˈeskəleɪtər	n	thang cuốn
 A2	kilogram	ˈkɪləgræm	n	ki-lô-gam
 A2	businesswoman	ˈbɪznɪswʊmən	n	nữ doanh nhân
-A2	guidebook		n	sách hướng dẫn du lịch
+A2	guidebook	ˈgaɪdbʊk	n	sách hướng dẫn du lịch
 A2	bookshelf	ˈbʊkʃelf	n	giá sách
 A2	centimeter	ˈsentəmitər	n	xăng-ti-mét
 A2	pollute	pəˈlut	v	làm ô nhiễm
 A2	terrify	ˈterəfaɪ	v	làm khiếp sợ
-A2	bookcase		n	tủ sách
-A2	toothache		n	cơn đau răng
-A2	schoolwork		n	bài vở ở trường
-A2	granddad		n	ông
-A2	headteacher		n	hiệu trưởng
-A2	raincoat		n	áo mưa
-A2	omelet		n	trứng tráng
-A2	policewoman		n	nữ cảnh sát
-A2	stomachache		n	cơn đau bụng
+A2	bookcase	ˈbʊkkeɪs	n	tủ sách
+A2	toothache	ˈtuθeɪk	n	cơn đau răng
+A2	schoolwork	ˈskulwɜrk	n	bài vở ở trường
+A2	granddad	ˈgrændæd	n	ông
+A2	headteacher	ˌhedˈtitʃər	n	hiệu trưởng (Anh-Anh, ở Mỹ nói principal)
+A2	raincoat	ˈreɪnkoʊt	n	áo mưa
+A2	omelet	ˈɑmlət	n	trứng tráng
+A2	policewoman	pəˈliswʊmən	n	nữ cảnh sát
+A2	stomachache	ˈstʌməkeɪk	n	cơn đau bụng
 B1	more	mɔr	r	nhiều hơn, thêm
-B1	because of		p	bởi vì, do
+B1	because of	bɪˈkɑz əv	p	bởi vì, do
 B1	even	ˈivɪn	a	chẵn; bằng phẳng
 B1	through	θru	r	xuyên qua; xong
 B1	last	læst	r	lần cuối; cuối cùng
@@ -2108,29 +2108,29 @@ B1	sometimes	ˈsʌmtaɪmz	r	thỉnh thoảng
 B1	current	ˈkɑrənt	a	hiện tại
 B1	process	ˈprɑses	n	quá trình
 B1	cut	kʌt	n	cắt; vết cắt; sự cắt giảm
-B1	instead of		p	thay vì
+B1	instead of	ɪnˈsted əv	p	thay vì
 B1	main	meɪn	a	chính
 B1	department	dɪˈpɑrtmənt	n	phòng ban, bộ phận
-B1	full stop		n	dấu chấm
+B1	full stop	fʊl stɑp	n	dấu chấm
 B1	rest	rest	n	phần còn lại; sự nghỉ ngơi
 B1	term	tɜrm	n	thuật ngữ; học kỳ
 B1	land	lænd	n	đất, đất liền
 B1	record	ˈrekərd~bản ghi, kỷ lục	n	bản ghi; kỷ lục
 B1	total	ˈtoʊtəl	a	tổng cộng
 B1	above	əˈbʌv	a	ở trên, nêu trên
-B1	second-hand		a	đã qua sử dụng
+B1	second-hand	ˈsekənd hænd	a	đã qua sử dụng
 B1	security	sɪkˈjʊrəti	n	an ninh
 B1	county	ˈkaʊnti	n	hạt, quận
 B1	hard-working	hɑrd ˈwɜrkɪŋ	a	chăm chỉ
 B1	industry	ˈɪndəstri	n	ngành công nghiệp
 B1	out-of-date	aʊt əv deɪt	a	lỗi thời
-B1	up-to-date		a	cập nhật, hiện đại
+B1	up-to-date	ʌp tə deɪt	a	cập nhật, hiện đại
 B1	present	ˈprezənt~món quà, hiện tại	a	hiện tại; có mặt
 B1	guess	ges	n	đoán; sự phỏng đoán
 B1	policy	ˈpɑləsi	n	chính sách
 B1	press	pres	n	báo chí
 B1	worth	wɜrθ	a	đáng giá
-B1	face to face		r	trực tiếp, mặt đối mặt
+B1	face to face	feɪs tə feɪs	r	trực tiếp, mặt đối mặt
 B1	relationship	riˈleɪʃənʃɪp	n	mối quan hệ
 B1	round	raʊnd	a	tròn
 B1	tax	tæks	n	thuế
@@ -2178,7 +2178,7 @@ B1	charge	tʃɑrdʒ	n	phí
 B1	limited	ˈlɪmɪtɪd	a	có giới hạn
 B1	network	ˈnetwərk	n	mạng lưới
 B1	provided	prəˈvaɪdɪd	c	miễn là, với điều kiện
-B1	via	vaɪə	p	qua, bằng đường
+B1	via	ˈvaɪə	p	qua, bằng đường
 B1	treatment	ˈtritmənt	n	cách điều trị; cách đối xử
 B1	completely	kəmˈplitli	r	hoàn toàn
 B1	despite	dɪˈspaɪt	p	mặc dù, bất chấp
@@ -2187,9 +2187,9 @@ B1	leading	ˈlidɪŋ	a	hàng đầu
 B1	previous	ˈpriviəs	a	trước đó
 B1	region	ˈridʒən	n	vùng, khu vực
 B1	sort	sɔrt	n	loại
-B1	air force		n	không quân
+B1	air force	er fɔrs	n	không quân
 B1	link	lɪŋk	n	đường dẫn, liên kết
-B1	next door		r	ở nhà bên cạnh
+B1	next door	nekst dɔr	r	ở nhà bên cạnh
 B1	positive	ˈpɑzətɪv	a	tích cực
 B1	throughout	θruˈaʊt	p	trong suốt; khắp
 B1	welcome	ˈwelkəm	a	chào mừng; được chào đón
@@ -2227,13 +2227,13 @@ B1	none	nʌn	o	không ai, không cái nào
 B1	wonder	ˈwʌndər	n	điều kỳ diệu
 B1	awesome	ˈɔsəm	a	tuyệt vời
 B1	commercial	kəˈmɜrʃəl	a	thuộc thương mại
-B1	first lady		n	đệ nhất phu nhân
+B1	first lady	fɜrst ˈleɪdi	n	đệ nhất phu nhân
 B1	operation	ɑpərˈeɪʃən	n	ca phẫu thuật; hoạt động
 B1	organization	ɔrgənəˈzeɪʃən	n	tổ chức
 B1	protect	prəˈtekt	v	bảo vệ
 B1	secret	ˈsikrət	a	bí mật
 B1	analysis	əˈnæləsəs	n	sự phân tích
-B1	first floor		n	tầng một (Mỹ), tầng hai (Anh)
+B1	first floor	fɜrst flɔr	n	tầng một (Mỹ), tầng hai (Anh)
 B1	marriage	ˈmerɪdʒ	n	hôn nhân
 B1	skin	skɪn	n	da
 B1	thus	ðʌs	r	do đó, như vậy
@@ -2244,12 +2244,12 @@ B1	gay	geɪ	a	đồng tính
 B1	professor	prəˈfesər	n	giáo sư
 B1	common sense	ˈkɑmən sens	n	lẽ thường
 B1	effective	ɪˈfektɪv	a	hiệu quả
-B1	heart attack		n	cơn đau tim
+B1	heart attack	hɑrt əˈtæk	n	cơn đau tim
 B1	highly	ˈhaɪli	r	rất, ở mức cao
 B1	male	meɪl	a	nam, giống đực
 B1	reality	riˈæləti	n	thực tế
 B1	agreement	əˈgrimənt	n	thỏa thuận; sự đồng ý
-B1	bank account		n	tài khoản ngân hàng
+B1	bank account	bæŋk əˈkaʊnt	n	tài khoản ngân hàng
 B1	Christian	ˈkrɪstʃən	a	thuộc đạo Cơ Đốc
 B1	comment	ˈkɑment	n	lời bình luận
 B1	equipment	ɪˈkwɪpmənt	n	thiết bị
@@ -2264,7 +2264,7 @@ B1	foot	fʊt	n	bàn chân; đơn vị khoảng 30 cm
 B1	mass	mæs	a	hàng loạt, đại chúng
 B1	mission	ˈmɪʃən	n	nhiệm vụ, sứ mệnh
 B1	politics	ˈpɑlətɪks	n	chính trị
-B1	question mark		n	dấu hỏi
+B1	question mark	ˈkwestʃən mɑrk	n	dấu hỏi
 B1	status	ˈsteɪtəs	n	tình trạng; địa vị
 B1	application	æpləˈkeɪʃən	n	đơn xin; ứng dụng
 B1	complex	ˈkɑmpleks	a	phức tạp
@@ -2282,7 +2282,7 @@ B1	southern	ˈsʌðərn	a	thuộc miền Nam
 B1	count	kaʊnt	n	sự đếm; tổng số
 B1	critical	ˈkrɪtɪkəl	a	rất quan trọng; hay chỉ trích
 B1	digital	ˈdɪdʒɪtəl	a	kỹ thuật số
-B1	fire station		n	trạm cứu hỏa
+B1	fire station	ˈfaɪər ˈsteɪʃən	n	trạm cứu hỏa
 B1	mental	ˈmentəl	a	thuộc tinh thần
 B1	score	skɔr	n	điểm số, tỉ số
 B1	surface	ˈsɜrfəs	n	bề mặt
@@ -2291,7 +2291,7 @@ B1	benefit	ˈbenəfɪt	n	lợi ích
 B1	click	klɪk	n	cú nhấp chuột
 B1	fund	fʌnd	n	quỹ
 B1	hearing	ˈhirɪŋ	n	thính giác; phiên điều trần
-B1	primary school		n	trường tiểu học
+B1	primary school	ˈpraɪmeri skul	n	trường tiểu học
 B1	push	pʊʃ	n	đẩy; cú đẩy
 B1	authority	əˈθɔrəti	n	quyền lực; chính quyền
 B1	basis	ˈbeɪsɪs	n	cơ sở, nền tảng
@@ -2349,12 +2349,12 @@ B1	variety	vərˈaɪəti	n	sự đa dạng
 B1	violence	ˈvaɪələns	n	bạo lực
 B1	edge	edʒ	n	mép, cạnh
 B1	injury	ˈɪndʒəri	n	chấn thương
-B1	iron	aɪərn	n	sắt; bàn là
+B1	iron	ˈaɪərn	n	sắt; bàn là
 B1	prepared		a	đã chuẩn bị, sẵn sàng
 B1	religion	rɪˈlɪdʒən	n	tôn giáo
 B1	blog	blɔg	n	trang nhật ký mạng
 B1	democratic	deməˈkrætɪk	a	dân chủ
-B1	ground floor		n	tầng trệt
+B1	ground floor	graʊnd flɔr	n	tầng trệt
 B1	honest	ˈɑnəst	a	trung thực
 B1	nuclear	ˈnukliər	a	thuộc hạt nhân
 B1	port	pɔrt	n	cảng
@@ -2367,7 +2367,7 @@ B1	victory	ˈvɪktəri	n	chiến thắng
 B1	entirely	ɪnˈtaɪərli	r	hoàn toàn
 B1	failure	ˈfeɪljər	n	sự thất bại
 B1	flat	flæt	a	phẳng
-B1	fuel	fjuəl	n	nhiên liệu
+B1	fuel	ˈfjuəl	n	nhiên liệu
 B1	massive	ˈmæsɪv	a	to lớn, đồ sộ
 B1	regional	ˈridʒənəl	a	thuộc vùng
 B1	session	ˈseʃən	n	buổi, phiên
@@ -2428,7 +2428,7 @@ B1	lay	leɪ	v	đặt, để
 B1	properly	ˈprɑpərli	r	đúng cách
 B1	pure	pjʊr	a	tinh khiết
 B1	secure	sɪkˈjʊr	a	an toàn
-B1	vice president		n	phó tổng thống, phó chủ tịch
+B1	vice president	vaɪs ˈprezɪdənt	n	phó tổng thống, phó chủ tịch
 B1	blame	bleɪm	n	sự đổ lỗi
 B1	determine	dɪˈtɜrmən	v	xác định; quyết định
 B1	experienced	ɪkˈspɪriənst	a	có kinh nghiệm
@@ -2440,10 +2440,10 @@ B1	vision	ˈvɪʒən	n	thị lực; tầm nhìn
 B1	whenever	weˈnevər	r	bất cứ khi nào
 B1	champion	ˈtʃæmpiən	n	nhà vô địch
 B1	crisis	ˈkraɪsəs	n	cuộc khủng hoảng
-B1	giant	dʒaɪənt	a	khổng lồ
+B1	giant	ˈdʒaɪənt	a	khổng lồ
 B1	jail	dʒeɪl	n	nhà tù
 B1	literature	ˈlɪtərətʃər	n	văn học
-B1	mayor	meɪər	n	thị trưởng
+B1	mayor	ˈmeɪər	n	thị trưởng
 B1	minor	ˈmaɪnər	a	nhỏ, không quan trọng
 B1	selection	səˈlekʃən	n	sự lựa chọn, tuyển chọn
 B1	signal	ˈsɪgnəl	n	tín hiệu
@@ -2486,7 +2486,7 @@ B1	mile	maɪl	n	dặm (khoảng 1,6 km)
 B1	prize	praɪz	n	giải thưởng
 B1	reasonable	ˈriznəbəl	a	hợp lý
 B1	register	ˈredʒɪstər	n	sổ đăng ký, danh sách
-B1	travel agent		n	nhân viên đại lý du lịch
+B1	travel agent	ˈtrævəl ˈeɪdʒənt	n	nhân viên đại lý du lịch
 B1	typical	ˈtɪpɪkəl	a	điển hình
 B1	universe	ˈjunəvərs	n	vũ trụ
 B1	warning	ˈwɔrnɪŋ	n	lời cảnh báo
@@ -2583,12 +2583,12 @@ B1	approval	əˈpruvəl	n	sự chấp thuận
 B1	contain	kənˈteɪn	v	chứa, bao gồm
 B1	document	ˈdɑkjəmənt~tài liệu	n	tài liệu, giấy tờ
 B1	graduate	ˈgrædʒuət~người tốt nghiệp	n	người tốt nghiệp đại học
-B1	identity card		n	thẻ căn cước
+B1	identity card	aɪˈdentɪti kɑrd	n	thẻ căn cước
 B1	lift	lɪft	n	thang máy; sự cho đi nhờ xe
 B1	monthly	ˈmʌnθli	a	hằng tháng
 B1	neighborhood	ˈneɪbərhʊd	n	khu phố, hàng xóm
 B1	outstanding	aʊtˈstændɪŋ	a	xuất sắc, nổi bật
-B1	secondary school		n	trường trung học
+B1	secondary school	ˈsekənderi skul	n	trường trung học
 B1	visual	ˈvɪʒəwəl	a	thuộc thị giác
 B1	barely	ˈberli	r	vừa đủ, hầu như không
 B1	coal	koʊl	n	than đá
@@ -2649,7 +2649,7 @@ B1	discovery	dɪˈskʌvəri	n	sự khám phá
 B1	formal	ˈfɔrməl	a	trang trọng, chính thức
 B1	formula	ˈfɔrmjələ	n	công thức
 B1	innocent	ˈɪnəsənt	a	vô tội; ngây thơ
-B1	pocket money		n	tiền tiêu vặt
+B1	pocket money	ˈpɑkət ˈmʌni	n	tiền tiêu vặt
 B1	protest	ˈproʊtest~cuộc biểu tình, sự phản đối	n	cuộc biểu tình, sự phản đối
 B1	silent	ˈsaɪlənt	a	im lặng
 B1	suffer	ˈsʌfər	v	chịu đựng, chịu khổ
@@ -2669,7 +2669,7 @@ B1	electricity	ɪlekˈtrɪsəti	n	điện
 B1	gym	dʒɪm	n	phòng tập thể dục
 B1	plain	pleɪn	a	đơn giản; trơn (không hoa văn)
 B1	strategic	strəˈtidʒɪk	a	mang tính chiến lược
-B1	wire	waɪər	n	dây điện, dây kim loại
+B1	wire	ˈwaɪər	n	dây điện, dây kim loại
 B1	afterwards	ˈæftərwərdz	r	sau đó
 B1	anger	ˈæŋgər	n	sự tức giận
 B1	assist	əˈsɪst	v	hỗ trợ
@@ -2684,7 +2684,7 @@ B1	middle-aged	ˈmɪdəl eɪdʒd	a	trung niên
 B1	newly	ˈnuli	r	mới, vừa mới
 B1	ordinary	ˈɔrdəneri	a	bình thường
 B1	participate	pɑrˈtɪsəpeɪt	v	tham gia
-B1	prayer	preɪər	n	lời cầu nguyện
+B1	prayer	ˈpreɪər	n	lời cầu nguyện
 B1	rarely	ˈrerli	r	hiếm khi
 B1	trash	træʃ	n	rác
 B1	virus	ˈvaɪrəs	n	vi-rút
@@ -2704,9 +2704,9 @@ B1	conclusion	kənˈkluʒən	n	kết luận
 B1	confirm	kənˈfɜrm	v	xác nhận
 B1	decline	dɪˈklaɪn	n	sự suy giảm
 B1	forth	fɔrθ	r	về phía trước
-B1	hire	haɪər	v	thuê, tuyển
+B1	hire	ˈhaɪər	v	thuê, tuyển
 B1	insane	ɪnˈseɪn	a	điên rồ
-B1	layer	leɪər	n	lớp
+B1	layer	ˈleɪər	n	lớp
 B1	nowhere	ˈnoʊwer	r	không nơi nào
 B1	obtain	əbˈteɪn	v	đạt được, có được
 B1	organic	ɔrˈgænɪk	a	hữu cơ
@@ -2750,7 +2750,7 @@ B1	funeral	ˈfjunərəl	n	đám tang
 B1	log	lɔg	n	khúc gỗ; nhật ký ghi chép
 B1	merely	ˈmɪrli	r	chỉ, đơn thuần
 B1	monitor	ˈmɑnətər	n	màn hình; thiết bị theo dõi
-B1	remote control		n	điều khiển từ xa
+B1	remote control	rɪˈmoʊt kənˈtroʊl	n	điều khiển từ xa
 B1	resort	rɪˈzɔrt	n	khu nghỉ dưỡng
 B1	routine	ruˈtin	n	thói quen hằng ngày
 B1	scary	ˈskeri	a	đáng sợ
@@ -2767,7 +2767,7 @@ B1	gene	dʒin	n	gen
 B1	glory	ˈglɔri	n	vinh quang
 B1	logic	ˈlɑdʒɪk	n	tính hợp lý, logic
 B1	privacy	ˈpraɪvəsi	n	sự riêng tư
-B1	science fiction		n	khoa học viễn tưởng
+B1	science fiction	ˈsaɪəns ˈfɪkʃən	n	khoa học viễn tưởng
 B1	strip	strɪp	n	dải, mảnh dài
 B1	chemistry	ˈkemɪstri	n	hóa học
 B1	consumption	kənˈsʌmpʃən	n	sự tiêu thụ
@@ -2778,7 +2778,7 @@ B1	exit	ˈeksət	n	lối ra
 B1	expand	ɪkˈspænd	v	mở rộng
 B1	gorgeous	ˈgɔrdʒəs	a	tuyệt đẹp
 B1	impression	ɪmˈpreʃən	n	ấn tượng
-B1	ought to		v	nên
+B1	ought to	ɔt tə	v	nên
 B1	sequence	ˈsikwəns	n	trình tự, chuỗi
 B1	stretch	stretʃ	v	kéo giãn; duỗi
 B1	absence	ˈæbsəns	n	sự vắng mặt
@@ -2841,7 +2841,7 @@ B1	literary	ˈlɪtəreri	a	thuộc văn học
 B1	praise	preɪz	n	lời khen
 B1	presentation	prezənˈteɪʃən	n	bài thuyết trình
 B1	relation	riˈleɪʃən	n	mối quan hệ
-B1	ruin	ruɪn	n	sự đổ nát; tàn tích
+B1	ruin	ˈruɪn	n	sự đổ nát; tàn tích
 B1	steady	ˈstedi	a	đều đặn, vững
 B1	terminal	ˈtɜrmənəl	n	nhà ga (sân bay)
 B1	unlikely	ənˈlaɪkli	a	khó có khả năng xảy ra
@@ -2881,7 +2881,7 @@ B1	slip	slɪp	n	sự sơ suất; mẩu giấy
 B1	specialist	ˈspeʃəlɪst	n	chuyên gia
 B1	tourism	ˈtʊrɪzəm	n	ngành du lịch
 B1	challenging	ˈtʃæləndʒɪŋ	a	đầy thử thách
-B1	chaos	keɪɑs	n	sự hỗn loạn
+B1	chaos	ˈkeɪɑs	n	sự hỗn loạn
 B1	concentration	kɑnsənˈtreɪʃən	n	sự tập trung
 B1	frequent	ˈfrikwənt~thường xuyên	a	thường xuyên
 B1	moderate	ˈmɑdərət~vừa phải	a	vừa phải
@@ -2942,25 +2942,25 @@ B2	media	ˈmidiə	n	truyền thông, báo chí
 B2	outside	ˌaʊtˈsaɪd	a	bên ngoài
 B2	energy	ˈenərdʒi	n	năng lượng
 B2	project	ˈprɑdʒekt~dự án	n	dự án
-B2	health care		n	chăm sóc sức khỏe
+B2	health care	helθ ker	n	chăm sóc sức khỏe
 B2	inside	ɪnˈsaɪd	a	bên trong
 B2	sound	saʊnd	a	vững chắc, hợp lý
 B2	federal	ˈfedərəl	a	thuộc liên bang
 B2	long-term	lɔŋ tɜrm	a	dài hạn
 B2	trust	trʌst	n	lòng tin
-B2	lower	loʊər	v	hạ xuống
+B2	lower	ˈloʊər	v	hạ xuống
 B2	hell	hel	n	địa ngục
 B2	related	rɪˈleɪtɪd	a	có liên quan
 B2	version	ˈvɜrʒən	n	phiên bản
 B2	well-paid	wel peɪd	a	được trả lương cao
-B2	first language		n	tiếng mẹ đẻ
-B2	son-in-law		n	con rể
+B2	first language	fɜrst ˈlæŋgwɪdʒ	n	tiếng mẹ đẻ
+B2	son-in-law	sʌn ɪn lɔ	n	con rể
 B2	deep	dip	a	sâu
-B2	father-in-law		n	bố chồng, bố vợ
+B2	father-in-law	ˈfɑðər ɪn lɔ	n	bố chồng, bố vợ
 B2	mine	maɪn	n	mỏ
 B2	minister	ˈmɪnɪstər	n	bộ trưởng
-B2	mother-in-law		n	mẹ chồng, mẹ vợ
-B2	point of view		n	quan điểm
+B2	mother-in-law	ˈmʌðər ɪn lɔ	n	mẹ chồng, mẹ vợ
+B2	point of view	pɔɪnt əv vju	n	quan điểm
 B2	standard	ˈstændərd	a	tiêu chuẩn, thông thường
 B2	moving	ˈmuvɪŋ	a	cảm động
 B2	beat	bit	n	nhịp
@@ -2971,14 +2971,14 @@ B2	campaign	kæmˈpeɪn	n	chiến dịch
 B2	content	kənˈtent~hài lòng	a	hài lòng
 B2	focus	ˈfoʊkəs	n	tập trung; trọng tâm
 B2	particular	pərˈtɪkjələr	a	cụ thể, riêng biệt
-B2	hard drive		n	ổ cứng
+B2	hard drive	hɑrd draɪv	n	ổ cứng
 B2	short-term	ʃɔrt tɜrm	a	ngắn hạn
 B2	expected	ɪkˈspektɪd	a	được mong đợi
 B2	human rights	ˈhjumən raɪts	n	nhân quyền
-B2	brother-in-law		n	anh rể, em rể; anh chồng, anh vợ
+B2	brother-in-law	ˈbrʌðər ɪn lɔ	n	anh rể, em rể; anh chồng, anh vợ
 B2	contract	ˈkɑntrækt~hợp đồng	n	hợp đồng
-B2	growing	groʊɪŋ	a	đang tăng
-B2	last-minute		a	vào phút chót
+B2	growing	ˈgroʊɪŋ	a	đang tăng
+B2	last-minute	læst ˈmɪnət	a	vào phút chót
 B2	master	ˈmæstər	n	bậc thầy; thạc sĩ
 B2	stock	stɑk	n	hàng tồn kho; cổ phiếu
 B2	daughter-in-law	ˈdɔtər ɪn lɔ	n	con dâu
@@ -2993,14 +2993,14 @@ B2	planning	ˈplænɪŋ	n	việc lập kế hoạch
 B2	primary	ˈpraɪmeri	a	chính, chủ yếu; tiểu học
 B2	environment	ɪnˈvaɪrənmənt	n	môi trường
 B2	executive	ɪgˈzekjətɪv	a	thuộc điều hành
-B2	trial	traɪəl	n	phiên tòa; bản dùng thử
+B2	trial	ˈtraɪəl	n	phiên tòa; bản dùng thử
 B2	division	dɪˈvɪʒən	n	bộ phận; sự phân chia
 B2	actual	ˈækʃəl	a	thực tế
-B2	prior	praɪər	a	trước đó
+B2	prior	ˈpraɪər	a	trước đó
 B2	species	ˈspiʃiz	n	loài
 B2	investment	ɪnˈvestmənt	n	sự đầu tư
 B2	previously	ˈpriviəsli	r	trước đây
-B2	sister-in-law		n	chị dâu, em dâu; chị chồng, chị vợ
+B2	sister-in-law	ˈsɪstər ɪn lɔ	n	chị dâu, em dâu; chị chồng, chị vợ
 B2	budget	ˈbʌdʒɪt	a	giá rẻ
 B2	estate	ɪˈsteɪt	n	bất động sản (real estate); tài sản
 B2	faith	feɪθ	n	niềm tin
@@ -3011,7 +3011,7 @@ B2	long-distance	lɔŋ ˈdɪstəns	a	đường dài
 B2	cast	kæst	n	dàn diễn viên
 B2	marketing	ˈmɑrkətɪŋ	n	tiếp thị
 B2	shooting	ˈʃutɪŋ	n	vụ nổ súng; việc quay phim
-B2	stock market		n	thị trường chứng khoán
+B2	stock market	stɑk ˈmɑrkɪt	n	thị trường chứng khoán
 B2	tough	tʌf	a	khó khăn; dai
 B2	fellow	ˈfeloʊ	a	cùng nhóm, cùng cảnh
 B2	stick	stɪk	n	cây gậy, que
@@ -3110,7 +3110,7 @@ B2	resistance	rɪˈzɪstəns	n	sự kháng cự
 B2	self-confidence	self ˈkɑnfədəns	n	sự tự tin
 B2	somewhat	ˈsʌmˈwʌt	r	hơi, phần nào
 B2	cable	ˈkeɪbəl	n	dây cáp
-B2	client	klaɪənt	n	khách hàng
+B2	client	ˈklaɪənt	n	khách hàng
 B2	constant	ˈkɑnstənt	a	không đổi, liên tục
 B2	dumb	dʌm	a	ngu ngốc
 B2	expansion	ɪkˈspænʃən	n	sự mở rộng
@@ -3178,7 +3178,7 @@ B2	concrete	ˈkɑnkrit	a	cụ thể; bằng bê tông
 B2	legend	ˈledʒənd	n	truyền thuyết; huyền thoại
 B2	procedure	prəˈsidʒər	n	thủ tục, quy trình
 B2	replacement	rɪˈpleɪsmənt	n	sự thay thế; người thay
-B2	semi-final		n	trận bán kết
+B2	semi-final	ˈsemi ˈfaɪnəl	n	trận bán kết
 B2	tag	tæg	n	nhãn, thẻ
 B2	thread	θred	n	sợi chỉ; chuỗi bài đăng
 B2	wage	weɪdʒ	n	tiền công
@@ -3320,7 +3320,7 @@ B2	worship	ˈwɜrʃɪp	n	sự thờ phụng
 B2	bloody	ˈblʌdi	a	đẫm máu
 B2	crucial	ˈkruʃəl	a	then chốt
 B2	mature	məˈtʃʊr	a	trưởng thành, chín chắn
-B2	native speaker		n	người bản ngữ
+B2	native speaker	ˈneɪtɪv ˈspikər	n	người bản ngữ
 B2	pin	pɪn	n	cái ghim
 B2	prevention	priˈvenʃən	n	sự phòng ngừa
 B2	revenge	riˈvendʒ	n	sự trả thù
@@ -3374,14 +3374,14 @@ B2	substance	ˈsʌbstəns	n	chất
 B2	affordable	əˈfɔrdəbəl	a	giá phải chăng
 B2	completion	kəmˈpliʃən	n	sự hoàn thành
 B2	employer	ɪmˈplɔɪər	n	nhà tuyển dụng, chủ
-B2	fluid	fluɪd	a	lỏng; uyển chuyển
+B2	fluid	ˈfluɪd	a	lỏng; uyển chuyển
 B2	interpretation	ɪntərprɪˈteɪʃən	n	sự diễn giải
 B2	legitimate	ləˈdʒɪtəmət~hợp pháp	a	hợp pháp, chính đáng
 B2	outfit	ˈaʊtfɪt	n	bộ trang phục
 B2	pension	ˈpenʃən	n	lương hưu
 B2	slight	slaɪt	a	nhẹ, không đáng kể
 B2	sue	su	v	kiện
-B2	virtual reality		n	thực tế ảo
+B2	virtual reality	ˈvɜrtʃuəl riˈæləti	n	thực tế ảo
 B2	backup	ˈbækəp	n	bản sao lưu; sự hỗ trợ
 B2	evaluation	ɪvæljuˈeɪʃən	n	sự đánh giá
 B2	highlight	ˈhaɪlaɪt	n	điểm nổi bật
@@ -3614,7 +3614,7 @@ B2	arctic	ˈɑrktɪk	a	thuộc Bắc Cực
 B2	cease	sis	v	ngừng
 B2	elect	ɪˈlekt	v	bầu chọn
 B2	lobby	ˈlɑbi	n	sảnh
-B2	martial art		n	võ thuật
+B2	martial art	ˈmɑrʃəl ɑrt	n	võ thuật
 B2	modest	ˈmɑdəst	a	khiêm tốn
 B2	navigation	nævəˈgeɪʃən	n	sự định vị, điều hướng
 B2	profitable	ˈprɑfətəbəl	a	có lãi
@@ -3647,7 +3647,7 @@ B2	utterly	ˈʌtərli	r	hoàn toàn
 B2	width	wɪdθ	n	chiều rộng
 B2	aluminum	əˈlumənəm	n	nhôm
 B2	evaluate	ɪˈvæljueɪt	v	đánh giá
-B2	junk food		n	đồ ăn vặt không lành mạnh
+B2	junk food	dʒʌŋk fud	n	đồ ăn vặt không lành mạnh
 B2	massage	məˈsɑʒ	n	mát-xa
 B2	pad	pæd	n	miếng đệm; tập giấy
 B2	privately	ˈpraɪvətli	r	riêng tư, kín đáo
@@ -3668,7 +3668,7 @@ B2	donation	doʊˈneɪʃən	n	khoản quyên góp
 B2	global warming	ˈgloʊbəl ˈwɔrmɪŋ	n	sự nóng lên toàn cầu
 B2	outlet	ˈaʊtlet	n	ổ cắm; cửa hàng
 B2	publicity	pəˈblɪsəti	n	sự quảng bá
-B2	upside down		a	lộn ngược
+B2	upside down	ˈʌpˈsaɪd daʊn	a	lộn ngược
 B2	vaccine	vækˈsin	n	vắc-xin
 B2	barn	bɑrn	n	nhà kho (trang trại)
 B2	cathedral	kəˈθidrəl	n	nhà thờ lớn
@@ -3676,7 +3676,7 @@ B2	clause	klɔz	n	điều khoản; mệnh đề
 B2	colleague	ˈkɑlig	n	đồng nghiệp
 B2	resign	rɪˈzaɪn	v	xin nghỉ việc
 B2	commute	kəmˈjut	v	đi lại giữa nhà và chỗ làm
-C1	trying	traɪɪŋ	a	khó chịu, mệt mỏi
+C1	trying	ˈtraɪɪŋ	a	khó chịu, mệt mỏi
 C1	cost-effective	kɑst ɪˈfektɪv	a	tiết kiệm mà hiệu quả
 C1	coverage	ˈkʌvərɪdʒ	n	phạm vi bao phủ; việc đưa tin
 C1	premier	preˈmɪr	a	hàng đầu
@@ -4210,7 +4210,7 @@ C2	mediate	ˈmidieɪt	v	làm trung gian hòa giải
 C2	modernism	ˈmɑdərnɪzəm	n	chủ nghĩa hiện đại
 C2	proverbial	prəˈvɜrbiəl	a	nổi tiếng, ai cũng biết
 C2	treachery	ˈtretʃəri	n	sự phản bội
-C2	vis-a-vis		p	so với, đối với
+C2	vis-a-vis	vɪs eɪ vɪs	p	so với, đối với
 C2	burgeoning		a	đang phát triển nhanh
 C2	condensation	kɑndənˈseɪʃən	n	sự ngưng tụ
 C2	hoist	hɔɪst	v	kéo lên, nâng lên

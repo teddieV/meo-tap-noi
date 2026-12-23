@@ -330,3 +330,56 @@ used to|ˈjus tə
 @non-degenerate|degenerate=2
 around|əˈraʊnd
 outside|ˌaʊtˈsaɪd
+
+# Rà bậc A2: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+power|ˈpaʊər
+being|ˈbiɪŋ
+make-up|ˈmeɪk ʌp
+good-looking|ˌgʊd ˈlʊkɪŋ
+lost|lɔst
+right-hand|ˌraɪt ˈhænd
+well-known|ˌwel ˈnoʊn
+left-hand|ˌleft ˈhænd
+developed|dɪˈveləpt
+royal|ˈrɔɪəl
+diet|ˈdaɪət
+PC|ˌpiˈsi
+strongly|ˈstrɔŋli
+dressed|drest
+downtown|ˌdaʊnˈtaʊn
+unfair|ˌʌnˈfer
+fried|fraɪd
+flour|ˈflaʊər
+theirs|ðerz
+hiking|ˈhaɪkɪŋ
+wheelchair|ˈwiltʃer
+skiing|ˈskiɪŋ
+colorful|ˈkʌlərfəl
+stove|stoʊv
+footballer|ˈfʊtbɔlər
+boiled|bɔɪld
+amused|əˈmjuzd
+motorway|ˈmoʊtərweɪ
+lemonade|ˌleməˈneɪd
+toothbrush|ˈtuθbrʌʃ
+snowboarding|ˈsnoʊbɔrdɪŋ
+tablespoon|ˈteɪbəlspun
+sightseeing|ˈsaɪtsiɪŋ
+guidebook|ˈgaɪdbʊk
+bookcase|ˈbʊkkeɪs
+toothache|ˈtuθeɪk
+schoolwork|ˈskulwɜrk
+granddad|ˈgrændæd
+headteacher|ˌhedˈtitʃər
+raincoat|ˈreɪnkoʊt
+omelet|ˈɑmlət
+policewoman|pəˈliswʊmən
+stomachache|ˈstʌməkeɪk
+half-price|ˌhæf ˈpraɪs
+no one|ˈnoʊ wʌn
+ID card|ˌaɪ ˈdi kɑrd
+petrol|ˈpetrəl
+driver's license|ˈdraɪvərz ˌlaɪsəns
+
+# Nguồn thiếu một âm tiết
+Korea|kəˈriə

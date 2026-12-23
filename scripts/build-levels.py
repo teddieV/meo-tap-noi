@@ -80,6 +80,7 @@ print('không có phiên âm:', sum(1 for l in lines if not l.split('\t')[2]))
 
 # Từ có dòng A1 trong nguồn mà app chưa dạy ở A1. Từ mới thì thêm vào js/nen-tang.js, không chen vào bộ cũ.
 base = {l.split('|')[0].lower() for l in (ROOT / 'js/nen-tang.js').read_text('utf8').splitlines() if l.count('|') == 5 and l[:2] != '//'}
+base |= {l.split('|')[0][5:] for l in (ROOT / 'js/nen-tang.js').read_text('utf8').splitlines() if l.startswith('=bac-')}
 level = {w.lower(): lv for lv, w in kept}
 a1 = [k for k, e in entries.items() if any(lv == 'A1' for lv, _, _ in e) and k not in base and level.get(k) != 'A1']
 print('có dòng A1 nhưng đang ở bậc cao hơn:', sum(k in level for k in a1), '|', ', '.join(f'{k} {level[k]}' for k in sorted(a1) if k in level))
