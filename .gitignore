@@ -1,3 +1,6 @@
-# Gói thiết kế chỉ giữ file luật; hình và font cần dùng thì chép vào thư mục của app.
+# Gói thiết kế giữ file luật, mẫu đã duyệt và mã dựng hình; hình và font cần dùng thì chép vào thư mục của app.
 thiet-ke/*
 !thiet-ke/THIET-KE.md
+!thiet-ke/mau/
+!thiet-ke/mau-on-tu/
+!thiet-ke/nguon/

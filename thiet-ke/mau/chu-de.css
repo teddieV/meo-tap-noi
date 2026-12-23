@@ -1,0 +1,40 @@
+/* A: thẻ "học tiếp" trên cảnh, lưới chủ đề trên nền kem */
+.a .tren{padding-bottom:26px}
+.a .giu{width:min(100% - 40px,460px);margin:66px auto 0}
+.a .meo{width:128px;right:22px;top:-72px;z-index:-3}
+.a .the{padding:18px 18px 20px;display:grid;grid-template-columns:96px 1fr;gap:2px 16px;align-items:center}
+.a .the .hinh{grid-row:1/4;width:96px}.a .the .hinh svg{width:88px}.a .the .ten.dai{font-size:26px}
+.a .the .ten{font-size:clamp(26px,8.4vw,34px);line-height:1.04}.a .the p{color:var(--phu);font-size:16px}
+.a .the .nutgiay{grid-column:1/-1;margin-top:14px;min-height:56px}
+.a .duoi{padding:22px 20px 40px}
+.a .duoi h2{font-size:22px}
+.a .luoi{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.a .luoi a{display:grid;grid-template-rows:64px 1fr auto;gap:6px;height:100%;padding:12px 14px 14px;border-radius:8px;background:#FFFCF3;box-shadow:0 0 0 1px #E8DCC0,0 3px 0 #E8DCC0}
+.a .luoi .hinh{width:68px;justify-items:start}.a .luoi .hinh svg{width:50px;margin-left:-3px}.a .luoi .hinh img{margin-left:-6px}
+.a .luoi .ten{font-size:19px}.a .luoi small{font-size:14px;color:var(--phu)}
+@media(min-width:900px){
+ .a{display:grid;grid-template-columns:440px 1fr;min-height:100dvh}
+ .a .tren{position:sticky;top:0;height:100dvh}.a .tren::before{background-size:100% 100%,auto 100%;background-position:0 0,34% 0}
+ .a .giu{margin-top:19vh;width:340px}.a .the{grid-template-columns:1fr;text-align:center;justify-items:center;padding:20px 24px 24px}.a .the .hinh{grid-row:auto;width:150px}.a .the .nutgiay{width:100%}.a .meo{right:50%;translate:50% 0;width:168px;top:-94px}.a .the .ten{font-size:38px}.a .the .ten.dai{font-size:32px}.a .the .hinh svg{width:120px}
+ .a .duoi{padding:30px 36px 48px}.a .duoi h2{font-size:28px}.a .luoi{grid-template-columns:repeat(4,1fr);gap:14px}
+}
+/* B: mỗi lần một chủ đề, thẻ to */
+.b{min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto auto;overflow:hidden}
+.b .giu{width:min(100% - 76px,400px);margin:auto;padding-top:74px}
+.b .meo{width:136px;left:50%;translate:-50% 0;top:0;z-index:-3}
+.b .the{min-height:290px;display:grid;justify-items:center;align-content:center;text-align:center;gap:4px;padding:16px 20px 20px}
+.b .the .hinh{width:150px;height:140px}.b .the .ten{font-size:clamp(34px,10vw,48px)}.b .the p{color:var(--phu)}
+.b .ben{position:absolute;top:calc(50% + 37px);translate:0 -50%;width:48px;height:48px;border:0;border-radius:50%;background:var(--dem);color:#FFF3DA;display:grid;place-items:center;cursor:pointer}.b .ben svg{width:24px}.b .truoc{left:-30px}.b .toi{right:-30px;rotate:180deg}
+.b .day{display:flex;gap:8px;overflow:hidden;padding:14px 20px;justify-content:center}.b .day span{flex:none;width:52px;height:52px;border-radius:6px;background:var(--giay);display:grid;place-items:center;opacity:.65}.b .day .day-dang{opacity:1;outline:3px solid var(--vang)}
+.b .nutgiay{width:min(100% - 40px,460px);margin:0 auto 20px}
+@media(min-width:900px){.b.canh::before{background-size:100% 100%,cover;background-position:0 0,50% 30%}.b .giu{padding-top:96px;width:460px}.b .meo{width:176px}.b .the{min-height:350px}.b .the .hinh{width:200px;height:180px}}
+/* C: mục lục, một cột chữ lớn */
+.c{max-width:1120px;margin:auto;padding-bottom:104px}
+.c .dau{color:var(--muc);padding-top:14px}.c .dau .lui{background:#F0E4C8;color:var(--muc)}.c .dau h1{font-size:28px;flex:1}
+.c .meo{position:static;width:84px;align-self:end;margin-bottom:-12px;filter:none}
+.c h2{font-size:17px;color:var(--phu);padding:18px 20px 4px}
+.c li a{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;min-height:64px;padding:6px 20px;border-top:1px solid #E8DCC0}
+.c .hinh{width:52px}.c .hinh svg{width:38px}.c .ten{font-size:22px}.c small{font-size:15px;color:var(--phu)}
+.c li .dangchon{background:#FFE9B8}
+.c .chan{position:fixed;inset:auto 0 0;padding:14px 20px 20px;background:linear-gradient(#FBF5E600,var(--kem) 26%)}.c .chan .nutgiay{width:min(100%,460px);margin:auto}
+@media(min-width:900px){.c .cot{columns:3;column-gap:28px}.c section{break-inside:auto}.c h2{break-after:avoid}.c li{break-inside:avoid}.c .dau h1{font-size:40px}}

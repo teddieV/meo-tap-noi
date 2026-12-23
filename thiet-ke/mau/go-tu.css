@@ -1,0 +1,43 @@
+.man{min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+form{display:contents}
+.nut{display:flex;gap:12px;width:min(100% - 40px,460px);margin:0 auto;padding-bottom:20px}.nut .nutgiay{flex:1}
+.nghia{font:800 clamp(30px,8.6vw,42px)/1.12 var(--to);color:var(--dodam);text-wrap:balance}
+.cau{font-size:19px;font-weight:600;line-height:1.45}.trong{display:inline-block;width:4.2em;border-bottom:3px solid var(--muc);height:1em}
+.dich,.goi{color:var(--phu)}.goi{font-size:15px}
+.o{width:100%;height:58px;padding:0 14px;border:0;border-radius:4px;background:#fff;box-shadow:inset 0 2px 4px #8a745040,inset 0 0 0 2px #8A7A66;font:800 24px var(--to);color:var(--muc)}
+.o::placeholder{color:#75697a;font:500 17px Manrope}
+.kq{display:flex;align-items:center;gap:8px;font:800 19px/1.2 var(--to)}.kq i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px;line-height:1}
+.dung .kq{color:var(--xanh)}.dung .kq i{background:var(--xanh)}.sai .kq{color:var(--dodam)}.sai .kq i{background:var(--dodam)}
+.dapan{font:800 clamp(32px,9.4vw,46px)/1.06 var(--to);text-wrap:balance;overflow-wrap:anywhere}
+.dong{display:flex;gap:14px;align-items:center;justify-content:space-between}
+.am{font:500 17px/1.4 "Segoe UI","Noto Sans",Roboto,sans-serif;color:var(--phu)}
+.ban{font-size:17px;color:var(--phu)}.ban b,.ban s{color:var(--muc);font-weight:700}
+mark{background:none;color:inherit;font-weight:800;box-shadow:inset 0 -.36em #F2B84B99}
+/* nhãn giấy dán ở mép thẻ, tách hẳn khỏi màu đỏ của nghĩa */
+.a .nhan{position:absolute;left:18px;top:-20px;padding:8px 14px 8px 10px;border-radius:4px;rotate:-2deg;color:#fff;background:url(anh/van-giay.webp) 0 0/240px,var(--xanh);box-shadow:inset 0 1px 0 #ffffff59,0 3px 6px #0006}.a.sai .nhan{background-color:var(--muc);color:#fff}.a .nhan i{background:#fff;color:var(--xanh)}.a.sai .nhan i{background:#fff;color:var(--muc)}.a.dung .the,.a.sai .the{padding-top:36px}.a.dung .meo,.a.sai .meo{left:auto;right:18px;translate:none}
+/* A: một thẻ giấy, ô gõ nằm trong thẻ */
+.a .giu{width:min(100% - 40px,460px);margin:auto;padding:78px 0 20px}
+.a .meo{width:136px;left:50%;translate:-50% 0;top:0;z-index:-3}
+.a .the{padding:22px 24px 24px;display:grid;gap:10px}
+.a .o{margin-top:6px}
+.a .nghiapho{text-wrap:balance;font:800 22px/1.25 var(--to);color:var(--dodam);padding-top:12px;border-top:2px dashed #D9C7A0}
+/* B: nghĩa nằm trên cảnh, tờ giấy trượt lên từ đáy */
+.b{grid-template-rows:auto 1fr auto}
+.b .hoi{align-self:end;padding:0 24px 86px;color:#FFF3DA;text-shadow:0 2px 14px #06201f,0 0 4px #06201f}.b .hoi .nghia{color:#FFF3DA;font-size:clamp(38px,11vw,60px)}
+.b .giu{width:min(100%,640px);margin:auto}
+.b .meo{width:120px;right:22px;top:-68px;z-index:-1}
+.b .the{border-radius:14px 14px 0 0;padding:22px 20px 20px;display:grid;gap:12px}
+.b .nut{width:100%;padding:4px 0 0}
+.b.dung .hoi,.b.sai .hoi{display:none}
+/* C: ô chữ */
+.c .giu{width:min(100% - 24px,560px);margin:auto}
+.c .meo{width:110px;left:50%;translate:-50% 0;top:-62px;z-index:-3}
+.c .the{padding:22px 12px;display:grid;gap:14px;text-align:center;justify-items:center}
+.ochu{display:grid;gap:10px;justify-items:center;width:100%}.tumot{display:flex;gap:3px;justify-content:center;width:100%}
+.ochu b{flex:0 1 38px;height:42px;display:grid;place-items:center;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1.5px #8A7A66,0 2px 0 #D9C7A0;font:800 22px var(--to)}.ochu .co{background:#FFE9B8}.sai .ochu .lech{background:#F9DAD5;box-shadow:inset 0 0 0 2px var(--dodam)}
+@media(min-width:760px){.canh.man::before{background-size:100% 100%,cover;background-position:0 0,50% 30%}.a .giu,.nut{width:540px}.a .giu{padding-top:122px}.a .meo{width:200px}.a .the{padding:34px 40px 36px;gap:14px}.nut{padding-bottom:40px}.b .meo{width:170px;top:-96px}.b .the{padding:30px 36px 34px}.b .hoi{width:640px;margin:auto auto 0;padding-inline:0}}
+/* Máy nhỏ: thu mèo và lề, chữ dài không gãy giữa từ */
+@media(max-width:350px){.dapan{font-size:26px}.a .the{padding-inline:18px}.nut .nutgiay{padding-inline:8px;font-size:18px}.nghia{font-size:26px}}
+@media(max-height:600px){.a .giu{padding:56px 0 14px}.a .meo{width:100px}.a .the{padding-block:16px 18px;gap:7px}.a.dung .the,.a.sai .the{padding-top:28px}.o{height:52px}.nutgiay{min-height:54px}.nut{padding-bottom:14px}}
+/* Bàn phím mở: bỏ mèo, dồn mọi thứ lên trên bàn phím */
+@media(max-height:480px){.man .meo{display:none}.a .giu{padding:0 0 12px}.a .the{padding:14px 18px 16px;gap:6px}.nghia{font-size:26px}.cau{font-size:17px}.dich{display:none}.o{height:50px}.nut{padding-bottom:12px}.nutgiay{min-height:50px}.dau{padding-block:4px}.b .hoi{padding-bottom:12px}.b .hoi .nghia{font-size:30px}.b .the{padding:14px 20px 12px;gap:8px}.c .the{padding:14px 10px;gap:8px}.ochu b{height:34px;font-size:18px}}
