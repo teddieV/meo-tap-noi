@@ -1,0 +1,12 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nghe thử âm thanh</title>
+<style>:root{--giay:#FCF5E4;--muc:#2A2433;--la:#1F5A52;--do:#B93A2A;--vien:#D9C7A0}*{box-sizing:border-box}body{margin:0;background:var(--giay);color:var(--muc);font:17px/1.5 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:24px 16px 48px}h1{font-size:28px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:28px 0 8px}fieldset{border:0;margin:0;padding:0}.row{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;min-height:56px;border-top:1px solid var(--vien)}button{min-height:44px;padding:8px 16px;border:0;border-radius:8px;background:var(--la);color:#fff;font:700 16px system-ui;cursor:pointer}.row label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}input{width:20px;height:20px;accent-color:var(--do)}output{display:block;margin:12px 0;padding:14px;border:1px solid var(--vien);border-radius:8px;background:#fff}:focus-visible{outline:3px solid var(--do);outline-offset:2px}</style>
+<main><h1>Nghe thử âm thanh</h1><p>Mỗi tiếng có 3 phương án. Bấm Nghe, chọn cái bạn thích, rồi gửi dòng ở cuối trang cho mình.</p><div id="ds"></div><h2>Lựa chọn của bạn</h2><output id="kq">Chưa chọn tiếng nào.</output></main>
+<script type="module">
+import { SOUNDS } from './tieng.js';
+let c; const box = document.querySelector('#ds'), pick = {};
+for (const s of SOUNDS) { const f = document.createElement('fieldset'), h = document.createElement('h2'); h.textContent = s.name; f.append(h);
+  s.takes.forEach(([name, play], i) => { const r = document.createElement('div'), b = document.createElement('button'), l = document.createElement('label'), x = document.createElement('input'), k = 'ABC'[i]; r.className = 'row'; b.type = 'button'; b.textContent = 'Nghe'; b.setAttribute('aria-label', `Nghe ${s.name} ${k}`);
+    b.onclick = async () => { c ??= new AudioContext(); await c.resume(); play(c, c.destination, c.currentTime + 0.03); };
+    x.type = 'radio'; x.name = s.id; x.onchange = () => { pick[s.id] = `${s.name} ${k}`; document.querySelector('#kq').textContent = SOUNDS.map(y => pick[y.id]).filter(Boolean).join(', '); }; l.append(`${k}. ${name}`); r.append(b, l, x); l.htmlFor = x.id = `${s.id}-${k}`; f.append(r); });
+  box.append(f); }
+</script></html>
