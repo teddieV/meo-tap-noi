@@ -18,7 +18,7 @@ export const COURSE = [
         W('take a break', 'nghỉ một lát', 'Let’s {take a break} for ten minutes.', 'Mình nghỉ mười phút nhé.'),
         W('currently', 'hiện đang, hiện tại', 'He is {currently} living with his parents.', 'Hiện anh ấy đang sống với bố mẹ.'),
       ],
-      grammar: { title: 'Hiện tại đơn và hiện tại tiếp diễn',
+      grammar: { title: 'Hiện tại đơn và hiện tại tiếp diễn', short: 'Hiện tại đơn, tiếp diễn',
         points: [
           ['Hiện tại đơn: thói quen, sự thật, lịch cố định.', 'I work from Monday to Friday.'],
           ['Hiện tại tiếp diễn (am/is/are + V-ing): việc đang xảy ra lúc này, hoặc chỉ tạm thời.', 'I am working from home this week.'],
@@ -60,7 +60,7 @@ export const COURSE = [
         W('frightened', 'sợ hãi', 'The {frightened} cat hid under the bed.', 'Con mèo sợ hãi trốn dưới gầm giường.'),
         W('end up', 'rốt cuộc lại', 'We may {end up} staying at home.', 'Có khi rốt cuộc chúng ta lại ở nhà.'),
       ],
-      grammar: { title: 'Quá khứ đơn và quá khứ tiếp diễn',
+      grammar: { title: 'Quá khứ đơn và quá khứ tiếp diễn', short: 'Quá khứ đơn, tiếp diễn',
         points: [
           ['Quá khứ đơn: việc đã xảy ra và kết thúc.', 'The lights went out at nine.'],
           ['Quá khứ tiếp diễn (was/were + V-ing): việc đang diễn ra tại một lúc trong quá khứ.', 'I was cooking dinner at nine.'],
@@ -103,7 +103,7 @@ export const COURSE = [
         W('try out', 'thử (cái mới)', 'I want to {try out} that new app.', 'Tôi muốn thử ứng dụng mới đó.'),
         W('so far', 'cho tới giờ', 'We have finished two lessons {so far}.', 'Cho tới giờ chúng ta đã xong hai bài.'),
       ],
-      grammar: { title: 'Hiện tại hoàn thành và quá khứ đơn',
+      grammar: { title: 'Hiện tại hoàn thành và quá khứ đơn', short: 'Hiện tại hoàn thành',
         points: [
           ['Hiện tại hoàn thành (have/has + V3): trải nghiệm không nói rõ lúc nào.', 'I have tried Indian food.'],
           ['Cũng dùng cho việc bắt đầu trước đây và còn tiếp diễn, với for và since.', 'I have lived here for three years.'],
@@ -146,7 +146,7 @@ export const COURSE = [
         W('just in case', 'phòng khi cần', 'Bring some water, {just in case}.', 'Mang theo ít nước, phòng khi cần.'),
         W('pick up', 'đón (ai đó)', 'I’ll {pick up} my sister at five.', 'Tôi sẽ đón em gái lúc năm giờ.'),
       ],
-      grammar: { title: 'Nói về tương lai',
+      grammar: { title: 'Nói về tương lai', short: 'Nói về tương lai',
         points: [
           ['Be going to: ý định có từ trước, hoặc đoán dựa trên dấu hiệu đang thấy.', 'I’m going to visit my grandmother this weekend.'],
           ['Hiện tại tiếp diễn: lịch đã hẹn, đã đặt.', 'We’re leaving at seven tomorrow.'],
@@ -190,7 +190,7 @@ export const COURSE = [
         W('reliable', 'đáng tin, ít hỏng', 'My old motorbike is still very {reliable}.', 'Xe máy cũ của tôi vẫn rất ít hỏng.'),
         W('save up', 'để dành tiền', 'I need to {save up} for a new phone.', 'Tôi cần để dành tiền mua điện thoại mới.'),
       ],
-      grammar: { title: 'So sánh',
+      grammar: { title: 'So sánh', short: 'So sánh',
         points: [
           ['Từ ngắn thêm -er/-est, từ dài dùng more/the most.', 'This one is cheaper, but that one is more useful.'],
           ['Bất quy tắc: good → better → the best, bad → worse → the worst.', 'It’s the best choice.'],
@@ -234,7 +234,7 @@ export const COURSE = [
         W('move', 'chuyển nhà, chuyển chỗ', 'They will {move} to Hanoi next year.', 'Năm sau họ sẽ chuyển ra Hà Nội.'),
         W('advice', 'lời khuyên', 'Can you give me some {advice}?', 'Bạn cho tôi vài lời khuyên được không?'),
       ],
-      grammar: { title: 'Câu điều kiện loại 1 và loại 2',
+      grammar: { title: 'Câu điều kiện loại 1 và loại 2', short: 'Câu điều kiện',
         points: [
           ['Loại 1, chuyện có thể xảy ra: If + hiện tại đơn, will + nguyên mẫu.', 'If it rains, I will stay home.'],
           ['Loại 2, chuyện tưởng tượng ở hiện tại: If + quá khứ đơn, would + nguyên mẫu.', 'If I had more money, I would travel.'],
@@ -276,7 +276,7 @@ export const COURSE = [
         W('deal with', 'xử lý, giải quyết', 'I can {deal with} this problem.', 'Tôi xử lý được vấn đề này.'),
         W('shift', 'ca làm', 'My {shift} ends at ten.', 'Ca làm của tôi kết thúc lúc mười giờ.'),
       ],
-      grammar: { title: 'Must, have to, should',
+      grammar: { title: 'Must, have to, should', short: 'Must, have to, should',
         points: [
           ['Must / have to: bắt buộc.', 'You have to wear a uniform.'],
           ['Mustn’t là cấm. Don’t have to là không cần, làm cũng được. Hai cái khác hẳn nhau.', 'You don’t have to come early, but you mustn’t be late.'],
@@ -319,7 +319,7 @@ export const COURSE = [
         W('produce', 'sản xuất, làm ra', 'Our farm can {produce} a lot of milk.', 'Trang trại của chúng tôi làm ra nhiều sữa.'),
         W('by hand', 'bằng tay', 'She made this bag {by hand}.', 'Cô ấy làm chiếc túi này bằng tay.'),
       ],
-      grammar: { title: 'Câu bị động',
+      grammar: { title: 'Câu bị động', short: 'Câu bị động',
         points: [
           ['Dùng khi người làm không quan trọng hoặc không rõ: be + V3.', 'Coffee is grown in many countries.'],
           ['Thì nằm ở “be”: is/are, was/were, will be, has been.', 'The box was delivered yesterday.'],
@@ -362,7 +362,7 @@ export const COURSE = [
         W('get along with', 'hợp, hòa thuận với', 'I {get along with} my roommates.', 'Tôi hòa thuận với bạn cùng phòng.'),
         W('failure', 'thất bại', 'Every {failure} teaches you something.', 'Thất bại nào cũng dạy ta điều gì đó.'),
       ],
-      grammar: { title: 'Mệnh đề quan hệ',
+      grammar: { title: 'Mệnh đề quan hệ', short: 'Who, which, where',
         points: [
           ['Who cho người, which cho vật, that dùng được cho cả hai.', 'The man who lives next door is a cook.'],
           ['Where cho nơi chốn, whose cho sở hữu.', 'This is the café where we met.'],
@@ -405,7 +405,7 @@ export const COURSE = [
         W('calm down', 'bình tĩnh lại', '{Calm down} and tell me what happened.', 'Bình tĩnh rồi kể tôi nghe chuyện gì.'),
         W('find out', 'tìm ra, biết được', 'I want to {find out} the truth.', 'Tôi muốn biết sự thật.'),
       ],
-      grammar: { title: 'Tường thuật lời người khác',
+      grammar: { title: 'Tường thuật lời người khác', short: 'Kể lại lời người khác',
         points: [
           ['Kể lại lời nói thường lùi thì: is → was, will → would, can → could, have → had.', '“I’m tired.” → He said he was tired.'],
           ['Tell cần người nghe, say thì không.', 'She told me she was busy. / She said she was busy.'],

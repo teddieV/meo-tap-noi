@@ -100,7 +100,7 @@ const fake = mode => {
   // 5. Khóa chính: trọn một bài, có trả lời sai
   const course = async () => {
   const p = await open('ok', phone), u = UNITS[0], type = async t => { await p.locator('.answer input').fill(t); await tap(p, 'Kiểm tra'); };
-  await p.waitForTimeout(200); await shot(p, 'ban-do-dt'); await fits(p, 'bản đồ'); await p.getByRole('link', { name: 'Học bài tiếp' }).click(); await shot(p, 'bai'); await p.getByRole('link', { name: 'Bắt đầu' }).click();
+  await p.waitForTimeout(200); await shot(p, 'ban-do-dt'); await fits(p, 'bản đồ'); assert.match(await p.locator('.stop').first().innerText(), /Bài 1\s+Một ngày của tôi\s+Hiện tại đơn/); await p.getByRole('link', { name: 'Học bài tiếp' }).click(); await shot(p, 'bai'); await p.getByRole('link', { name: 'Bắt đầu' }).click();
   await shot(p, 'tu-moi');
   let wrong = 0, n = 0;
   while (!(await p.getByRole('heading', { name: 'Xong phần từ mới' }).count())) {
@@ -172,7 +172,7 @@ const fake = mode => {
   await p.getByRole('searchbox').fill('<img src=x>'); await p.getByText('Không tìm thấy').waitFor(); await p.goto(url + '#/tra/%E0%A4%A'); await p.getByRole('searchbox').waitFor();
   await p.goto(url + '#/docbai'); await tap(p, 'Đọc bài'); await p.getByText('Dán một đoạn').waitFor(); await p.getByLabel('Bài tiếng Anh').fill('I gave up <b>coffee</b> last year.\n\nIt was {hard}! Then Zxqv came.'); await tap(p, 'Đọc bài');
   assert.equal(await p.locator('.passage b').count(), 0); assert.equal(await p.locator('.passage p').count(), 2); await p.locator('.w', { hasText: 'gave' }).click(); await sheet.getByText('give up', { exact: true }).waitFor(); assert.equal(await sheet.locator('.entry').count(), 2); await p.keyboard.press('Escape');
-  await p.locator('.w', { hasText: 'Zxqv' }).click(); await sheet.getByText('chưa có trong từ điển').waitFor(); await p.mouse.click(195, 20); assert.equal(await sheet.count(), 0); await p.reload(); await p.locator('.passage').waitFor(); await shot(p, 'bai-dan');
+  await p.locator('.w', { hasText: 'Zxqv' }).click(); await sheet.getByText('chưa có trong từ điển').waitFor(); await p.mouse.click(195, 20); await sheet.waitFor({ state: 'detached' }); await p.reload(); await p.locator('.passage').waitFor(); await shot(p, 'bai-dan');
   await p.goto(url + '#/tuvung/them'); await p.getByLabel('Từ hoặc cụm từ').fill('office'); await p.getByRole('button', { name: 'văn phòng', exact: true }).click(); assert.equal(await p.getByLabel('Nghĩa tiếng Việt').inputValue(), 'văn phòng'); await shot(p, 'goi-y-nghia'); await tap(p, 'Thêm từ'); await p.waitForTimeout(100); assert.equal((await st(p)).own[0].ipa, 'ˈɔfɪs');
   // Từ điển vẫn mở được khi mất mạng
   await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload(); await p.getByLabel('Từ hoặc cụm từ').fill('of'); await p.locator('.chips li').first().waitFor(); await p.waitForTimeout(300);

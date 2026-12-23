@@ -34,8 +34,9 @@ a.text{display:inline-block}
 .land h2{position:absolute;top:72px;left:20px;font-weight:800;font-size:28px;letter-spacing:-.02em}
 .land:nth-child(2) h2{color:#fff;top:24px}
 .stop{position:absolute;display:grid;justify-items:center;width:156px;margin:-22px 0 0 -78px;text-decoration:none;text-align:center;font-weight:700;font-size:13px;line-height:1.2;border-radius:12px}
-.stop b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;border:3px solid var(--ink);font-size:18px;font-weight:800}
+.stop b{display:grid;place-items:center;min-width:44px;height:44px;padding:0 11px;border-radius:22px;background:#fff;border:3px solid var(--ink);font-size:16px;white-space:nowrap;font-weight:800}
 .stop span{text-wrap:balance;margin-top:3px;padding:3px 8px;border-radius:8px;background:#fffffff0}
+.stop small{display:block;font-size:12px;font-weight:500}
 .stop.done b{background:var(--leaf);color:#fff}
 .stop.next b{background:var(--sun)}
 .stop.next{z-index:1}
@@ -45,6 +46,11 @@ a.text{display:inline-block}
 .actions div{display:flex;gap:10px;width:100%;max-width:440px}
 .actions .btn{flex:1;padding-inline:10px}
 .actions p{font-size:15px;color:var(--soft)}
+@media(max-width:379px){
+ .land{aspect-ratio:auto;height:680px}
+ .stop{width:112px;margin-left:-56px}
+ .stop span{padding-inline:5px}
+}
 @media(min-width:900px){
  .world{display:grid;grid-template-columns:1fr 1fr;flex:1}
  .land{aspect-ratio:auto;height:max(560px,calc(100dvh - 112px))}
@@ -53,6 +59,7 @@ a.text{display:inline-block}
  .hero{padding:18px 28px}
  .pet{width:80px;margin:-102px 0 0 -40px}
  .stop{font-size:15px;width:200px;margin-left:-100px}
+ .stop small{font-size:13px}
 }
 
 /* Mèo */

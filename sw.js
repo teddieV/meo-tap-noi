@@ -1,5 +1,5 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-7';
+const CACHE = 'meo-tap-noi-8';
 // Từ điển và bộ soát lỗi: nặng nên chỉ tải khi dùng, giữ lại qua các bản. Đổi file trong data/ hoặc lib/ thì tăng số.
 const LIB = 'thu-vien-1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/art.js', 'js/course.js', 'js/dict.js', 'js/grammar.js', 'js/harper-worker.js', 'js/ipa.js', 'js/look.js', 'js/study.js', 'js/talk.js', 'js/ui.js', 'js/vocab.js', 'js/words.js', 'js/lessons.js', 'js/speech.js', 'js/srs.js', 'js/store.js', 'js/text.js',

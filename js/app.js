@@ -21,7 +21,7 @@ function mapScreen() {
     land.lessons.map((l, i) => {
       const done = unitDone(l.id);
       return h('a.stop' + (done ? '.done' : '') + (l === next ? '.next' : ''), { href: `#/hoc/${l.id}`, 'data-i': i },
-        h('b', {}, String(UNITS.indexOf(l) + 1)), h('span', {}, l.title), h('i.sr', {}, done ? ', đã học' : l === next ? ', bài kế tiếp' : ''));
+        h('b', {}, `Bài ${UNITS.indexOf(l) + 1}`), h('span', {}, l.title, h('small', {}, l.grammar.short)), h('i.sr', {}, done ? ', đã học' : l === next ? ', bài kế tiếp' : ''));
     })));
   show(h('div.home', {},
     h('div.hero', {}, title('Mèo Học Tiếng Anh'),
@@ -30,7 +30,7 @@ function mapScreen() {
     h('div.actions', {},
       h('div', {}, next ? link(app.state.parts[next.id]?.length ? 'Học tiếp' : 'Học bài tiếp', `#/hoc/${next.id}`, '.btn.main') : link('Ôn lại', '#/5phut', '.btn.main'),
         next && link('Chỉ 5 phút', '#/5phut', '.btn')),
-      h('p', {}, next ? `Bài ${UNITS.indexOf(next) + 1}: ${next.title}` : 'Mèo đã đi hết hai vùng đất. Bấm vào bài nào cũng học lại được.'))));
+      h('p', {}, next ? `Bài ${UNITS.indexOf(next) + 1}: ${next.title}, gồm 5 phần ngắn` : 'Mèo đã đi hết hai vùng đất. Bấm vào bài nào cũng học lại được.'))));
 
   const pointAt = (land, i) => {
     const p = land.querySelector('.road'), q = p.getPointAtLength(p.getTotalLength() * i);
