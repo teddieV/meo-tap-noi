@@ -42,6 +42,8 @@ Trên điện thoại 375px, nút chính phải thấy được mà không cần
 
 ### Chất liệu
 - Hình là **ảnh dựng 3D từ mô hình giấy**, nằm trong `hinh/`. Không vẽ lại bằng SVG hay CSS, vì sẽ trở về kiểu vector phẳng. Hình mới thì dựng bằng `nguon/lang-giay.py`, cùng đèn với mèo, và phải nhận ra được ở 64px.
+- Nhân vật trong app là mèo, không vẽ người.
+- Hình chủ đề luôn đặt trên nền kem. Trắng phải sáng và ấm, chỗ xám dùng xám ấm, không dùng tím nhạt; mép cắt tay hơi lệch.
 - Màn chưa có mẫu thì tự thiết kế, lấy `mau-on-tu/` làm chuẩn chất lượng. Mẫu đã duyệt nằm trong `mau/`.
 - Chữ luôn là chữ HTML đặt trên ảnh giấy, không nằm trong ảnh.
 - Giấy có vân dùng cho: cảnh trang chính, thẻ từ, nút chính, màn hình hoàn thành.
@@ -91,7 +93,7 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 5. Chủ đề, bậc, tra từ.
 6. Các trang còn lại.
 
-20 hình chủ đề bằng giấy: đã duyệt tô phở và xe máy, còn 18 hình, làm mỗi đợt 6 hình. Đủ 20 hình mới đưa màn chọn chủ đề vào app; trước đó giữ icon hiện tại.
+20 hình chủ đề bằng giấy đã dựng xong, nằm trong `mau/hinh-net/`. Chủ dự án duyệt đủ thì mới đưa màn chọn chủ đề vào app; trước đó giữ icon hiện tại.
 
 ## 5. Coi là xong khi
 - [ ] Từ trang chính tới từ đầu tiên cần ôn chỉ mất một lần bấm.
