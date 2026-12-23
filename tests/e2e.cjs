@@ -2,7 +2,8 @@
 const { chromium } = require('playwright'); const assert = require('node:assert/strict');
 const http = require('node:http'), fs = require('node:fs'), path = require('node:path');
 const root = path.join(__dirname, '..'), types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
-const server = http.createServer((q, r) => { const f = path.join(root, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': types[path.extname(f)] || 'text/plain' }); r.end(e ? '' : d); }); });
+let release = 0; // tăng lên để giả lập một bản mới
+const server = http.createServer((q, r) => { const f = path.join(root, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': types[path.extname(f)] || 'text/plain' }); if (!e && release && f.endsWith('sw.js')) d = d + '\n// ' + release; if (!e && release && f.endsWith('app.js')) d = d + `\nwindow.__release = ${release};`; r.end(e ? '' : d); }); });
 const fake = mode => {
   window.__say = ''; window.__log = [];
   const voice = { lang: 'en-US', name: 'Thử', voiceURI: 'thu', localService: true }, online = { ...voice, name: 'Mạng', voiceURI: 'mang', localService: false };
@@ -161,5 +162,11 @@ const fake = mode => {
   const q = await open('calm', { width: 320, height: 568 }); for (const x of ['', '/them', '/toi', '/bai-hoc', ...TOPICS.flatMap(t => ['/' + t.id, `/${t.id}/hoc`])]) { await q.goto(url + '#/tuvung' + x); await q.locator('.lesson').waitFor(); await fits(q, 'tuvung' + x); }
   };
   await Promise.all([vocab(), course(), full(), noMic(), trouble(), narrow()]);
+  // 7. Có bản mới: đang học thì không bị cắt ngang, về bản đồ thì tự tải lại
+  const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
+  await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;
+  await p.evaluate(async () => { const c = new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r)); await (await navigator.serviceWorker.ready).update(); await c; });
+  await p.waitForTimeout(300); assert.equal(await p.locator('textarea').inputValue(), 'Draft'); assert.equal(await p.evaluate(() => window.__release), undefined);
+  await p.goto(url + '#/'); await p.waitForFunction(() => window.__release === 1); await p.getByRole('link', { name: 'Từ vựng' }).waitFor();
   assert.deepEqual(errors, []); console.log('E2E đạt'); await b.close(); server.close();
 })().catch(e => { console.error(e); process.exit(1); });

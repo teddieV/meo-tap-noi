@@ -98,6 +98,7 @@ function settingsScreen() {
 
 /* ---------- Điều hướng ---------- */
 app.route = () => {
+  if (stale && onMap()) return location.reload();
   app.view++; stopAll();
   const [, page, id, part] = location.hash.split('/');
   switch (page) {
@@ -118,5 +119,14 @@ app.route = () => {
 addEventListener('hashchange', app.route);
 addEventListener('pagehide', stopAll);
 onVoices(() => { if (location.hash === '#/caidat') settingsScreen(); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// Có bản mới thì tự tải lại, nhưng chỉ khi đang ở bản đồ để không cắt ngang bài học.
+let stale = false;
+const onMap = () => ['', '#', '#/'].includes(location.hash);
+if ('serviceWorker' in navigator) {
+  const had = Boolean(navigator.serviceWorker.controller);
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return; stale = true; if (onMap()) location.reload(); });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+  }).catch(() => {});
+}
 app.route();
