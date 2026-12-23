@@ -5,7 +5,7 @@ import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { review, pick, dayKey } from './srs.js';
-import { QUESTIONS, reviewable } from './on-tap.js';
+import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { cat } from './art.js';
 import { picture } from './story-art.js';
@@ -280,13 +280,16 @@ function writingPart(u, done) {
 export async function quickScreen() {
   const mine = app.view, hash = location.hash, bank = QUESTIONS;
   if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view || hash !== location.hash) return; }
-  const cards = Object.fromEntries(Object.entries(reviewable(app.state.cards)).filter(([id, c]) => c.due !== KNOWN && (bank[id] || wordOf(id))));
-  const ids = pick(cards, dayKey(), seen);
+  const usable = () => Object.fromEntries(Object.entries(reviewable(app.state.cards)).filter(([id, c]) => c.due !== KNOWN && (bank[id] || wordOf(id))));
+  const ids = pick(usable(), dayKey(), seen);
   if (!ids.length) return go('#/bac');
   let i = 0, right = 0;
   const step = () => {
     stopAll(); app.view++;
-    if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về trang chính', button('Ôn thêm', quickScreen, '.btn'));
+    if (i === ids.length) {
+      const left = dueNow(usable()).total, text = `Bạn nhớ ${right}/${ids.length} mục. Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`;
+      return finished('Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', quickScreen, '.btn'), left > 0);
+    }
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
     if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done, { next: () => i + 1 === ids.length ? 'Xem kết quả' : bank[ids[i + 1]] ? 'Câu tiếp theo' : 'Từ tiếp theo' }));
     else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));

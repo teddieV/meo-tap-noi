@@ -122,7 +122,6 @@ a.text{display:inline-block}
 .finish{max-width:680px;margin:auto;padding:min(14dvh,110px) 20px 48px;display:grid;justify-items:start;gap:14px}
 .finish .listener{width:140px}
 .finish h1{font-size:34px;letter-spacing:-.02em}
-.cheer{width:104px}
 label{display:grid;gap:6px;font-weight:700}
 .field{width:100%;min-height:48px;padding:8px 14px;border:1.5px solid #8A7A66;border-radius:10px;background:var(--card);font-weight:500}
 .bank{list-style:none;margin-top:8px}
@@ -265,6 +264,9 @@ section.gap{display:grid;gap:12px}
 @media(max-width:480px){.ba{gap:8px}.ba .btn{padding-inline:4px;font-size:16px}.ba .btn{gap:0}.ba .btn :has(svg),.ba .btn svg{display:none}}
 @media(max-width:350px){.nhan{font-size:15px}.the{padding-inline:18px}.tu,.the .vi.big{font-size:26px}.tu.dai,.sau .tu.dai{font-size:23px}.nut .btn{font-size:18px;padding-inline:8px}}
 @media(max-height:600px){.giua{padding:56px 0 14px}.meo{width:100px}.the{padding-block:16px 18px;gap:7px;min-height:0}.the.truoc{min-height:200px}.the .answer .field{height:52px}.nut .btn{min-height:54px}.nut{padding-bottom:14px}}
+/* màn báo xong: một thẻ, một nút chính, việc phụ là chữ gạch chân */
+.bao-xong{grid-template-rows:1fr auto}.bao-xong .the{min-height:210px;justify-items:center;text-align:center}.bao-xong h1{font-size:clamp(30px,9.4vw,46px);line-height:1.08;text-wrap:balance;overflow-wrap:anywhere}.bao-xong .the p{max-width:34ch;color:var(--soft);text-wrap:balance}
+.bao-xong .nut .main{flex:0 0 100%}.bao-xong .nut .text{flex:1;text-align:center}
 /* bàn phím mở: bỏ mèo, dồn mọi thứ lên trên bàn phím */
 @media(max-height:480px){.meo,.the .dich{display:none}.giua{padding:22px 0 12px}.dau{padding-block:4px}.the .vi.big{font-size:26px}.the .small-en{font-size:17px}.the .answer .field{height:50px}.nut .btn{min-height:50px}}
 
@@ -377,7 +379,7 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .khung::after{content:"";position:absolute;inset:0;background:linear-gradient(#0D2D33b3,#0D2D3300 96px,#10343A00 86%,#10343A)}
 .khung img{display:block;width:100%;height:auto;margin-top:-20px}
 .ten{position:absolute;z-index:1;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;color:var(--cream)}
-.ten h1{font-size:clamp(20px,6.5vw,30px);text-shadow:0 2px 14px #06201f,0 0 4px #06201f,0 0 2px #06201f}
+.ten h1{font-size:clamp(20px,7.2vw,34px);text-shadow:0 2px 14px #06201f,0 0 4px #06201f,0 0 2px #06201f}
 .ten a{padding:10px 4px;font-weight:700;text-decoration:none;text-shadow:0 1px 4px #0D2D33}.ten a:hover{text-decoration:underline;text-underline-offset:4px}
 .lang :focus-visible{outline-color:#F2B84B}.moi-on :focus-visible{outline-color:var(--ink)}
 /* thẻ treo hai khuy, mép xé: chữ nằm trên hai tờ giấy riêng nên thẻ giãn thoải mái */
@@ -389,11 +391,6 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .moi-on h2{font-size:clamp(27px,8vw,36px);line-height:1.08;text-wrap:balance}
 .moi-on .btn.main{margin-top:12px}
 .moi-on .text{align-self:center;margin:8px 0 -14px}
-.name-card{display:inline-grid;vertical-align:middle;margin-left:3px;min-height:44px;padding:2px 0;border:0;background:none;font:inherit;letter-spacing:inherit;cursor:pointer;perspective:420px}
-.name-card span{grid-area:1/1;align-self:center;text-shadow:none;padding:7px 10px;border-radius:8px;background:var(--deep);color:var(--cream);white-space:nowrap;backface-visibility:hidden;transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
-.name-card span+span{background:var(--sun);color:var(--ink);transform:rotateX(-180deg)}
-.name-card.flipped span{transform:rotateX(180deg)}.name-card.flipped span+span{transform:none}
-@media(prefers-reduced-motion:reduce){.name-card span{transition:none}}
 .duoi form{display:flex;gap:8px}.duoi form .btn{flex:none}
 .muc{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px}
 .muc a{display:flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;color:var(--leaf);text-underline-offset:4px}
@@ -407,7 +404,7 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
  .lang{padding:0}.khung,.khung img{height:clamp(340px,82vh,780px)}.khung img{margin:0;object-fit:cover;object-position:50% 100%}
  .khung::after{background:linear-gradient(#0D2D3399,#0D2D3300 90px)}
  /* tên app nằm trên bãi cỏ như mẫu */
- .ten{position:static;display:block;padding:0}.ten h1{position:absolute;z-index:1;left:clamp(18px,3vw,44px);bottom:8px;font-size:clamp(32px,3.7vw,54px);line-height:1}.ten a{position:absolute;z-index:1;top:14px;right:clamp(18px,3vw,44px)}
+ .ten{position:static;display:block;padding:0}.ten h1{position:absolute;z-index:1;left:clamp(18px,3vw,44px);bottom:clamp(12px,1.6vw,22px);font-size:clamp(32px,4.2vw,58px);line-height:1}.ten a{position:absolute;z-index:1;top:14px;right:clamp(18px,3vw,44px)}
  .lang .chop{position:absolute;right:clamp(16px,4vw,64px);top:50%;translate:0 -50%;rotate:1.2deg;width:clamp(330px,33vw,450px);margin:0;filter:drop-shadow(0 1px 1px #0005) drop-shadow(0 20px 22px #0008)}
  .the.moi-on{min-height:clamp(280px,27vw,350px);padding:64px 44px 36px;gap:8px}.the.moi-on::before{background-position:26px 20px,calc(100% - 26px) 20px,0 0}.moi-on h2{font-size:clamp(30px,3vw,42px)}.moi-on .btn.main{min-height:62px;margin-top:auto}
  .nha .duoi{max-width:1120px;margin:auto;padding:32px 36px 56px}.nha form{width:min(100%,640px)}

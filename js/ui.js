@@ -3,7 +3,7 @@ import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { cat, ICON } from './art.js';
 
-const NAME = 'Từ điển “Anh - Việt”';
+export const NAME = 'Mèo Học Tiếng Anh';
 const main = document.querySelector('main');
 export const app = { state: load(), view: 0, walkFrom: null, route: null };
 
@@ -76,10 +76,11 @@ export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h(
 export const gaps = (text, mark) => text.split(mark).flatMap((x, i) => i ? [h('span.trong', { role: 'img', 'aria-label': 'chỗ trống', lang: 'vi' }, '_____'), x] : x);
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
-/** Màn hình báo xong. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */
+/** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */
 export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third) {
   app.view++;
-  const first = link(label, back, swap ? '.btn' : '.btn.main');
-  show(h('div.finish', {}, h('div.cheer', { html: cat('happy') }), title(heading), h('p', {}, text), h('div.row', {}, (swap ? [second, first, third] : [first, second]).flat())));
+  const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
+  main.className = 'btn main'; for (const x of rest) x.className = 'text';
+  show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
 }
 export const failedScreen = (name, back) => show(top(name, back), h('div.lesson', {}, h('p.warn', {}, 'Chưa tải được danh sách từ. Kiểm tra mạng rồi thử lại, chỉ cần tải một lần.'), h('div.row.gap', {}, button('Thử lại', () => app.route(), '.btn.main'))));

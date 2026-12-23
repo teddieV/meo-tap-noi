@@ -2,7 +2,7 @@
 
 Mở `ban-mau.html` để xem chất hình. File này thay cho mọi bản art direction trước đó (tranh khắc gỗ, Mèo thắp đèn).
 
-Tên app là **Từ điển “Anh - Việt”**, giữ thẻ tên bấm vào thì lật thành “Việt - Anh”. “Làng giấy” chỉ là phong cách hình, không phải tên app.
+Tên app là **Mèo Học Tiếng Anh**. “Làng giấy” chỉ là phong cách hình, không phải tên app.
 
 Gói gốc có `ban-mau.html`, `hinh/`, `font/`, `nguon/`. Các phần đó không nằm trong repo, chủ dự án giữ file zip. Hình và font nào cần thì chép vào thư mục của app.
 
@@ -89,7 +89,7 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 1. Sửa 3 lỗi ở mục 1. **Đã xong.**
 2. Màu, chữ, nút, thẻ dùng chung. **Đã xong.** Thẻ giấy là lớp `.flash`, nút giấy là `.btn.main` trong `css/app.css`.
 3. Trang chính. **Đã xong.** Cảnh lấy `hinh/tall.webp` hoặc `hinh/wide.webp`; thẻ mời treo hai khuy, mép xé bằng `hinh/khuy.webp`, `hinh/mep-ngang.webp`, `hinh/mep-doc.webp` lặp lại nên thẻ vẫn giãn theo chữ.
-4. Lượt ôn: **thẻ ôn và gõ đáp án đã xong.** Màn hình hoàn thành và nút “Ôn tiếp, còn N mục” chưa làm.
+4. Lượt ôn: **thẻ ôn và gõ đáp án đã xong.** Màn hình hoàn thành và nút “Ôn tiếp, còn N mục” **đã xong**, mọi màn báo xong dùng chung `finished()` trong `js/ui.js`.
 5. Chủ đề: **đã xong.** Bậc và tra từ chưa làm.
 6. Các trang còn lại.
 

@@ -1,5 +1,5 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { app, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen } from './ui.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
@@ -12,16 +12,6 @@ import { stopAll } from './speech.js';
 
 const vn = n => n.toLocaleString('vi-VN');
 const has = id => Object.hasOwn(app.state.cards, id);
-
-/** Tên app là một tấm thẻ: bấm thì lật giữa “Anh - Việt” và “Việt - Anh”. */
-function nameCard() {
-  const front = h('span', {}, '“Anh - Việt”'), back = h('span', { 'aria-hidden': 'true' }, '“Việt - Anh”');
-  const card = h('button.name-card', { type: 'button', title: 'Bấm để lật', onclick: () => {
-    const flipped = card.classList.toggle('flipped');
-    front.setAttribute('aria-hidden', String(flipped)); back.setAttribute('aria-hidden', String(!flipped));
-  } }, front, back);
-  return card;
-}
 
 /** Cảnh làng: điện thoại tải ảnh đứng, máy rộng tải ảnh ngang. Mất ảnh thì còn nền mờ phía sau. */
 const village = () => h('picture', {}, h('source', { media: '(max-width:560px)', srcset: 'hinh/tall.webp', width: 800, height: 880 }), h('img', { src: 'hinh/wide.webp', alt: '', width: 1600, height: 860, onerror: e => { e.target.style.visibility = 'hidden'; } }));
@@ -46,7 +36,7 @@ export function homeScreen() {
   const row = (href, name, note) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note)));
   const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ tiếng Anh cần tra' });
   show(h('div.nha', {},
-    h('div.lang', {}, h('div.khung', {}, village()), h('header.ten', {}, title(['Từ điển ', nameCard()]), link('Cài đặt', '#/caidat')), h('div.chop', {}, inviteCard())),
+    h('div.lang', {}, h('div.khung', {}, village()), h('header.ten', {}, title(NAME), link('Cài đặt', '#/caidat')), h('div.chop', {}, inviteCard())),
     h('div.duoi', {},
       h('form', { role: 'search', onsubmit: e => { e.preventDefault(); const q = input.value.trim(); go(q ? `#/tra/${encodeURIComponent(q)}` : '#/tra'); } }, input, h('button.btn', { type: 'submit' }, 'Tra từ')),
       section('Từ theo chủ đề', `Xem cả ${TOPICS.length} chủ đề`, '#/tuvung', topicGrid([...TOPICS].sort((a, b) => (b === next) - (a === next)), 4)),

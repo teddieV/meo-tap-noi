@@ -3,7 +3,7 @@ import { WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_TASKS } from './ngu-phap.js';
 import { isLevelId, KNOWN } from './bac.js';
-import { dayKey } from './srs.js';
+import { dayKey, addDays } from './srs.js';
 
 /** Câu hỏi ngữ pháp theo id, của cả khóa 10 bài lẫn ngữ pháp theo bậc. */
 export const QUESTIONS = { ...TASKS, ...GRAMMAR_TASKS };
@@ -17,3 +17,8 @@ export function dueNow(cards, today = dayKey()) {
 }
 /** Trang chính nên mời gì: có mục đến hạn thì 'on', đã ôn hết thì 'xong', chưa học gì thì 'moi'. Từ chỉ bấm “Biết rồi” không tính là đã học. */
 export const homeState = (cards, today = dayKey()) => dueNow(cards, today).total ? 'on' : Object.values(reviewable(cards)).some(c => c.due !== KNOWN) ? 'xong' : 'moi';
+/** Ngày gần nhất phải ôn lại một trong các mục vừa ôn, viết thành chữ. */
+export function nextTime(cards, ids, today = dayKey()) {
+  const first = ids.map(id => cards[id].due).sort()[0], at = key => Date.UTC(...key.split('-').map((x, i) => x - (i === 1)));
+  return first <= addDays(today, 1) ? 'ngày mai' : `sau ${Math.round((at(first) - at(today)) / 864e5)} ngày`;
+}
