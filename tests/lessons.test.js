@@ -15,5 +15,5 @@ test('mỗi cụm có chỗ trống, đủ từ để chấm, đủ nghĩa và g
 });
 test('service worker lưu đủ mọi file', () => {
   const sw = readFileSync('sw.js', 'utf8');
-  for (const d of ['js', 'css', 'icons', 'fonts']) for (const f of readdirSync(d)) if (!f.endsWith('.txt')) assert.ok(sw.includes(`${d}/${f}`), f);
+  for (const d of ['js', 'css', 'icons', 'fonts', 'hinh']) for (const f of readdirSync(d)) if (!f.endsWith('.txt')) assert.ok(sw.includes(`${d}/${f}`), f);
 });

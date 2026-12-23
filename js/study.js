@@ -111,7 +111,7 @@ export function recallCard(w, done, listen = false) {
   const gap = w.en.includes('{');
   const want = form(w), first = want.split(' ').map(x => x[0] + '…').join(' ');
   const clue = listen ? h('div.row', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))
-    : [h('p.vi.big', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), gap && w.exVi && h('p.vi', {}, w.exVi)];
+    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), gap && w.exVi && h('p.vi', {}, w.exVi)];
   if (listen) say(want);
   return h('div.card', {}, clue,
     typeBox({ label: listen ? 'Bạn nghe được từ gì?' : want.includes(' ') ? `Gõ cả cụm (${first})` : gap ? `Gõ từ còn thiếu (${first})` : `Gõ từ (${first}, ${want.length} chữ cái)`, check(text, out) {
@@ -136,7 +136,7 @@ export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {
     const [kind, id] = plan.shift(), w = wordOf(id);
     if (kind === 'xem') {
       frame(u, name, 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
-        h('div.word-row.head', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton('Nghe từ', () => say(w.word), 'play')), h('p.vi.big', {}, w.vi),
+        h('div.word-row.head', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton('Nghe từ', () => say(w.word), 'play')), h('p.vi.big.mean', {}, w.vi),
         w.en && h('div.word-row.example', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi)), iconButton('Nghe câu', () => say(plain(w.en)), 'play')), nextButton(step)));
       if (!noEnglishVoice()) say(w.word);
     } else frame(u, name, kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {

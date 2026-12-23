@@ -82,7 +82,7 @@ Chữ thường phải đạt tương phản ít nhất 4.5:1. Chữ kem #FFF3DA
 Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi dừng cho chủ dự án xem. GitHub Pages lấy từ `main`, nên không merge vào `main` khi chủ dự án chưa nói.
 
 1. Sửa 3 lỗi ở mục 1. **Đã xong.**
-2. Màu, chữ, nút, thẻ dùng chung.
+2. Màu, chữ, nút, thẻ dùng chung. **Đã xong.** Thẻ giấy là lớp `.flash`, nút giấy là `.btn.main` trong `css/app.css`.
 3. Trang chính.
 4. Lượt ôn và màn hình hoàn thành.
 5. Chủ đề, bậc, tra từ.

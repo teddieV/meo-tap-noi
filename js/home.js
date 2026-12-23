@@ -90,7 +90,7 @@ export function siftScreen(set, back) {
       if (!unknown.length) return finished('Biết hết rồi', `Cả ${total} từ bạn đều biết. Vài bộ liền như vậy thì nên lên bậc cao hơn.`, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [link('Chọn bậc khác', '#/bac', '.btn'), undoButton('.btn')]);
       return finished(`Còn ${unknown.length} từ cần học`, `Bạn đã biết ${total - unknown.length}/${total} từ. Học nốt các từ còn lại ngay bây giờ nhé.`, back, 'Để sau', button(`Học ${unknown.length} từ`, learn, '.btn.main'), true, undoButton('.btn'));
     }
-    const w = levelWord(queue[i]), meaning = h('p.vi.big', { hidden: true }, w.vi);
+    const w = levelWord(queue[i]), meaning = h('p.vi.big.mean', { hidden: true }, w.vi);
     const peek = button('Xem nghĩa', () => { meaning.hidden = false; peek.hidden = true; }, '.text');
     frame(back, set.name, 'Bạn biết từ này chưa?', `${i + 1}/${total}`, h('div.card', {}, h('div.flash.sift', {}, h('div.word-row', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton(`Nghe “${w.word}”`, () => say(w.word), 'play')), meaning, peek),
       h('div.pair', {}, button('Chưa biết', () => choose(w.id, false), '.btn'), button('Biết rồi', () => choose(w.id, true), '.btn.main')), undoButton('.text')));

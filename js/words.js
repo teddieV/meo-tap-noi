@@ -112,7 +112,7 @@ function choose(ids) {
   return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function flashCard(w, done) {
-  const back = h('div.result', { 'aria-live': 'polite', hidden: true }, ipaLine(w), h('p.vi.big', {}, w.vi), w.en && h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi', {}, w.exVi),
+  const back = h('div.result', { 'aria-live': 'polite', hidden: true }, ipaLine(w), h('p.vi.big.mean', {}, w.vi), w.en && h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi', {}, w.exVi),
     h('div.row', {}, button('Nhớ', () => done(true), '.btn.main'), button('Chưa nhớ', () => done(false), '.btn')));
   const flip = button('Lật thẻ', () => { back.hidden = false; flip.hidden = true; back.querySelector('.btn.main').focus(); }, '.btn.main');
   return h('div.card', {}, h('div.flash', {}, h('p.en', { lang: 'en' }, w.word), h('div.row', {}, button('Nghe', () => say(w.word), '.btn', 'play'), flip), back));
