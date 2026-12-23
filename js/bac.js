@@ -26,6 +26,8 @@ export function useLevels(text) {
 }
 export const loadLevels = () => loading ??= fetch('data/tu-theo-bac.txt').then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(useLevels).catch(e => { loading = null; throw e; });
 export const levelWord = id => BASE.get(id) ?? words?.get(id);
+/** Mọi từ app tự soạn nghĩa. Chưa tải file bậc thì chưa có từ theo bậc. */
+export const allWords = () => [...Object.values(TOPIC_WORDS), ...Object.values(WORDS), ...[...BASE.values()].map(w => ({ ...w, level: 'A1' })), ...words?.values() ?? []];
 const basics = GROUPS.flatMap(g => g.packs.map((list, i) => ({ key: `${g.key}-${i + 1}`, name: `${g.name}, bộ ${i + 1}`, level: g.level, group: g.name, n: i + 1, list })));
 /** Từ của một bộ nền tảng. Thẻ dùng chung lấy từ nơi gốc, chưa tải file bậc thì chưa có. */
 const fill = list => list.map(w => w.shared ? levelWord(w.shared) ?? WORDS[w.shared] ?? TOPIC_WORDS[w.shared] : w).filter(Boolean);

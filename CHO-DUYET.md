@@ -24,3 +24,8 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 - Làm được mà không phải sửa tiến độ đã lưu: app chỉ coi hai khóa là một lúc đọc. 219 cặp cùng nghĩa đã ghép.
 - Máy nào đã học cùng một từ ở cả hai nơi thì cả hai thẻ vẫn còn, app chỉ ôn thẻ của chủ đề vì có câu ví dụ.
 - 17 cặp để học riêng vì nghĩa đứng đầu khác nhau: promote, fit, full, hurt, crash, relative, record, coverage, commit, sentence, fine, review, background, book, last, grow, dry. Chưa chắc nhất là hurt, grow và background. Đề xuất: giữ riêng.
+
+## Bước 7: tra từ bằng tiếng Việt
+- Gõ có dấu thì tìm đúng dấu, gõ không dấu thì dấu nào cũng được. "con mèo", "con meo" và "mèo" đều ra cat.
+- Chữ vừa là tiếng Anh vừa là tiếng Việt không dấu (can, the, ban): app hiện nghĩa tiếng Anh trước, bên dưới có tối đa 3 từ nếu bạn định gõ tiếng Việt.
+- Từ do app soạn nghĩa đứng trước từ của từ điển mở. Cuối danh sách đôi khi vẫn có từ lạ hoặc cổ, vì từ điển mở không ghi độ hay gặp.

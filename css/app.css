@@ -507,3 +507,9 @@ th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cre
 @media(min-width:760px){.fxs{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
 @media(min-width:760px) and (max-height:560px){.ten a{right:auto;left:clamp(18px,3vw,44px);top:6px}.the.moi-on{min-height:0;padding:42px 34px 24px}.the.moi-on::before{background-position:14px 12px,calc(100% - 14px) 12px,0 0}.moi-on h2{font-size:28px}.moi-on .btn.main{min-height:52px;margin-top:8px}}
+/* Tra từ bằng tiếng Việt */
+.viet{list-style:none;width:100%}.viet li+li{border-top:2px dashed #D9C7A0}
+.viet button{display:grid;gap:2px;width:100%;min-height:52px;padding:10px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.viet b{font:800 20px/1.2 var(--display);overflow-wrap:anywhere}.viet span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--soft)}
+@media(hover:hover){.viet button:hover b{text-decoration:underline;text-underline-offset:4px}}
+.nguoc{margin-top:16px;padding-top:14px;border-top:2px dashed #D9C7A0}

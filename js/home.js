@@ -36,7 +36,7 @@ export function homeScreen() {
   const tests = GRAMMAR.reduce((n, l) => n + passed(l.id), 0);
   const section = (name, more, href, ...body) => h('section', {}, h('div.muc', {}, h('h2', {}, name), link(more, href)), body);
   const row = (href, name, note) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note)));
-  const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ tiếng Anh cần tra' });
+  const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford, con mèo', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ cần tra, tiếng Anh hoặc tiếng Việt' });
   show(h('div.nha', {},
     h('div.lang', {}, h('div.khung', {}, village()), h('header.ten', {}, title(NAME), link('Cài đặt', '#/caidat')), h('div.chop', {}, inviteCard())),
     h('div.duoi', {},
