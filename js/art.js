@@ -43,6 +43,31 @@ ${pine(48, 480, .95, '#1E4A48')}${pine(268, 382, .55, '#1E4A48')}${pine(318, 510
 <g fill="#FFE07A">${[[90, 400], [250, 470], [360, 380], [470, 590], [210, 610], [520, 260], [330, 220]].map(([x, y], i) => `<circle class="fly" style="animation-delay:-${i * .7}s" cx="${x}" cy="${y}" r="3.500"/>`).join('')}</g>
 <g transform="translate(388 188)"><path d="M-14 0q0-30 14-30t14 30q-14 9-28 0z" fill="#7A5A4A"/><circle cx="-6" cy="-18" r="5.500" fill="#fff"/><circle cx="6" cy="-18" r="5.500" fill="#fff"/><circle cx="-6" cy="-18" r="2.500"/><circle cx="6" cy="-18" r="2.500"/><path d="m-2-13 2 4 2-4z" fill="#F08A24"/></g>`,
 };
+// Dải cảnh đầu trang: chân đồi sát mép dưới, con đường nằm ngay bên dưới (vẽ bằng CSS).
+export const STRIP = {
+  lang: `<circle cx="1075" cy="104" r="27" fill="#FFD766"/>
+<g class="drift" fill="#fff"><path d="M130 116q4-24 30-20 14-24 38-6 28-2 26 26z"/><path d="M830 112q4-18 22-15 11-18 30-4 20-2 20 19z"/></g>
+<path d="M0 150Q180 60 400 132T800 120T1180 128T1440 90V240H0z" fill="#8FC3B5"/><path d="M0 186Q260 130 560 172T1080 160T1440 170V240H0z" fill="#8CBF6B"/>
+${house(905, 142, .8, '#C8553D')}${house(1290, 140, .95, '#B8473A')}${house(120, 160, .85, '#B8473A')}
+<path d="M0 218Q300 176 640 212T1200 200T1440 210V240H0z" fill="#79B05B"/>
+${palm(1012, 212, .85, 0)}${palm(1240, 222, 1.1, -1.5)}${palm(300, 214, .9, -.8)}${palm(60, 226, 1.1, -2)}`,
+  rung: `<circle cx="1075" cy="102" r="25" fill="#FBEFC4"/><circle cx="1087" cy="94" r="22" fill="#595D96"/>
+<g fill="#FBEFC4"><circle cx="220" cy="96" r="2.5"/><circle cx="330" cy="84" r="2"/><circle cx="880" cy="92" r="2.5"/><circle cx="960" cy="108" r="2"/><circle cx="1180" cy="86" r="2.5"/><circle cx="1360" cy="96" r="2"/></g>
+<path d="M0 180 150 116 270 174 420 110 600 178 760 124 900 174 1060 134 1200 178 1330 118 1440 164V240H0z" fill="#474B80"/>
+${[30, 110, 330, 400, 520, 840, 905, 1120, 1190, 1390].map((x, i) => pine(x, 210 + i % 2 * 8, .62, '#2C5563')).join('')}
+<path d="M0 206Q260 176 560 200T1080 190T1440 204V240H0z" fill="#2E655A"/>
+${pine(210, 236, .9, '#1E4A48')}${pine(975, 234, .75, '#1E4A48')}${pine(1045, 240, 1, '#245450')}${pine(1290, 238, .9, '#1E4A48')}
+<g fill="#FFE07A">${[[300, 190], [640, 170], [790, 200], [940, 180], [1130, 206]].map(([x, y], i) => `<circle class="fly" style="animation-delay:-${i * .7}s" cx="${x}" cy="${y}" r="3.5"/>`).join('')}</g>`,
+};
+const pic = body => `<svg viewBox="0 0 64 64" aria-hidden="true">${body}</svg>`;
+export const TOPIC_ART = {
+  'cong-viec': pic('<path d="M24 20v-6h16v6" fill="none" stroke="#5B3A2C" stroke-width="5" stroke-linejoin="round"/><rect x="6" y="19" width="52" height="36" rx="6" fill="#B8694A"/><path d="M6 34q26 12 52 0v-9a6 6 0 0 0-6-6H12a6 6 0 0 0-6 6z" fill="#8A4A35"/><rect x="28" y="33" width="8" height="10" rx="2" fill="#F5B52E"/>'),
+  'mua-sam': pic('<path d="M22 24v-6a10 10 0 0 1 20 0v6" fill="none" stroke="#1F6B4C" stroke-width="4"/><path d="M12 22h40l4 36H8z" fill="#4FA37A"/><path d="M9.300 46h45.400L56 58H8z" fill="#1F6B4C"/><circle cx="22" cy="28" r="2.500" fill="#fff"/><circle cx="42" cy="28" r="2.500" fill="#fff"/>'),
+  'an-uong': pic('<path d="M36 30 56 6M42 31 61 12" stroke="#8A6248" stroke-width="3.500" stroke-linecap="round"/><path d="M14 30q2-10 10-8 5-8 13-2 10-2 12 10z" fill="#F6DDA4"/><path d="M20 28q4-6 9 0M32 27q4-5 9 1" fill="none" stroke="#D9A441" stroke-width="2.500" stroke-linecap="round"/><path d="M5 30h54q-1 18-16 24v4H21v-4Q6 48 5 30z" fill="#C8553D"/><path d="M8 40h48" stroke="#FFF6E3" stroke-width="4"/>'),
+  'suc-khoe': pic('<path d="M32 57C10 42 5 31 7 21 10 8 26 6 32 18 38 6 54 8 57 21 59 31 54 42 32 57z" fill="#D9604C"/><path d="M8 33h13l5-10 8 19 5-9h17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'),
+  'cam-xuc': pic('<path d="M10 28 11 5 26 15zM54 28 53 5 38 15z" fill="#1D1B31"/><ellipse cx="32" cy="35" rx="27" ry="23" fill="#1D1B31"/><path d="M14 35q7-9 14 0M36 35q7-9 14 0" fill="none" stroke="#F9D65C" stroke-width="4" stroke-linecap="round"/><path d="m29 42h6l-3 4zM25 48q4 4 7-1 3 5 7 1" fill="#E58C8A" stroke="#E58C8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'),
+  'di-lai': pic('<circle cx="14" cy="48" r="9" fill="#1D1B31"/><circle cx="50" cy="48" r="9" fill="#1D1B31"/><circle cx="14" cy="48" r="3.500" fill="#BFE3F0"/><circle cx="50" cy="48" r="3.500" fill="#BFE3F0"/><path d="M42 16h7l5 27" fill="none" stroke="#54516E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 40q1-13 12-13h13l5 12h7l4-16 7 18-9 5H23q-2-9-10-8z" fill="#3D8FB5"/><path d="M9 25h22q0-6-6-6H13z" fill="#5B3A2C"/>'),
+};
 export const ICON = {
   mic: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   stop: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>',

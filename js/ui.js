@@ -1,7 +1,7 @@
 // Những thứ mọi màn hình dùng chung. app.state là tiến độ của người học.
 import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
-import { cat, ICON } from './art.js';
+import { cat, ICON, STRIP } from './art.js';
 
 const NAME = 'Mèo Học Tiếng Anh';
 const main = document.querySelector('main');
@@ -40,13 +40,26 @@ export function show(...nodes) {
   document.title = h1 && h1.textContent !== NAME ? `${h1.textContent} – ${NAME}` : NAME;
 }
 export const title = (text, cls = '') => h('h1' + cls, { tabIndex: -1 }, text);
-export const top = (text, back = '#/') => h('header.bar', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(text));
+const scene = () => h('div.strip', { html: `<svg viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${STRIP[document.body.dataset.land] ?? STRIP.lang}</svg>` });
+/** Mèo đứng trên đường. Có số câu ("Câu 2/5") thì mỗi câu là một chặng và mèo đi tới chặng đó. */
+let last = {};
+function road(count) {
+  const key = location.hash, m = /(\d+)\/(\d+)/.exec(count), old = last.key === key ? last : null;
+  const [i, n] = m ? [+m[1], +m[2]] : old && count === '' ? [old.i, old.n] : [];
+  last = { key, i, n };
+  if (!n) return h('div.road', {}, h('div.walker.rest', { html: cat() }));
+  const x = k => `${(k - .5) / n * 100}%`, from = old?.n === n ? old.i : i;
+  return h('div.road', {}, Array.from({ length: n }, (_, k) => h('i.dot' + (k + 1 < i ? '.past' : k + 1 === i ? '.now' : ''), { style: `left:${x(k + 1)}` })),
+    h('div.walker' + (from !== i ? '.move' : ''), { style: `left:${x(i)};--from:${x(from)}`, html: cat() }));
+}
+/** Đầu trang: cảnh làng hoặc rừng. count: số câu; null thì không vẽ mèo. */
+export const top = (text, back = '#/', count) => h('header.bar', {}, scene(), h('div.bar-in', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(text)), h('div.lane', { 'aria-hidden': 'true' }, count === null ? null : road(count)));
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
 
 /** Màn hình báo xong. */
 export function finished(heading, text, back = '#/', label = 'Về bản đồ', extra) {
   app.view++;
-  show(h('div.finish', {}, h('div.listener', { html: cat('happy') }), title(heading), h('p', {}, text),
+  show(h('header.bar.tall', {}, scene(), h('div.lane', { 'aria-hidden': 'true' }, h('div.road', {}, h('div.walker.cheer', { html: cat('happy') })))), h('div.finish', {}, title(heading), h('p', {}, text),
     h('div.row', {}, link(label, back, '.btn.main'), extra)));
 }

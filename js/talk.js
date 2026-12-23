@@ -170,7 +170,7 @@ export function talkReview(ids = pick(spoken())) {
   let i = 0;
   const draw = () => {
     const p = PHRASES[ids[i]];
-    show(top('Ôn câu đã nói', '#/noi'), h('div.lesson', {}, h('p.guide', {}, h('b', {}, GUIDE[1]), ` Câu ${i + 1}/${ids.length}`),
+    show(top('Ôn câu đã nói', '#/noi', `${i + 1}/${ids.length}`), h('div.lesson', {}, h('p.guide', {}, h('b', {}, GUIDE[1]), ` Câu ${i + 1}/${ids.length}`),
       phraseCard(p, 'recall', ok => { stopAll(); record(p.id, ok); app.view++; if (++i < ids.length) draw(); else finished('Xong rồi!', 'Muốn học thêm thì cứ học tiếp.', '#/noi', 'Về Luyện nói'); })));
   };
   draw();
@@ -193,7 +193,7 @@ export function checkScreen() {
       judge(texts, out) { const r = best(text, texts); first ??= r.pass; out.replaceChildren(colored(r), h('div.row', {}, button('Tiếp', () => next(first), '.btn.main'))); return r.pass; },
       self() { stopAll(); zone.out.replaceChildren(h('p.en', { lang: 'en' }, text), h('div.row', {}, button('Nhắc đúng', () => next(true), '.btn.main'), button('Chưa đúng', () => next(false), '.btn'))); },
     });
-    show(top('Kiểm tra nhanh', '#/caidat'), h('div.lesson', {}, h('p.guide', {}, h('b', {}, 'Nghe rồi nhắc lại cả câu.'), ` Câu ${i + 1}/6`), h('div.card', {}, h('div.row', {}, button('Nghe', () => say(text), '.btn', 'play')), zone.el)));
+    show(top('Kiểm tra nhanh', '#/caidat', `${i + 1}/6`), h('div.lesson', {}, h('p.guide', {}, h('b', {}, 'Nghe rồi nhắc lại cả câu.'), ` Câu ${i + 1}/6`), h('div.card', {}, h('div.row', {}, button('Nghe', () => say(text), '.btn', 'play')), zone.el)));
     zone.autoplay(text);
   };
   draw();

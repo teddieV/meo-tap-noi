@@ -43,9 +43,9 @@ export function unitScreen(id) {
   const u = UNITS.find(x => x.id === id);
   if (!u) return go('#/');
   const done = app.state.parts[id] ?? [], next = nextPart(id);
-  show(top(u.title), h('div.lesson', {},
+  show(top(u.title, '#/', null), h('div.lesson', {},
     h('p', {}, done.length === 0 ? 'Mỗi phần chỉ vài phút. Dừng lúc nào cũng được.' : next ? `Đã xong ${done.length}/${PARTS.length} phần.` : 'Bài này đã xong. Học lại phần nào cũng được.'),
-    h('ol.list.parts', {}, PARTS.map(([p, name, time]) => h('li' + (next?.[0] === p ? '.now' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'))))),
+    h('ol.trail', {}, PARTS.map(([p, name, time], i) => h('li' + (next?.[0] === p ? '.now' : done.includes(p) ? '.past' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('i.num', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'), next?.[0] === p && h('div.sitter', { html: cat() }))))),
     next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, '.btn.main')),
     h('p.small.gap', {}, 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.')));
 }
@@ -68,7 +68,7 @@ export function partScreen(id, part) {
   ({ tu: wordsPart, 'ngu-phap': grammarPart, doc: readingPart, nghe: dictationPart, viet: writingPart })[part](u, done);
 }
 /** Khung chung: tên phần, hướng dẫn, số thứ tự. */
-export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/'), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
+export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 
 /* ---------- Ô trả lời dùng chung ---------- */
 export function typeBox({ label, check }) {
@@ -129,8 +129,8 @@ export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {
     const [kind, id] = plan.shift(), w = wordOf(id);
     if (kind === 'xem') {
       frame(u, name, 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
-        h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), h('p.vi.big', {}, w.vi), h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi),
-        h('div.row', {}, button('Nghe từ', () => say(w.word), '.btn', 'play'), button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'), button('Tiếp', step, '.btn.main'))));
+        h('div.word-row.head', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton('Nghe từ', () => say(w.word), 'play')), h('p.vi.big', {}, w.vi),
+        h('div.word-row.example', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi)), iconButton('Nghe câu', () => say(plain(w.en)), 'play')), nextButton(step)));
       if (!noEnglishVoice()) say(w.word);
     } else frame(u, name, kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {
       if (kind === 'nho') { record(id, ok); if (!ok) wrong++; }

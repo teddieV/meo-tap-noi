@@ -18,4 +18,4 @@ Toàn bộ bài học được soạn riêng cho app. Trừ từ điển, tài l
 - Soát lỗi viết: Harper 3.2.0, Apache 2.0 (`lib/harper/LICENSE`). `harper.bin` là bản nén gzip của `harper_wasm_slim_bg.wasm`, không sửa gì.
 - Đổi file trong `data/` hoặc `lib/` thì tăng số trong `LIB` ở `sw.js`.
 
-Font Manrope theo giấy phép OFL (`fonts/OFL.txt`).
+Font Manrope và Baloo 2 theo giấy phép OFL (`fonts/OFL.txt`, `fonts/OFL-Baloo2.txt`).

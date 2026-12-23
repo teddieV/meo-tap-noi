@@ -1,4 +1,5 @@
 // Mục Từ vựng: từ tự thêm, từ theo chủ đề và ba kiểu luyện.
+import { TOPIC_ART } from './art.js';
 import { TOPICS, TOPIC_WORDS } from './vocab.js';
 import { WORDS } from './course.js';
 import { cleanWord } from './store.js';
@@ -40,7 +41,7 @@ function homeScreen() {
     h('ul.list', {}, row(`${HOME}/toi`, 'Từ của tôi', app.state.own.length ? `${app.state.own.length} từ` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
       row(`${HOME}/bai-hoc`, 'Từ trong bài học', fromLessons ? `Đã học ${fromLessons} từ` : 'Có khi bạn học bài đầu tiên')),
     h('h2.sub.gap', {}, 'Từ theo chủ đề'),
-    h('ul.list', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length; return row(`${HOME}/${t.id}`, t.name, `Đã học ${n}/${t.words.length} từ`, n === t.words.length && 'Xong'); }))));
+    h('ul.tiles', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length, all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, h('div.art', { html: TOPIC_ART[t.id] }), h('b', {}, t.name), h('span', {}, n === all ? 'Đã học hết' : `Đã học ${n}/${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` })))); }))));
 }
 
 function setScreen(key, set) {

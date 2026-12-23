@@ -1,9 +1,9 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-8';
+const CACHE = 'meo-tap-noi-9';
 // Từ điển và bộ soát lỗi: nặng nên chỉ tải khi dùng, giữ lại qua các bản. Đổi file trong data/ hoặc lib/ thì tăng số.
 const LIB = 'thu-vien-1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/art.js', 'js/course.js', 'js/dict.js', 'js/grammar.js', 'js/harper-worker.js', 'js/ipa.js', 'js/look.js', 'js/study.js', 'js/talk.js', 'js/ui.js', 'js/vocab.js', 'js/words.js', 'js/lessons.js', 'js/speech.js', 'js/srs.js', 'js/store.js', 'js/text.js',
-  'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/manrope-vietnamese-wght-normal.woff2',
+  'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/manrope-vietnamese-wght-normal.woff2', 'fonts/baloo-2-latin-wght-normal.woff2', 'fonts/baloo-2-vietnamese-wght-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()

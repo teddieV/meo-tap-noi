@@ -96,7 +96,7 @@ function settingsScreen() {
         const url = URL.createObjectURL(new Blob([exportText(app.state)], { type: 'application/json' }));
         h('a', { href: url, download: 'meo-tap-noi.json' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1e4);
       }, '.btn'), button('Nhập từ file', () => file.click(), '.btn')), file),
-    h('section', {}, h('h2', {}, 'Nguồn mở đã dùng'), h('p.small', {}, 'Từ điển: ', out('English-Vietnamese Dictionary', 'https://github.com/skypediacode/english-vietnamese-dictionary'), ' của Skypedia (CC BY-SA 4.0), đã rút gọn và chỉnh sửa. Phiên âm: ', out('ipa-dict', 'https://github.com/open-dict-data/ipa-dict'), ' (MIT). Soát lỗi viết: ', out('Harper', 'https://github.com/automattic/harper'), ' (Apache 2.0). Chữ: Manrope (OFL).'))));
+    h('section', {}, h('h2', {}, 'Nguồn mở đã dùng'), h('p.small', {}, 'Từ điển: ', out('English-Vietnamese Dictionary', 'https://github.com/skypediacode/english-vietnamese-dictionary'), ' của Skypedia (CC BY-SA 4.0), đã rút gọn và chỉnh sửa. Phiên âm: ', out('ipa-dict', 'https://github.com/open-dict-data/ipa-dict'), ' (MIT). Soát lỗi viết: ', out('Harper', 'https://github.com/automattic/harper'), ' (Apache 2.0). Chữ: Manrope và Baloo 2 (OFL).'))));
 }
 
 /* ---------- Điều hướng ---------- */
@@ -104,6 +104,8 @@ app.route = () => {
   if (stale && onMap()) return location.reload();
   app.view++; stopAll();
   const [, page, id, part] = location.hash.split('/');
+  // Bài 6–10 và phần luyện nói ở trong rừng, còn lại ở làng.
+  document.body.dataset.land = ['noi', 'bai', 'onnoi', 'cau', 'kiemtra'].includes(page) || page === 'hoc' && COURSE[1].lessons.some(l => l.id === id) ? 'rung' : 'lang';
   switch (page) {
     case 'hoc': return part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen();
