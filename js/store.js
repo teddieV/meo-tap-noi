@@ -1,7 +1,9 @@
 import { LESSONS, PHRASES } from './lessons.js';
+import { UNITS, PARTS, WORDS, TASKS } from './course.js';
 const KEY = 'meo-tap-noi';
-const IDS = new Set(LESSONS.map(l => l.id));
-export const fresh = () => ({ level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
+const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
+const CARDS = new Set([PHRASES, WORDS, TASKS].flatMap(Object.keys));
+export const fresh = () => ({ parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 
@@ -10,8 +12,12 @@ export function clean(raw) {
   const s = fresh(), r = obj(raw), set = obj(r.settings);
   if (int(r.level, 1, 3)) s.level = r.level;
   if (Array.isArray(r.done)) s.done = [...new Set(r.done.filter(id => IDS.has(id)))];
+  for (const [id, p] of Object.entries(obj(r.parts)))
+    if (UNIT_IDS.has(id) && Array.isArray(p)) { const known = PART_IDS.filter(x => p.includes(x)); if (known.length) s.parts[id] = known; }
+  for (const [id, t] of Object.entries(obj(r.writing)))
+    if (UNIT_IDS.has(id) && typeof t === 'string' && t) s.writing[id] = t.slice(0, 3000);
   for (const [id, c] of Object.entries(obj(r.cards)))
-    if (Object.hasOwn(PHRASES, id) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
+    if (CARDS.has(id) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
   for (const [id, p] of Object.entries(obj(r.progress)))
     if (IDS.has(id) && int(p?.step, 0, 3) && int(p.index, 0, p.step === 3 ? 1 : 4)) s.progress[id] = { step: p.step, index: p.index };
   for (const [id, m] of Object.entries(obj(r.mine)))

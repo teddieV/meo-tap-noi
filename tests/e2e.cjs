@@ -15,7 +15,7 @@ const fake = mode => {
 };
 (async () => {
   await new Promise(r => server.listen(0, r)); const url = `http://localhost:${server.address().port}/`;
-  const { LESSONS } = await import('../js/lessons.js'); const { plain } = await import('../js/text.js');
+  const { LESSONS } = await import('../js/lessons.js'); const { plain } = await import('../js/text.js'); const { UNITS } = await import('../js/course.js');
   const b = await chromium.launch(), errors = [], shots = process.env.SHOTS;
   const open = async (mode, size, hash = '') => {
     const c = await b.newContext({ viewport: size, ...(mode === 'calm' ? { reducedMotion: 'reduce' } : {}) }); c.setDefaultTimeout(6000); const p = await c.newPage();
@@ -30,8 +30,7 @@ const fake = mode => {
 
   // 1. Điện thoại, có micro: trọn bài đầu
   const full = async () => {
-  let p = await open('ok', phone); await shot(p, 'chao'); await tap(p, 'Bỏ qua'); await p.waitForTimeout(200); await shot(p, 'ban-do-dt'); await fits(p, 'bản đồ');
-  await p.getByRole('link', { name: 'Học bài tiếp' }).click(); await tap(p, 'Bật micro');
+  let p = await open('ok', phone); await p.getByRole('link', { name: 'Luyện nói' }).click(); await shot(p, 'luyen-noi'); await p.getByRole('link', { name: /Giới thiệu bản thân/ }).click(); await tap(p, 'Bật micro');
   const L = LESSONS[0];
   for (let s = 0; s < 3; s++) for (let i = 0; i < 5; i++) {
     const miss = s === 1 && i === 1; // một câu nói sai ở bước che chữ
@@ -56,8 +55,7 @@ const fake = mode => {
   }
   await p.getByRole('heading', { name: /Xong bài/ }).waitFor(); await shot(p, 'xong');
   let s = await st(p); assert.deepEqual(s.done, [L.id]); assert.equal(Object.keys(s.cards).length, 5); assert.equal(s.cards['gioi-thieu-2'].lapses, 1); assert.equal(s.mine['gioi-thieu-1'][0], 'Mai');
-  await p.getByRole('link', { name: 'Về bản đồ' }).click(); await p.waitForTimeout(2200); assert.equal(await p.locator('.stop.done').count(), 1); await shot(p, 'meo-di');
-  await p.getByRole('link', { name: 'Kho câu' }).click(); await p.getByRole('searchbox').fill('dang tim'); assert.equal(await p.locator('.bank li').count(), 1); await shot(p, 'kho');
+  await p.getByRole('link', { name: 'Về Luyện nói' }).click(); await p.locator('.tick').first().waitFor(); assert.equal(await p.locator('.tick').count(), 1); await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('dang tim'); assert.equal(await p.locator('.bank li').count(), 1); await shot(p, 'kho');
   // Back khi đang nghe: micro phải tắt
   await p.getByRole('link', { name: 'Nói lại' }).click(); await p.evaluate(() => { window.__say = 'WAIT'; window.__log.length = 0; }); await p.getByRole('button', { name: 'Bấm để nói' }).click(); await p.goBack(); await p.getByRole('searchbox').waitFor();
   assert.ok((await p.evaluate(() => window.__log)).includes('abort'));
@@ -66,7 +64,7 @@ const fake = mode => {
   const [dl] = await Promise.all([p.waitForEvent('download'), tap(p, 'Lưu file tiến độ')]); const file = await dl.path(), before = await st(p);
   await p.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{hỏng') }); await p.getByText('File này không đọc được').waitFor(); assert.deepEqual(await st(p), before);
   const p2 = await open('ok', desk, '#/caidat'); p2.on('dialog', d => d.accept()); await p2.locator('input[type=file]').setInputFiles({ name: 'm.json', mimeType: 'application/json', buffer: fs.readFileSync(file) }); await p2.getByText('Đã nhập tiến độ').waitFor(); assert.deepEqual(await st(p2), before);
-  await p2.goto(url + '#/'); await p2.waitForTimeout(300); await shot(p2, 'ban-do-mt'); await fits(p2, 'bản đồ máy tính');
+  await p2.goto(url + '#/'); await p2.waitForTimeout(300); await fits(p2, 'bản đồ máy tính');
   // File nhập chứa mã độc: chỉ hiện thành chữ
   const evil = JSON.parse(fs.readFileSync(file)), x = '<img src=x onerror="window.__hacked=1">'; evil.state.mine['gioi-thieu-1'] = [x]; evil.state.progress = { 'gioi-thieu': { step: 2, index: 0 } }; evil.state.done.push(x);
   await p2.goto(url + '#/caidat'); await p2.locator('input[type=file]').setInputFiles({ name: 'e.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(evil)) }); await p2.waitForTimeout(200); await p2.goto(url + '#/bai/gioi-thieu');
@@ -77,27 +75,62 @@ const fake = mode => {
   };
   // 2. Không có micro: trọn bài bằng tự chấm
   const noMic = async () => {
-  let p = await open('nomic', desk, '#/bai/gioi-thieu'); await tap(p, 'Bỏ qua');
-  for (let i = 0; i < 5; i++) await tap(p, 'Mình nói xong rồi');
+  let p = await open('nomic', desk, '#/bai/gioi-thieu'); for (let i = 0; i < 5; i++) await tap(p, 'Mình nói xong rồi');
   for (let i = 0; i < 5; i++) { await tap(p, 'Xem câu và tự chấm'); if (!i) await shot(p, 'tu-cham-mt'); await tap(p, i ? 'Nhớ' : 'Chưa nhớ'); }
   for (let i = 0; i < 5; i++) await tap(p, 'Mình nói xong rồi');
   for (let i = 0; i < 2; i++) { await tap(p, 'Mình trả lời xong rồi'); await tap(p, 'Ổn rồi'); }
   await p.getByRole('heading', { name: /Xong bài/ }).waitFor(); assert.equal((await st(p)).cards['gioi-thieu-1'].lapses, 1);
-  await p.goto(url + '#/5phut'); for (let i = 0; i < 5; i++) { await tap(p, 'Xem câu và tự chấm'); await tap(p, 'Nhớ'); } await p.getByRole('heading', { name: 'Xong rồi!' }).waitFor();
+  await p.goto(url + '#/onnoi'); for (let i = 0; i < 5; i++) { await tap(p, 'Xem câu và tự chấm'); await tap(p, 'Nhớ'); } await p.getByRole('heading', { name: 'Xong rồi!' }).waitFor();
 
   };
   // 3. Bị chặn micro, không có giọng đọc, chỉ 5 phút lần đầu, kiểm tra 6 câu
   const trouble = async () => {
-  let p = await open('denied', phone); await tap(p, 'Bỏ qua'); await p.getByRole('link', { name: 'Chỉ 5 phút' }).click(); await tap(p, 'Bật micro'); await p.getByRole('button', { name: 'Bấm để nói' }).click(); await p.getByText('đang chặn micro').waitFor();
-  for (let i = 0; i < 5; i++) await tap(p, 'Mình nói xong rồi'); await p.getByRole('heading', { name: 'Khởi động xong!' }).waitFor(); assert.deepEqual((await st(p)).progress['gioi-thieu'], { step: 1, index: 0 });
-  p = await open('novoice', phone); await p.getByRole('link', { name: 'Kiểm tra 6 câu' }).click(); await p.getByText('chưa có giọng đọc').waitFor(); await p.locator('.stop').first().waitFor();
+  let p = await open('denied', phone, '#/bai/gioi-thieu'); await tap(p, 'Bật micro'); await p.getByRole('button', { name: 'Bấm để nói' }).click(); await p.getByText('đang chặn micro').waitFor(); await p.getByRole('button', { name: 'Mình nói xong rồi' }).waitFor();
+  p = await open('novoice', phone, '#/hoc/mot-ngay/nghe'); await tap(p, 'Bỏ qua'); await p.getByRole('heading', { name: 'Xong phần nghe và gõ lại' }).waitFor();
   p = await open('nomic', phone, '#/kiemtra'); for (let i = 0; i < 6; i++) { await tap(p, 'Xem câu và tự chấm'); await tap(p, i < 5 ? 'Nhắc đúng' : 'Chưa đúng'); } await p.getByText('Nhắc đúng 5/6 câu').waitFor(); assert.equal((await st(p)).level, 3);
   };
   // 4. Màn hình hẹp, giảm chuyển động, link lạ
   const narrow = async () => {
-  let p = await open('calm', { width: 320, height: 568 }); await tap(p, 'Bỏ qua'); await fits(p, '320'); await shot(p, 'hep'); await p.goto(url + '#/bai/khong-co'); await p.locator('.stop').first().waitFor();
+  let p = await open('calm', { width: 320, height: 568 }); await fits(p, '320'); await shot(p, 'hep'); await p.goto(url + '#/bai/khong-co'); await p.getByRole('heading', { name: 'Luyện nói' }).waitFor(); await p.goto(url + '#/hoc/khong-co/tu'); await p.locator('.stop').first().waitFor();
+  for (const u of UNITS) for (const part of ['', 'tu', 'ngu-phap', 'doc', 'nghe', 'viet']) { await p.goto(url + `#/hoc/${u.id}/${part}`); await p.locator('.lesson').waitFor(); await fits(p, u.id + part); }
+  for (const x of ['noi', 'them', 'kho', 'caidat']) { await p.goto(url + '#/' + x); await p.locator('h1').waitFor(); await fits(p, x); }
   for (const l of LESSONS) { await p.goto(url + '#/bai/' + l.id); await p.locator('.card').waitFor(); await fits(p, l.id); }
   };
-  await Promise.all([full(), noMic(), trouble(), narrow()]);
+  // 5. Khóa chính: trọn một bài, có trả lời sai
+  const course = async () => {
+  const p = await open('ok', phone), u = UNITS[0], type = async t => { await p.locator('.answer input').fill(t); await tap(p, 'Kiểm tra'); };
+  await p.waitForTimeout(200); await shot(p, 'ban-do-dt'); await fits(p, 'bản đồ'); await p.getByRole('link', { name: 'Học bài tiếp' }).click(); await shot(p, 'bai'); await p.getByRole('link', { name: 'Bắt đầu' }).click();
+  await shot(p, 'tu-moi');
+  let wrong = 0, n = 0;
+  while (!(await p.getByRole('heading', { name: 'Xong phần từ mới' }).count())) {
+    assert.ok(++n < 20, 'phần từ mới không kết thúc');
+    if (await p.locator('.answer input').count()) {
+      const vi = await p.locator('.card > .vi.big').innerText(), w = u.words.find(x => x.vi === vi), want = w.en.match(/\{[^}]+\}/g).map(x => x.slice(1, -1)).join(' ');
+      const bad = w.word === 'routine' && !wrong;
+      if (bad) { wrong++; await type('rutine'); await p.locator('.bad').waitFor(); await shot(p, 'tu-sai'); } else { await type(want.toUpperCase()); await p.locator('.good').waitFor(); }
+      await p.locator('.answer').getByRole('button', { name: 'Tiếp' }).click();
+    } else await tap(p, 'Tiếp');
+  }
+  assert.equal(n, 17, '8 xem, 8 nhớ, 1 lại'); assert.equal((await st(p)).cards['tu-mot-ngay-1'].lapses, 1);
+  await p.getByRole('link', { name: 'Học tiếp: Ngữ pháp' }).click(); await shot(p, 'ngu-phap'); await tap(p, 'Làm 5 câu');
+  for (const [i, t] of u.grammar.tasks.entries()) {
+    if (t.options) await p.locator('.option', { hasText: new RegExp(`^${(i === 0 ? t.options[1] : t.options[0])}$`) }).click(); else await type(t.answers.at(-1));
+    await p.locator(i === 0 ? '.verdict.bad' : '.verdict.good').waitFor(); if (i === 0) await shot(p, 'chon-sai'); await tap(p, 'Tiếp');
+  }
+  await p.getByText('Đúng 4/5 câu').waitFor(); await p.getByRole('link', { name: 'Học tiếp: Đọc hiểu' }).click(); await shot(p, 'doc');
+  await p.evaluate(() => { __log.length = 0; }); await tap(p, 'Nghe cả bài'); await p.waitForFunction(() => __log.filter(x => x.startsWith('say')).length >= 12);
+  await tap(p, 'Trả lời 3 câu hỏi');
+  for (const q of u.reading.questions) { await p.locator('.option', { hasText: q.options[0] }).click(); await p.locator('.good').waitFor(); await tap(p, 'Tiếp'); }
+  await p.getByRole('link', { name: /Học tiếp: Nghe/ }).click();
+  for (const [i, [en]] of u.dictation.entries()) { assert.equal(await p.getByText(en).count(), 0); if (i) await type(en); else await tap(p, 'Không biết'); if (!i) await shot(p, 'nghe'); await tap(p, 'Tiếp'); }
+  await p.getByText('Nghe đúng 3/4 câu').waitFor(); await p.getByRole('link', { name: 'Học tiếp: Viết ngắn' }).click();
+  await tap(p, 'Soát bài'); await p.getByText('Viết thử một câu').waitFor(); await p.locator('textarea').fill(u.writing.sample); await tap(p, 'Soát bài'); await p.getByText('Từ của bài bạn đã dùng').waitFor(); await shot(p, 'viet');
+  await p.reload(); assert.equal(await p.locator('textarea').inputValue(), u.writing.sample); await tap(p, 'Soát bài'); await tap(p, 'Xong phần này');
+  await p.getByRole('heading', { name: /Xong bài/ }).waitFor(); await p.getByRole('link', { name: 'Về bản đồ' }).click(); await p.waitForTimeout(2100); assert.equal(await p.locator('.stop.done').count(), 1); await shot(p, 'meo-di');
+  await p.getByRole('link', { name: 'Chỉ 5 phút' }).click(); await p.getByText('1/5').waitFor(); for (let i = 0; i < 5; i++) { if (await p.locator('.option').count()) await p.locator('.option').first().click(); else await tap(p, 'Không biết'); await tap(p, 'Tiếp'); } await p.getByRole('heading', { name: 'Xong rồi!' }).waitFor();
+  await p.goto(url + '#/them'); await shot(p, 'them'); await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('kiet suc'); assert.equal(await p.locator('.bank li').count(), 1);
+  const d = await open('ok', desk, '#/'); await d.waitForTimeout(300); await shot(d, 'ban-do-mt'); await d.goto(url + '#/hoc/mot-ngay/doc'); await d.waitForTimeout(100); await shot(d, 'doc-mt');
+  };
+  await Promise.all([course(), full(), noMic(), trouble(), narrow()]);
   assert.deepEqual(errors, []); console.log('E2E đạt'); await b.close(); server.close();
 })().catch(e => { console.error(e); process.exit(1); });

@@ -1,0 +1,463 @@
+// Khóa học chính. Toàn bộ nội dung tự soạn, không chép từ sách.
+// Thêm bài: chép một khối vào chặng. Không đổi id sau khi đã dùng, vì tiến độ lưu theo id.
+// Từ mới: {dạng cần điền} trong ví dụ. Bài tập chọn: đáp án đúng luôn viết đầu tiên, app tự xáo.
+const W = (word, vi, en, exVi) => ({ word, vi, en, exVi });
+const C = (q, options, why) => ({ q, options, why });
+const F = (q, answers, why) => ({ q, answers, why });
+
+export const COURSE = [
+  { id: 'lang', name: 'Làng Khởi Hành', lessons: [
+    { id: 'mot-ngay', title: 'Một ngày của tôi', talk: 'gioi-thieu',
+      words: [
+        W('routine', 'thói quen, nếp sinh hoạt hằng ngày', 'My morning {routine} is very simple.', 'Nếp sinh hoạt buổi sáng của tôi rất đơn giản.'),
+        W('commute', 'đi lại giữa nhà và chỗ làm', 'I {commute} by bus every day.', 'Tôi đi làm bằng xe buýt mỗi ngày.'),
+        W('hardly ever', 'hầu như không bao giờ', 'She {hardly ever} drinks coffee.', 'Cô ấy hầu như không bao giờ uống cà phê.'),
+        W('chore', 'việc nhà', 'Washing the dishes is my least favorite {chore}.', 'Rửa bát là việc nhà tôi ít thích nhất.'),
+        W('run errands', 'đi làm mấy việc vặt bên ngoài', 'I usually {run errands} on Saturday.', 'Tôi thường đi làm việc vặt vào thứ Bảy.'),
+        W('exhausted', 'kiệt sức', 'I was {exhausted} after the long trip.', 'Tôi kiệt sức sau chuyến đi dài.'),
+        W('take a break', 'nghỉ một lát', 'Let’s {take a break} for ten minutes.', 'Mình nghỉ mười phút nhé.'),
+        W('currently', 'hiện đang, hiện tại', 'He is {currently} living with his parents.', 'Hiện anh ấy đang sống với bố mẹ.'),
+      ],
+      grammar: { title: 'Hiện tại đơn và hiện tại tiếp diễn',
+        points: [
+          ['Hiện tại đơn: thói quen, sự thật, lịch cố định.', 'I work from Monday to Friday.'],
+          ['Hiện tại tiếp diễn (am/is/are + V-ing): việc đang xảy ra lúc này, hoặc chỉ tạm thời.', 'I am working from home this week.'],
+          ['Động từ chỉ trạng thái như know, want, like, need thường không thêm -ing.', 'I need some help.'],
+        ],
+        tasks: [
+          C('She usually ___ home at six.', ['gets', 'is getting', 'get'], '“Usually” cho thấy đây là thói quen, chủ ngữ “she” nên thêm -s.'),
+          C('Be quiet, please. The baby ___.', ['is sleeping', 'sleeps', 'sleep'], 'Việc đang xảy ra ngay lúc nói.'),
+          F('He ___ (not / like) spicy food.', ["doesn't like", 'does not like'], '“Like” là động từ trạng thái, dùng hiện tại đơn: doesn’t + nguyên mẫu.'),
+          F('We ___ (stay) with my aunt this month.', ['are staying'], '“This month” cho thấy việc tạm thời, nên dùng are + V-ing.'),
+          C('What ___ to do today?', ['do you want', 'are you wanting', 'you want'], '“Want” không dùng dạng -ing, và câu hỏi cần trợ động từ “do”.'),
+        ] },
+      reading: { title: 'Two different mornings', text: [
+        'Mai works in a small office in the city. Her {routine} never changes. She gets up at six, makes coffee and does one {chore} before work. Then she {commutes} by bus for forty minutes. She {hardly ever} drives because parking is expensive.',
+        'This month, however, is different. Her office is closed for repairs, so Mai is {currently} working from home. She gets up at seven and starts work in her kitchen. At eleven she {takes a break} and walks around the lake.',
+        'You may think she has more free time now, but that is not true. She {runs errands} for her mother at lunch, and she often answers messages until late. “I don’t travel anymore,” she says, “but I am still {exhausted} at the end of the day.”'],
+        questions: [
+          C('Why does Mai hardly ever drive to work?', ['Parking costs a lot.', 'She does not have a license.', 'The office is near her house.'], 'Bài viết: “because parking is expensive”.'),
+          C('Why is she working from home?', ['Her office is being repaired.', 'She changed her job.', 'Her mother is sick.'], '“Her office is closed for repairs”.'),
+          C('How does Mai feel at the end of the day?', ['Very tired', 'Relaxed', 'Bored'], '“Exhausted” nghĩa là kiệt sức.'),
+        ] },
+      dictation: [
+        ['I hardly ever take the bus.', 'Tôi hầu như không bao giờ đi xe buýt.'],
+        ['She is currently looking for a new apartment.', 'Hiện cô ấy đang tìm căn hộ mới.'],
+        ['We take a break at eleven every day.', 'Ngày nào chúng tôi cũng nghỉ lúc mười một giờ.'],
+        ['He is running errands, so he is not at home.', 'Anh ấy đang đi làm việc vặt nên không có ở nhà.'],
+      ],
+      writing: { prompt: 'Kể một ngày bình thường của bạn, và một điều đang khác đi trong tuần này.', starters: ['I usually …', 'I hardly ever …', 'This week, I am …'],
+        sample: 'I usually get up at seven and do a few chores. I hardly ever eat breakfast. After lunch, I run errands or study. This week, I am helping my brother with his shop, so I am exhausted in the evening.' } },
+
+    { id: 'dem-mat-dien', title: 'Đêm mất điện', talk: 'viec-hoc',
+      words: [
+        W('suddenly', 'đột nhiên', 'It {suddenly} started to rain.', 'Trời đột nhiên đổ mưa.'),
+        W('go out', 'tắt (đèn, lửa)', 'The lights {went out} at nine.', 'Đèn tắt lúc chín giờ.'),
+        W('neighbor', 'hàng xóm', 'Our {neighbor} has two dogs.', 'Hàng xóm của chúng tôi có hai con chó.'),
+        W('candle', 'nến', 'She lit a {candle} on the table.', 'Cô ấy thắp một cây nến trên bàn.'),
+        W('realize', 'nhận ra', 'Did you {realize} it was so late?', 'Bạn có nhận ra là đã muộn thế không?'),
+        W('share', 'chia sẻ, dùng chung', 'We {share} a kitchen with two other people.', 'Chúng tôi dùng chung bếp với hai người khác.'),
+        W('frightened', 'sợ hãi', 'The {frightened} cat hid under the bed.', 'Con mèo sợ hãi trốn dưới gầm giường.'),
+        W('end up', 'rốt cuộc lại', 'We may {end up} staying at home.', 'Có khi rốt cuộc chúng ta lại ở nhà.'),
+      ],
+      grammar: { title: 'Quá khứ đơn và quá khứ tiếp diễn',
+        points: [
+          ['Quá khứ đơn: việc đã xảy ra và kết thúc.', 'The lights went out at nine.'],
+          ['Quá khứ tiếp diễn (was/were + V-ing): việc đang diễn ra tại một lúc trong quá khứ.', 'I was cooking dinner at nine.'],
+          ['Ghép hai thì: việc dài đang diễn ra thì việc ngắn xen vào.', 'I was cooking when the lights went out.'],
+        ],
+        tasks: [
+          C('I ___ a shower when you called.', ['was taking', 'took', 'am taking'], 'Việc đang diễn ra thì cuộc gọi xen vào.'),
+          C('We ___ that movie last week.', ['saw', 'were seeing', 'have seen'], '“Last week” là lúc đã kết thúc, dùng quá khứ đơn.'),
+          F('They ___ (not / hear) the phone last night.', ["didn't hear", 'did not hear'], 'Phủ định quá khứ: didn’t + nguyên mẫu.'),
+          F('What ___ you ___ (do) at ten last night? Gõ hai từ còn thiếu.', ['were doing'], 'Hỏi việc đang diễn ra tại một thời điểm: were you doing.'),
+          C('While he ___, someone knocked on the door.', ['was reading', 'read', 'reads'], '“While” thường đi với việc đang kéo dài.'),
+        ] },
+      reading: { title: 'When the lights went out', text: [
+        'Last Friday, I was watching a movie when the lights {went out}. The whole street was dark. I looked for a {candle}, but I could not find one anywhere.',
+        'Then I heard someone at the door. It was my {neighbor}, Mrs. Ha. She was holding a small lamp. Her little grandson was standing behind her, and he looked {frightened}. “Do you want to {share} our light?” she asked.',
+        'We sat outside and talked. She told me stories about our street forty years ago. While we were eating fruit, more people came out of their houses. {Suddenly}, the street felt like a party.',
+        'The power came back at eleven, but nobody went inside. That night, I {realized} that I knew almost none of these people. We {ended up} talking until midnight.'],
+        questions: [
+          C('What was the writer doing when it went dark?', ['Watching a movie', 'Eating fruit', 'Looking for a lamp'], '“I was watching a movie when the lights went out.”'),
+          C('Why did Mrs. Ha come to the door?', ['To offer some light', 'To ask for a candle', 'To complain about noise'], 'Bà hỏi: “Do you want to share our light?”'),
+          C('What did the writer learn that night?', ['They did not really know their neighbors.', 'The street was dangerous.', 'Power cuts are common.'], '“I knew almost none of these people.”'),
+        ] },
+      dictation: [
+        ['I was sleeping when it suddenly started to rain.', 'Tôi đang ngủ thì trời đột nhiên đổ mưa.'],
+        ['My neighbor was holding a candle.', 'Hàng xóm của tôi đang cầm một cây nến.'],
+        ['We ended up sharing a taxi.', 'Rốt cuộc chúng tôi đi chung taxi.'],
+        ['I realized that I was wrong.', 'Tôi nhận ra là mình sai.'],
+      ],
+      writing: { prompt: 'Kể một chuyện bất ngờ từng xảy ra với bạn. Lúc đó bạn đang làm gì?', starters: ['I was … when …', 'Suddenly, …', 'In the end, we ended up …'],
+        sample: 'Last month, I was walking home when it suddenly started to rain. I realized I did not have a coat. A neighbor saw me and shared her umbrella. We ended up drinking tea at her house.' } },
+
+    { id: 'trai-nghiem', title: 'Bạn đã từng chưa?', talk: 'so-thich',
+      words: [
+        W('experience', 'trải nghiệm, kinh nghiệm', 'It was an {experience} I will never forget.', 'Đó là trải nghiệm tôi sẽ không bao giờ quên.'),
+        W('recipe', 'công thức nấu ăn', 'This {recipe} is easy to follow.', 'Công thức này dễ làm theo.'),
+        W('give up', 'bỏ cuộc', 'Don’t {give up} after one mistake.', 'Đừng bỏ cuộc sau một lần sai.'),
+        W('improve', 'cải thiện, tiến bộ', 'My English will {improve} if I read more.', 'Tiếng Anh của tôi sẽ tiến bộ nếu đọc nhiều hơn.'),
+        W('proud of', 'tự hào về', 'Her parents are {proud of} her.', 'Bố mẹ tự hào về cô ấy.'),
+        W('burn', 'làm cháy, làm bỏng', 'Be careful not to {burn} the rice.', 'Cẩn thận kẻo làm cháy cơm.'),
+        W('try out', 'thử (cái mới)', 'I want to {try out} that new app.', 'Tôi muốn thử ứng dụng mới đó.'),
+        W('so far', 'cho tới giờ', 'We have finished two lessons {so far}.', 'Cho tới giờ chúng ta đã xong hai bài.'),
+      ],
+      grammar: { title: 'Hiện tại hoàn thành và quá khứ đơn',
+        points: [
+          ['Hiện tại hoàn thành (have/has + V3): trải nghiệm không nói rõ lúc nào.', 'I have tried Indian food.'],
+          ['Cũng dùng cho việc bắt đầu trước đây và còn tiếp diễn, với for và since.', 'I have lived here for three years.'],
+          ['Có thời gian đã kết thúc như yesterday, in 2020 thì dùng quá khứ đơn.', 'I tried Indian food last week.'],
+        ],
+        tasks: [
+          C('I ___ to Japan twice.', ['have been', 'went', 'am'], 'Trải nghiệm, không nói lúc nào.'),
+          C('She ___ here since 2020.', ['has worked', 'works', 'worked'], '“Since 2020” và vẫn còn làm, dùng hiện tại hoàn thành.'),
+          F('We ___ (visit) my uncle yesterday.', ['visited'], '“Yesterday” là thời gian đã kết thúc.'),
+          F('He ___ (not / finish) his homework yet.', ["hasn't finished", 'has not finished'], '“Yet” trong câu phủ định đi với hiện tại hoàn thành.'),
+          C('I have known her ___ ten years.', ['for', 'since', 'from'], '“For” + khoảng thời gian, “since” + mốc bắt đầu.'),
+        ] },
+      reading: { title: 'Fifty dinners', text: [
+        'In January, Long decided to {try out} fifty new dishes in one year. He had almost no cooking {experience}. “I only knew how to boil eggs,” he says.',
+        'He has cooked thirty-two dishes {so far}. Some were terrible. In February, he {burned} a pot of soup, and his whole apartment smelled for three days. He nearly {gave up}.',
+        'A friend gave him some good advice: read the whole {recipe} before you start. Since then, his cooking has {improved} a lot. He has also learned to shop better, so he spends less money on food.',
+        'Last weekend, Long cooked dinner for six people, and nobody left any food on their plate. “It wasn’t perfect,” he says, “but I’m {proud of} it.” He still hasn’t made a cake. That one, he says, can wait until December.'],
+        questions: [
+          C('How many new dishes has Long cooked?', ['Thirty-two', 'Fifty', 'Six'], '“He has cooked thirty-two dishes so far.” Năm mươi là mục tiêu.'),
+          C('What helped him improve?', ['Reading the recipe first', 'Taking a class', 'Buying a new pot'], 'Lời khuyên: “read the whole recipe before you start”.'),
+          C('What has he not made yet?', ['A cake', 'Soup', 'Eggs'], '“He still hasn’t made a cake.”'),
+        ] },
+      dictation: [
+        ['I have never tried this recipe.', 'Tôi chưa từng thử công thức này.'],
+        ['She has improved a lot so far.', 'Cho tới giờ cô ấy đã tiến bộ nhiều.'],
+        ['He burned the rice yesterday.', 'Hôm qua anh ấy làm cháy cơm.'],
+        ['I am proud of you for not giving up.', 'Tôi tự hào vì bạn không bỏ cuộc.'],
+      ],
+      writing: { prompt: 'Kể một điều bạn đã học được, và một điều bạn chưa từng thử.', starters: ['I have learned …', 'So far, I have …', 'I have never …'],
+        sample: 'I have learned to cook a few dishes. My first recipe was fried rice, and I burned it. I didn’t give up, and I have improved so far. I have never tried making a cake.' } },
+
+    { id: 'ke-hoach', title: 'Kế hoạch cuối tuần', talk: 'noi-lai',
+      words: [
+        W('look forward to', 'mong chờ', 'I {look forward to} meeting you.', 'Tôi mong được gặp bạn.'),
+        W('book', 'đặt trước', 'We need to {book} a room today.', 'Chúng ta cần đặt phòng hôm nay.'),
+        W('forecast', 'dự báo (thời tiết)', 'The weather {forecast} says it will be hot.', 'Dự báo thời tiết nói trời sẽ nóng.'),
+        W('pack', 'xếp đồ vào túi', 'Don’t forget to {pack} your charger.', 'Đừng quên xếp cục sạc vào túi.'),
+        W('instead', 'thay vào đó', 'It’s closed. Let’s go to the park {instead}.', 'Chỗ đó đóng cửa rồi. Mình ra công viên thay vậy.'),
+        W('cancel', 'hủy', 'They had to {cancel} the trip.', 'Họ phải hủy chuyến đi.'),
+        W('just in case', 'phòng khi cần', 'Bring some water, {just in case}.', 'Mang theo ít nước, phòng khi cần.'),
+        W('pick up', 'đón (ai đó)', 'I’ll {pick up} my sister at five.', 'Tôi sẽ đón em gái lúc năm giờ.'),
+      ],
+      grammar: { title: 'Nói về tương lai',
+        points: [
+          ['Be going to: ý định có từ trước, hoặc đoán dựa trên dấu hiệu đang thấy.', 'I’m going to visit my grandmother this weekend.'],
+          ['Hiện tại tiếp diễn: lịch đã hẹn, đã đặt.', 'We’re leaving at seven tomorrow.'],
+          ['Will: quyết định ngay lúc nói, lời hứa, hoặc dự đoán.', 'It’s cold. I’ll close the window.'],
+        ],
+        tasks: [
+          C('The phone is ringing. I ___ it!', ["'ll get", "'m going to get", 'get'], 'Quyết định ngay lúc nói nên dùng will.'),
+          C('Look at those clouds! It ___.', ["'s going to rain", 'rains', 'is raining'], 'Dự đoán dựa trên dấu hiệu đang thấy.'),
+          C('I ___ the dentist at 3 p.m. tomorrow. I made an appointment.', ["'m seeing", 'see', 'saw'], 'Lịch đã hẹn, dùng hiện tại tiếp diễn.'),
+          F('I promise I ___ (not / be) late. Viết đầy đủ hoặc rút gọn.', ["won't be", 'will not be'], 'Lời hứa: will not / won’t + nguyên mẫu.'),
+          F('She has bought a guitar. She ___ (learn) to play it. Dùng “be going to”.', ['is going to learn'], 'Ý định có sẵn: is going to + nguyên mẫu.'),
+        ] },
+      reading: { title: 'A change of plan', text: [
+        'Hi Nam,',
+        'I’m really {looking forward to} Saturday! I have {booked} two rooms at the guest house near the beach. We’re leaving at seven, so I’ll {pick you up} at half past six. Please don’t be late this time!',
+        'There is one small problem. I checked the {forecast}, and it’s going to rain on Sunday. We don’t need to {cancel} the trip, but we can’t go to the island on Sunday. I think we should visit the old town {instead}. There’s a small museum, and the coffee there is great.',
+        'Can you {pack} some games, {just in case}? I’m going to bring my speaker and some snacks. Let me know if you need anything.',
+        'See you soon,', 'Vy'],
+        questions: [
+          C('What time will Vy come to Nam’s place?', ['6:30', '7:00', '7:30'], '“I’ll pick you up at half past six.” Bảy giờ là lúc khởi hành.'),
+          C('What will they probably do on Sunday?', ['Visit the old town', 'Go to the island', 'Go home early'], 'Trời mưa nên đổi sang khu phố cổ.'),
+          C('What does Vy ask Nam to bring?', ['Games', 'A speaker', 'Snacks'], 'Loa và đồ ăn vặt là Vy mang.'),
+        ] },
+      dictation: [
+        ["I'm looking forward to the weekend.", 'Tôi đang mong tới cuối tuần.'],
+        ["We'll pick you up at eight.", 'Chúng tôi sẽ đón bạn lúc tám giờ.'],
+        ['They are going to cancel the meeting.', 'Họ định hủy cuộc họp.'],
+        ['Pack a coat, just in case it rains.', 'Xếp theo áo khoác phòng khi trời mưa.'],
+      ],
+      writing: { prompt: 'Viết tin nhắn rủ một người bạn đi chơi cuối tuần này.', starters: ['Are you free on …?', 'I’m going to …', 'If it rains, we can … instead.'],
+        sample: 'Hi Lan, are you free on Sunday? I’m going to visit the new market, and I’m looking forward to the food there. I’ll pick you up at nine. Bring an umbrella, just in case. If it rains, we can go to a café instead.' } },
+
+    { id: 'lua-chon', title: 'Mua mới hay sửa lại?', talk: 'diem-manh',
+      words: [
+        W('afford', 'đủ tiền mua', 'I can’t {afford} a new laptop.', 'Tôi không đủ tiền mua laptop mới.'),
+        W('repair', 'sửa chữa', 'Can you {repair} this old radio?', 'Bạn sửa được cái đài cũ này không?'),
+        W('last', 'dùng được, kéo dài', 'These shoes will {last} for years.', 'Đôi giày này sẽ dùng được nhiều năm.'),
+        W('worth', 'đáng, đáng giá', 'The museum is {worth} a visit.', 'Bảo tàng đó đáng đến thăm.'),
+        W('choice', 'lựa chọn', 'You made the right {choice}.', 'Bạn đã lựa chọn đúng.'),
+        W('throw away', 'vứt đi', 'Don’t {throw away} that box.', 'Đừng vứt cái hộp đó.'),
+        W('reliable', 'đáng tin, ít hỏng', 'My old motorbike is still very {reliable}.', 'Xe máy cũ của tôi vẫn rất ít hỏng.'),
+        W('save up', 'để dành tiền', 'I need to {save up} for a new phone.', 'Tôi cần để dành tiền mua điện thoại mới.'),
+      ],
+      grammar: { title: 'So sánh',
+        points: [
+          ['Từ ngắn thêm -er/-est, từ dài dùng more/the most.', 'This one is cheaper, but that one is more useful.'],
+          ['Bất quy tắc: good → better → the best, bad → worse → the worst.', 'It’s the best choice.'],
+          ['So sánh bằng: as … as. Không bằng: not as … as.', 'The old phone is not as fast as the new one.'],
+        ],
+        tasks: [
+          C('This bag is ___ than mine.', ['heavier', 'more heavy', 'heaviest'], '“Heavy” hai âm tiết, tận cùng -y: đổi thành -ier.'),
+          C('It’s ___ film I have ever seen.', ['the worst', 'the baddest', 'worse'], '“Bad” đổi bất quy tắc, và so sánh nhất cần “the”.'),
+          F('My room is not as big ___ yours.', ['as'], 'Cấu trúc: not as … as.'),
+          F('English is ___ (easy) than I thought.', ['easier'], '“Easy” đổi thành “easier”.'),
+          C('The new model is ___ expensive than the old one.', ['much more', 'very more', 'much'], 'Nhấn mạnh so sánh hơn bằng “much”, không dùng “very”.'),
+        ] },
+      reading: { title: 'The phone doctor', text: [
+        'Mr. Binh has a tiny shop between two big stores. The stores sell the newest phones. Mr. Binh {repairs} the old ones.',
+        '“People {throw away} good phones every day,” he says. “Often, only the battery is dead. A new battery is much cheaper than a new phone, and the phone will {last} for two or three more years.”',
+        'His customers have different reasons. Some can’t {afford} a new model. Others say their old phone is more {reliable} than the new ones. One student is {saving up} for a trip, and she thinks a new phone isn’t {worth} the money.',
+        'Mr. Binh is honest, too. Sometimes a repair costs almost as much as a new phone. “Then I tell them to buy a new one,” he says. “I want people to make the best {choice}, not the most expensive one.”'],
+        questions: [
+          C('What problem do many old phones have?', ['A dead battery', 'A broken screen', 'Not enough memory'], '“Often, only the battery is dead.”'),
+          C('Why doesn’t the student want a new phone?', ['She is saving for a trip.', 'She does not like phones.', 'Hers is brand new.'], 'Cô ấy đang để dành tiền đi du lịch.'),
+          C('When does Mr. Binh tell people to buy a new phone?', ['When a repair is too expensive', 'When they are students', 'When the phone is two years old'], 'Khi tiền sửa gần bằng tiền mua mới.'),
+        ] },
+      dictation: [
+        ['This one is cheaper and more reliable.', 'Cái này rẻ hơn và ít hỏng hơn.'],
+        ["I can't afford the best model.", 'Tôi không đủ tiền mua mẫu tốt nhất.'],
+        ["Don't throw it away. We can repair it.", 'Đừng vứt đi. Chúng ta sửa được.'],
+        ["It's not as expensive as I thought.", 'Nó không đắt như tôi nghĩ.'],
+      ],
+      writing: { prompt: 'So sánh hai món đồ, hai quán ăn hoặc hai nơi bạn biết. Bạn chọn cái nào?', starters: ['… is cheaper than …', '… is not as … as …', 'I think … is the best choice because …'],
+        sample: 'My old laptop is slower than my brother’s, but it is more reliable. A new one is not worth the money right now. I can’t afford it, so I am saving up. Repairing the old one is the best choice.' } },
+  ] },
+  { id: 'rung', name: 'Rừng Công Việc', lessons: [
+    { id: 'neu-nhu', title: 'Nếu như…', talk: 'tell-me',
+      words: [
+        W('offer', 'lời mời, đề nghị', 'She got a job {offer} yesterday.', 'Hôm qua cô ấy nhận được lời mời làm việc.'),
+        W('salary', 'lương', 'The {salary} is higher here.', 'Lương ở đây cao hơn.'),
+        W('turn down', 'từ chối', 'Why did you {turn down} the job?', 'Sao bạn lại từ chối công việc đó?'),
+        W('regret', 'hối tiếc', 'You won’t {regret} it.', 'Bạn sẽ không hối tiếc đâu.'),
+        W('opportunity', 'cơ hội', 'This is a great {opportunity} to learn.', 'Đây là cơ hội tuyệt vời để học hỏi.'),
+        W('depend on', 'phụ thuộc vào', 'The price will {depend on} the size.', 'Giá sẽ phụ thuộc vào kích cỡ.'),
+        W('move', 'chuyển nhà, chuyển chỗ', 'They will {move} to Hanoi next year.', 'Năm sau họ sẽ chuyển ra Hà Nội.'),
+        W('advice', 'lời khuyên', 'Can you give me some {advice}?', 'Bạn cho tôi vài lời khuyên được không?'),
+      ],
+      grammar: { title: 'Câu điều kiện loại 1 và loại 2',
+        points: [
+          ['Loại 1, chuyện có thể xảy ra: If + hiện tại đơn, will + nguyên mẫu.', 'If it rains, I will stay home.'],
+          ['Loại 2, chuyện tưởng tượng ở hiện tại: If + quá khứ đơn, would + nguyên mẫu.', 'If I had more money, I would travel.'],
+          ['Khuyên ai đó: If I were you, I would …', 'If I were you, I would take the job.'],
+        ],
+        tasks: [
+          C('If you ___ early, call me.', ['arrive', 'will arrive', 'arrived'], 'Sau “if” chỉ tương lai có thể xảy ra, dùng hiện tại đơn.'),
+          C('If I ___ you, I would talk to her.', ['were', 'am', 'will be'], 'Lời khuyên kiểu tưởng tượng: If I were you.'),
+          F('If she had a car, she ___ (drive) to work. Thực tế cô ấy không có xe.', ['would drive'], 'Chuyện không có thật ở hiện tại: would + nguyên mẫu.'),
+          F('If we don’t hurry, we ___ (miss) the bus.', ['will miss', "'ll miss"], 'Chuyện có thể xảy ra: will + nguyên mẫu.'),
+          C('What would you do if you ___ a million dollars?', ['won', 'win', 'would win'], 'Tưởng tượng nên sau “if” dùng quá khứ đơn.'),
+        ] },
+      reading: { title: 'Should I go?', text: [
+        'Dear readers, I need your {advice}. A company in another city has made me an {offer}. The {salary} is much better than mine, and it’s a good {opportunity} to learn. But if I take the job, I will have to {move} away from my family.',
+        'My best friend says, “If I were you, I would go.” My mother says nothing, but she looks sad. If the city were closer, I would say yes today. But it is eight hours away by train.',
+        'I have to answer by Friday. If I {turn down} the job, I may {regret} it. If I accept, I may be lonely. I know the answer {depends on} me, but I would love to hear from someone who has made a choice like this. — Quang'],
+        questions: [
+          C('What is Quang’s biggest worry?', ['Being far from his family', 'The low salary', 'His best friend'], 'Anh ấy phải chuyển đi xa gia đình.'),
+          C('“If the city were closer” means that the city is…', ['far away', 'very near', 'too small'], 'Điều kiện loại 2 nói điều ngược với thực tế: thành phố ở xa.'),
+          C('What does Quang want from the readers?', ['Their advice', 'A job', 'A place to stay'], '“I need your advice.”'),
+        ] },
+      dictation: [
+        ['If I were you, I would take the offer.', 'Nếu là bạn, tôi sẽ nhận lời mời đó.'],
+        ['It depends on the salary.', 'Còn tùy vào mức lương.'],
+        ["If we move, we'll miss our friends.", 'Nếu chuyển đi, chúng tôi sẽ nhớ bạn bè.'],
+        ["Don't turn down a good opportunity.", 'Đừng từ chối một cơ hội tốt.'],
+      ],
+      writing: { prompt: 'Trả lời Quang: nếu là anh ấy, bạn sẽ làm gì? Vì sao?', starters: ['If I were you, I would …', 'If you …, you will …', 'It depends on …'],
+        sample: 'Hi Quang, if I were you, I would take the offer. It is a great opportunity, and the salary is better. If you feel lonely, you will still have your phone and the train. My advice is to try it for one year.' } },
+
+    { id: 'quy-tac', title: 'Ngày đầu đi làm', talk: 'vi-sao',
+      words: [
+        W('uniform', 'đồng phục', 'Do you wear a {uniform} at work?', 'Bạn có mặc đồng phục khi đi làm không?'),
+        W('on time', 'đúng giờ', 'The train is always {on time}.', 'Tàu luôn chạy đúng giờ.'),
+        W('allowed', 'được phép', 'Dogs are not {allowed} here.', 'Ở đây không được phép dắt chó vào.'),
+        W('colleague', 'đồng nghiệp', 'My {colleague} helped me with the report.', 'Đồng nghiệp giúp tôi làm báo cáo.'),
+        W('in charge of', 'phụ trách', 'Who is {in charge of} this project?', 'Ai phụ trách dự án này?'),
+        W('customer', 'khách hàng', 'The {customer} is waiting outside.', 'Khách hàng đang đợi bên ngoài.'),
+        W('deal with', 'xử lý, giải quyết', 'I can {deal with} this problem.', 'Tôi xử lý được vấn đề này.'),
+        W('shift', 'ca làm', 'My {shift} ends at ten.', 'Ca làm của tôi kết thúc lúc mười giờ.'),
+      ],
+      grammar: { title: 'Must, have to, should',
+        points: [
+          ['Must / have to: bắt buộc.', 'You have to wear a uniform.'],
+          ['Mustn’t là cấm. Don’t have to là không cần, làm cũng được. Hai cái khác hẳn nhau.', 'You don’t have to come early, but you mustn’t be late.'],
+          ['Should / shouldn’t: lời khuyên.', 'You should ask if you’re not sure.'],
+        ],
+        tasks: [
+          C('It’s free. You ___ pay.', ["don't have to", "mustn't", "shouldn't to"], 'Miễn phí nên không cần trả, chứ không phải cấm trả.'),
+          C('You ___ smoke in the hospital. It’s against the rules.', ["mustn't", "don't have to", 'should'], 'Bị cấm nên dùng mustn’t.'),
+          F('She ___ (have to) work last Sunday.', ['had to'], 'Quá khứ của have to là had to.'),
+          C('You look ill. You ___ see a doctor.', ['should', 'should to', "mustn't"], 'Lời khuyên. Sau “should” là nguyên mẫu không “to”.'),
+          F('He ___ (have to) get up at five every day.', ['has to'], 'Chủ ngữ “he” nên dùng has to.'),
+        ] },
+      reading: { title: 'Welcome to the team', text: [
+        'Welcome to Green Table Café! Here are a few things to know before your first {shift}.',
+        'Please be {on time}. You should arrive ten minutes early so you can change into your {uniform}. You don’t have to buy it, because we will give you two shirts. You mustn’t wear open shoes in the kitchen. It is not safe.',
+        'You are {allowed} to use your phone during breaks, but not in front of {customers}. Every {colleague} has one free meal per shift.',
+        'Sometimes a customer will be angry. You don’t have to {deal with} it alone. Stay calm, listen, and call Ms. Thu. She is {in charge of} the evening team. If you are not sure about something, you should ask. Nobody expects you to know everything on day one.'],
+        questions: [
+          C('Do new workers have to buy their uniform?', ['No, the café gives it to them.', 'Yes, two shirts.', 'Only the shoes.'], '“You don’t have to buy it.”'),
+          C('When can workers use their phones?', ['During breaks', 'At any time', 'Never'], '“You are allowed to use your phone during breaks.”'),
+          C('What should you do with an angry customer?', ['Stay calm and call Ms. Thu', 'Ask them to leave', 'Give them a free meal'], '“Stay calm, listen, and call Ms. Thu.”'),
+        ] },
+      dictation: [
+        ["You don't have to wear a uniform.", 'Bạn không cần mặc đồng phục.'],
+        ['You must be on time for your shift.', 'Bạn phải đúng giờ khi vào ca.'],
+        ['She is in charge of the kitchen.', 'Cô ấy phụ trách bếp.'],
+        ['We should deal with this customer first.', 'Chúng ta nên giải quyết cho khách này trước.'],
+      ],
+      writing: { prompt: 'Viết vài quy tắc cho một nơi bạn biết: chỗ làm, trường học, hoặc nhà bạn.', starters: ['You have to …', 'You don’t have to …', 'You mustn’t …'],
+        sample: 'In my house, you have to take off your shoes. You don’t have to cook, but you should help with the dishes. You mustn’t make noise after ten. My father is in charge of the garden, so ask him before you pick any flowers.' } },
+
+    { id: 'ly-ca-phe', title: 'Ly cà phê từ đâu đến', talk: 'khoang-trong',
+      words: [
+        W('grow', 'trồng, mọc', 'They {grow} vegetables behind the house.', 'Họ trồng rau sau nhà.'),
+        W('harvest', 'thu hoạch', 'Farmers {harvest} the rice in autumn.', 'Nông dân thu hoạch lúa vào mùa thu.'),
+        W('dry', 'phơi khô, làm khô', '{Dry} the cups with this cloth.', 'Lau khô mấy cái ly bằng khăn này.'),
+        W('roast', 'rang, quay', 'We {roast} the nuts for ten minutes.', 'Chúng tôi rang hạt mười phút.'),
+        W('deliver', 'giao hàng', 'They {deliver} food until midnight.', 'Họ giao đồ ăn tới nửa đêm.'),
+        W('quality', 'chất lượng', 'The {quality} of this shirt is good.', 'Chất lượng áo này tốt.'),
+        W('produce', 'sản xuất, làm ra', 'Our farm can {produce} a lot of milk.', 'Trang trại của chúng tôi làm ra nhiều sữa.'),
+        W('by hand', 'bằng tay', 'She made this bag {by hand}.', 'Cô ấy làm chiếc túi này bằng tay.'),
+      ],
+      grammar: { title: 'Câu bị động',
+        points: [
+          ['Dùng khi người làm không quan trọng hoặc không rõ: be + V3.', 'Coffee is grown in many countries.'],
+          ['Thì nằm ở “be”: is/are, was/were, will be, has been.', 'The box was delivered yesterday.'],
+          ['Muốn nói ai làm thì thêm by.', 'The song was written by her brother.'],
+        ],
+        tasks: [
+          C('This house ___ in 1990.', ['was built', 'built', 'is built'], 'Ngôi nhà được xây trong quá khứ: was + V3.'),
+          C('English ___ in many countries.', ['is spoken', 'speaks', 'is speaking'], 'Tiếng Anh được nói: is + V3.'),
+          F('The letters ___ (send) yesterday.', ['were sent'], 'Chủ ngữ số nhiều, quá khứ: were sent.'),
+          F('Your order will ___ (deliver) tomorrow.', ['be delivered'], 'Sau “will” là be + V3.'),
+          C('Someone cleans the room every day. → The room ___ every day.', ['is cleaned', 'cleans', 'was cleaned'], '“Every day” là hiện tại đơn: is cleaned.'),
+        ] },
+      reading: { title: 'From the hill to your cup', text: [
+        'Hoa’s family {grows} coffee on a small hill. When you buy a cup in the city, you probably don’t think about the work behind it.',
+        'First, the red fruit is {harvested} {by hand}. Machines are faster, but they pick green fruit too, and the {quality} is not as good. Then the beans are washed and {dried} in the sun for about two weeks. They have to be turned every few hours.',
+        'After that, the beans are sold to a shop in town. There, they are {roasted} and packed in brown bags. Finally, the coffee is {delivered} to cafés around the city.',
+        '“Last year was difficult because of the rain,” says Hoa. “We {produced} less coffee, but it was sold for a better price.” Next year, their coffee will be sold online for the first time.'],
+        questions: [
+          C('Why is the fruit picked by hand?', ['The quality is better.', 'It is faster.', 'Machines are not allowed.'], 'Máy nhanh hơn nhưng hái cả quả xanh.'),
+          C('What happens right after the beans are washed?', ['They are dried.', 'They are roasted.', 'They are sold.'], '“The beans are washed and dried in the sun.”'),
+          C('What was good about last year?', ['The price', 'The weather', 'The amount of coffee'], '“It was sold for a better price.”'),
+        ] },
+      dictation: [
+        ['The coffee is roasted in town.', 'Cà phê được rang ở thị trấn.'],
+        ['These cups were made by hand.', 'Những chiếc ly này được làm bằng tay.'],
+        ['Your order will be delivered today.', 'Đơn hàng của bạn sẽ được giao hôm nay.'],
+        ['The rice was harvested last month.', 'Lúa đã được thu hoạch tháng trước.'],
+      ],
+      writing: { prompt: 'Tả cách làm một món ăn, một món đồ, hoặc một việc có nhiều bước.', starters: ['First, … is/are …', 'Then, …', 'Finally, …'],
+        sample: 'My grandmother’s cakes are made by hand. First, the rice is washed and dried. Then, it is mixed with sugar and cooked slowly. Finally, the cakes are packed and delivered to our neighbors. The quality is always the same.' } },
+
+    { id: 'nguoi-va-noi', title: 'Người và nơi đáng nhớ', talk: 'van-de',
+      words: [
+        W('background', 'nền tảng, xuất thân', 'She has a {background} in design.', 'Cô ấy có nền tảng về thiết kế.'),
+        W('come up with', 'nghĩ ra', 'We need to {come up with} a name.', 'Chúng ta cần nghĩ ra một cái tên.'),
+        W('patient', 'kiên nhẫn', 'You have to be {patient} with children.', 'Phải kiên nhẫn với trẻ con.'),
+        W('remind of', 'gợi nhớ đến', 'These songs {remind} me {of} school.', 'Mấy bài hát này làm tôi nhớ thời đi học.'),
+        W('succeed', 'thành công', 'You will {succeed} if you keep trying.', 'Bạn sẽ thành công nếu cứ cố gắng.'),
+        W('attitude', 'thái độ', 'He has a positive {attitude}.', 'Anh ấy có thái độ tích cực.'),
+        W('get along with', 'hợp, hòa thuận với', 'I {get along with} my roommates.', 'Tôi hòa thuận với bạn cùng phòng.'),
+        W('failure', 'thất bại', 'Every {failure} teaches you something.', 'Thất bại nào cũng dạy ta điều gì đó.'),
+      ],
+      grammar: { title: 'Mệnh đề quan hệ',
+        points: [
+          ['Who cho người, which cho vật, that dùng được cho cả hai.', 'The man who lives next door is a cook.'],
+          ['Where cho nơi chốn, whose cho sở hữu.', 'This is the café where we met.'],
+          ['Bỏ được who/which/that khi sau nó đã có chủ ngữ khác.', 'The book (that) I bought is great.'],
+        ],
+        tasks: [
+          C('The woman ___ called you is my boss.', ['who', 'which', 'where'], 'Người nên dùng who.'),
+          C('This is the town ___ I grew up.', ['where', 'which', 'who'], 'Nơi chốn, sau đó là câu đủ ý: where.'),
+          C('I know a boy ___ father is a pilot.', ['whose', 'who', 'that'], 'Bố của cậu bé: sở hữu, dùng whose.'),
+          F('The phone ___ is on the table is mine. Gõ một từ.', ['which', 'that'], 'Vật nên dùng which hoặc that.'),
+          C('Which sentence is correct?', ['The film I watched was long.', 'The film I watched it was long.', 'The film who I watched was long.'], 'Có thể bỏ “that”, và không lặp lại “it”.'),
+        ] },
+      reading: { title: 'The team that failed first', text: [
+        'Three years ago, four friends started making a game in a kitchen. None of them had a {background} in business. The first game they {came up with} was a {failure}. Only twenty people bought it, and ten of them were family.',
+        'Duy, who writes the stories, wanted to stop. But Trang had a different {attitude}. She called players whose reviews were bad and asked them what was wrong. She was {patient}, and she wrote down everything they said.',
+        'Their second game takes place in a small village where the lights go out every night. It {reminds} many players {of} their childhood. This time, the game {succeeded}.',
+        'Today, the team has an office that has real desks. “We don’t always {get along with} each other,” says Duy, “but we listen. That’s the thing we learned from the game that failed.”'],
+        questions: [
+          C('How many people bought the first game?', ['Twenty', 'Ten', 'Four'], '“Only twenty people bought it.” Mười người trong đó là người nhà.'),
+          C('Who did Trang call?', ['Players who did not like the game', 'Business experts', 'Her family'], '“Players whose reviews were bad”.'),
+          C('What is the main idea of the story?', ['Listening helped them after they failed.', 'Making games is easy.', 'Friends should not work together.'], 'Câu cuối nói rõ: họ học được cách lắng nghe.'),
+        ] },
+      dictation: [
+        ['She is the person who came up with the idea.', 'Cô ấy là người nghĩ ra ý tưởng đó.'],
+        ['This is the place where we first met.', 'Đây là nơi chúng ta gặp nhau lần đầu.'],
+        ['I get along with people who are patient.', 'Tôi hợp với những người kiên nhẫn.'],
+        ['That song reminds me of my school.', 'Bài hát đó làm tôi nhớ trường cũ.'],
+      ],
+      writing: { prompt: 'Tả một người hoặc một nơi có ý nghĩa với bạn.', starters: ['… is someone who …', '… is a place where …', 'It reminds me of …'],
+        sample: 'My aunt is someone who never gives up. She has a small shop where she sells flowers. Her first shop was a failure, but she was patient and tried again. The smell of flowers always reminds me of her.' } },
+
+    { id: 'noi-lai-loi', title: 'Họ nói gì vậy?', talk: 'hoi-lai',
+      words: [
+        W('rumor', 'tin đồn', 'It’s only a {rumor}.', 'Chỉ là tin đồn thôi.'),
+        W('mention', 'nhắc tới', 'Did she {mention} my name?', 'Cô ấy có nhắc tên tôi không?'),
+        W('misunderstand', 'hiểu lầm', 'Please don’t {misunderstand} me.', 'Xin đừng hiểu lầm tôi.'),
+        W('announce', 'thông báo', 'They will {announce} the results on Monday.', 'Họ sẽ thông báo kết quả vào thứ Hai.'),
+        W('confirm', 'xác nhận', 'Please {confirm} your email address.', 'Vui lòng xác nhận địa chỉ email của bạn.'),
+        W('worried', 'lo lắng', 'I’m {worried} about the exam.', 'Tôi lo về kỳ thi.'),
+        W('calm down', 'bình tĩnh lại', '{Calm down} and tell me what happened.', 'Bình tĩnh rồi kể tôi nghe chuyện gì.'),
+        W('find out', 'tìm ra, biết được', 'I want to {find out} the truth.', 'Tôi muốn biết sự thật.'),
+      ],
+      grammar: { title: 'Tường thuật lời người khác',
+        points: [
+          ['Kể lại lời nói thường lùi thì: is → was, will → would, can → could, have → had.', '“I’m tired.” → He said he was tired.'],
+          ['Tell cần người nghe, say thì không.', 'She told me she was busy. / She said she was busy.'],
+          ['Kể lại câu hỏi: trật tự như câu thường, không dùng do/does. Câu hỏi có/không thì thêm if.', '“Do you like it?” → She asked if I liked it.'],
+        ],
+        tasks: [
+          C('“I will call you.” → He said he ___ me.', ['would call', 'will calls', 'called'], 'Will lùi thành would.'),
+          C('She ___ me that the shop was closed.', ['told', 'said', 'spoke'], 'Có người nghe “me” ngay sau nên dùng told.'),
+          F('“I am hungry.” → Lan said she ___ hungry.', ['was'], 'Am lùi thành was.'),
+          C('“Where do you live?” → He asked me where ___.', ['I lived', 'did I live', 'do I live'], 'Câu hỏi kể lại dùng trật tự câu thường và lùi thì.'),
+          F('“Can you help me?” → She asked ___ I could help her. Gõ một từ.', ['if', 'whether'], 'Câu hỏi có/không: if hoặc whether.'),
+        ] },
+      reading: { title: 'The rumor', text: [
+        'On Monday morning, Kim heard a {rumor}. A colleague told her that the office was going to close. By lunch, everyone was {worried}. One man said he had already started looking for a new job.',
+        'Kim decided to {find out} the truth. She asked her manager if the news was true. He looked surprised. “Who {mentioned} that?” he asked. Then he laughed. He told her that the office was going to close for two days, not forever. They needed to paint the walls.',
+        'That afternoon, he sent an email to {announce} the dates and {confirm} that nobody would lose their job. Everyone {calmed down}.',
+        '“How did we {misunderstand} so badly?” Kim asked later. Her friend smiled. “Someone said ‘closed on Thursday and Friday’. Somebody else only heard ‘closed’.”'],
+        questions: [
+          C('What was the rumor?', ['The office would close forever.', 'The manager was leaving.', 'Salaries would go down.'], 'Mọi người tưởng văn phòng đóng cửa hẳn.'),
+          C('Why was the office really going to close?', ['To paint the walls', 'To save money', 'To move to a new building'], '“They needed to paint the walls.”'),
+          C('How did the rumor start?', ['Someone heard only part of a message.', 'The manager told a lie.', 'Kim sent an email.'], 'Có người chỉ nghe được chữ “closed”.'),
+        ] },
+      dictation: [
+        ['He said he was worried about the exam.', 'Anh ấy nói anh ấy lo về kỳ thi.'],
+        ['She told me it was only a rumor.', 'Cô ấy bảo tôi đó chỉ là tin đồn.'],
+        ['They asked if I could confirm the date.', 'Họ hỏi tôi có xác nhận được ngày không.'],
+        ["Calm down. We'll find out soon.", 'Bình tĩnh. Chúng ta sẽ sớm biết thôi.'],
+      ],
+      writing: { prompt: 'Kể lại một cuộc nói chuyện gần đây. Người ta nói gì, bạn trả lời sao?', starters: ['My friend told me that …', 'She asked if …', 'I said that …'],
+        sample: 'Yesterday, my friend told me that she was worried about her new job. She asked if I could give her some advice. I said that she should calm down and find out more about the team. She said she would call me on Friday.' } },
+  ] },
+];
+export const UNITS = COURSE.flatMap(l => l.lessons);
+export const PARTS = [
+  ['tu', 'Từ mới', '5 phút'], ['ngu-phap', 'Ngữ pháp', '4 phút'], ['doc', 'Đọc hiểu', '4 phút'], ['nghe', 'Nghe và gõ lại', '3 phút'], ['viet', 'Viết ngắn', '5 phút'],
+];
+export const WORDS = Object.fromEntries(UNITS.flatMap(u => u.words.map((w, i) => [`tu-${u.id}-${i + 1}`, { ...w, id: `tu-${u.id}-${i + 1}` }])));
+export const TASKS = Object.fromEntries(UNITS.flatMap(u => u.grammar.tasks.map((t, i) => [`np-${u.id}-${i + 1}`, { ...t, id: `np-${u.id}-${i + 1}`, about: u.grammar.title }])));
+
+// Chỉ dẫn link tới trang chính thức. Không chép nội dung của họ vào app.
+export const SOURCES = [
+  ['Đọc cho quen', [
+    ['British Council, đọc B1', 'https://learnenglish.britishcouncil.org/free-resources/reading/b1', 'Email, bài báo, quảng cáo ngắn, có bài tập. Nên bắt đầu ở đây.'],
+    ['Linguapress, trình độ trung cấp', 'https://www.linguapress.com/inter.htm', 'Bài đọc về văn hóa và đời sống, không cần đăng ký.'],
+  ]],
+  ['Nghe cho quen', [
+    ['British Council, nghe B1', 'https://learnenglish.britishcouncil.org/free-resources/listening/b1', 'Cuộc gọi, họp, phỏng vấn, kèm bài tập.'],
+    ['VOA Learning English', 'https://learningenglish.voanews.com/', 'Tin tức đọc chậm, từ vựng đơn giản.'],
+    ['BBC 6 Minute English', 'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english', 'Mỗi tập 6 phút, có lời để đọc theo. Khó hơn một chút.'],
+  ]],
+  ['Khi nào muốn thi IELTS', [
+    ['Đề luyện miễn phí của British Council', 'https://takeielts.britishcouncil.org/prepare/free-practice-tests', 'Đủ bốn kỹ năng, có đáp án. Làm thử một đề để biết mình đang ở đâu.'],
+    ['Trang chính thức của IELTS', 'https://ielts.org/', 'Đề mẫu và cách chấm điểm.'],
+  ]],
+];
