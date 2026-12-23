@@ -55,10 +55,10 @@ export const top = (text, back = '#/', count) => h('header.bar', {}, h('div.bar-
 export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
-/** Màn hình báo xong. second: nút phụ. swap: nút phụ mới là nút chính. */
-export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false) {
+/** Màn hình báo xong. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */
+export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third) {
   app.view++;
   const first = link(label, back, swap ? '.btn' : '.btn.main');
-  show(h('div.finish', {}, h('div.cheer', { html: cat('happy') }), title(heading), h('p', {}, text), h('div.row', {}, swap ? [second, first] : [first, second])));
+  show(h('div.finish', {}, h('div.cheer', { html: cat('happy') }), title(heading), h('p', {}, text), h('div.row', {}, (swap ? [second, first, third] : [first, second]).flat())));
 }
 export const failedScreen = (name, back) => show(top(name, back), h('div.lesson', {}, h('p.warn', {}, 'Chưa tải được danh sách từ. Kiểm tra mạng rồi thử lại, chỉ cần tải một lần.'), h('div.row.gap', {}, button('Thử lại', () => app.route(), '.btn.main'))));

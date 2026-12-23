@@ -1,7 +1,8 @@
 // Luyện nói, phần tùy chọn.
 import { LESSONS, PHRASES, CHECK } from './lessons.js';
 import { compare, plain, hint } from './text.js';
-import { review, pick } from './srs.js';
+import { pick, dayKey } from './srs.js';
+import { record, seen } from './study.js';
 import { listen, stopListening, stopAll, canListen, noEnglishVoice } from './speech.js';
 import { cat, ICON } from './art.js';
 import { app, h, button, link, toast, persist, go, say, show, top, slots, finished } from './ui.js';
@@ -97,7 +98,6 @@ function phraseCard(p, mode, done) {
   if (mode === 'shadow') zone.autoplay(text);
   return h('div.card', {}, head, zone.el);
 }
-const record = (id, ok) => { app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
 
 /* ---------- Bài học ---------- */
 const STEPS = ['Nghe và nhại', 'Che chữ', 'Câu của bạn', 'Câu hỏi bất ngờ'];
@@ -165,7 +165,7 @@ export function talkScreen() {
     has > 0 && h('div.row.gap', {}, link('Ôn câu đã nói', '#/onnoi', '.btn.main')),
     h('ul.list', {}, LESSONS.map(l => h('li', {}, h('a', { href: `#/bai/${l.id}` }, h('b', {}, l.title), h('span', {}, l.scene), app.state.done.includes(l.id) && h('i.tick', {}, 'Đã học')))))));
 }
-export function talkReview(ids = pick(spoken())) {
+export function talkReview(ids = pick(spoken(), dayKey(), seen)) {
   if (!ids.length) return go('#/noi');
   let i = 0;
   const draw = () => {

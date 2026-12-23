@@ -2,10 +2,10 @@
 import { UNITS, PARTS, WORDS, TASKS, SOURCES } from './course.js';
 import { PHRASES } from './lessons.js';
 import { TOPIC_WORDS } from './vocab.js';
-import { GRAMMAR_TASKS } from './ngu-phap.js';
 import { loadLevels, levelWord, isLevelId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
-import { review, pick } from './srs.js';
+import { review, pick, dayKey } from './srs.js';
+import { QUESTIONS, reviewable } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { cat } from './art.js';
 import { picture } from './story-art.js';
@@ -33,7 +33,10 @@ export const unitDone = id => PARTS.every(([p]) => app.state.parts[id]?.includes
 export const nextUnit = () => UNITS.find(u => !unitDone(u.id));
 const nextPart = id => PARTS.find(([p]) => !app.state.parts[id]?.includes(p));
 const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
-export const record = (id, ok) => { app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
+/** Thứ tự các thẻ đã trả lời từ lúc mở app, để “Ôn thêm” không lặp lại ngay. Không lưu vào máy. */
+export const seen = new Map();
+let turn = 0;
+export const record = (id, ok) => { seen.set(id, ++turn); app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const verdict = (ok, text) => h('p.verdict' + (ok ? '.good' : '.bad'), {}, text);
 const nextButton = (fn, label = 'Tiếp') => h('div.row', {}, button(label, fn, '.btn.main'));
@@ -262,10 +265,10 @@ function writingPart(u, done) {
 
 /* ---------- Chỉ 5 phút ---------- */
 export async function quickScreen() {
-  const mine = app.view, hash = location.hash, bank = { ...TASKS, ...GRAMMAR_TASKS };
+  const mine = app.view, hash = location.hash, bank = QUESTIONS;
   if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view || hash !== location.hash) return; }
-  const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id, c]) => c.due !== KNOWN && (wordOf(id) || Object.hasOwn(bank, id))));
-  const ids = pick(cards);
+  const cards = Object.fromEntries(Object.entries(reviewable(app.state.cards)).filter(([id, c]) => c.due !== KNOWN && (bank[id] || wordOf(id))));
+  const ids = pick(cards, dayKey(), seen);
   if (!ids.length) return go('#/bac');
   let i = 0, right = 0;
   const step = () => {

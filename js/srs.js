@@ -13,9 +13,14 @@ export function review(card, ok, today = dayKey()) {
   return { ...card, step, due: addDays(today, GAPS[step]) };
 }
 
-export function pick(cards, today = dayKey()) {
+/**
+ * Chọn một lượt ôn. Có thẻ đến hạn thì lấy thẻ cũ nhất trước.
+ * Không có thì ôn thêm: thẻ chưa gặp trong phiên này ra trước, rồi tới thẻ gặp lâu nhất. Cùng mức thì bốc ngẫu nhiên, thẻ hay sai dễ trúng hơn.
+ * seen: id → số thứ tự lần trả lời gần nhất trong phiên.
+ */
+export function pick(cards, today = dayKey(), seen = new Map()) {
   const all = Object.entries(cards), due = all.filter(([, c]) => c.due <= today);
-  const order = due.length ? due.sort(([, a], [, b]) => a.due < b.due ? -1 : a.due > b.due ? 1 : 0)
-    : all.sort(([, a], [, b]) => b.lapses - a.lapses || a.step - b.step);
-  return order.slice(0, MAX).map(([id]) => id);
+  if (due.length) return due.sort(([, a], [, b]) => a.due < b.due ? -1 : a.due > b.due ? 1 : 0).slice(0, MAX).map(([id]) => id);
+  return all.map(([id, c]) => ({ id, last: seen.get(id) ?? 0, luck: Math.random() ** (1 / (1 + c.lapses)) }))
+    .sort((a, b) => a.last - b.last || b.luck - a.luck).slice(0, MAX).map(x => x.id);
 }

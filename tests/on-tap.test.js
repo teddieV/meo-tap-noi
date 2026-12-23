@@ -1,0 +1,9 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { dueNow, reviewable, QUESTIONS } from '../js/on-tap.js'; import { WORDS, TASKS } from '../js/course.js'; import { TOPIC_WORDS } from '../js/vocab.js'; import { PHRASES } from '../js/lessons.js'; import { KNOWN } from '../js/bac.js';
+const due = { step: 0, due: '2026-12-01', lapses: 0 }, later = { ...due, due: '2027-01-01' };
+test('số đến hạn: đếm từ và câu ngữ pháp, bỏ câu luyện nói', () => {
+  const cards = { [Object.keys(WORDS)[0]]: due, [Object.keys(TOPIC_WORDS)[0]]: due, 'toi-1': due, 'bac-more': due, 'bac-talk': { ...due, due: KNOWN }, [Object.keys(TASKS)[0]]: due, [Object.keys(TOPIC_WORDS)[1]]: later };
+  for (const id of Object.keys(PHRASES)) cards[id] = due;
+  assert.deepEqual(dueNow(cards, '2026-12-23'), { words: 4, questions: 1, total: 5 }); assert.equal(Object.keys(reviewable(cards)).some(id => PHRASES[id]), false);
+});
+test('mọi câu ngữ pháp đều ôn được', () => assert.equal(Object.keys(reviewable(Object.fromEntries(Object.keys(QUESTIONS).map(id => [id, due])))).length, Object.keys(QUESTIONS).length));

@@ -1,0 +1,3 @@
+# Gói thiết kế chỉ giữ file luật; hình và font cần dùng thì chép vào thư mục của app.
+thiet-ke/*
+!thiet-ke/THIET-KE.md

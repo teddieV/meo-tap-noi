@@ -7,7 +7,7 @@ import { TOPIC_WORDS, TOPICS } from './vocab.js';
 import { TOTAL, KNOWN, isLevelId, loadLevels, byLevel, packsOf, levelWord } from './bac.js';
 import { learnWords } from './study.js';
 import { ipaLine } from './look.js';
-import { dayKey } from './srs.js';
+import { dueNow, reviewable } from './on-tap.js';
 import { stopAll } from './speech.js';
 
 const vn = n => n.toLocaleString('vi-VN');
@@ -24,14 +24,14 @@ function nameCard() {
 }
 
 export function homeScreen() {
-  const ids = Object.keys(app.state.cards), today = dayKey();
-  const due = ids.filter(id => app.state.cards[id].due <= today).length;
+  const ids = Object.keys(app.state.cards), due = dueNow(app.state.cards);
+  const waiting = [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ');
   const tests = GRAMMAR.reduce((n, l) => n + passed(l.id), 0), topic = Object.keys(TOPIC_WORDS).filter(has).length, level = ids.filter(isLevelId).length;
   const card = (kind, href, name, text, note) => h('li.' + kind, {}, h('a', { href }, h('div.field-art', { html: HOME_ART[kind] }), h('div.about', {}, h('h2', {}, name), h('p', {}, text), h('span', {}, note))));
   const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ tiếng Anh cần tra' });
   show(h('div.front', {},
     h('header.brand', {}, h('div.logo', { html: cat() }), title(['Từ điển ', nameCard()]), h('nav', { 'aria-label': 'Mục khác' }, link('Từ của tôi', '#/tuvung/toi'), link('Luyện thêm', '#/luyenthem'), link('Cài đặt', '#/caidat'))),
-    ids.length > 0 && h('a.review', { href: '#/5phut' }, h('b', {}, 'Chỉ 5 phút'), h('span', {}, due ? `${vn(due)} mục đến hạn ôn, mỗi lượt 5 mục` : 'Hôm nay chưa có mục nào đến hạn, ôn thêm nếu thích')),
+    Object.keys(reviewable(app.state.cards)).length > 0 && h('a.review', { href: '#/5phut' }, h('b', {}, 'Chỉ 5 phút'), h('span', {}, due.total ? `${waiting} đến hạn, mỗi lượt 5 mục` : 'Hôm nay chưa có mục nào đến hạn, ôn thêm nếu thích')),
     h('ul.subjects', {},
       card('grammar', '#/nguphap', 'Ngữ pháp theo bậc', `${GRAMMAR.length} bài từ A1 tới C2. Đọc công thức và ví dụ, rồi làm bài kiểm tra Dễ, Vừa, Khó.`, tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : 'Chưa học bài nào'),
       card('topics', '#/tuvung', 'Từ vựng theo chủ đề', `${TOPICS.length} chủ đề hay gặp khi đi làm và thi IELTS. Từ nào cũng có câu ví dụ và cách đọc.`, `Đã học ${topic}/${Object.keys(TOPIC_WORDS).length} từ`),
@@ -71,21 +71,29 @@ export function levelsScreen(level) {
 }
 /** Lọc: từ nào biết rồi thì bỏ qua, từ chưa biết gom lại học. */
 export function siftScreen(set, back) {
-  const queue = set.ids.filter(id => !has(id)), total = queue.length, unknown = [];
+  const queue = set.ids.filter(id => !has(id)), total = queue.length, unknown = [], done = []; // done: các lần bấm, để hoàn tác
   if (!total) return go(back);
   let i = 0;
   const learn = () => learnWords(back, set.name, unknown, text => finished(`Xong ${set.name}`, text, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', link('Xem lại bộ này', back, '.btn')));
+  const choose = (id, knew) => {
+    if (knew) { app.state.cards[id] = { step: 4, due: KNOWN, lapses: 0 }; persist(); } else unknown.push(id);
+    done.push(knew); i++; step();
+  };
+  const undo = () => {
+    i--; if (done.pop()) { delete app.state.cards[queue[i]]; persist(); } else unknown.pop();
+    step();
+  };
+  const undoButton = cls => i > 0 && button('Hoàn tác', undo, cls);
   const step = () => {
     stopAll(); app.view++;
     if (i === total) {
-      if (!unknown.length) return finished('Biết hết rồi', `Cả ${total} từ bạn đều biết. Vài bộ liền như vậy thì nên lên bậc cao hơn.`, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', link('Chọn bậc khác', '#/bac', '.btn'));
-      return finished(`Còn ${unknown.length} từ cần học`, `Bạn đã biết ${total - unknown.length}/${total} từ. Học nốt các từ còn lại ngay bây giờ nhé.`, back, 'Để sau', button(`Học ${unknown.length} từ`, learn, '.btn.main'), true);
+      if (!unknown.length) return finished('Biết hết rồi', `Cả ${total} từ bạn đều biết. Vài bộ liền như vậy thì nên lên bậc cao hơn.`, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [link('Chọn bậc khác', '#/bac', '.btn'), undoButton('.btn')]);
+      return finished(`Còn ${unknown.length} từ cần học`, `Bạn đã biết ${total - unknown.length}/${total} từ. Học nốt các từ còn lại ngay bây giờ nhé.`, back, 'Để sau', button(`Học ${unknown.length} từ`, learn, '.btn.main'), true, undoButton('.btn'));
     }
     const w = levelWord(queue[i]), meaning = h('p.vi.big', { hidden: true }, w.vi);
-    const known = () => { app.state.cards[w.id] = { step: 4, due: KNOWN, lapses: 0 }; persist(); i++; step(); };
     const peek = button('Xem nghĩa', () => { meaning.hidden = false; peek.hidden = true; }, '.text');
     frame(back, set.name, 'Bạn biết từ này chưa?', `${i + 1}/${total}`, h('div.card', {}, h('div.flash.sift', {}, h('div.word-row', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton(`Nghe “${w.word}”`, () => say(w.word), 'play')), meaning, peek),
-      h('div.pair', {}, button('Chưa biết', () => { unknown.push(w.id); i++; step(); }, '.btn'), button('Biết rồi', known, '.btn.main'))));
+      h('div.pair', {}, button('Chưa biết', () => choose(w.id, false), '.btn'), button('Biết rồi', () => choose(w.id, true), '.btn.main')), undoButton('.text')));
   };
   step();
 }
