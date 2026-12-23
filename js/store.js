@@ -1,0 +1,37 @@
+import { LESSONS, PHRASES } from './lessons.js';
+const KEY = 'meo-tap-noi';
+const IDS = new Set(LESSONS.map(l => l.id));
+export const fresh = () => ({ level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
+const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
+const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
+
+/** Chỉ giữ những gì app hiểu, để file lạ không làm hỏng app. */
+export function clean(raw) {
+  const s = fresh(), r = obj(raw), set = obj(r.settings);
+  if (int(r.level, 1, 3)) s.level = r.level;
+  if (Array.isArray(r.done)) s.done = [...new Set(r.done.filter(id => IDS.has(id)))];
+  for (const [id, c] of Object.entries(obj(r.cards)))
+    if (Object.hasOwn(PHRASES, id) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
+  for (const [id, p] of Object.entries(obj(r.progress)))
+    if (IDS.has(id) && int(p?.step, 0, 3) && int(p.index, 0, p.step === 3 ? 1 : 4)) s.progress[id] = { step: p.step, index: p.index };
+  for (const [id, m] of Object.entries(obj(r.mine)))
+    if (Object.hasOwn(PHRASES, id) && Array.isArray(m) && m.length <= 5 && m.every(x => typeof x === 'string')) s.mine[id] = m.map(x => x.slice(0, 80));
+  if ([0.7, 0.85, 1].includes(set.rate)) s.settings.rate = set.rate;
+  if (typeof set.voice === 'string') s.settings.voice = set.voice;
+  if (typeof set.mic === 'boolean') s.settings.mic = set.mic;
+  return s;
+}
+export function load(ls = globalThis.localStorage) {
+  let text = null;
+  try { text = ls.getItem(KEY); return text ? clean(JSON.parse(text)) : fresh(); }
+  catch { try { if (text) ls.setItem(KEY + '-hong', text); } catch { /* không lưu được thì thôi */ } return fresh(); }
+}
+export function save(state, ls = globalThis.localStorage) {
+  try { ls.setItem(KEY, JSON.stringify(state)); return true; } catch { return false; }
+}
+export const exportText = state => JSON.stringify({ app: KEY, version: 1, state }, null, 2);
+export function parseImport(text) {
+  const x = JSON.parse(text);
+  if (x?.app !== KEY || !x.state || typeof x.state !== 'object' || Array.isArray(x.state)) throw new Error('Không phải file của app');
+  return clean(x.state);
+}
