@@ -4,11 +4,13 @@
 #   bg:   cảnh mờ, không mèo  cat:  riêng mèo, nền trong suốt
 #   pho, xe, cap, tui, tim, mat, mu, may, dat, me, nha, cup, bao, can, tien, binh, vali, lang, bang, phieu: riêng từng vật, nền trong suốt, cùng đèn với cat, nên xuất khung vuông
 # Nhân vật trong app là mèo, không vẽ người. Mèo dựng bằng meo().
+# Nét mặt mèo: thêm chữ thứ sáu sau cat: thuong, cuoi, nghieng. Thân, đèn và khung giữ y nguyên.
 # Vật mới: thêm một hàm vào VAT, vẽ quanh gốc (0,0) trong khoảng -1.9 tới 1.9.
 # Thử nhanh: 640 344 16. Bản nét: 1600 860 40, mất vài phút trên máy 2 nhân.
 # Vật mới: ghép từ sheet(), ell(), bez(), ribbon(); xem house() và lantern() làm mẫu.
 import bpy,math,random,sys,mathutils
 W,Hh,SPP,OUT,MODE=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],(sys.argv[5] if len(sys.argv)>5 else 'wide')
+NET=sys.argv[6] if len(sys.argv)>6 else 'thuong'
 random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc=bpy.context.scene
@@ -200,6 +202,7 @@ def cr(p,n=10):
         for k in range(n):
             t=k/n;o.append(tuple(.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t**3) for j in(0,1)))
     return o+[p[-1]]
+MAT,MIENG=[],[]
 def meo(dx=0,dz=0,dy=0,s=1,mau={},huong=1,dai=1):
     """mèo ngồi: dời, phóng, đổi màu theo bảng mau, hướng đuôi và độ dài đuôi"""
     def C(l,y,col,**k):return sheet(l,cy+dy+y*s,mau.get(col,col),loc=(cx+dx,cz+dz),scale=s,jit=k.pop('jit',.004),**k)
@@ -220,23 +223,46 @@ def meo(dx=0,dz=0,dy=0,s=1,mau={},huong=1,dai=1):
         for i in range(n):P+=[(-w+2*w*(i)/n,z),(-w+2*w*(i+.5)/n,z-.2)]
         P+=[(w,z),(w*.9,z+.16),(-w*.9,z+.16)];C([P],-.19-.0*r+.022*r,['#3B3848','#34313F'][r%2],tilt=(-.12,0,0),jit=.004)
     # đầu
+    _dau=set(bpy.data.objects.keys())
     hd=bez((-.86,2.02),((-.93,2.35),(-.95,2.75),(-.93,3.12)),(-.36,2.68),((-.15,2.75),(.15,2.75),(.36,2.68)),(.93,3.12),((.95,2.75),(.93,2.35),(.86,2.02)),((.74,1.42),(-.74,1.42),(-.86,2.02)))
     C([hd],-.3,K,t=.034)
     for q in(-1,1):
         C([[(q*.8,2.48),(q*.83,2.93),(q*.48,2.62)]],-.335,'#E07F78',jit=.004)
         for d in range(3):C([[(q*(.79-.09*d),2.44+.03*d),(q*(.76-.09*d),2.72-.03*d),(q*(.70-.09*d),2.47+.03*d)]],-.36,'#3B3848',t=.012)
-        C([ell(q*.4,2.12,.285,.295,40)],-.345,'#3B3848');C([ell(q*.4,2.12,.25,.26,40)],-.385,'#FFC93C');C([ell(q*.4,2.12,.18,.2,40)],-.41,'#FFDB6E')
-        C([ell(q*.385,2.12,.075,.2,30)],-.445,'#15141B');C([ell(q*.385+.045,2.215,.042,.045,16)],-.47,'#FFFFFF',jit=.001)
+        C([ell(q*.4,2.12,.285,.295,40)],-.345,'#3B3848');mat_=[C([ell(q*.4,2.12,.25,.26,40)],-.385,'#FFC93C'),C([ell(q*.4,2.12,.18,.2,40)],-.41,'#FFDB6E')]
+        mat_+=[C([ell(q*.385,2.12,.075,.2,30)],-.445,'#15141B'),C([ell(q*.385+.045,2.215,.042,.045,16)],-.47,'#FFFFFF',jit=.001)];MAT.append(mat_)
         for k in range(3):
             a=math.radians([14,2,-10][k]);C([ribbon([(q*(.5+.62*u*math.cos(a)),1.86+.03*(1-k)+.62*u*math.sin(a)-.06*u*u) for u in [i/8 for i in range(9)]],lambda u:.011*(1-u)+.002)],-.46-.02*k,'#F7EEDC',t=.008,jit=.0005,tilt=(0,0,q*.2))
         # má
         C([[(q*.86,2.0),(q*.98,1.9),(q*.83,1.86),(q*.92,1.74),(q*.74,1.74),(q*.7,1.98)]],-.27,'#2B2937')
     C([ell(0,1.82,.27,.17,30)],-.35,'#34313F');C([[(-.085,1.95),(.085,1.95),(.03,1.87),(0,1.85),(-.03,1.87)]],-.39,'#E8827B')
-    for q in(-1,1):C([ribbon([(0,1.85),(q*.03,1.77),(q*.1,1.75),(q*.16,1.79)],.012)],-.385,'#E8827B',t=.01,jit=.001)
+    for q in(-1,1):MIENG.append(C([ribbon([(0,1.85),(q*.03,1.77),(q*.1,1.75),(q*.16,1.79)],.012)],-.385,'#E8827B',t=.01,jit=.001))
     for d in(-.15,0,.15):C([[(d*1.1-.03,2.66-abs(d)*.1),(d*1.1+.03,2.66-abs(d)*.1),(d*.8,2.4)]],-.335,'#4A4660',t=.014,jit=.002)
+    dau=[o for o in bpy.data.objects if o.name not in _dau]
     # khăn đỏ
     C([bez((-.5,1.5),((-.2,1.32),(.2,1.32),(.5,1.5)),(.46,1.64),((.2,1.48),(-.2,1.48),(-.46,1.64)))],-.25,'#C9402E');C([ell(0,1.36,.1,.1,24)],-.32,'#F0B840');C([ribbon([(-.05,1.33),(.05,1.33)],.01)],-.345,'#7E4A1E',t=.01,jit=0)
-meo()
+    return C,dau
+_ve,_dau=meo()
+def net_mat(net):
+    """Đổi nét mặt. Mảnh cũ chỉ ẩn đi, mảnh mới dựng sau cùng, nên vân giấy và mép cắt chỗ khác không đổi."""
+    C=_ve;moi=[]
+    if net=='cuoi':
+        for o in MAT[0]+MAT[1]+MIENG:o.hide_render=True;o.name='an-'+o.name
+        for q in(-1,1):
+            P=[(q*.4+.215*math.cos(a),2.0+.235*math.sin(a)) for a in [math.radians(8+164*i/22) for i in range(23)]]
+            moi.append(C([ribbon(P,lambda u:.05*math.sin(math.pi*(.12+.76*u))+.008)],-.40,'#FFC93C',t=.03,jit=.002))
+        # miệng há: nửa hình tròn, môi trên là hai đường cong đối xứng nằm trước
+        moi.append(C([[(-.15,1.775),(0,1.8),(.15,1.775)]+[(.15*math.cos(a),1.775-.15*math.sin(a)) for a in [math.pi*k/16 for k in range(1,16)]]],-.40,'#8E261C',jit=.001))
+        moi.append(C([ell(0,1.665,.075,.035,20)],-.42,'#E8827B',jit=.001))
+        for q in(-1,1):moi.append(C([ribbon([(q*(.1-.1*math.cos(a)),1.835-.065*math.sin(a)) for a in [math.pi*k/12 for k in range(13)]],.014)],-.445,'#E8827B',t=.01,jit=.0005))
+    if net=='nghieng':
+        # đồng tử to và tròn hơn, đầu nghiêng quanh cổ, hạ và dịch trái một chút để tai không chạm mép khung
+        for m,q in zip(MAT,(-1,1)):
+            for o in m[2:]:o.hide_render=True;o.name='an-'+o.name
+            moi.append(C([ell(q*.385,2.12,.125,.19,30)],-.445,'#15141B'));moi.append(C([ell(q*.385+.05,2.205,.048,.05,16)],-.47,'#FFFFFF',jit=.001))
+        g=mathutils.Vector((cx,0,cz+1.62));R=mathutils.Matrix.Translation(g-mathutils.Vector((.08,0,.1)))@mathutils.Matrix.Rotation(math.radians(8),4,'Y')@mathutils.Matrix.Translation(-g)
+        bpy.context.view_layer.update()
+        for o in _dau+moi:o.matrix_world=R@o.matrix_world
 _cat=set(o.name for o in bpy.data.objects)-_before
 # ---------- vật rời, mỗi vật một hình cho một chủ đề ----------
 def O(l,y,col,**k):return sheet(l if isinstance(l[0],list) else [l],cy+y,col,loc=(cx,2.02),jit=k.pop('jit',.004),t=k.pop('t',.034),**k)
@@ -609,6 +635,7 @@ if MODE=='cat' or MODE in VAT:
     cam.dof.use_dof=False;co.location=(CX+.15,-13,2.5);tgt.location=(CX+.02,.4,2.02);cam.lens=112
     if MODE in VAT:co.location=(CX+.15,-13,2.5);tgt.location=(CX,.4,2.05);cam.lens=106
     sc.render.film_transparent=True;sc.render.image_settings.color_mode='RGBA'
+if NET!='thuong':net_mat(NET)
 r=sc.render;r.engine='CYCLES';c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.max_bounces=6;c.diffuse_bounces=4;c.transmission_bounces=4;c.sample_clamp_indirect=4;c.device='CPU'
 r.resolution_x=W;r.resolution_y=Hh;r.image_settings.file_format='PNG';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.view_settings.exposure=.45
 bpy.ops.render.render(write_still=True)
