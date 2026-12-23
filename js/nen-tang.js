@@ -85,8 +85,80 @@ a|ə;eɪ~nhấn mạnh|một (người, vật nói lần đầu)|She is {a} doct
 an|ən;æn~nhấn mạnh|một (đứng trước âm nguyên âm)|He is {an} English teacher.|Anh ấy là giáo viên tiếng Anh.|c
 the|ðə;ði~trước nguyên âm|người, vật mà cả hai đã biết|{The} sun is very bright today.|Hôm nay mặt trời rất chói.|c
 `;
-export const BASE_PACKS = LIST.trim().split('\n\n').map(pack => pack.split('\n').map(row => {
+// Từ nền tảng 2: nghĩa căn bản của các từ mà nguồn xếp ở bậc cao hơn. Dòng đủ sáu cột là thẻ mới.
+// Dòng =khóa thẻ|câu|dịch|c là thẻ có sẵn ở chỗ khác, dùng chung khóa nên học một lần là tính cả hai nơi.
+const LIST_2 = `
+=bac-help|Can you {help} me?|Bạn giúp mình được không?|
+leave|liv|rời đi; để lại|I {leave} home at seven.|Mình rời nhà lúc bảy giờ.|
+live|lɪv~sống|sống, ở|I {live} near the sea.|Mình sống gần biển.|
+=bac-talk|We {talk} on the phone every day.|Ngày nào bọn mình cũng nói chuyện điện thoại.|
+=bac-sleep|I {sleep} eight hours a night.|Mỗi đêm mình ngủ tám tiếng.|
+use|juz~dùng|dùng, sử dụng|Can I {use} your pen?|Mình dùng bút của bạn được không?|
+show|ʃoʊ|cho xem, chỉ cho|Can you {show} me the photo?|Bạn cho mình xem tấm ảnh được không?|
+=bac-study|I {study} English at night.|Mình học tiếng Anh buổi tối.|
+=bac-wait|{Wait} for me!|Chờ mình với!|
+=bac-stay|Please {stay} for dinner.|Ở lại ăn tối nhé.|
+mean|min|có nghĩa là; muốn nói|What does this word {mean}?|Từ này có nghĩa là gì?|
+=bac-home|I want to go {home}.|Mình muốn về nhà.|
+
+break|breɪk|làm vỡ, làm gãy; bị vỡ|Be careful! Don't {break} the glass.|Cẩn thận! Đừng làm vỡ cái ly.|
+=bac-cut|{Cut} the cake with this knife.|Cắt bánh bằng con dao này nhé.|
+draw|drɔ|vẽ|My son likes to {draw} cats.|Con trai mình thích vẽ mèo.|
+drop|drɑp|làm rơi; rơi|Don't {drop} your phone.|Đừng làm rơi điện thoại nhé.|
+=bac-jump|My cat can {jump} very high.|Mèo của mình nhảy rất cao.|
+=bac-laugh|That story made me {laugh}.|Câu chuyện đó làm mình cười.|
+=bac-push|{Push} the door to open it.|Đẩy cửa để mở.|
+=bac-win|Our team can {win} this game.|Đội mình có thể thắng trận này.|
+=tu-dem-mat-dien-6
+=bac-guess|Can you {guess} my age?|Bạn đoán tuổi mình được không?|
+=bac-travel|I want to {travel} to Japan.|Mình muốn đi du lịch Nhật Bản.|
+
+=bac-exercise|I {exercise} every morning.|Sáng nào mình cũng tập thể dục.|
+=bac-focus|I can't {focus} when it is noisy.|Ồn quá thì mình không tập trung được.|
+set|set|đặt, để; cài|{Set} the alarm for six.|Cài báo thức lúc sáu giờ nhé.|
+ring|rɪŋ|reo; gọi điện|I heard the phone {ring}.|Mình nghe điện thoại reo.|
+=cd-suc-khoe-7
+=bac-welcome|{Welcome} to my home!|Chào mừng bạn đến nhà mình!|
+present|ˈprezənt~món quà, hiện tại|món quà|I bought a {present} for my mom.|Mình mua một món quà cho mẹ.|
+=bac-email|I got an {email} from my boss.|Mình nhận được một email từ sếp.|
+=bac-mobile|Call me on my {mobile} phone.|Gọi vào điện thoại di động của mình nhé.|
+flat|flæt|căn hộ (Anh-Anh, ở Mỹ nói apartment)|She lives in a small {flat}.|Cô ấy sống trong một căn hộ nhỏ.|
+kind|kaɪnd|loại, kiểu|What {kind} of music do you like?|Bạn thích loại nhạc nào?|
+
+so|soʊ|vì vậy, nên|I was tired, {so} I went to bed early.|Mình mệt nên đi ngủ sớm.|c
+as|æz;əz~lướt|như, với vai trò là|I work {as} a nurse.|Mình làm y tá.|c
+=bac-more|Can I have some {more} rice?|Cho mình thêm cơm được không?|c
+=bac-most|{Most} people like music.|Hầu hết mọi người thích âm nhạc.|c
+=bac-half|I ate {half} of the cake.|Mình ăn hết một nửa cái bánh.|
+=bac-until|I will wait {until} five o'clock.|Mình sẽ chờ cho đến năm giờ.|
+=bac-early|I get up {early}.|Mình dậy sớm.|
+=bac-alone|He lives {alone}.|Anh ấy sống một mình.|
+=bac-future|What do you want to do in the {future}?|Tương lai bạn muốn làm gì?|
+top|tɑp|đỉnh, phần trên cùng|Write your name at the {top} of the page.|Viết tên bạn ở đầu trang.|
+=bac-step|Take one {step} back.|Lùi lại một bước.|
+
+=bac-above|The clock is {above} the door.|Đồng hồ ở phía trên cửa.|
+=bac-around|There are many trees {around} my house.|Có nhiều cây xung quanh nhà mình.|
+=bac-inside|It's raining. Let's wait {inside} the shop.|Trời mưa rồi. Mình chờ bên trong cửa hàng nhé.|
+=bac-outside|The kids are playing {outside}.|Bọn trẻ đang chơi bên ngoài.|
+=bac-near|The bank is {near} the school.|Ngân hàng ở gần trường.|
+over|ˈoʊvər|phía trên, qua phía trên; hơn (số lượng)|The plane flew {over} our house.|Máy bay bay qua phía trên nhà mình.|
+past|pæst|qua, ngang qua; quá (giờ)|It is ten {past} six.|Bây giờ là sáu giờ mười.|
+=bac-through|We walked {through} the park.|Bọn mình đi xuyên qua công viên.|
+=bac-up|Please stand {up}.|Mời bạn đứng lên.|c
+=bac-straight|Draw a {straight} line.|Vẽ một đường thẳng.|
+=bac-purple|She has a {purple} dress.|Cô ấy có một chiếc váy tím.|
+mine|maɪn|cái của tôi|This bag is {mine}.|Cái túi này là của mình.|
+`;
+const packs = list => list.trim().split('\n\n').map(pack => pack.split('\n').map(row => {
+  if (row[0] === '=') { const [id, en, exVi, only] = row.slice(1).split('|'); return { shared: id, en, exVi, cloze: only === 'c' }; }
   const [word, ipa, vi, en, exVi, only] = row.split('|');
   return { id: `nen-${word.toLowerCase()}`, word, ipa, vi, en, exVi, cloze: only === 'c' };
 }));
-export const BASE = new Map(BASE_PACKS.flat().map(w => [w.id, w]));
+/** Hai nhóm, mỗi nhóm nhiều bộ. */
+export const GROUPS = [{ key: 'nen', name: 'Từ nền tảng', packs: packs(LIST) }, { key: 'nen2', name: 'Từ nền tảng 2', packs: packs(LIST_2) }];
+const all = GROUPS.flatMap(g => g.packs.flat());
+/** Các thẻ có khóa riêng của nhóm nền tảng. */
+export const BASE = new Map(all.filter(w => w.id).map(w => [w.id, w]));
+/** Thẻ dùng chung: khóa thẻ gốc → câu ví dụ thêm vào. */
+export const SHARED = new Map(all.filter(w => w.shared).map(w => [w.shared, w]));

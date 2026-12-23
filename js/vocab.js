@@ -60,7 +60,7 @@ export const TOPICS = [
     ['appointment', 'lịch hẹn', 'I made an {appointment} with the dentist.', 'Tôi đã đặt lịch hẹn với nha sĩ.'],
     ['medicine', 'thuốc', 'Take this {medicine} after meals.', 'Uống thuốc này sau bữa ăn.'],
     ['recover', 'hồi phục', 'It took him a week to {recover}.', 'Anh ấy mất một tuần để hồi phục.'],
-    ['hurt', 'đau, làm đau', 'My feet {hurt} after the walk.', 'Đi bộ xong chân tôi đau.'],
+    ['hurt', 'đau, làm đau', 'My feet {hurt}.', 'Chân mình đau.'],
     ['healthy', 'khỏe mạnh, tốt cho sức khỏe', 'Fish is a {healthy} choice.', 'Cá là lựa chọn tốt cho sức khỏe.'],
     ['work out', 'tập thể dục', 'I {work out} three times a week.', 'Tôi tập thể dục ba lần một tuần.'],
     ['get enough sleep', 'ngủ đủ giấc', 'Try to {get enough sleep} before the exam.', 'Cố ngủ đủ giấc trước kỳ thi.'],

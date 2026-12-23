@@ -328,3 +328,5 @@ used to|ˈjus tə
 @get used to|used=2
 @graduate from|graduate=2
 @non-degenerate|degenerate=2
+around|əˈraʊnd
+outside|ˌaʊtˈsaɪd

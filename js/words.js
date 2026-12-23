@@ -9,6 +9,7 @@ import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.j
 import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
+import { reactNext } from './meo.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
 
@@ -17,7 +18,7 @@ const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ
 const learned = id => Object.hasOwn(app.state.cards, id);
 /** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
 function setOf(key) {
-  const level = /^nen-\d+$/.test(key) ? 'A1' : /^([ABC][12])-\d+$/.exec(key)?.[1];
+  const level = /^nen2?-\d+$/.test(key) ? 'A1' : /^([ABC][12])-\d+$/.exec(key)?.[1];
   if (level) { const list = setsOf(level), at = list.findIndex(s => s.key === key); return list[at] && { name: list[at].name, ids: list[at].words.map(w => w.id), topic: true, level, next: list[at + 1] && `${HOME}/${list[at + 1].key}` }; }
   const own = app.state.own.map(w => w.id), topic = TOPICS.find(t => t.id === key);
   if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
@@ -26,12 +27,12 @@ function setOf(key) {
   if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isPackId)] };
 }
 export function vocabScreen(key, mode) {
-  if (/^([ABC][12]|nen)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
+  if (/^([ABC][12]|nen2?)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
   if (key === 'tat-ca' && !byLevel.A1 && Object.keys(app.state.cards).some(isLevelId)) return withLevels(() => vocabScreen(key, mode), HOME);
   if (!key) return homeScreen();
   if (key === 'them') return editScreen(mode);
   const set = setOf(key);
-  if (!set) return go(/^([ABC][12]|nen)-/.test(key) ? '#/bac' : HOME);
+  if (!set) return go(/^([ABC][12]|nen2?)-/.test(key) ? '#/bac' : HOME);
   if (mode === 'hoc' && set.level) return siftScreen(set, `${HOME}/${key}`);
   if (mode === 'hoc' && set.topic) return learnScreen(key, set);
   if (Object.hasOwn(MODES, mode ?? '')) return practiceScreen(key, set, mode);
@@ -128,7 +129,7 @@ function flashCard(w, done) {
   const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w, true), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
     card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes);
-    bar.replaceChildren(button('Chưa nhớ', () => done(false), '.btn'), button('Nhớ', () => done(true), '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
+    bar.replaceChildren(button('Chưa nhớ', () => { reactNext('nghieng'); done(false); }, '.btn'), button('Nhớ', () => { reactNext('cuoi'); done(true); }, '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
   }, '.btn.main'));
   setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);
   return [card, bar];

@@ -8,7 +8,8 @@ import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll } from './speech.js';
-import { app, h, button, link, iconButton, toast, persist, say, show, title, top, peek } from './ui.js';
+import { app, h, button, link, iconButton, toast, persist, say, show, title, top } from './ui.js';
+import { peek } from './meo.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
 const FORMS = new Set(['lướt', 'nhấn mạnh', 'trước nguyên âm']);

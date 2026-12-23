@@ -754,7 +754,7 @@ All set	ɔl set	d~đã sẵn sàng, đã chuẩn bị xong
 all solid-state	ɔl ˈsɑləd steɪt	n~mạch rắn toàn bộ
 All wet	ɔl wet	d~hoàn toàn sai lầm
 all-american	ɔl əˈmerəkən	a~có những đức tính mà người Mỹ hâm mộ, đặc kiểu Mỹ
-all-around	ɔl ərˈaʊnd	a~toàn diện, giỏi nhiều môn
+all-around	ɔl əˈraʊnd	a~toàn diện, giỏi nhiều môn
 all-clear	ɔl klɪr	n~còi báo an (lúc báo động phòng không)
 all-embracing	ɔl emˈbreɪsɪŋ	a~bao gồm tất cả
 all-fired	ɔl faɪərd	r~(từ lóng) vô cùng, hết sức, cùng cực
@@ -1380,9 +1380,9 @@ army	ˈɑrmi	n~quân đội; lục quân|n~quân đội|n~đoàn, đám đông, 
 aroma	ərˈoʊmə	n~mùi thơm, hương vị
 aromatic	erəˈmætɪk	a~thơm
 arose	ərˈoʊz	v~xuất hiện, nảy sinh ra, xảy ra|v~phát sinh do; do bởi|v~sống lại, hồi sinh|v~mọc lên; trở dậy
-around	ərˈaʊnd	p~xung quanh; khoảng|r~xung quanh|r~vòng quanh|r~đó đây, chỗ này, chỗ nọ, khắp nơi|r~quanh quẩn, loanh quanh, ở gần
-around the clock	ərˈaʊnd ðə klɑk	d~suốt ngày đêm không ngừng nghỉ, 24/7
-Around-the-clock	ərˈaʊnd ðə klɑk	d~suốt ngày đêm, 24/24
+around	əˈraʊnd	p~xung quanh; khoảng|r~xung quanh|r~vòng quanh|r~đó đây, chỗ này, chỗ nọ, khắp nơi|r~quanh quẩn, loanh quanh, ở gần
+around the clock	əˈraʊnd ðə klɑk	d~suốt ngày đêm không ngừng nghỉ, 24/7
+Around-the-clock	əˈraʊnd ðə klɑk	d~suốt ngày đêm, 24/24
 arousal	ərˈaʊzəl	n~xem arouse
 arouse	ərˈaʊz	v~đánh thức|v~khuấy động, gợi|v~thức tỉnh
 arraignment	ərˈeɪnmənt	n~sự buộc tội, sự tố cáo; sự thưa kiện|n~một ý kiến, một người nào)|n~sự đặt vấn đề nghi ngờ (một lời tuyên bố, một hành động)
@@ -1475,7 +1475,7 @@ aside	əˈsaɪd	r~về một bên, sang một bên|r~riêng ra|n~lời nói mộ
 ask	æsk	v~hỏi; nhờ, yêu cầu|v~hỏi|v~xin, yêu cầu, thỉnh cầu|v~mời|v~đòi hỏi
 ask about	æsk əˈbaʊt	v~hỏi thăm (tình hình/sức khỏe)
 ask after	æsk ˈæftər	v~hỏi thăm sức khỏe
-ask around	æsk ərˈaʊnd	v~hỏi thăm nhiều người|v~mời ai đó đến nhà
+ask around	æsk əˈraʊnd	v~hỏi thăm nhiều người|v~mời ai đó đến nhà
 ask for	æsk fər	v~chuốc lấy rắc rối|v~yêu cầu; xin
 ask in	æsk ɪn	v~mời vào nhà
 ask out	æsk aʊt	v~mời đi chơi; hẹn hò
@@ -2092,7 +2092,7 @@ bandwidth	ˈbændwɪdθ	n~dải thông, bề rộng băng tần, dãy sóng
 bane	beɪn	n~nguyên nhân suy sụp|n~sự suy sụp; tai ương|n~bả; thuốc độc
 bang	bæŋ	v~đánh mạnh, đập mạnh|v~nện đau, đánh, đấm|v~cắt (tóc) ngang trán|v~trội hơn, vượt hơn|v~sập mạnh; nổ vang|n~tiếng sập mạnh; tiếng nổ lớn|n~tóc cắt ngang trán|n~dấu chấm than, dấu cảm|r~thình lình; thẳng ngay vào; đánh rầm một cái; vang lên
 bang about	bæŋ əˈbaʊt	v~đi lại gây tiếng ồn lớn
-bang around	bæŋ ərˈaʊnd	v~làm ồn ào khi di chuyển
+bang around	bæŋ əˈraʊnd	v~làm ồn ào khi di chuyển
 bang on	bæŋ ɑn	v~nói lải nhải
 bang on about	bæŋ ɑn əˈbaʊt	v~lải nhải về
 bang out	bæŋ aʊt	v~chơi đàn ầm ĩ
@@ -2325,7 +2325,7 @@ bearish	ˈberɪʃ	a~bi quan|a~[[xấu đi/Xấu đi], đi xuống
 bears	berz	n~người đầu cơ giá xuống
 beast	bist	n~thú vật, súc vật|n~thú nuôi, gia súc|n~người hung bạo|n~người mình ghét
 beat	bit	v~đánh; đánh bại|n~sự đập; tiếng đập|n~khu vực đi tuần (của cảnh sát); sự đi tuần|n~cái trội hơn hẳn, cái vượt hơn hẳn|n~nhịp, nhịp đánh, phách (của người chỉ huy dàn nhạc)
-Beat around the bush	bit ərˈaʊnd ðə bʊʃ	d~nói vòng vo, không đi thẳng vào vấn đề
+Beat around the bush	bit əˈraʊnd ðə bʊʃ	d~nói vòng vo, không đi thẳng vào vấn đề
 beat down	bit daʊn	v~nắng chói chang|v~mặc cả; trả giá
 beat frequency	bit ˈfrikwənsi	n~tần số phách
 beat out	bit aʊt	v~đánh bại (trong cuộc thi)
@@ -2337,7 +2337,7 @@ beat up	bit ʌp	v~đánh đập tàn nhẫn
 beater	ˈbitər	n~người đánh, người đập|n~que, gậy, đòn, chày (để đập đánh)|n~người xua dã thú (đẻ cho người ta săn bắn)|n~đòn đập lúa; máy đập
 beating	ˈbitɪŋ	n~sự đánh, sự đập, sự nện|n~sự vỗ (cánh)|n~sự trừng phạt|n~sự thất bại|n~sự khua (bụi rậm để lùa thúa săn...)
 Beating a dead horse	ˈbitɪŋ ə ded hɔrs	d~làm chuyện vô ích, phí công vô ích
-Beating around the bush	ˈbitɪŋ ərˈaʊnd ðə bʊʃ	d~vòng vo tam quốc, lảng tránh vấn đề chính
+Beating around the bush	ˈbitɪŋ əˈraʊnd ðə bʊʃ	d~vòng vo tam quốc, lảng tránh vấn đề chính
 beats me	bits mi	d~tôi chịu thôi, tôi hoàn toàn không biết
 beau	boʊ	n~người đàn ông ăn diện|n~người hay tán gái; anh chàng nịnh đầm|n~người theo đuổi (một người con gái)
 beautiful	ˈbjutəfəl	a~đẹp|a~đẹp; hay|a~tốt, tốt đẹp
@@ -2976,7 +2976,7 @@ bosh	bɑʃ	n~bụng lò cao|n~lời bậy bạ, lời nói vô nghĩa|i~bậy!, 
 bosom	ˈbʊzəm	n~ngực|n~ngực áo; (từ Mỹ, nghĩa Mỹ) ngực áo sơ mi|n~giữa lòng|n~lòng, tâm hồn, trái tim, tâm tư, thâm tâm|n~mặt (sông, hồ...)
 boss	bɑs	n~sếp|n~ông chủ, thủ trưởng|n~ông trùm (của một tổ chức chính trị)|n~tay cừ (trong môn gì); nhà vô địch|n~cái bướu
 boss about	bɑs əˈbaʊt	v~ra lệnh, sai bảo
-boss around	bɑs ərˈaʊnd	v~ra lệnh, sai bảo
+boss around	bɑs əˈraʊnd	v~ra lệnh, sai bảo
 boss-eyed	bɑs aɪd	a~chột mắt
 bossy	ˈbɔsi	a~có bướu lồi ra
 botanic	bəˈtænɪk	a~thực vật học
@@ -3212,7 +3212,7 @@ brine	braɪn	n~nước biển, nước mặn, nước muối|n~biển|n~nước 
 bring	brɪŋ	v~mang đến|v~cầm lại, đem lại, mang lại, xách lại, đưa lại|v~đưa ra|v~làm cho, gây cho
 bring about	brɪŋ əˈbaʊt	v~gây ra, mang lại
 bring along	brɪŋ əˈlɔŋ	v~mang theo (ai đó/vật gì đó)|v~giúp ai đó tiến bộ
-bring around	brɪŋ ərˈaʊnd	v~thuyết phục ai đó|v~mang theo thứ gì đó khi đến thăm|v~làm ai đó nói về điều gì
+bring around	brɪŋ əˈraʊnd	v~thuyết phục ai đó|v~mang theo thứ gì đó khi đến thăm|v~làm ai đó nói về điều gì
 bring back	brɪŋ bæk	v~gợi nhớ lại|v~trả lại
 bring down	brɪŋ daʊn	v~làm sụp đổ (chính phủ)|v~giảm giá
 Bring down the house	brɪŋ daʊn ðə haʊs	d~trình diễn xuất sắc khiến cả khán đài vỗ tay rần rần
@@ -3631,7 +3631,7 @@ caliph	ˈkæləf	n~vua Hồi, khalip
 call	kɔl	v~gọi, gọi điện|n~cuộc gọi|v~kêu gọi, mời gọi lại|v~gọi là, tên là|v~đánh thức, gọi dậy|v~coi là, cho là, gọi là
 call address	kɔl əˈdres	n~địa chỉ gọi
 call after	kɔl ˈæftər	v~đặt tên theo tên ai đó
-call around	kɔl ərˈaʊnd	v~ghé thăm
+call around	kɔl əˈraʊnd	v~ghé thăm
 call back	kɔl bæk	v~gọi lại
 call by address	kɔl baɪ əˈdres	n~gọi bằng địa chỉ
 call by name	kɔl baɪ neɪm	n~gọi bằng tên
@@ -3998,7 +3998,7 @@ casserole	ˈkæsəroʊl	n~nồi đất|n~món thịt hầm
 cassette	kəˈset	n~hộp (băng); máy ghi âm (loại) hộp băng, cátxét, cassette
 cast	kæst	n~dàn diễn viên|n~sự quăng, sự ném (lưới...); sự thả (neo...); sự gieo (súc sắc...)|n~sự thử làm, sự cầu may|n~khoảng ném; tầm xa (của mũi tên)|n~mồi và lưỡi câu; chỗ câu (câu cá)
 cast about for	kæst əˈbaʊt fər	v~cố gắng tìm kiếm
-cast around for	kæst ərˈaʊnd fər	v~cố gắng tìm kiếm
+cast around for	kæst əˈraʊnd fər	v~cố gắng tìm kiếm
 cast aside	kæst əˈsaɪd	v~loại bỏ, vứt bỏ
 cast off	kæst ɔf	v~bỏ đi|v~cởi dây buộc thuyền
 cast out	kæst aʊt	v~đuổi đi, tống cổ
@@ -5254,8 +5254,8 @@ come across	kʌm əˈkrɔs	v~tình cờ tìm thấy|v~đồng ý quan hệ tình
 Come alive	kʌm əˈlaɪv	d~trở nên sống động, nhộn nhịp hẳn lên
 come along	kʌm əˈlɔŋ	v~đi cùng|v~di chuyển nhanh hơn hoặc bắt kịp
 come apart	kʌm əˈpɑrt	v~vỡ thành từng mảnh
-come around	kʌm ərˈaʊnd	v~tỉnh lại
-come around to	kʌm ərˈaʊnd tə	v~đồng ý hoặc chấp nhận điều gì đó mà trước đây bạn không tán thành hoặc không thích
+come around	kʌm əˈraʊnd	v~tỉnh lại
+come around to	kʌm əˈraʊnd tə	v~đồng ý hoặc chấp nhận điều gì đó mà trước đây bạn không tán thành hoặc không thích
 come back	kʌm bæk	v~trở lại
 come before	kʌm bɪˈfɔr	v~hầu tòa vì bị buộc tội hình sự hoặc vi phạm
 come by	kʌm baɪ	v~ghé thăm|v~đạt được, kiếm được
@@ -8732,7 +8732,7 @@ droid	drɔɪd	n~người máy (như người) = humanlike robot
 drone	droʊn	n~ong mật đực|n~kẻ lười biếng, kẻ ăn không ngồi rồi|n~tiếng o o, tiếng vo ve|n~bài nói đều đều; người nói giọng đều đều|n~kèn túi; tiếng ò è (của kèn túi)|n~(hàng không) máy bay không người lái|v~kêu o o, kêu vo ve; kêu ò è (như tiếng kèn túi)|v~nói giọng đều đều|v~làm biếng, ăn không ngồi rồi
 drool	drul	n~nước dãi, mũi dãi|v~nhỏ dãi, chảy nước dãi, thò lò mũi xanh (trẻ con)
 drop	drɑp	v~làm rơi, rơi|v~chảy nhỏ giọt, rơi nhỏ giọt; nhỏ giọt ráo nước|v~rơi, rớt xuống, gục xuống|v~tình cờ thốt ra, tình cờ nói ra|v~thôi ngừng lại, dừng lại, đứt đoạn
-drop around	drɑp ərˈaʊnd	v~tạt ngang thăm ai đó|v~giao đồ
+drop around	drɑp əˈraʊnd	v~tạt ngang thăm ai đó|v~giao đồ
 drop away	drɑp əˈweɪ	v~giảm dần về số lượng
 drop back	drɑp bæk	v~tụt lại phía sau
 Drop by	drɑp baɪ	d~ghé ngang qua, tạt qua thăm
@@ -9485,9 +9485,9 @@ end in	end ɪn	v~kết thúc theo một cách nào đó
 end up	end ʌp	v~trở thành hoặc làm việc gì đó ngoài dự kiến
 end up with	end ʌp wɪð	v~nhận được kết quả của việc gì đó
 end-all	end ɔl	n~sự kết thúc|n~điều kết thúc, điều chấm dứt (mọi sự việc)
-end-around carry	end ərˈaʊnd ˈkæri	n~số nhớ tuần hoàn = cyclic carry
-end-around carry shift	end ərˈaʊnd ˈkæri ʃɪft	n~dịch chuyển tuần hoàn
-end-around shift	end ərˈaʊnd ʃɪft	n~dịch tuần hoàn
+end-around carry	end əˈraʊnd ˈkæri	n~số nhớ tuần hoàn = cyclic carry
+end-around carry shift	end əˈraʊnd ˈkæri ʃɪft	n~dịch chuyển tuần hoàn
+end-around shift	end əˈraʊnd ʃɪft	n~dịch tuần hoàn
 end-body	end ˈbɑdi	n~bổ thể
 end-brain	end breɪn	n~não cuối
 end-bud	end bʌd	n~mầm đuôi
@@ -11480,7 +11480,7 @@ fluttering	ˈflʌtərɪŋ	n~sự dao động; sự rung động
 flux	flʌks	n~sự chảy mạnh, sự tuôn ra|n~sự thay đổi liên tục|n~dòng, luồng|n~(vật lý) thông lượng|n~chất gây cháy (luyện kim)|n~sự băng huyết|v~chảy ra, đổ ra, tuôn ra|v~làm chảy (kim loại) bằng chất gây chảy|v~tấy
 fly	flaɪ	v~bay
 fly about	flaɪ əˈbaʊt	v~lưu truyền (tin đồn, v.v.)
-fly around	flaɪ ərˈaʊnd	v~lưu truyền (tin đồn, v.v.)
+fly around	flaɪ əˈraʊnd	v~lưu truyền (tin đồn, v.v.)
 fly at	flaɪ æt	v~tấn công|v~chỉ trích hoặc la mắng tức giận
 fly by	flaɪ baɪ	v~khi thời gian dường như trôi nhanh
 Fly in the face of something	flaɪ ɪn ðə feɪs əv ˈsʌmθɪŋ	d~đi ngược lại, chống đối hoàn toàn (quan điểm, quy tắc)
@@ -11594,8 +11594,8 @@ food-stuff	fud stʌf	n~thực phẩm
 foodie	ˈfudi	n~người sành ăn
 fool	ful	v~lừa gạt, lừa phỉnh, đánh lừa (ai)|v~lừa (tiền)|v~lãng phí (một cách ngu dại) (tiền, thời gian)|v~làm những chuyện ngớ ngẩn ngu dại; vớ vẩn, lãng phí thời gian|v~làm trò hề, làm trò ngố|v~đùa cợt|n~món hoa quả nấu (trộn với sữa kem...)|n~người khờ dại, người ngu xuẩn, người xuẩn ngốc|n~người làm trò hề, anh hề
 fool about	ful əˈbaʊt	v~không nghiêm túc|v~không chung thủy
-fool around	ful ərˈaʊnd	v~không nghiêm túc|v~không chung thủy
-Fool around	ful ərˈaʊnd	d~chơi đùa nhảm nhí, làm chuyện vớ vẩn
+fool around	ful əˈraʊnd	v~không nghiêm túc|v~không chung thủy
+Fool around	ful əˈraʊnd	d~chơi đùa nhảm nhí, làm chuyện vớ vẩn
 fool with	ful wɪð	v~chơi với một thứ nguy hiểm
 foolish	ˈfulɪʃ	a~dại dột, ngu xuẩn, xuẩn ngốc ((cũng) fool)
 foolishly	ˈfulɪʃli	r~điên rồ, rồ dại
@@ -12649,8 +12649,8 @@ get along	get əˈlɔŋ	v~hòa thuận, có mối quan hệ tốt|v~rời đi|v~
 get along in	get əˈlɔŋ ɪn	v~tiến bộ, thăng tiến
 get along with	get əˈlɔŋ wɪð	v~hòa thuận, thân thiện với ai đó|v~giải quyết, xử lý, tiến triển
 Get along with someone	get əˈlɔŋ wɪð ˈsʌmwən	d~hòa thuận; ăn ý với ai đó
-get around	get ərˈaʊnd	v~bị lan truyền (tin tức)|v~đi thăm nhiều nơi|v~đi lại|v~lách, né tránh một vấn đề|v~thuyết phục|v~có quan hệ tình ái lăng nhăng
-get around to	get ərˈaʊnd tə	v~cuối cùng cũng xoay xở làm được việc gì đó, dành thời gian cho việc gì đó
+get around	get əˈraʊnd	v~bị lan truyền (tin tức)|v~đi thăm nhiều nơi|v~đi lại|v~lách, né tránh một vấn đề|v~thuyết phục|v~có quan hệ tình ái lăng nhăng
+get around to	get əˈraʊnd tə	v~cuối cùng cũng xoay xở làm được việc gì đó, dành thời gian cho việc gì đó
 get at	get æt	v~chỉ trích, chê bai|v~có ý muốn nói gì, ám chỉ điều gì|v~với tới, tiếp cận được, tìm thấy|v~mua chuộc, hăm dọa để tác động đến lời khai hoặc quyết định của ai đó
 get away	get əˈweɪ	v~chạy trốn, trốn thoát|v~đi nghỉ mát, đi nghỉ dưỡng|v~rời khỏi, thoát ra khỏi một nơi nào đó
 get away from	get əˈweɪ frʌm	v~tránh xa, thoát khỏi (công việc, thói quen)|v~lạc đề, nói xa rời chủ đề đang bàn luận
@@ -12705,7 +12705,7 @@ get on to	get ɑn tə	v~bắt đầu nghi ngờ
 get on with	get ɑn wɪð	v~hòa hợp với ai đó|v~tiếp tục hoặc bắt đầu làm việc gì
 Get one's act together	get wʌnz ækt təˈgeðər	d~chỉnh đốn lại bản thân; xốc lại tinh thần
 Get one's feet wet	get wʌnz fit wet	d~bước đầu làm quen; thử nghiệm
-Get one's head around something	get wʌnz hed ərˈaʊnd ˈsʌmθɪŋ	d~hiểu thấu được; tiếp thu được
+Get one's head around something	get wʌnz hed əˈraʊnd ˈsʌmθɪŋ	d~hiểu thấu được; tiếp thu được
 get onto	get ˈɔntu	v~bắt đầu bàn luận về một chủ đề|v~được bầu, được bổ nhiệm|v~xuất hiện trên đài phát thanh hoặc TV|v~liên lạc với ai đó để nhờ họ làm việc gì|v~lên máy bay, tàu, v.v
 get out	get aʊt	v~ra ngoài giao lưu, gặp gỡ mọi người|v~lộ ra, bị tiết lộ khi người ta muốn giữ bí mật|v~rời khỏi, trốn thoát|v~lấy ra để sử dụng|v~loại bỏ vết bẩn hoặc thứ không mong muốn|v~xuất bản, tung ra thị trường
 get out of	get aʊt əv	v~tránh làm việc mình không thích|v~xuống xe (ô tô, xe tải...)|v~từ bỏ một thói quen hoặc hoạt động thường xuyên|v~bắt ai đó phải thú nhận hoặc nói ra sự thật|v~đòi hỏi ai đó phải đưa cho mình cái gì|v~rút ra được niềm vui hoặc lợi ích từ cái gì đó
@@ -12960,8 +12960,8 @@ Go against the grain	goʊ əˈgenst ðə greɪn	d~làm trái với lẽ thườn
 go ahead	goʊ əˈhed	~khởi hành, đi đàng trước|v~tiếp tục tiến hành
 go ahead with	goʊ əˈhed wɪð	v~tiếp tục tiến hành
 go along with	goʊ əˈlɔŋ wɪð	v~chấp nhận một quyết định/gợi ý|v~đi cùng
-go around	goʊ ərˈaʊnd	v~lan truyền (tin đồn)|v~đủ để chia cho mọi người|v~đến thăm
-Go around in circles	goʊ ərˈaʊnd ɪn ˈsɜrkəlz	d~luẩn quẩn, không có tiến triển
+go around	goʊ əˈraʊnd	v~lan truyền (tin đồn)|v~đủ để chia cho mọi người|v~đến thăm
+Go around in circles	goʊ əˈraʊnd ɪn ˈsɜrkəlz	d~luẩn quẩn, không có tiến triển
 go at	goʊ æt	v~tấn công hoặc lao vào làm việc một cách hăng hái
 go away	goʊ əˈweɪ	v~rời đi hoặc biến mất
 go back	goʊ bæk	v~có từ lâu đời|v~quay lại làm việc gì
@@ -13026,7 +13026,7 @@ Go with the flow	goʊ wɪð ðə floʊ	d~thuận theo tự nhiên, để mọi t
 go without	goʊ wɪˈðaʊt	v~không có|v~đối phó khi không có thứ gì đó
 Go without saying	goʊ wɪˈðaʊt seɪɪŋ	d~hiển nhiên, không cần bàn cãi
 go-ahead	goʊ əˈhed	n~tín hiệu xuất phát|n~sự tiến bộ, sự tiến tới|n~người dám nghĩ dám làm, người tháo vát; người hăng hái tích cực|a~dám nghĩ, dám làm, tháo vát; hăng hái, tích cực
-go-around	goʊ ərˈaʊnd	n~việc chạy chung quanh
+go-around	goʊ əˈraʊnd	n~việc chạy chung quanh
 go-between	goʊ bɪˈtwin	n~người trung gian, người làm mối, người môi giới
 go-by	goʊ baɪ	n~không để ý đến lời ai|n~tránh ai, trốn ai
 go-cart	goʊ kɑrt	n~xe tập đi, xe đẩy (của trẻ con)|n~xe kéo nhỏ
@@ -13844,7 +13844,7 @@ handy	ˈhændi	a~thuận tiện, tiện tay, vừa tầm tay|a~dễ cầm, dễ 
 handy-dandy	ˈhændi ˈdændi	n~trò chơi đó xem tay nào cầm một cái gì
 hang	hæŋ	v~treo|v~treo, mắc|v~treo cổ (người)|v~dán (giấy lên tường)|v~gục (đầu, vì hổ thẹn...), cụp (tai, vì xấu hổ...)
 hang about	hæŋ əˈbaʊt	v~dành thời gian ở một nơi nào đó mà không làm gì nhiều
-hang around	hæŋ ərˈaʊnd	v~nán lại ở một nơi
+hang around	hæŋ əˈraʊnd	v~nán lại ở một nơi
 hang back	hæŋ bæk	v~không tiến lên để tránh làm gì đó, chần chừ
 hang back from	hæŋ bæk frʌm	v~trì hoãn hoặc tránh làm gì đó
 Hang in there	hæŋ ɪn ðer	d~cố gắng lên, đừng bỏ cuộc, kiên trì nhé
@@ -13984,7 +13984,7 @@ havana	həˈvænə	n~xì gà havan
 have	hæv;həv~lướt	v~có|v~nhận được, biết được|v~ăn; uống; hút|v~hưởng; bị|v~cho phép; muốn (ai làm gì)
 have against	hæv əˈgenst	v~không thích, không đồng ý hoặc có ác cảm (Thường là tiêu cực)
 Have another thing coming	hæv əˈnʌðər θɪŋ ˈkʌmɪŋ	d~lầm to rồi, cứ chờ đấy mà xem
-have around	hæv ərˈaʊnd	v~tiếp đãi ai đó ở nhà của bạn
+have around	hæv əˈraʊnd	v~tiếp đãi ai đó ở nhà của bạn
 have down as	hæv daʊn æz	v~nghĩ về ai đó hoặc cái gì đó theo một cách cụ thể
 have egg on one's face	hæv eg ɑn wʌnz feɪs	d~bẽ mặt, xấu hổ vì mắc sai lầm
 Have hell to pay	hæv hel tə peɪ	d~gặp rắc rối lớn, phải trả giá đắt
@@ -14658,8 +14658,8 @@ horror	ˈhɔrər	n~sự khiếp, sự ghê rợn|n~điều kinh khủng; cảnh 
 horror-stricken	ˈhɔrər ˈstrɪkən	a~khiếp sợ, kinh hãi
 horror-struck	ˈhɔrər strʌk	a~khiếp sợ, kinh hãi
 horse	hɔrs	n~ngựa|n~kỵ binh|n~ngựa gỗ ((cũng) vaulting horse)|n~giá (có chân để phơi quần áo...)|n~quỷ đầu ngựa đuôi cá|n~dây thừng, dây chão|v~cưỡi ngựa, đi ngựa|v~động đực (ngựa cái)|v~(từ lóng) đùa nhả ((cũng) to horse around)
-horse around	hɔrs ərˈaʊnd	v~không nghiêm túc
-Horse around	hɔrs ərˈaʊnd	d~đùa giỡn ầm ĩ; nghịch ngợm
+horse around	hɔrs əˈraʊnd	v~không nghiêm túc
+Horse around	hɔrs əˈraʊnd	d~đùa giỡn ầm ĩ; nghịch ngợm
 Horse of a different color	hɔrs əv ə ˈdɪfrənt ˈkʌlər	d~một chuyện hoàn toàn khác; một vấn đề khác hẳn
 horse-artillery	hɔrs ɑrˈtɪləri	n~pháo binh đi ngựa, kỵ pháo binh
 horse-bean	hɔrs bin	n~đậu ngựa
@@ -16019,7 +16019,7 @@ j curve	dʒeɪ kɜrv	n~đường chữ J
 j-pop	dʒeɪ pɑp	n~nhạc pop Nhật Bản
 jab	dʒæb	n~nhát đâm mạnh, cái thọc mạnh|n~nhát đâm bất thình lình; cú đánh bất thình lình|n~trận đánh thọc sâu
 jack	dʒæk	n~quả mít|n~cây mít|n~gỗ mít|n~lá cờ ((thường) chỉ quốc tịch)|n~áo chẽn không tay (của lính)|n~bình bằng da (để đựng nước, rượu...) ((cũng) black jack)|v~kích lên (xe ô tô...)|v~săn bằng đuốc, săn bằng đèn; câu bằng đuốc, câu bằng đèn
-jack around	dʒæk ərˈaʊnd	v~gây rắc rối cho ai đó, không giữ lời hứa
+jack around	dʒæk əˈraʊnd	v~gây rắc rối cho ai đó, không giữ lời hứa
 jack in	dʒæk ɪn	v~từ bỏ, bỏ cuộc
 jack up	dʒæk ʌp	v~nâng ô tô lên để có thể thực hiện công việc cơ khí|v~tăng mạnh
 jack-horse	dʒæk hɔrs	n~cái giá, bệ đỡ
@@ -16174,7 +16174,7 @@ joint-stock	dʒɔɪnt stɑk	a~huy động vốn bằng cách phát hành chứng
 joint-venture	dʒɔɪnt ˈventʃər	a~liên doanh
 jointly	ˈdʒɔɪntli	r~cùng, cùng nhau, cùng chung
 joke	dʒoʊk	n~lời nói đùa, câu nói đùa|n~trò cười (cho thiên hạ)|n~chuyện đùa; chuyện buồn cười, chuyện lố bịch; trường hợp xảy ra buồn cười|v~nói đùa|v~đùa bỡn, giễu cợt; trêu chòng
-joke around	dʒoʊk ərˈaʊnd	v~hài hước, hoặc cố gắng để được như vậy
+joke around	dʒoʊk əˈraʊnd	v~hài hước, hoặc cố gắng để được như vậy
 joker	ˈdʒoʊkər	n~người thích thú đùa; người hay pha trò|n~anh chàng, cu cậu, gã, thằng cha|n~quân bài J|n~điều khoản mánh khoé (có thể hiểu nhiều cách, lồng vào một văn kiện để dễ đưa người ta vào tròng)|n~điều khó khăn ngầm, điều khó khăn không người tới
 jokingly	ˈdʒoʊkɪŋli	r~đùa|r~đùa bỡn, giễu cợt, trêu chòng
 jolly	ˈdʒɑli	a~vui vẻ, vui tươi, vui nhộn|a~chếnh choáng say, ngà ngà say|a~thú vị, dễ chịu|a~thú vị gớm; dễ chịu gớm, hay ho gớm|v~+ along) tán tỉnh, phỉnh phờ, phỉnh nịnh|v~đùa bỡn, trêu chòng, chòng ghẹo|r~rất, hết sức, lắm, quá
@@ -16279,7 +16279,7 @@ jury-box	ˈdʒʊri bɑks	n~chỗ ngồi của ban hội thẩm
 jury-mast	ˈdʒʊri mæst	n~cột buồm tạm thời (thay thế cột buồm đã bị gãy)
 just	dʒʌst;dʒəst~lướt	r~chỉ; vừa mới|r~đúng, chính|r~vừa đúng, vừa đủ, vừa kịp|r~vừa mới|r~chỉ
 Just a moment	dʒʌst ə ˈmoʊmənt	d~chờ một lát, xin đợi một chút
-Just around the corner	dʒʌst ərˈaʊnd ðə ˈkɔrnər	d~sắp tới rồi, rất gần (về mặt thời gian hoặc khoảng cách)
+Just around the corner	dʒʌst əˈraʊnd ðə ˈkɔrnər	d~sắp tới rồi, rất gần (về mặt thời gian hoặc khoảng cách)
 Just now	dʒʌst naʊ	d~vừa mới đây, cách đây một lát
 just price	dʒʌst praɪs	n~giá công bằng
 justice	ˈdʒʌstɪs	n~sự công bằng|n~công lý, tư pháp, sự xét xử của toà án; quyền tài phán
@@ -16320,7 +16320,7 @@ keen-set	kin set	a~thèm khát, khao khát
 keenly	ˈkinli	r~sắc sảo|r~nhiệt tình, hăng hái
 keep	kip	v~giữ; tiếp tục|v~giữ, giữ lại|v~giữ, tuân theo, y theo, thi hành, đúng|v~giữ, canh phòng, bảo vệ; phù hộ|v~giữ gìn, giấu
 Keep an eye on	kip ən aɪ ɑn	d~để mắt tới, trông chừng
-keep around	kip ərˈaʊnd	v~giữ một cái gì đó gần bạn
+keep around	kip əˈraʊnd	v~giữ một cái gì đó gần bạn
 keep at	kip æt	v~tiếp tục với một cái gì đó khó khăn
 keep at bay	kip æt beɪ	d~ngăn chặn, kìm hãm mối nguy hiểm ở khoảng cách an toàn
 keep away	kip əˈweɪ	v~không cho phép ai đó gần một cái gì đó
@@ -16398,8 +16398,8 @@ khan	kɑn	n~hãn, khả hãn|n~trạm nghỉ trên sa mạc (của các đoàn n
 khmer	kmer	n~người Khơ-me|n~tiếng Khơ-me|n~một sắc tộc định cư tại Kâmpŭchéa, Lào, Thái Lan, Việt Nam
 kick	kɪk	v~đá|n~trôn chai (chỗ lõm ở đít chai)|n~cái đá, cú đá (đá bóng); cái đá hậu (ngựa)|n~cước, đòn đá, đòn chân|n~sự giật (của súng, khi bắn)
 kick about	kɪk əˈbaʊt	v~thảo luận
-kick around	kɪk ərˈaʊnd	v~thảo luận
-kick around with	kɪk ərˈaʊnd wɪð	v~dành thời gian cho
+kick around	kɪk əˈraʊnd	v~thảo luận
+kick around with	kɪk əˈraʊnd wɪð	v~dành thời gian cho
 kick back	kɪk bæk	v~trả tiền cho ai đó một cách bất hợp pháp như một phần của giá cả|v~kháng cự|v~thư giãn
 kick down	kɪk daʊn	v~làm vỡ vật gì đó bằng chân của bạn
 kick in	kɪk ɪn	v~khi thuốc bắt đầu có tác dụng|v~làm vỡ vật gì đó bằng chân của bạn|v~đóng góp tiền|v~bắt đầu có tác dụng
@@ -16524,7 +16524,7 @@ knives	naɪvz	n~con dao|n~dao mổ|n~dao cắt gọt, dao nạo|v~đâm bằng d
 knob	nɑb	n~quả đám (ở cửa, tủ...)|n~bướu u, chỗ phồng|n~hòn, cục, viên (than, đường...)|n~gò, đồi nhỏ|n~đầu (biên); nút bấm, núm|n~cái đầu|v~mắc quả đấm (cửa)|v~làm nút bấm, làm núm|v~làm sưng u, làm nổi bướu
 knock	nɑk	v~đập, đánh, va đụng|v~làm choáng người, gây ấn tượng sâu sắc, làm ngạc nhiên hết sức|v~(từ lóng) phê bình kịch liệt, chỉ trích gay gắt|v~gõ (cửa)|v~kêu lọc xọc, nổ lọc xọc (máy bị jơ hoặc hỏng)|n~cú đánh, cú va chạm|n~tiếng gõ (cửa)|n~(từ lóng) lời phê bình kịch liệt, lời chỉ trích gay gắt|n~tiếng nổ lọc xọc (máu bị jơ hoặc hỏng)
 knock about	nɑk əˈbaʊt	v~đánh ai đó
-knock around	nɑk ərˈaʊnd	v~thảo luận một cách thoải mái
+knock around	nɑk əˈraʊnd	v~thảo luận một cách thoải mái
 knock back	nɑk bæk	v~khiến ai đó tốn nhiều tiền|v~uống cạn nhanh chóng, uống nhiều rượu|v~gây sốc
 knock down	nɑk daʊn	v~phá hủy, dỡ bỏ|v~tông và làm ai đó bị thương
 Knock it off	nɑk ɪt ɔf	d~thôi đi, dừng ngay lại
@@ -16820,7 +16820,7 @@ lea	li	n~cánh đồng cỏ|n~khoảng đất hoang|n~li (đơn vị chiều dà
 leach	litʃ	v~cho lọc qua|v~lọc lấy nước|v~lọc qua|n~nước tro (dùng để giặt)|n~chậu chắt nước tro
 lead	lid~dẫn dắt;led~chì	v~dẫn dắt, dẫn đến|n~chì|n~than chì (dùng làm bút chì)|n~đạn chì|n~dây dọi dò sâu, máy dò sâu
 lead on	lid ɑn	v~gieo rắc hy vọng hão huyền
-Lead someone around by the nose	lid ˈsʌmwən ərˈaʊnd baɪ ðə noʊz	d~xỏ mũi ai đó, dắt mũi ai đó
+Lead someone around by the nose	lid ˈsʌmwən əˈraʊnd baɪ ðə noʊz	d~xỏ mũi ai đó, dắt mũi ai đó
 lead to	lid tə	v~dẫn đến
 lead-in	lid ɪn	n~đầu vào
 lead-off	lid ɔf	n~sự bắt đầu (câu chuyện, cuộc khiêu vũ...)
@@ -17052,7 +17052,7 @@ licking	ˈlɪkɪŋ	n~sự liếm; cái liếm|n~sự đánh bại
 licorice	ˈlɪkərɪʃ	n~cam thảo
 lid	lɪd	n~nắp, vung|n~mi mắt ((cũng) eyelid)|n~cái mũ
 lie	laɪ	v~nói dối; nằm|n~sự nói dối, sự nói láo, sự nói điêu, sự dối trá; sự lừa dối, sự lừa gạt|n~điều tin tưởng sai lầm; ước lệ sai lầm|n~tình hình, sự thể, sự tình, tình thế, cục diện; hướng|n~nơi ẩn (của thú, chim, cá...)
-lie around	laɪ ərˈaʊnd	v~nằm ườn, lười biếng
+lie around	laɪ əˈraʊnd	v~nằm ườn, lười biếng
 lie down	laɪ daʊn	v~nằm nghỉ
 lie with	laɪ wɪð	v~có quyền đưa ra quyết định
 lie-abed	laɪ əˈbed	n~người hay nằm ườn (trên giường); người hay dậy trưa
@@ -18418,8 +18418,8 @@ mesh	meʃ	n~mắc lưới|n~mạng lưới|n~cạm, bẫy|v~bắt vào lưới, 
 mess	mes	n~đống bừa bộn|n~tình trạng hỗn độn, tình trạng lộn xộn, tình trạng bừa bộn; tình trạng bẩn thỉu|n~nhóm người ăn chung (trong quân đội); bữa ăn (của các sĩ quan ăn tập thể trong doanh trại, trên tàu...)|n~món thịt nhừ; món xúp hổ lốn|n~món ăn hổ lốn (cho chó)
 mess about	mes əˈbaʊt	v~không nghiêm túc, không sử dụng đúng cách|v~đối xử tệ với ai đó|v~ngoại tình
 mess about with	mes əˈbaʊt wɪð	v~ngoại tình|v~cố gắng cải thiện nhưng thường làm tệ hơn
-mess around	mes ərˈaʊnd	v~không nghiêm túc|v~đối xử tệ với ai|v~ngoại tình
-mess around with	mes ərˈaʊnd wɪð	v~ngoại tình|v~cố gắng cải thiện nhưng làm tệ hơn
+mess around	mes əˈraʊnd	v~không nghiêm túc|v~đối xử tệ với ai|v~ngoại tình
+mess around with	mes əˈraʊnd wɪð	v~ngoại tình|v~cố gắng cải thiện nhưng làm tệ hơn
 mess over	mes ˈoʊvər	v~đối xử tệ
 mess up	mes ʌp	v~làm hỏng hoặc phá hoại|v~làm lộn xộn hoặc bẩn|v~gây ra vấn đề tâm lý, thể chất
 mess with	mes wɪð	v~dính líu vào điều gì nguy hiểm|v~làm phiền, chọc tức|v~giao du với người xấu|v~cố sửa hoặc cải thiện nhưng không thành
@@ -18550,7 +18550,7 @@ milk-white	mɪlk waɪt	a~trắng sữa
 milking-machine	ˈmɪlkɪŋ məˈʃin	n~máy vắt sữa
 milky	ˈmɪlki	a~sữa, như sữa, có sữa, nhiều sữa|a~trắng đục (như sữa)|a~yếu ớt, ẻo lả; hiền lành, nhu mì
 mill	mɪl	v~xay, nghiền, cán; xay bằng cối xay, xay bằng máy xay; nghiền bằng máy nghiền|v~đánh sủi bọt|v~đánh, đấm, thụi, giã, tẩn; đánh gục, đánh bại|v~khắc cạnh, khía răng cưa; làm gờ|v~đi quanh (súc vật, đám đông)|v~đánh đấm nhau|n~min (bằng 1 qoành 000 đô la)|n~cối xay, máy xay, nhà máy xay; máy nghiền, máy cán|n~xưởng, nhà máy
-mill around	mɪl ərˈaʊnd	v~đi loanh quanh không có mục đích
+mill around	mɪl əˈraʊnd	v~đi loanh quanh không có mục đích
 mill-race	mɪl reɪs	n~dòng nước chạy máy xay
 millennia	məˈleniə	n~nghìn năm, mười thế kỷ|n~thời đại hoàng kim
 millennial	mɪˈleniəl	n~gồm một nghìn; nghìn năm
@@ -18972,7 +18972,7 @@ move in on	muv ɪn ɑn	v~tiến lại gần, thường là lén lút
 move into	muv ˈɪntu	v~bắt đầu sống ở một nơi
 move on	muv ɑn	v~chuyển chủ đề hoặc công việc|v~yêu cầu mọi người di chuyển khỏi một nơi
 move out	muv aʊt	v~rời khỏi nơi bạn đang sống hoặc làm việc|v~rời đi|v~đổi làn đường để vượt xe
-Move some things around	muv sʌm θɪŋz ərˈaʊnd	d~thay đổi lịch trình; sắp xếp lại kế hoạch
+Move some things around	muv sʌm θɪŋz əˈraʊnd	d~thay đổi lịch trình; sắp xếp lại kế hoạch
 move towards	muv tɔrdz	v~chuẩn bị cho điều gì
 move up	muv ʌp	v~di chuyển để lấy chỗ|v~di chuyển lên vị trí cao hơn
 movement	ˈmuvmənt	n~sự chuyển động; phong trào|n~sự chuyển động, sự vận động, sự cử động, sự hoạt động|n~động tác, cử động|n~hoạt động, hành động (của một người, một nhóm)|n~sự di chuyển, sự vận động
@@ -19696,7 +19696,7 @@ norwegian	nɔrˈwidʒən	n~tiếng Na Uy|n~người Na Uy|a~na Uy
 nos	nəʊz	n~dạng thay thế của nos. Dạng viết tắt của numbers|n~từ cấu tạo của nitrous oxide system|n~dạng viết tắt của nitrous oxide (“N₂O”)
 nose	noʊz	n~mũi (người); mõm (súc vật)|n~khứu giác; sự đánh hơi|n~mùi, hương vị|n~đầu mũi (của một vật gì)|v~ngửi, đánh hơi ((nghĩa đen) & (nghĩa bóng))|v~dính vào, chõ vào, xen vào|v~dí mũi vào, lấy mũi di di (cái gì)|v~đâm bổ xuống (máy bay)
 nose about	noʊz əˈbaʊt	v~tìm kiếm điều gì bí mật
-nose around	noʊz ərˈaʊnd	v~nhìn quanh tìm bằng chứng
+nose around	noʊz əˈraʊnd	v~nhìn quanh tìm bằng chứng
 nose out	noʊz aʊt	v~phát hiện ra|v~đánh bại trong gang tấc
 nose-ape	noʊz eɪp	n~khỉ mũi dài
 nose-bag	noʊz bæg	n~túi mõm|n~mặt nạ chống hơi độc|n~túi đựng thức ăn (treo ở cổ, dưới mõm ngựa)|n~bữa ăn sáng (công nhân mang theo đến nơi làm việc)
@@ -20504,8 +20504,8 @@ outreach	ˈaʊtritʃ	v~vượt hơn|v~với xa hơn
 outright	ˈaʊˈtraɪt	a~hoàn toàn, toàn bộ|a~thẳng, công khai; toạc móng heo|a~triệt để, dứt khoát|r~hoàn toàn, tất cả, toàn bộ|r~ngay lập tức
 outrun	aʊˈtrʌn	v~chạy nhanh hơn, chạy vượt|v~chạy thoát|v~vượt quá, vượt giới hạn của
 outset	ˈaʊtset	n~sự bắt đầu
-outside	ˈaʊtˈsaɪd	p~bên ngoài|n~bề ngoài, bên ngoài|n~thế giới bên ngoài|n~hành khách ngồi phía ngoài|n~những tờ giấy ngoài (của một ram giấy)
-outside money	ˈaʊtˈsaɪd ˈmʌni	n~tiền bên ngoài
+outside	ˌaʊtˈsaɪd	p~bên ngoài|n~bề ngoài, bên ngoài|n~thế giới bên ngoài|n~hành khách ngồi phía ngoài|n~những tờ giấy ngoài (của một ram giấy)
+outside money	ˌaʊtˈsaɪd ˈmʌni	n~tiền bên ngoài
 outsider	aʊtˈsaɪdər	n~người ngoài cuộc; người không thể cho nhập bọn|n~người không cùng nghề; người không chuyên môn|n~đấu thủ ít có khả năng thắng; ngựa đua ít có khả năng thắng
 outskirts	ˈaʊtskərts	n~vùng ngoài (một tỉnh...); ngoại ô, vùng ngoại ô|n~phạm vi ngoài (một vấn đề...)
 outsource	aʊtˈsɔrs	v~thuê ngoài
@@ -21001,7 +21001,7 @@ pas	pɑz	n~quyền đi trước, quyền ưu tiên|n~bước nhảy, bước khi
 pascal	pæˈskæl	n~paxcan (đơn vị áp suất)|n~ngôn ngữ lập trình Pascal
 pasha	ˈpɑʃə	n~pasa, tổng trấn (Thổ nhĩ kỳ)
 pass	pæs	v~đi qua; đậu (kỳ thi); đưa|v~đi, đi lên; đi qua, đi ngang qua|v~trải qua|v~chuyển qua, truyền, trao, đưa|v~chuyển qua, chuyển sang, biến thành, trở thành, đổi thành
-pass around	pæs ərˈaʊnd	v~phát cho mọi người ở đó
+pass around	pæs əˈraʊnd	v~phát cho mọi người ở đó
 pass as	pæs æz	v~được tin là một cái gì đó
 pass away	pæs əˈweɪ	v~qua đời
 pass back	pæs bæk	v~trả lại
@@ -21852,7 +21852,7 @@ platter	ˈplætər	n~(từ Mỹ, nghĩa Mỹ) đĩa gỗ (đựng thức ăn)
 plausible	ˈplɔzəbəl	a~có vẻ hợp lý, có vẻ đúng (lời nói, lý lẽ)|a~nói có vẻ ngay thẳng; nói có vẻ đáng tin cậy (người)
 play	pleɪ	v~chơi|n~vở kịch|v~chơi, nô đùa, đùa giỡn|v~chơi, đánh (đàn...), thổi (sáo...)|v~chơi, đánh, đá... (hay, dở...); chơi được (sân, bãi)|v~đánh bạc
 play along	pleɪ əˈlɔŋ	v~giả vờ đồng ý hoặc chấp nhận điều gì đó để làm ai đó vui hoặc để lấy thêm thông tin
-play around	pleɪ ərˈaʊnd	v~cư xử ngớ ngẩn|v~lăng nhăng hoặc không chung thủy
+play around	pleɪ əˈraʊnd	v~cư xử ngớ ngẩn|v~lăng nhăng hoặc không chung thủy
 play at	pleɪ æt	v~giả vờ làm gì đó
 play away	pleɪ əˈweɪ	v~không chung thủy về tình dục khi vắng nhà
 play back	pleɪ bæk	v~nghe hoặc xem lại thứ bạn đã ghi âm/ghi hình
@@ -22300,7 +22300,7 @@ potion	ˈpoʊʃən	n~liều thuốc nước|n~liều thuốc độc
 potted	ˈpɑtɪd	a~mọc lên ở chậu, được gìn giữ trong chậu|a~rút ngắn, đơn giản hoá (sách )
 potter	ˈpɑtər	v~làm qua loa, làm tắc trách, làm được chăng hay chớ, làm không ra đầu ra đuôi; làm thất thường (công việc gì)|v~đi lang thang, đi vơ vẩn, la cà đà đẫn|v~lãng phí|n~thợ gốm
 potter about	ˈpɑtər əˈbaʊt	v~dành thời gian làm những việc vặt vãnh cho vui
-potter around	ˈpɑtər ərˈaʊnd	v~dành một chút thời gian làm những việc vặt vãnh cho vui
+potter around	ˈpɑtər əˈraʊnd	v~dành một chút thời gian làm những việc vặt vãnh cho vui
 pottery	ˈpɑtəri	n~đồ gốm|n~nghề làm đồ gốm|n~xưởng làm đồ gốm
 potty	ˈpɑti	a~tầm thường, nhỏ mọn, không nghĩa lý gì|a~ngon ơ, ngon xớt|a~thích mê đi, mê tít, "say" (ai, cái gì)
 potty-trained	ˈpɑti treɪnd	a~không còn cần phải mang tã lót nữa (về trẻ sơ sinh, trẻ con)
@@ -24828,7 +24828,7 @@ roost	rust	v~đậu để ngủ (gà...)|v~ngủ|v~cho (ai) ngủ trọ|n~chỗ 
 rooster	ˈrustər	n~gà trống
 root	rut	n~rễ (cây)|n~cây con cả rễ (để đem trồng)|n~các cây có củ (cà rốt, củ cải...)|n~chân, gốc, gốc rễ|n~căn nguyên, gốc rễ, nguồn gốc, căn bản, thực chất|n~căn; nghiệm|v~làm bén rễ, làm bắt rễ (cây...)|v~làm ăn sâu vào, làm cắm chặt vào|v~nhổ bật rễ; trừ tận gốc, làm tiệt nọc
 root about	rut əˈbaʊt	v~tìm kiếm trong một nơi nào đó để cố gắng tìm một thứ gì đó
-root around	rut ərˈaʊnd	v~tìm kiếm trong một nơi nào đó để cố gắng tìm một thứ gì đó
+root around	rut əˈraʊnd	v~tìm kiếm trong một nơi nào đó để cố gắng tìm một thứ gì đó
 root for	rut fər	v~ủng hộ
 root mean square	rut min skwer	n~căn quân phương
 root mean square speed	rut min skwer spid	n~tốc độ căn quân phương
@@ -24994,9 +24994,9 @@ run across	rʌn əˈkrɔs	v~gặp hoặc tìm thấy một cách tình cờ
 run after	rʌn ˈæftər	v~đuổi theo, truy đuổi|v~cố gắng gắn bó lãng mạn với ai đó
 run against	rʌn əˈgenst	v~phản đối, gây khó khăn
 run along	rʌn əˈlɔŋ	v~đi đi, rời đi (thường được dùng như một câu mệnh lệnh)
-run around	rʌn ərˈaʊnd	v~rất bận rộn làm nhiều việc
+run around	rʌn əˈraʊnd	v~rất bận rộn làm nhiều việc
 run away	rʌn əˈweɪ	v~trốn thoát khỏi những người đang đuổi theo bạn|v~bỏ nhà đi vì có vấn đề với các thành viên khác trong gia đình hoặc để bỏ trốn theo người yêu
-run circles around someone	rʌn ˈsɜrkəlz ərˈaʊnd ˈsʌmwən	d~bỏ xa ai đó, hoàn toàn lấn lướt
+run circles around someone	rʌn ˈsɜrkəlz əˈraʊnd ˈsʌmwən	d~bỏ xa ai đó, hoàn toàn lấn lướt
 run down	rʌn daʊn	v~tông một người đi bộ bằng xe|v~mất năng lượng hoặc sức mạnh|v~chỉ trích, gièm pha|v~tìm ra nguồn gốc hoặc gốc rễ của một cái gì đó
 run for	rʌn fər	v~tranh cử cho một chức vụ
 run in	rʌn ɪn	v~bắt giữ, đưa đến đồn cảnh sát để thẩm vấn|v~lái một chiếc xe mới một cách cẩn thận để không làm hỏng động cơ|v~ghé thăm một cách tình cờ|v~chèn vào
@@ -25020,7 +25020,7 @@ run up	rʌn ʌp	v~di chuyển nhanh đến chỗ ai đó|v~kéo lên, treo cờ|
 run up against	rʌn ʌp əˈgenst	v~gặp sự cố, thường là bất ngờ
 run up on	rʌn ʌp ɑn	v~tiếp cận ai đó mà họ không biết
 run with	rʌn wɪð	v~giữ mối quan hệ, thường là xấu
-run-around	rʌn ərˈaʊnd	n~lảng tránh
+run-around	rʌn əˈraʊnd	n~lảng tránh
 run-back	rʌn bæk	n~ống dẫn trở về
 run-down	rʌn daʊn	a~kiệt sức|a~hết dây, chết (đồng hồ)|a~ọp ẹp, long tai gãy ngõng|n~bản báo cáo tóm tắt, bài tóm tắt
 run-in	rʌn ɪn	n~cuộc cãi lộn, cuộc cãi nhau
@@ -25606,7 +25606,7 @@ screenings	ˈskrinɪŋz	n~tạp vật còn lại; sau khi sàng (than...)
 screenplay	ˈskrinpleɪ	n~kịch bản phim
 screenwriter	ˈskrinraɪtər	n~người viết kịch bản phim
 screw	skru	n~đinh vít, đinh ốc|n~chân vịt (tàu thuỷ), cánh quạt (máy bay)|n~tàu có chân vịt|n~sự siết con vít|n~người bủn xỉn, người keo cú; người bòn rút|n~tiền lương|v~bắt vít, bắt vào bằng vít; vít chặt cửa|v~siết vít, vặn vít, ky cóp|v~bòn rút, bóp nặn (tiền); ép cho được (sự đồng ý)
-screw around	skru ərˈaʊnd	v~lãng phí thời gian|v~lăng nhăng trong chuyện tình dục
+screw around	skru əˈraʊnd	v~lãng phí thời gian|v~lăng nhăng trong chuyện tình dục
 screw over	skru ˈoʊvər	v~đối xử khắc nghiệt hoặc lừa gạt
 screw up	skru ʌp	v~làm tệ hoặc thất bại
 Screw up	skru ʌp	d~làm hỏng bét, phá hỏng chuyện
@@ -26738,7 +26738,7 @@ shooting	ˈʃutɪŋ	n~sự bắn, sự phóng đi|n~khu vực săn bắn|n~quy�
 shooting-brake	ˈʃutɪŋ breɪk	n~xe toàn năng (vừa chở người, vừa chỏ hàng hoá)
 shooting-iron	ˈʃutɪŋ aɪərn	n~súng ống
 shop	ʃɑp	n~cửa hàng|n~cửa hàng, cửa hiệu|n~phân xưởng|n~cơ sở, trường sở nghề nghiệp, công việc làm ăn|v~đi mua hàng, đi chợ; (từ Mỹ, nghĩa Mỹ) đi khảo giá
-shop around	ʃɑp ərˈaʊnd	v~khảo giá để tìm giá, chất lượng tốt nhất, v.v
+shop around	ʃɑp əˈraʊnd	v~khảo giá để tìm giá, chất lượng tốt nhất, v.v
 shop till you drop	ʃɑp tɪl ju drɑp	d~mua sắm thả ga đến kiệt sức
 shop-lift	ʃɑp lɪft	v~ăn cắp hàng hoá của một cửa hàng trong lúc giả làm khách hàng
 shop-lifting	ʃɑp ˈlɪftɪŋ	n~sự ăn cắp ở các cửa hàng
@@ -26805,7 +26805,7 @@ shove	ʃʌv	v~xô, đẩy, xô lấn|v~lách, len lỏi|v~để nhét|n~sự xô
 shovel	ˈʃʌvəl	n~cái xẻng|v~xúc bằng xẻng
 shovel-nosed	ˈʃʌvəl noʊzd	a~có mũi to và tẹt
 show	ʃoʊ	v~cho xem, chỉ ra|n~chương trình, buổi diễn|n~sự bày tỏ|n~sự trưng bày; cuộc triển lãm|n~sự phô trương, sự khoe khoang|n~cuộc biểu diễn
-show around	ʃoʊ ərˈaʊnd	v~đưa ai đó đi tham quan
+show around	ʃoʊ əˈraʊnd	v~đưa ai đó đi tham quan
 show in	ʃoʊ ɪn	v~dẫn ai đó vào phòng làm việc hoặc phòng khác
 Show of hands	ʃoʊ əv hændz	d~biểu quyết bằng cách giơ tay
 show off	ʃoʊ ɔf	v~thể hiện để thu hút sự chú ý|v~khoe khoang điều gì đó bạn tự hào|v~làm cho những phẩm chất của một thứ khác trở nên rõ ràng hơn
@@ -27038,7 +27038,7 @@ sister	ˈsɪstər	n~chị, em gái|n~bạn gái thân (coi như chị em gái)|n
 sisterhood	ˈsɪstərhʊd	n~tình chị em|n~hội phụ nữ từ thiện|n~tổ chức tôn giáo của phụ nữ
 sit	sɪt	v~ngồi|v~đậu (chim)|v~ấp (gà mái)|v~họp, nhóm họp|v~vừa, hợp (quần áo)
 sit about	sɪt əˈbaʊt	v~ngồi không, không làm gì cả
-sit around	sɪt ərˈaʊnd	v~ngồi không làm gì cả
+sit around	sɪt əˈraʊnd	v~ngồi không làm gì cả
 sit back	sɪt bæk	v~chờ đợi điều gì đó xảy ra mà không cần nỗ lực|v~ngồi thư giãn
 sit by	sɪt baɪ	v~khoanh tay đứng nhìn
 sit down	sɪt daʊn	v~đỡ ai đó ngồi xuống
@@ -28095,7 +28095,7 @@ stampede	stæmˈpid	n~sự chạy tán loạn (ngựa, súc vật)|n~sự chạy
 stance	stæns	n~thể đứng (đánh gôn, crickê)|n~thái độ, lập trường
 stand	stænd	v~đứng; chịu đựng|n~sự dừng lại, sự đứng lại|n~sự chống cự, sự đấu tranh chống lại|n~chỗ đứng, vị trí|n~lập trường, quan điểm
 stand about	stænd əˈbaʊt	v~dành thời gian ở một nơi để chờ đợi hoặc không làm gì hoặc làm rất ít
-stand around	stænd ərˈaʊnd	v~dành thời gian ở một nơi để chờ đợi hoặc không làm gì hoặc làm rất ít
+stand around	stænd əˈraʊnd	v~dành thời gian ở một nơi để chờ đợi hoặc không làm gì hoặc làm rất ít
 stand aside	stænd əˈsaɪd	v~rời khỏi một vị trí để người khác có thể đảm nhận
 stand back	stænd bæk	v~giữ khoảng cách với điều gì đó|v~cố gắng hiểu điều gì đó bằng cách nhìn từ một góc độ khác
 stand by	stænd baɪ	v~ủng hộ ai đó|v~sẵn sàng và chờ đợi điều gì đó xảy ra
@@ -28385,7 +28385,7 @@ steward	stuərd	n~người quản lý, quản gia|n~người quản lý bếp ă
 stewardship	ˈstuərdʃɪp	n~cương vị quản lý, cương vị quản gia|n~cương vị chiêu đãi viên
 sti	ˈstaɪ	n~cái chắp (ở mắt) ((cũng) stye)|n~pigsty|n~ổ truỵ lạc|v~nhốt (lợn) vào chuồng|v~ở chuồng lợn; ăn ở bẩn thỉu như ở chuồng lợn
 stick	stɪk	v~dính, dán|n~cây gậy, que|v~đâm, thọc, chọc|v~cắm, cài, đặt, để, đội|v~dán, dính|v~cắm (cọc) để đỡ cho cây
-stick around	stɪk ərˈaʊnd	v~ở lại một nơi trong một thời gian
+stick around	stɪk əˈraʊnd	v~ở lại một nơi trong một thời gian
 stick at	stɪk æt	v~tiếp tục làm điều gì đó mặc dù có khó khăn
 stick by	stɪk baɪ	v~hỗ trợ ai đó khi họ đang gặp khó khăn|v~ủng hộ một kế hoạch, quan điểm hoặc quyết định
 stick down	stɪk daʊn	v~viết điều gì đó một cách nhanh chóng hoặc không suy nghĩ về nó|v~gắn các bề mặt bằng keo
@@ -28521,7 +28521,7 @@ stool	stul	n~ghế đẩu|n~ghế thấp (để quỳ lên); ghế để chân|n
 stool-pigeon	stul ˈpɪdʒɪn	n~chim bồ câu mồi|n~cò mồi; chỉ điểm (của công an)
 stoop	stup	n~stoup|n~(Ca-na-đa) hiên trần (hiên không có mái che ở trước nhà)|n~cổng|n~sự cúi|n~dáng gù lưng tôm|n~sự cúi mình, sự hạ mình|v~cúi rạp xuống|v~hạ mình|v~sà xuống (diều hâu)
 stop	stɑp	v~dừng lại|n~sự ngừng lại, sư dừng, sự đỗ lại|n~sự ở lại, sự lưu lại|n~chỗ đỗ (xe khách...)|n~dấu chấm câu
-stop around	stɑp ərˈaʊnd	v~ghé thăm ai đó trong một thời gian ngắn
+stop around	stɑp əˈraʊnd	v~ghé thăm ai đó trong một thời gian ngắn
 stop back	stɑp bæk	v~quay lại đâu đó
 stop behind	stɑp bɪˈhaɪnd	v~ở lại nơi nào đó khi những người khác rời đi
 stop by	stɑp baɪ	v~ghé thăm đâu đó một cách ngắn gọn hoặc nhanh chóng
@@ -29318,7 +29318,7 @@ swine-bread	swaɪn bred	n~nấm cục, nấm truýp
 swine-fever	swaɪn ˈfivər	n~bệnh của lợn do virut gây ra
 swine-pox	swaɪn pɑks	n~bệnh đậu lợn
 swing	swɪŋ	n~sự đu đưa, sự lúc lắc; độ đu đưa, độ lắc|n~cái đu|n~chầu đu|n~sự (đi) nhún nhảy|n~quá trình hoạt động; sự tự do hành động|n~swing music|v~đánh đu|v~treo lủng lẳng|v~đi nhún nhảy
-swing around	swɪŋ ərˈaʊnd	v~thay đổi ý kiến của bạn một cách nhanh chóng|v~quay lại nhanh chóng
+swing around	swɪŋ əˈraʊnd	v~thay đổi ý kiến của bạn một cách nhanh chóng|v~quay lại nhanh chóng
 swing at	swɪŋ æt	v~cố gắng đánh
 swing by	swɪŋ baɪ	v~ghé thăm một người hoặc một nơi nào đó trên đường đến đâu đó
 swing round	swɪŋ raʊnd	v~thay đổi ý kiến của bạn một cách nhanh chóng|v~quay lại nhanh chóng
@@ -29596,7 +29596,7 @@ talented	ˈtæləntɪd	a~có tài
 tales	teɪlz	n~danh sách hội thẩm dự khuyết
 talisman	ˈtælɪsmən	n~bùa, phù
 talk	tɔk	v~nói chuyện|v~nói|v~nói chuyện, chuyện trò|v~nói nhiều, bép xép; gièm pha; bàn tán|v~nói, kể
-talk around	tɔk ərˈaʊnd	v~thuyết phục|v~nói vòng vo về một vấn đề mà không thực sự giải quyết nó
+talk around	tɔk əˈraʊnd	v~thuyết phục|v~nói vòng vo về một vấn đề mà không thực sự giải quyết nó
 talk at	tɔk æt	v~nói với ai đó mà không cho họ cơ hội trả lời hoặc không lắng nghe họ
 talk back	tɔk bæk	v~cãi lại người có thẩm quyền
 talk down	tɔk daʊn	v~cố gắng làm cho một cái gì đó nghe có vẻ bớt quan trọng đi|v~thuyết phục ai đó đừng nhảy từ trên cao xuống tự tử
@@ -30089,7 +30089,7 @@ thin-skinned	θɪn skɪnd	a~có da mỏng|a~dễ mếch lòng, dễ chạm tự 
 thing	θɪŋ	n~thứ, điều, việc|n~cái, đồ, vật, thứ, thức, điều, sự, việc, món|n~đồ dùng, dụng cụ|n~đồ đạc, quần áo|n~vấn đề, điều, công việc, sự việc, chuyện
 thingy	ˈθɪŋi	n~người (vật) mà ta không biết tên hoặc quên tên hoặc không muốn nêu tên
 think	θɪŋk	v~nghĩ|v~nghĩ, suy nghĩ, ngẫm nghĩ|v~nghĩ, tưởng, tưởng tượng, nghĩ được, nghĩ là, cho là, coi như|v~nghĩ ra, thấy, hiểu|v~nghĩ đến, nhớ
-Think outside the box	θɪŋk ˈaʊtˈsaɪd ðə bɑks	d~suy nghĩ đột phá; Tư duy vượt giới hạn
+Think outside the box	θɪŋk ˌaʊtˈsaɪd ðə bɑks	d~suy nghĩ đột phá; Tư duy vượt giới hạn
 think over	θɪŋk ˈoʊvər	v~xem xét điều gì đó một cách cẩn thận
 think through	θɪŋk θru	v~xem xét tất cả các khả năng và kết quả của một tình huống
 think up	θɪŋk ʌp	v~tạo ra hoặc phát minh ra thứ gì đó, đặc biệt là khi nói dối
@@ -31128,7 +31128,7 @@ turn	tɜrn	v~rẽ; xoay; trở nên|n~lượt|v~quay, xoay, vặn|v~lộn|v~lậ
 Turn a blind eye	tɜrn ə blaɪnd aɪ	d~nhắm mắt làm ngơ, lờ đi
 turn about	tɜrn əˈbaʊt	n~sự xoay sang hướng khác, sự xoay ngược lại|n~sự đổi ý
 turn against	tɜrn əˈgenst	v~ngừng thích và bắt đầu ghét
-turn around	tɜrn ərˈaʊnd	v~quay đầu lại; xoay chuyển tình thế khó khăn thành thành công
+turn around	tɜrn əˈraʊnd	v~quay đầu lại; xoay chuyển tình thế khó khăn thành thành công
 turn away	tɜrn əˈweɪ	v~không cho phép ai đó vào một nơi
 turn back	tɜrn bæk	v~quay trở lại, quay đầu; đảo ngược tiến trình
 turn down	tɜrn daʊn	v~giảm âm lượng, nhiệt độ, v.v|v~từ chối một lời đề nghị, lời mời, v.v|v~gấp ga giường xuống để sẵn sàng cho ai đó đi ngủ
@@ -32266,7 +32266,7 @@ waist-high	weɪst haɪ	a~cao đủ để đến thắt lưng
 waist-line	weɪst laɪn	n~vòng thắt lưng
 wait	weɪt	v~chờ, đợi|v~hầu bàn|v~hoãn lại, lùi lại|v~theo hầu|n~sự chờ đợi; thời gian chờ đợi
 wait about	weɪt əˈbaʊt	v~chờ đợi ở đâu đó mà không làm gì
-wait around	weɪt ərˈaʊnd	v~chờ đợi ở đâu đó mà không làm gì
+wait around	weɪt əˈraʊnd	v~chờ đợi ở đâu đó mà không làm gì
 wait behind	weɪt bɪˈhaɪnd	v~ở lại đâu đó sau khi những người khác đã rời đi
 wait in	weɪt ɪn	v~ở nhà vì ai đó sẽ đến thăm
 wait on	weɪt ɑn	v~phục vụ mọi người trong nhà hàng|v~bán hàng trong cửa hàng|v~cung cấp cho ai đó mọi thứ họ cần hoặc muốn|v~chờ đợi một kết quả trước khi có thể đưa ra quyết định
@@ -32881,7 +32881,7 @@ whatsoever	wətsoʊˈevər	a~dạng nhấn mạnh của whatever
 wheat	wit	n~cây lúa mì|n~lúa mì
 wheat-bread	wit bred	n~bánh mì trắng
 wheel	wil	v~lăn, đẩy cho lăn|v~dắt (xe đạp)|v~làm quay tròn, xoay|v~chở trên một xe lăn|v~xử tội xe hình; đánh nhừ tử|v~cho (hàng quân) quay|n~bánh (xe) ((nghĩa đen) & (nghĩa bóng))|n~hệ thống bánh xe (của máy...)|n~xe hình (để buộc tội nhân vào mà đánh)
-wheel around	wil ərˈaʊnd	v~quay người nhanh chóng và quay mặt về hướng ngược lại
+wheel around	wil əˈraʊnd	v~quay người nhanh chóng và quay mặt về hướng ngược lại
 wheel out	wil aʊt	v~dùng đi dùng lại một thứ gì đó như lời giải thích đến mức mất tác dụng
 wheel round	wil raʊnd	v~quay người nhanh chóng và quay mặt về hướng ngược lại
 wheel-base	wil beɪs	n~khong trục bánh xe (giữa trục bánh trước và trục bánh sau)
@@ -33360,11 +33360,11 @@ wow	waʊ	i~ồ, tuyệt quá|n~(từ lóng) thành công ly kỳ, thành tựu k
 wraith	reɪθ	n~hồn ma
 wrangler	ˈræŋglər	n~người cãi nhau, người cãi lộn; người đánh lộn|n~học sinh đỗ nhất kỳ thi toán (ở đại học Căm-brít)|n~(thông tục) cao bồi
 wrap	ræp	v~bao, bao bọc, bao phủ, gói, quấn|v~bao trùm, bảo phủ|v~bọc trong, nằm trong, quấn trong, gói trong|v~chồng lên nhau, đè lên nhau|n~khăn choàng; áo choàng|n~mền, chăn
-wrap around	ræp ərˈaʊnd	v~quấn quần áo quanh người, thường để giữ ấm|v~quàng qua hoặc bao quanh bằng một bộ phận cơ thể bạn
-Wrap one's head around something	ræp wʌnz hed ərˈaʊnd ˈsʌmθɪŋ	d~cố gắng hiểu hoặc chấp nhận một điều gì đó phức tạp
+wrap around	ræp əˈraʊnd	v~quấn quần áo quanh người, thường để giữ ấm|v~quàng qua hoặc bao quanh bằng một bộ phận cơ thể bạn
+Wrap one's head around something	ræp wʌnz hed əˈraʊnd ˈsʌmθɪŋ	d~cố gắng hiểu hoặc chấp nhận một điều gì đó phức tạp
 wrap round	ræp raʊnd	v~quấn quần áo quanh người, thường để giữ ấm|v~quàng qua hoặc bao quanh bằng một bộ phận cơ thể bạn
 wrap up	ræp ʌp	v~bọc trong giấy|v~mặc ấm|v~kết thúc
-wrap your head around	ræp jɔr hed ərˈaʊnd	d~hiểu thấu, tiêu hóa hay chấp nhận một khái niệm phức tạp
+wrap your head around	ræp jɔr hed əˈraʊnd	d~hiểu thấu, tiêu hóa hay chấp nhận một khái niệm phức tạp
 wrapper	ˈræpər	n~tờ bọc (sách); băng (tờ báo); lá áo (điếu xì gà)|n~người bao gói; giấy gói, vải gói|n~áo choàng đàn bà (mặc trong nhà)
 wrapping	ˈræpɪŋ	n~sự bọc, sự bao, sự gói, sự quấn; sự dán băng (tờ báo)|n~giấy bọc, vải bọc
 wrapping-paper	ˈræpɪŋ ˈpeɪpər	n~giấy gói

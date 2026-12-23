@@ -930,12 +930,12 @@ A2	being	biɪŋ	n	sự tồn tại; con người
 A2	make-up	meɪk ʌp	n	đồ trang điểm
 A2	while	waɪl	c	trong khi
 A2	such	sʌtʃ	o	như vậy, như thế
-A2	home	hoʊm	r	về nhà, ở nhà
+A2	home	hoʊm	r	nhà; về nhà, ở nhà
 A2	use	jus~cách dùng, công dụng	n	cách dùng, công dụng
 A2	used	juzd~đã qua sử dụng;just~quen với, đã từng	a	đã qua sử dụng; quen với (used to)
 A2	part	pɑrt	n	phần, bộ phận
-A2	around	ərˈaʊnd	r	xung quanh; khoảng
-A2	help	help	n	sự giúp đỡ
+A2	around	əˈraʊnd	r	xung quanh; khoảng
+A2	help	help	n	giúp; sự giúp đỡ
 A2	during	ˈdjʊrɪŋ	p	trong suốt, trong lúc
 A2	next to	nekst tə	p	ngay bên cạnh
 A2	without	wɪˈðaʊt	p	không có, mà không
@@ -1009,7 +1009,7 @@ A2	education	edʒjuˈkeɪʃən	n	giáo dục
 A2	final	ˈfaɪnəl	a	cuối cùng
 A2	experience	ɪkˈspɪriəns	n	kinh nghiệm; trải nghiệm
 A2	chance	tʃæns	n	cơ hội; khả năng xảy ra
-A2	study	ˈstʌdi	n	việc học; bài nghiên cứu
+A2	study	ˈstʌdi	n	học; việc học; bài nghiên cứu
 A2	across	əˈkrɔs	r	ngang qua
 A2	clear	klɪr	a	rõ ràng; trong
 A2	himself	hɪmˈself	o	chính anh ấy
@@ -1150,7 +1150,7 @@ A2	credit	ˈkredɪt	n	tín dụng; sự công nhận
 A2	female	ˈfimeɪl	a	nữ, giống cái
 A2	nearly	ˈnɪrli	r	gần như, suýt
 A2	speed	spid	n	tốc độ
-A2	travel	ˈtrævəl	n	việc đi lại, du lịch
+A2	travel	ˈtrævəl	n	đi du lịch, đi lại; việc đi lại
 A2	consider	kənˈsɪdər	v	cân nhắc; coi là
 A2	contact	ˈkɑntækt	n	sự liên lạc
 A2	drop	drɑp	n	giọt; sự giảm
@@ -1235,7 +1235,7 @@ A2	accept	əkˈsept	v	chấp nhận, đồng ý
 A2	appear	əˈpɪr	v	xuất hiện; có vẻ
 A2	attempt	əˈtempt	n	nỗ lực, lần thử
 A2	exchange	ɪksˈtʃeɪndʒ	n	sự trao đổi
-A2	mobile	ˈmoʊbəl	a	di động
+A2	mobile	ˈmoʊbəl	a	di động; điện thoại di động
 A2	police officer		n	cảnh sát
 A2	powerful	ˈpaʊərfəl	a	mạnh mẽ, quyền lực
 A2	receive	rɪˈsiv	v	nhận
@@ -1366,9 +1366,9 @@ A2	ray	reɪ	n	tia sáng
 A2	ancient	ˈeɪnʃənt	a	cổ xưa
 A2	capital letter	ˈkæpətəl ˈletər	n	chữ viết hoa
 A2	communication	kəmjunəˈkeɪʃən	n	giao tiếp, truyền thông
-A2	email	iˈmeɪl	v	gửi thư điện tử
+A2	email	iˈmeɪl	v	thư điện tử; gửi thư điện tử
 A2	ending	ˈendɪŋ	n	phần kết
-A2	exercise	ˈeksərsaɪz	n	bài tập; việc tập thể dục
+A2	exercise	ˈeksərsaɪz	n	tập thể dục; việc tập thể dục; bài tập
 A2	express	ɪksˈpres	n	tàu tốc hành
 A2	hero	ˈhɪroʊ	n	anh hùng
 A2	illegal	ɪˈligəl	a	bất hợp pháp
@@ -2089,15 +2089,15 @@ B1	president	ˈprezɪdənt	n	tổng thống; chủ tịch
 B1	working	ˈwɜrkɪŋ	a	đang làm việc; hoạt động được
 B1	least	list	r	ít nhất
 B1	able	ˈeɪbəl	a	có thể, có khả năng
-B1	talk	tɔk	n	buổi nói chuyện
+B1	talk	tɔk	n	nói chuyện; buổi nói chuyện
 B1	half	hæf	r	một nửa
 B1	level	ˈlevəl	a	ngang bằng
 B1	hit	hɪt	n	bài hát, phim rất ăn khách
 B1	past	pæst	a	đã qua, trước đây
 B1	series	ˈsɪriz	n	chuỗi; phim dài tập
 B1	leave	liv	n	kỳ nghỉ phép
-B1	future	ˈfjutʃər	a	trong tương lai
-B1	stay	steɪ	n	kỳ lưu trú
+B1	future	ˈfjutʃər	a	tương lai; trong tương lai
+B1	stay	steɪ	n	ở lại; kỳ lưu trú
 B1	whether	ˈweðər	c	liệu có … hay không
 B1	development	dɪˈveləpmənt	n	sự phát triển
 B1	near	nɪr	a	gần
@@ -2107,7 +2107,7 @@ B1	former	ˈfɔrmər	a	trước đây, cũ
 B1	sometimes	ˈsʌmtaɪmz	r	thỉnh thoảng
 B1	current	ˈkɑrənt	a	hiện tại
 B1	process	ˈprɑses	n	quá trình
-B1	cut	kʌt	n	vết cắt; sự cắt giảm
+B1	cut	kʌt	n	cắt; vết cắt; sự cắt giảm
 B1	instead of		p	thay vì
 B1	main	meɪn	a	chính
 B1	department	dɪˈpɑrtmənt	n	phòng ban, bộ phận
@@ -2126,7 +2126,7 @@ B1	industry	ˈɪndəstri	n	ngành công nghiệp
 B1	out-of-date	aʊt əv deɪt	a	lỗi thời
 B1	up-to-date		a	cập nhật, hiện đại
 B1	present	ˈprezənt~món quà, hiện tại	a	hiện tại; có mặt
-B1	guess	ges	n	sự phỏng đoán
+B1	guess	ges	n	đoán; sự phỏng đoán
 B1	policy	ˈpɑləsi	n	chính sách
 B1	press	pres	n	báo chí
 B1	worth	wɜrθ	a	đáng giá
@@ -2168,7 +2168,7 @@ B1	huge	hjudʒ	a	khổng lồ
 B1	access	ˈækses	n	quyền truy cập; lối vào
 B1	risk	rɪsk	n	rủi ro
 B1	self-service	self ˈsɜrvɪs	a	tự phục vụ
-B1	sleep	slip	n	giấc ngủ
+B1	sleep	slip	n	ngủ; giấc ngủ
 B1	district	ˈdɪstrɪkt	n	quận, khu vực
 B1	percent	pərˈsent	n	phần trăm
 B1	growth	groʊθ	n	sự tăng trưởng, phát triển
@@ -2192,7 +2192,7 @@ B1	link	lɪŋk	n	đường dẫn, liên kết
 B1	next door		r	ở nhà bên cạnh
 B1	positive	ˈpɑzətɪv	a	tích cực
 B1	throughout	θruˈaʊt	p	trong suốt; khắp
-B1	welcome	ˈwelkəm	a	được chào đón
+B1	welcome	ˈwelkəm	a	chào mừng; được chào đón
 B1	absolutely	æbsəˈlutli	r	hoàn toàn, chắc chắn rồi
 B1	immediately	ɪˈmidiətli	r	ngay lập tức
 B1	unless	ənˈles	c	trừ khi
@@ -2292,7 +2292,7 @@ B1	click	klɪk	n	cú nhấp chuột
 B1	fund	fʌnd	n	quỹ
 B1	hearing	ˈhirɪŋ	n	thính giác; phiên điều trần
 B1	primary school		n	trường tiểu học
-B1	push	pʊʃ	n	cú đẩy
+B1	push	pʊʃ	n	đẩy; cú đẩy
 B1	authority	əˈθɔrəti	n	quyền lực; chính quyền
 B1	basis	ˈbeɪsɪs	n	cơ sở, nền tảng
 B1	brand-new	brænd nju	a	mới tinh
@@ -2411,7 +2411,7 @@ B1	regarding	rɪˈgɑrdɪŋ	p	về việc, liên quan đến
 B1	duty-free	ˈdjuti fri	a	miễn thuế
 B1	emotional	ɪˈmoʊʃənəl	a	dễ xúc động; thuộc cảm xúc
 B1	internal	ɪnˈtɜrnəl	a	bên trong, nội bộ
-B1	laugh	læf	n	tiếng cười
+B1	laugh	læf	n	cười; tiếng cười
 B1	relatively	ˈrelətɪvli	r	tương đối
 B1	studio	ˈstudioʊ	n	phòng thu, xưởng phim
 B1	confidence	ˈkɑnfədəns	n	sự tự tin
@@ -2933,13 +2933,13 @@ B2	so-called	soʊ kɔld	a	cái gọi là
 B2	united	juˈnaɪtɪd	a	thống nhất, đoàn kết
 B2	means	minz	n	phương tiện, cách thức
 B2	known	noʊn	a	được biết đến
-B2	win	wɪn	n	chiến thắng
+B2	win	wɪn	n	thắng; chiến thắng
 B2	cause	kɔz	n	nguyên nhân
-B2	wait	weɪt	n	sự chờ đợi
+B2	wait	weɪt	n	chờ; sự chờ đợi
 B2	community	kəmˈjunəti	n	cộng đồng
 B2	data	ˈdeɪtə	n	dữ liệu
 B2	media	ˈmidiə	n	truyền thông, báo chí
-B2	outside	ˈaʊtˈsaɪd	a	bên ngoài
+B2	outside	ˌaʊtˈsaɪd	a	bên ngoài
 B2	energy	ˈenərdʒi	n	năng lượng
 B2	project	ˈprɑdʒekt~dự án	n	dự án
 B2	health care		n	chăm sóc sức khỏe
@@ -2969,7 +2969,7 @@ B2	potential	pəˈtenʃəl	a	tiềm năng, có thể
 B2	western	ˈwestərn	a	thuộc phương Tây
 B2	campaign	kæmˈpeɪn	n	chiến dịch
 B2	content	kənˈtent~hài lòng	a	hài lòng
-B2	focus	ˈfoʊkəs	n	trọng tâm
+B2	focus	ˈfoʊkəs	n	tập trung; trọng tâm
 B2	particular	pərˈtɪkjələr	a	cụ thể, riêng biệt
 B2	hard drive		n	ổ cứng
 B2	short-term	ʃɔrt tɜrm	a	ngắn hạn
@@ -3034,7 +3034,7 @@ B2	crew	kru	n	đội, phi hành đoàn
 B2	fixed	fɪkst	a	cố định
 B2	profit	ˈprɑfɪt	n	lợi nhuận
 B2	domestic	dəˈmestɪk	a	trong nước; trong nhà
-B2	jump	dʒʌmp	n	cú nhảy
+B2	jump	dʒʌmp	n	nhảy; cú nhảy
 B2	originally	ərˈɪdʒənəli	r	ban đầu
 B2	update	ˈʌpdeɪt~bản cập nhật	n	bản cập nhật
 B2	user	ˈjuzər	n	người dùng

@@ -31,7 +31,8 @@ test('chọn bộ từ học tiếp', async () => {
   const { useLevels, byLevel, nextPack } = await import('../js/bac.js');
   const rows = (level, n) => Array.from({ length: n }, (_, i) => `${level}\t${level}x${i}\t\t\tnghĩa`);
   useLevels([...rows('A1', 20), ...rows('B1', 45), ...rows('B2', 25)].join('\n'));
-  const { BASE } = await import('../js/nen-tang.js'), base = Object.fromEntries([...BASE.keys()].map(id => [id, {}]));
+  const { BASE, SHARED } = await import('../js/nen-tang.js'), base = Object.fromEntries([...BASE.keys(), ...SHARED.keys()].map(id => [id, {}]));
+  assert.equal(nextPack({ 'cd-suc-khoe-7': {}, 'tu-dem-mat-dien-6': {} }).level, 'B1'); // thẻ dùng chung học ở chủ đề không kéo về A1
   const cards = (...picks) => Object.fromEntries(picks.flatMap(([l, n]) => byLevel[l].slice(0, n).map(w => [w.id, {}])));
   const at = (c, level) => { const p = nextPack(c, level); return p && [p.level, p.n, p.known]; };
   assert.deepEqual(at({}), ['B1', 1, 0]); assert.equal(nextPack({}).first, true);

@@ -70,9 +70,10 @@ for r in rows:
     r[2] = taught(r[1], fix(r[1], r[2] or sound.get(r[1].lower(), '') or table.get(r[1], '')))
 path.write_text('\n'.join('\t'.join(r) for r in rows) + '\n', 'utf8')
 path = ROOT / 'js/nen-tang.js'
+BASIC = {'live': 1, 'use': 1}                                        # dạy “sống” và “dùng”, khác thẻ bậc cao
 rows = [r.split('|') for r in path.read_text('utf8').split('\n')]
 for r in rows:
     if len(r) == 6 and not r[0].startswith('//'):
-        r[1] = taught(r[0], fix(r[0], sound.get(r[0].lower(), '')))
+        r[1] = taught(r[0], fix(r[0], sound.get(r[0].lower(), '')), BASIC.get(r[0]))
 path.write_text('\n'.join('|'.join(r) for r in rows), 'utf8')
 print('đã áp', len(words), 'từ và', len(phrase), 'cụm')

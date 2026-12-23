@@ -4,7 +4,7 @@
 #   bg:   cảnh mờ, không mèo  cat:  riêng mèo, nền trong suốt
 #   pho, xe, cap, tui, tim, mat, mu, may, dat, me, nha, cup, bao, can, tien, binh, vali, lang, bang, phieu: riêng từng vật, nền trong suốt, cùng đèn với cat, nên xuất khung vuông
 # Nhân vật trong app là mèo, không vẽ người. Mèo dựng bằng meo().
-# Nét mặt mèo: thêm chữ thứ sáu sau cat: thuong, cuoi, nghieng. Thân, đèn và khung giữ y nguyên.
+# Nét mặt mèo: thêm chữ thứ sáu sau cat: thuong, cuoi, nghieng, nham, xuong, gio. Thân, đèn và khung giữ y nguyên.
 # Vật mới: thêm một hàm vào VAT, vẽ quanh gốc (0,0) trong khoảng -1.9 tới 1.9.
 # Thử nhanh: 640 344 16. Bản nét: 1600 860 40, mất vài phút trên máy 2 nhân.
 # Vật mới: ghép từ sheet(), ell(), bez(), ribbon(); xem house() và lantern() làm mẫu.
@@ -246,7 +246,7 @@ _ve,_dau=meo()
 def net_mat(net):
     """Đổi nét mặt. Mảnh cũ chỉ ẩn đi, mảnh mới dựng sau cùng, nên vân giấy và mép cắt chỗ khác không đổi."""
     C=_ve;moi=[]
-    if net=='cuoi':
+    if net in('cuoi','gio'):
         for o in MAT[0]+MAT[1]+MIENG:o.hide_render=True;o.name='an-'+o.name
         for q in(-1,1):
             P=[(q*.4+.215*math.cos(a),2.0+.235*math.sin(a)) for a in [math.radians(8+164*i/22) for i in range(23)]]
@@ -255,6 +255,25 @@ def net_mat(net):
         moi.append(C([[(-.15,1.775),(0,1.8),(.15,1.775)]+[(.15*math.cos(a),1.775-.15*math.sin(a)) for a in [math.pi*k/16 for k in range(1,16)]]],-.40,'#8E261C',jit=.001))
         moi.append(C([ell(0,1.665,.075,.035,20)],-.42,'#E8827B',jit=.001))
         for q in(-1,1):moi.append(C([ribbon([(q*(.1-.1*math.cos(a)),1.835-.065*math.sin(a)) for a in [math.pi*k/12 for k in range(13)]],.014)],-.445,'#E8827B',t=.01,jit=.0005))
+    if net=='nham':
+        # mí khép: đường cong võng xuống, khác mắt cười cong lên
+        for o in MAT[0]+MAT[1]:o.hide_render=True;o.name='an-'+o.name
+        for q in(-1,1):
+            P=[(q*.4+.215*math.cos(a),2.17-.13*math.sin(a)) for a in [math.radians(6+168*i/22) for i in range(23)]]
+            moi.append(C([ribbon(P,lambda u:.03*math.sin(math.pi*(.12+.76*u))+.008)],-.40,'#FFC93C',t=.03,jit=.002))
+    if net=='xuong':
+        # nhìn xuống ô gõ: đồng tử to và hạ sát mép dưới của mắt
+        for m,q in zip(MAT,(-1,1)):
+            for o in m[1:]:o.hide_render=True;o.name='an-'+o.name
+            moi+=[C([ell(q*.4,2.05,.18,.17,40)],-.41,'#FFDB6E'),C([ell(q*.375,2.01,.125,.145,30)],-.445,'#15141B'),C([ell(q*.375+.05,2.07,.042,.044,16)],-.47,'#FFFFFF',jit=.001)]
+    if net=='gio':
+        # hai chân giơ hai bên má, lòng bàn chân quay ra trước
+        for q in(-1,1):
+            A=[(q*.6,.95),(q*.8,1.35),(q*.88,1.85),(q*.86,2.3)]
+            moi.append(C([ribbon(cr(A),lambda u:.15-.02*u)],-.50,K,t=.034))
+            moi.append(C([ell(q*.86,2.42,.205,.215,40)],-.53,'#34313F',t=.034))
+            moi.append(C([ell(q*.86,2.35,.095,.075,24)],-.57,'#E07F78',jit=.002))
+            for d,h in((-.115,2.45),(-.04,2.52),(.04,2.52),(.115,2.45)):moi.append(C([ell(q*.86+d,h,.034,.042,16)],-.57,'#E07F78',jit=.001))
     if net=='nghieng':
         # đồng tử to và tròn hơn, đầu nghiêng quanh cổ, hạ và dịch trái một chút để tai không chạm mép khung
         for m,q in zip(MAT,(-1,1)):

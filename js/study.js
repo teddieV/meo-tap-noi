@@ -3,7 +3,9 @@ import { UNITS, PARTS, WORDS, TASKS, SOURCES } from './course.js';
 import { PHRASES } from './lessons.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
-import { compare, plain, tokens, fold, synonymHint } from './text.js';
+import { compare, plain, tokens, fold } from './text.js';
+import { synonymHint } from './dong-nghia.js';
+import { react, lookDown } from './meo.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
@@ -38,7 +40,8 @@ export const seen = new Map();
 let turn = 0;
 export const record = (id, ok) => { seen.set(id, ++turn); app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-export const verdict = (ok, text) => h('p.verdict' + (ok ? '.good' : '.bad'), {}, text);
+/** Dòng chấm. Màn có mèo thì mèo phản ứng theo. */
+export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
 const nextButton = (fn, label = 'Tiếp') => h('div.row', {}, button(label, fn, '.btn.main'));
 // Chờ một nhịp để giữ phím Enter không nhảy qua phần giải thích.
 const focusNext = out => setTimeout(() => out.querySelector('.btn.main')?.focus(), 250);
@@ -129,11 +132,12 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
-      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), cloze && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
-    card.closest('.man')?.classList.add('xong');
+      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
+    react(ok ? 'cuoi' : 'nghieng'); card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); send(false); } });
+  input.addEventListener('input', lookDown);
   bar.append(button('Không biết', () => send(true), '.btn'), button('Kiểm tra', () => send(false), '.btn.main'));
   setTimeout(() => { if (input.isConnected) input.focus({ preventScroll: true }); }, 50);
   return [card, bar];

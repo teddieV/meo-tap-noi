@@ -58,13 +58,3 @@ export function hint(template, level) {
 }
 
 export const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd').replace(/[‘’]/g, "'");
-
-// Các từ thay được cho nhau. Nghĩa trên thẻ phải khớp mẫu bên cạnh thì mới tính, vì close còn là “gần”, pick còn là “hái”.
-const SYNONYMS = [['shut close', /đóng/], ['start begin', /bắt đầu/], ['fix repair', /sửa/], ['pick choose select', /chọn/], ['hi hello hey', /chào/],
-  ['bye goodbye', /tạm biệt/], ['yeah yes yep', /^(ừ|vâng)/], ['though although', /mặc dù|dù/], ['finish end complete', /kết thúc/], ['throw toss', /ném/], ['later afterwards', /sau đó/]].map(([list, sense]) => [list.split(' '), sense]);
-/** Gõ trúng từ đồng nghĩa: câu nhắc để gõ lại. Không phải thì trả ''. */
-export function synonymHint(typed, want, w) {
-  const a = tokens(typed).join(' '), b = tokens(want).join(' '), base = tokens(w.word).join(' ');
-  if (a === b || a === base || !SYNONYMS.some(([list, sense]) => list.includes(a) && list.includes(base) && sense.test(w.vi))) return '';
-  return `Đúng nghĩa, nhưng từ cần tìm bắt đầu bằng ${b[0]}${a[0] === b[0] ? ` và có ${want.length} chữ cái` : ''}`;
-}

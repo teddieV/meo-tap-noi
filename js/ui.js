@@ -2,6 +2,7 @@
 import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { ICON } from './art.js';
+import { peek, reactNext } from './meo.js';
 
 export const NAME = 'Mèo Học Tiếng Anh';
 const main = document.querySelector('main');
@@ -53,8 +54,6 @@ function track(count) {
 export const top = (text, back = '#/', count) => h('header.bar', {}, h('div.bar-in', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(text)), track(count));
 /** Khung chung: tên phần, hướng dẫn, số thứ tự. u là đường quay lại, một bài trong khóa, hoặc null. */
 export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
-/** Mèo ngó qua mép thẻ. Thiếu ảnh thì ẩn đi. */
-export const peek = () => h('img.meo', { src: 'hinh/meo.webp', alt: '', width: 390, height: 334, onerror: e => { e.target.hidden = true; } });
 /** Một cách ghi tiến độ cho mọi màn. “học” cho chủ đề, “qua” cho bậc vì gồm cả từ đã biết sẵn. */
 export const progress = (n, all, verb = 'qua') => n ? `Đã ${verb} ${n.toLocaleString('vi-VN')}/${all.toLocaleString('vi-VN')} từ` : `${all.toLocaleString('vi-VN')} từ`;
 /** Màn chọn: cảnh làng và một thẻ mời ở trên (bên trái khi màn rộng), danh sách ở dưới. */
@@ -88,9 +87,9 @@ export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h(
 export const gaps = (text, mark) => text.split(mark).flatMap((x, i) => i ? [h('span.trong', { role: 'img', 'aria-label': 'chỗ trống', lang: 'vi' }, '_____'), x] : x);
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
-/** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */
-export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third) {
-  app.view++;
+/** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. mood: mèo phản ứng gì, null thì chỉ chớp mắt. */
+export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third, mood = 'gio') {
+  app.view++; reactNext(mood);
   const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
   main.className = 'btn main'; for (const x of rest) x.className = 'text';
   show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
