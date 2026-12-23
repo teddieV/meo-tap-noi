@@ -107,3 +107,13 @@ export const TOPICS = [
   ...MORE.map(([id, name, rows]) => T(id, name, rows.trim().split('\n').map(r => { const [head, en, exVi] = r.split(' | '), [word, vi] = head.split(' = '); return [word, vi, en, exVi]; }))),
 ];
 export const TOPIC_WORDS = Object.fromEntries(TOPICS.flatMap(t => t.words.map(w => [w.id, w])));
+/**
+ * Chủ đề nên học tiếp: đang học dở và mới học gần nhất, rồi tới chủ đề đầu tiên chưa học. Học hết thì trả null.
+ * Thẻ mới luôn được thêm vào cuối nên thẻ cuối cùng là từ vừa học.
+ */
+export function nextTopic(cards) {
+  const known = t => t.words.filter(w => Object.hasOwn(cards, w.id)).length, open = TOPICS.filter(t => known(t) < t.words.length);
+  const last = Object.keys(cards).reverse().find(id => open.some(t => t.words.some(w => w.id === id)));
+  const topic = last ? open.find(t => t.words.some(w => w.id === last)) : open[0];
+  return topic ? { topic, known: known(topic), left: topic.words.length - known(topic), first: !Object.keys(cards).some(id => Object.hasOwn(TOPIC_WORDS, id)) } : null;
+}

@@ -1,13 +1,13 @@
 // Mục Từ vựng: từ tự thêm, từ theo chủ đề và ba kiểu luyện.
-import { TOPIC_ART } from './art.js';
-import { TOPICS, TOPIC_WORDS } from './vocab.js';
+import { ICON } from './art.js';
+import { TOPICS, TOPIC_WORDS, nextTopic } from './vocab.js';
 import { WORDS } from './course.js';
 import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { ipaLine, meaningHints, findIpa, addOwn } from './look.js';
-import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead } from './ui.js';
+import { app, h, button, iconButton, link, toast, persist, go, say, show, top, title, slots, finished, stage, wordHead, peek } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
 import { byLevel, packsOf, isLevelId, KNOWN } from './bac.js';
@@ -41,15 +41,27 @@ export function vocabScreen(key, mode) {
 const modeButtons = key => h('div.row', {}, Object.entries(MODES).map(([m, name]) => link(name, `${HOME}/${key}/${m}`, '.btn')));
 const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note), tick && h('i.tick', {}, tick)));
 
+const knownIn = t => t.words.filter(w => learned(w.id)).length;
+export const topicImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, alt: '', width: 320, height: 320, decoding: 'async', onerror: e => { e.target.style.visibility = 'hidden'; } });
+/** Ô chủ đề trong lưới. */
+const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, n === all ? 'Đã học hết' : n ? `Đã học ${n}/${all} từ` : `${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
+/** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
+export const topicGrid = topics => { const rank = t => { const n = knownIn(t); return n === t.words.length ? 2 : n ? 0 : 1; }; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).map(topicTile)); };
+
 function homeScreen() {
-  const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length;
-  show(top('Từ vựng theo chủ đề'), h('div.lesson.wide', {},
-    all.length > 0 && h('section.gap', {}, h('h2.sub', {}, 'Luyện các từ đã học'), modeButtons('tat-ca')),
-    h('ul.tiles', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length, all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, h('div.art', { html: TOPIC_ART[t.id] }), h('b', {}, t.name), h('span', {}, n === all ? 'Đã học hết' : `Đã học ${n}/${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` })))); })),
-    h('h2.sub.gap', {}, 'Từ bạn tự lưu'),
-    h('ul.list', {}, row(`${HOME}/toi`, 'Từ của tôi', app.state.own.length ? `${app.state.own.length} từ` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
-      row(`${HOME}/bai-hoc`, 'Từ trong bài học', fromLessons ? `Đã học ${fromLessons} từ` : 'Có khi bạn học bài đầu tiên')),
-    h('div.row.gap', {}, link('Thêm từ của tôi', `${HOME}/them`, '.btn'), all.length > 0 && link('Tìm từ đã học', '#/kho', '.btn'))));
+  const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length, next = nextTopic(app.state.cards), t = next?.topic;
+  const card = t ? h('article.the', {}, topicImage(t.id), h('div', {}, h('p', {}, next.known ? 'Đang học dở' : next.first ? 'Nên bắt đầu từ đây' : 'Chủ đề tiếp theo'), h('h2' + (t.name.length > 14 ? '.dai' : ''), {}, t.name), h('p', {}, next.known ? `Đã học ${next.known}/${t.words.length} từ` : `${t.words.length} từ hay gặp`)),
+    link(next.known ? `Học ${Math.min(NEW, next.left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, `${HOME}/${t.id}/hoc`, '.btn.main'))
+    : h('article.the.het', {}, h('div', {}, h('h2.dai', {}, `Đã học hết ${TOPICS.length} chủ đề`), h('p', {}, 'Học thêm từ mới ở phần từ theo bậc.')), link('Chọn bậc', '#/bac', '.btn.main'));
+  show(h('div.chon', {},
+    h('div.canh', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Từ theo chủ đề')), h('div.giua', {}, peek(), h('div.chop', {}, card))),
+    h('div.duoi', {},
+      h('section', {}, h('h2', {}, t ? 'Chọn chủ đề khác' : 'Xem lại chủ đề'), topicGrid(TOPICS.filter(x => x !== t))),
+      all.length > 0 && h('section', {}, h('h2', {}, 'Luyện các từ đã học'), modeButtons('tat-ca')),
+      h('section', {}, h('h2', {}, 'Từ bạn tự lưu'),
+        h('ul.list', {}, row(`${HOME}/toi`, 'Từ của tôi', app.state.own.length ? `${app.state.own.length} từ` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
+          row(`${HOME}/bai-hoc`, 'Từ trong bài học', fromLessons ? `Đã học ${fromLessons} từ` : 'Có khi bạn học bài đầu tiên')),
+        h('div.row', {}, link('Thêm từ của tôi', `${HOME}/them`, '.btn'), all.length > 0 && link('Tìm từ đã học', '#/kho', '.btn'))))));
 }
 
 function setScreen(key, set) {

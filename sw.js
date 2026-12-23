@@ -1,5 +1,5 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-15';
+const CACHE = 'meo-tap-noi-16';
 // Từ điển và bộ soát lỗi: nặng nên chỉ tải khi dùng, giữ lại qua các bản. Đổi file trong data/ hoặc lib/ thì tăng số.
 const LIB = 'thu-vien-1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css',
@@ -7,6 +7,7 @@ const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/manrope-vietnamese-wght-normal.woff2',
   'fonts/baloo-2-latin-600-normal.woff2', 'fonts/baloo-2-latin-ext-600-normal.woff2', 'fonts/baloo-2-vietnamese-600-normal.woff2', 'fonts/baloo-2-latin-800-normal.woff2', 'fonts/baloo-2-latin-ext-800-normal.woff2', 'fonts/baloo-2-vietnamese-800-normal.woff2',
   'hinh/nen.webp', 'hinh/meo.webp', 'hinh/van-giay.webp',
+  'hinh/chu-de/cong-viec.webp', 'hinh/chu-de/mua-sam.webp', 'hinh/chu-de/an-uong.webp', 'hinh/chu-de/suc-khoe.webp', 'hinh/chu-de/cam-xuc.webp', 'hinh/chu-de/di-lai.webp', 'hinh/chu-de/giao-duc.webp', 'hinh/chu-de/cong-nghe.webp', 'hinh/chu-de/moi-truong.webp', 'hinh/chu-de/gia-dinh.webp', 'hinh/chu-de/nha-o.webp', 'hinh/chu-de/the-thao.webp', 'hinh/chu-de/truyen-thong.webp', 'hinh/chu-de/phap-luat.webp', 'hinh/chu-de/tien-bac.webp', 'hinh/chu-de/khoa-hoc.webp', 'hinh/chu-de/van-hoa.webp', 'hinh/chu-de/thanh-pho.webp', 'hinh/chu-de/nghe-thuat.webp', 'hinh/chu-de/xa-hoi.webp',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()

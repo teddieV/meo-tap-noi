@@ -157,9 +157,9 @@ const fake = mode => {
   await p.getByRole('link', { name: 'Lật thẻ' }).click(); await shot(p, 'the'); for (let i = 0; i < 5; i++) { assert.equal(await p.locator('.vi.big').isVisible(), false); await tap(p, 'Lật thẻ'); if (!i) await shot(p, 'the-lat'); await tap(p, 'Nhớ'); } await p.getByText('Nhớ 5/5 từ').waitFor();
   await p.goto(url + '#/tuvung/an-uong/nghe'); await p.locator('.answer input').waitFor(); await shot(p, 'nghe-tu');
   for (let i = 0; i < 5; i++) { const w = (await p.evaluate(() => __log.filter(x => x.startsWith('say:')).at(-1))).slice(4); assert.equal(await p.locator('.vi.big').count(), 0); await p.locator('.answer input').fill(w); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); await tap(p, 'Tiếp'); } await p.getByText('Nhớ 5/5 từ').waitFor();
-  await p.goto(url + '#/5phut'); await p.locator('.answer input').waitFor(); await p.goto(url + '#/tuvung'); await p.locator('.list').first().waitFor(); await shot(p, 'tu-vung'); await p.goto(url + '#/tuvung/linh-tinh/go'); await p.waitForFunction(() => location.hash === '#/tuvung');
+  await p.goto(url + '#/5phut'); await p.locator('.answer input').waitFor(); await p.goto(url + '#/tuvung'); await p.locator('.luoi').waitFor(); assert.match(await p.locator('.chon .the').innerText(), /Đang học dở\s+Ăn uống\s+Đã học 5\/15 từ\s+Học 5 từ tiếp/); assert.equal(await p.locator('.luoi li').count(), 19); await shot(p, 'tu-vung'); await p.goto(url + '#/tuvung/linh-tinh/go'); await p.waitForFunction(() => location.hash === '#/tuvung');
   await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('am ap'); assert.equal(await p.locator('.bank li').count(), 1);
-  const q = await open('calm', { width: 320, height: 568 }); for (const x of ['', '/them', '/toi', '/bai-hoc', ...TOPICS.flatMap(t => ['/' + t.id, `/${t.id}/hoc`])]) { await q.goto(url + '#/tuvung' + x); await q.locator('.lesson, .man').waitFor(); await fits(q, 'tuvung' + x); }
+  const q = await open('calm', { width: 320, height: 568 }); for (const x of ['', '/them', '/toi', '/bai-hoc', ...TOPICS.flatMap(t => ['/' + t.id, `/${t.id}/hoc`])]) { await q.goto(url + '#/tuvung' + x); await q.locator('.lesson, .man, .chon').waitFor(); await fits(q, 'tuvung' + x); }
   };
   // 9. Tra từ, đọc bài tự dán, soát lỗi viết
   const reader = async () => {

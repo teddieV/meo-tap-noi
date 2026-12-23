@@ -93,7 +93,7 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 5. Chủ đề, bậc, tra từ.
 6. Các trang còn lại.
 
-20 hình chủ đề bằng giấy đã dựng xong, nằm trong `mau/hinh-net/`. Chủ dự án duyệt đủ thì mới đưa màn chọn chủ đề vào app; trước đó giữ icon hiện tại.
+Màn chọn chủ đề đã vào app theo `mau/chu-de.html?v=a`. 20 hình đã duyệt: bản nét ở `mau/hinh-net/`, bản dùng trong app là `hinh/chu-de/<mã chủ đề>.webp`, 320px, có trong `FILES` để xem khi mất mạng.
 
 ## 5. Coi là xong khi
 - [ ] Từ trang chính tới từ đầu tiên cần ôn chỉ mất một lần bấm.
