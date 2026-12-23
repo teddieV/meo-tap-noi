@@ -1,5 +1,5 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-1';
+const CACHE = 'meo-tap-noi-2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/art.js', 'js/lessons.js', 'js/speech.js', 'js/srs.js', 'js/store.js', 'js/text.js',
   'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/manrope-vietnamese-wght-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];

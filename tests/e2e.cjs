@@ -5,8 +5,8 @@ const root = path.join(__dirname, '..'), types = { '.html': 'text/html', '.js': 
 const server = http.createServer((q, r) => { const f = path.join(root, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': types[path.extname(f)] || 'text/plain' }); r.end(e ? '' : d); }); });
 const fake = mode => {
   window.__say = ''; window.__log = [];
-  const voice = { lang: 'en-US', name: 'Thử', voiceURI: 'thu' };
-  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => mode === 'novoice' ? [{ lang: 'vi-VN', name: 'vi', voiceURI: 'vi' }] : [voice], cancel() { __log.push('cancel'); }, speak(u) { __log.push('say:' + u.text); setTimeout(() => u.onend(), 20); }, addEventListener() {} } });
+  const voice = { lang: 'en-US', name: 'Thử', voiceURI: 'thu', localService: true }, online = { ...voice, name: 'Mạng', voiceURI: 'mang', localService: false };
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => mode === 'novoice' ? [{ lang: 'vi-VN', name: 'vi', voiceURI: 'vi' }] : [online, voice], cancel() { __log.push('cancel'); }, speak(u) { __log.push('say:' + u.text); if (!u.voice.localService) throw new Error('không được tự dùng giọng trực tuyến'); setTimeout(() => u.onend(), 20); }, addEventListener() {} } });
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
   window.SpeechRecognition = window.webkitSpeechRecognition = mode === 'nomic' ? undefined : class {
     start() { this.t = setTimeout(() => { if (mode === 'denied') this.onerror({ error: 'not-allowed' }); else if (window.__say) { const a = [{ transcript: 'zzz' }, { transcript: window.__say }]; a.isFinal = true; this.onresult({ results: [a] }); } if (window.__say !== 'WAIT') this.onend(); }, 20); }
@@ -19,7 +19,7 @@ const fake = mode => {
   const b = await chromium.launch(), errors = [], shots = process.env.SHOTS;
   const open = async (mode, size, hash = '') => {
     const c = await b.newContext({ viewport: size, ...(mode === 'calm' ? { reducedMotion: 'reduce' } : {}) }); c.setDefaultTimeout(6000); const p = await c.newPage();
-    p.on('pageerror', e => errors.push(e.message)); p.on('console', m => m.type() === 'error' && errors.push(m.text()));
+    p.on('request', q => { if (!q.url().startsWith(url) && !q.url().startsWith('blob:')) errors.push('gọi ra ngoài: ' + q.url()); }); p.on('pageerror', e => errors.push(e.message)); p.on('console', m => m.type() === 'error' && errors.push(m.text()));
     await p.addInitScript(fake, mode); await p.goto(url + hash); return p;
   };
   const shot = async (p, n) => { if (shots) await p.screenshot({ path: `${shots}/${n}.png` }); };
@@ -67,6 +67,11 @@ const fake = mode => {
   await p.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{hỏng') }); await p.getByText('File này không đọc được').waitFor(); assert.deepEqual(await st(p), before);
   const p2 = await open('ok', desk, '#/caidat'); p2.on('dialog', d => d.accept()); await p2.locator('input[type=file]').setInputFiles({ name: 'm.json', mimeType: 'application/json', buffer: fs.readFileSync(file) }); await p2.getByText('Đã nhập tiến độ').waitFor(); assert.deepEqual(await st(p2), before);
   await p2.goto(url + '#/'); await p2.waitForTimeout(300); await shot(p2, 'ban-do-mt'); await fits(p2, 'bản đồ máy tính');
+  // File nhập chứa mã độc: chỉ hiện thành chữ
+  const evil = JSON.parse(fs.readFileSync(file)), x = '<img src=x onerror="window.__hacked=1">'; evil.state.mine['gioi-thieu-1'] = [x]; evil.state.progress = { 'gioi-thieu': { step: 2, index: 0 } }; evil.state.done.push(x);
+  await p2.goto(url + '#/caidat'); await p2.locator('input[type=file]').setInputFiles({ name: 'e.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(evil)) }); await p2.waitForTimeout(200); await p2.goto(url + '#/bai/gioi-thieu');
+  assert.equal(await p2.locator('.own input').inputValue(), x); assert.equal(await p2.evaluate(() => window.__hacked), undefined); assert.deepEqual((await st(p2)).done, ['gioi-thieu']);
+  await p2.goto(url + '#/');
   // Mất mạng vẫn mở được
   await p2.evaluate(() => navigator.serviceWorker.ready); await p2.waitForTimeout(500); await p2.context().setOffline(true); await p2.reload(); await p2.locator('.stop').first().waitFor(); await p2.context().setOffline(false);
   };

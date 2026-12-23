@@ -323,7 +323,7 @@ function settingsScreen() {
   const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async e => {
     const f = e.target.files[0]; e.target.value = '';
     if (!f) return;
-    let s; try { s = parseImport(await f.text()); } catch { return toast('File này không đọc được. Tiến độ hiện tại vẫn giữ nguyên.'); }
+    let s; try { if (f.size > 1e6) throw new Error('Quá lớn'); s = parseImport(await f.text()); } catch { return toast('File này không đọc được. Tiến độ hiện tại vẫn giữ nguyên.'); }
     if (!confirm(`File có ${s.done.length} bài đã học. Thay toàn bộ tiến độ trên máy này?`)) return;
     state = s; persist(); toast('Đã nhập tiến độ.'); route();
   } });
@@ -344,12 +344,13 @@ function settingsScreen() {
       h('p.small', {}, 'App chỉ kiểm tra bạn nói đủ từ chưa, không chấm phát âm. Giọng nói có thể được trình duyệt gửi tới Google hoặc Microsoft để nhận dạng.')),
     h('section', {}, h('h2', {}, 'Giọng đọc'),
       noEnglishVoice() ? h('p', {}, 'Máy chưa có giọng tiếng Anh. Windows: Settings, Time & language, Speech, Add voices. Android: Cài đặt, tìm “Chuyển văn bản thành giọng nói”, tải tiếng Anh. Cài xong thì mở lại app.')
-        : [select('Giọng', state.settings.voice, [['', 'Tự chọn'], ...voices().map(v => [v.voiceURI, `${v.name} (${v.lang})`])], v => { state.settings.voice = v; }),
+        : [select('Giọng', state.settings.voice, [['', 'Tự chọn'], ...voices().map(v => [v.voiceURI, `${v.name} (${v.lang})${v.localService ? '' : ', trực tuyến'}`])], v => { state.settings.voice = v; }),
           select('Tốc độ', state.settings.rate, [[1, 'Bình thường'], [0.85, 'Hơi chậm'], [0.7, 'Chậm']], v => { state.settings.rate = +v; }),
+          h('p.small', {}, 'Giọng trực tuyến gửi chữ cần đọc lên máy chủ, kể cả chi tiết bạn tự điền. Giọng cài trong máy thì không.'),
           h('div.row', {}, button('Nghe thử', () => say('Hi, nice to meet you.'), '.btn', 'play'))]),
     h('section', {}, h('h2', {}, 'Nhắc học'), h('label', {}, 'Giờ nhắc mỗi ngày', time), h('div.row', {}, button('Thêm vào Google Calendar', calendar, '.btn')),
       h('p.small', {}, 'Kiểm tra lại giờ và lịch lặp rồi bấm Lưu bên Google Calendar.')),
-    h('section', {}, h('h2', {}, 'Chuyển sang máy khác'), h('p', {}, 'Tiến độ chỉ nằm trên máy này. Lưu file rồi nhập ở máy kia.'),
+    h('section', {}, h('h2', {}, 'Chuyển sang máy khác'), h('p', {}, 'Tiến độ chỉ nằm trên máy này. Lưu file rồi nhập ở máy kia. File có cả chi tiết bạn tự điền, nên đừng gửi cho người khác.'),
       h('div.row', {}, button('Lưu file tiến độ', () => {
         const url = URL.createObjectURL(new Blob([exportText(state)], { type: 'application/json' }));
         h('a', { href: url, download: 'meo-tap-noi.json' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1e4);

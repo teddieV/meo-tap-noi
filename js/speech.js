@@ -15,7 +15,9 @@ export function speak(text, { rate = 1, voice = '' } = {}) {
   const id = ++playing;
   return new Promise(resolve => {
     const u = new SpeechSynthesisUtterance(text), list = voices();
-    const v = list.find(x => x.voiceURI === voice) || list.find(x => /en[-_]US/i.test(x.lang)) || list[0];
+    // Ưu tiên giọng cài trong máy: giọng trực tuyến gửi chữ cần đọc lên máy chủ.
+    const local = list.filter(x => x.localService), pool = local.length ? local : list;
+    const v = list.find(x => x.voiceURI === voice) || pool.find(x => /en[-_]US/i.test(x.lang)) || pool[0];
     if (v) u.voice = v;
     u.lang = v?.lang.replace('_', '-') || 'en-US';
     u.rate = rate;
