@@ -26,6 +26,10 @@ export function bases(word) {
   cut('es', '', 'e'); cut('s', ''); cut('ly', '');
   return [...new Set(out)];
 }
+// Từ tiếng Anh mượn, viết có dấu vẫn là tiếng Anh.
+const LOANS = new Set('café cafés cliché clichés fiancé fiancée résumé résumés décor déjà crêpe crêpes entrée entrées touché risqué soufflé sauté sautéed purée exposé protégé protégée papier-mâché mâché à voilà vis-à-vis crème brûlée fête rosé passé blasé pâté matinée première étude communiqué début élite mêlée tête-à-tête'.split(' '));
+/** Gõ có dấu tiếng Việt: chạy, bàn, đi. Không dấu thì không đoán được. */
+export const isVietnamese = text => (text.normalize('NFC').toLowerCase().match(/[\p{L}-]+/gu) ?? []).some(w => !LOANS.has(w) && /[àáâãèéêìíòóôõùúýăđĩũơưạ-ỹ]/.test(w));
 const read = e => ({ word: e.word, ipa: e.ipa, senses: e.raw.split('|').map(s => { const [pos, vi] = s.split('~'); return { pos: POS[pos] ?? '', vi }; }) });
 /** Tra một từ hoặc cụm từ. Dạng chia được đưa về dạng gốc nếu có. */
 export function lookup(text) {

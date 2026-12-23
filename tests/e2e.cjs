@@ -174,6 +174,10 @@ const fake = mode => {
   assert.equal(await p.locator('.passage b').count(), 0); assert.equal(await p.locator('.passage p').count(), 2); await p.locator('.w', { hasText: 'gave' }).click(); await sheet.getByText('give up', { exact: true }).waitFor(); assert.equal(await sheet.locator('.entry').count(), 2); await p.keyboard.press('Escape');
   await p.locator('.w', { hasText: 'Zxqv' }).click(); await sheet.getByText('chưa có trong từ điển').waitFor(); await p.mouse.click(195, 20); await sheet.waitFor({ state: 'detached' }); await p.reload(); await p.locator('.passage').waitFor(); await shot(p, 'bai-dan');
   await p.goto(url + '#/tuvung/them'); await p.getByLabel('Từ hoặc cụm từ').fill('office'); await p.getByRole('button', { name: 'văn phòng', exact: true }).click(); assert.equal(await p.getByLabel('Nghĩa tiếng Việt').inputValue(), 'văn phòng'); await shot(p, 'goi-y-nghia'); await tap(p, 'Thêm từ'); await p.waitForTimeout(100); assert.equal((await st(p)).own[0].ipa, 'ˈɔfɪs');
+  // Bàn phím mở (còn 375x377): thấy cả ô gõ và nghĩa đầu tiên. Tiếng Việt thì báo rõ, không tra nhầm “bàn” thành “ban”
+  await p.setViewportSize({ width: 375, height: 377 }); await p.goto(url + '#/tra');
+  for (const w of ['get', 'go', 'take']) { await p.getByRole('searchbox').fill(w); await p.locator('.entry .en', { hasText: new RegExp(`^${w}$`) }).waitFor(); assert.ok(await p.evaluate(() => document.querySelector('.tra .field').getBoundingClientRect().top >= 0 && document.querySelector('.senses li').getBoundingClientRect().bottom <= innerHeight), 'bàn phím che nghĩa đầu: ' + w); }
+  for (const w of ['bàn', 'xin chào', 'đi']) { await p.getByRole('searchbox').fill(w); await p.getByText('là tiếng Việt').waitFor(); assert.equal(await p.locator('.entry').count(), 0); } await p.getByRole('searchbox').fill('café'); await p.locator('.entry').waitFor(); await p.setViewportSize(phone); await p.goto(url + '#/tuvung/them');
   // Từ điển vẫn mở được khi mất mạng
   await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload(); await p.getByLabel('Từ hoặc cụm từ').fill('of'); await p.locator('.chips li').first().waitFor(); await p.waitForTimeout(300);
   await p.context().setOffline(true); await p.reload(); await p.goto(url + '#/tra/hospital'); await p.getByText('bệnh viện', { exact: false }).first().waitFor(); await p.context().setOffline(false);
@@ -249,12 +253,16 @@ const fake = mode => {
   await seed(p, { cards: { 'gioi-thieu-1': card } }); assert.match(await box.innerText(), /Bắt đầu với 5 từ[^]*Học thử/, 'chỉ có câu nói thì không mời ôn từ'); await p.getByRole('link', { name: 'Học thử' }).click(); await p.getByText('Mục 1/5').waitFor();
   };
   const undoSift = async () => {
-  const p = await open('ok', phone, '#/tuvung/B1-1/hoc'), word = () => p.locator('.card p.en').innerText(); await p.getByText('1/20').waitFor(); assert.equal(await p.getByRole('button', { name: 'Hoàn tác' }).count(), 0);
+  const p = await open('ok', phone, '#/tuvung/B1-1/hoc'), word = () => p.locator('.card p.en').innerText(); await p.getByText('1/20').waitFor(); assert.equal(await p.getByRole('button', { name: 'Hoàn tác' }).count(), 0, 'từ đầu tiên chưa có gì để hoàn tác');
   const first = await word(), id = 'bac-' + first.toLowerCase(); await tap(p, 'Biết rồi'); await p.getByText('2/20').waitFor(); assert.ok((await st(p)).cards[id]);
   await tap(p, 'Hoàn tác'); await p.getByText('1/20').waitFor(); assert.equal(await word(), first); assert.equal((await st(p)).cards[id], undefined, 'hoàn tác phải bỏ thẻ đã lưu');
   await tap(p, 'Chưa biết'); await p.getByText('2/20').waitFor(); await tap(p, 'Hoàn tác'); await tap(p, 'Chưa biết');
   for (let i = 2; i <= 20; i++) { await p.getByText(`${i}/20`).waitFor(); await tap(p, 'Biết rồi'); } await p.getByRole('heading', { name: 'Còn 1 từ cần học' }).waitFor(); await tap(p, 'Hoàn tác'); await p.getByText('20/20').waitFor(); assert.equal(Object.keys((await st(p)).cards).length, 18);
   await tap(p, 'Chưa biết'); await tap(p, 'Học 2 từ'); await p.locator('.card').waitFor();
+  // Bấm liền tay: 25 cú vào cùng một chỗ, 20 từ đều ghi nhận, cú thừa không nhảy sang màn khác. Nút Hoàn tác không xê dịch.
+  const q = await open('ok', { width: 375, height: 667 }, '#/tuvung/B1-1/hoc'); await q.getByText('1/20').waitFor(); const know = await q.getByRole('button', { name: 'Biết rồi' }).boundingBox(), spot = async () => { const b = await q.getByRole('button', { name: 'Hoàn tác' }).boundingBox(); return [b.x, b.y].map(Math.round); };
+  for (let i = 0; i < 25; i++) await q.mouse.click(know.x + 60, know.y + 30); await q.getByRole('heading', { name: 'Biết hết rồi' }).waitFor(); assert.equal(Object.keys((await st(q)).cards).length, 20); const at = await spot();
+  for (let i = 20; i > 1; i--) { await q.mouse.click(at[0] + 40, at[1] + 20); await q.getByText(`${i}/20`).waitFor(); assert.deepEqual(await spot(), at, 'Hoàn tác xê dịch ở từ ' + i); } await tap(q, 'Xem nghĩa'); await q.locator('.card .mean').waitFor(); assert.deepEqual(await spot(), at);
   };
   // Câu ngữ pháp không ghép được câu đầy đủ thì không in chữ “null”
   const noNull = async () => {

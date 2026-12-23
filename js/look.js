@@ -3,7 +3,7 @@ import { ICON } from './art.js';
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { IPA } from './ipa.js';
-import { loadDict, lookup, phraseAt, suggest } from './dict.js';
+import { loadDict, lookup, phraseAt, suggest, isVietnamese } from './dict.js';
 import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
@@ -88,21 +88,25 @@ export function aloud(paragraphs) {
 /* ---------- Trang Tra từ ---------- */
 export function lookupScreen(first = '') {
   const out = h('div', { 'aria-live': 'polite' }), more = h('ul.chips');
-  let start = ''; try { start = decodeURIComponent(first).slice(0, 60); } catch { /* đường dẫn lạ */ }
+  let ready = false, start = ''; try { start = decodeURIComponent(first).slice(0, 60); } catch { /* đường dẫn lạ */ }
   const input = h('input.field', { type: 'search', value: start, autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60 });
   const draw = async () => {
     const q = input.value.trim();
-    if (!q) { out.replaceChildren(); more.replaceChildren(); return; }
-    try { await loadDict(); } catch { out.replaceChildren(h('p.warn', {}, failed)); return; }
+    page.classList.toggle('gon', !!q); more.replaceChildren();
+    if (!q) return out.replaceChildren();
+    if (isVietnamese(q)) return out.replaceChildren(h('p.warn', {}, `“${q}” là tiếng Việt.`), h('p', {}, 'App chỉ tra từ tiếng Anh. Gõ từ tiếng Anh để xem nghĩa tiếng Việt.'));
+    if (!ready) out.replaceChildren(h('p', {}, 'Đang mở từ điển…'));
+    try { await loadDict(); ready = true; } catch { out.replaceChildren(h('p.warn', {}, failed)); return; }
     if (q !== input.value.trim()) return;
     const hit = lookup(q), others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
-    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : 'Không tìm thấy. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.'));
-    more.replaceChildren(...others.map(n => h('li', {}, button(n, () => { input.value = n; draw(); }, '.chip'))));
+    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : `Không tìm thấy “${q}”. App chỉ tra từ tiếng Anh. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.`));
+    more.replaceChildren(...others.map(n => h('li', {}, button(n, () => { input.value = n; draw(); scrollTo(0, 0); }, '.chip'))));
   };
   input.addEventListener('input', draw);
-  show(h('div.man.tra', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Tra từ')),
-    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, 'Từ hoặc cụm từ tiếng Anh', input), out, more,
-      h('p.small', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.'))))));
+  const page = h('div.man.tra', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Tra từ')),
+    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, h('span', {}, 'Từ hoặc cụm từ tiếng Anh'), input), out, more,
+      h('p.small', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.')))));
+  show(page); loadDict().then(() => { ready = true; }, () => {}); // tải trước, gõ là có ngay
   if (start) draw(); else input.focus({ preventScroll: true });
 }
 

@@ -440,10 +440,11 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .ladder li:nth-child(n+3) .code{background:#F2A37F;color:#4A1407}.ladder li:nth-child(n+5) .code{background:var(--brick);color:#fff}
 .ladder h3{margin:0;font:800 20px/1.2 var(--display)}.ladder p,.ladder span{font-size:15px;color:var(--soft)}
 .packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.packs a{display:grid;gap:2px;height:100%;padding:12px 14px 14px;border-radius:8px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 3px 0 var(--line);text-decoration:none}
+.packs a{display:grid;gap:2px;height:100%;padding:12px 14px 14px;border-radius:8px;background:#FFF6E0;box-shadow:0 0 0 1px var(--line);text-decoration:none}
 .packs span{font-size:15px;color:var(--soft);overflow-wrap:anywhere}.packs small{align-self:end;font-size:14px;font-weight:700}
 .packs b{font:800 19px/1.2 var(--display)}
-.packs .full a{background:var(--mint)}
+.packs .full a{background:none}.packs .full small{color:var(--leaf)}
+.packs .dang a{box-shadow:0 0 0 2px var(--leaf)}
 @media(min-width:760px){.ladder{grid-template-columns:1fr 1fr}}
 /* Ô giấy ghi tên bậc, thay cho hình chủ đề */
 .chon .the .code{width:88px;height:88px;border-radius:5px;rotate:-3deg;background:url(../hinh/van-giay.webp) 0 0/240px,#235A52;box-shadow:inset 0 1px 0 #ffffff59,0 2px 3px #0005,0 6px 10px #0003;color:#FFF3DA;font:800 42px/1 var(--display)}
@@ -457,6 +458,15 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .tra .field:focus-visible{outline-color:var(--ink)}
 .tra .the::before{rotate:.6deg}.tra .the::after{rotate:-.5deg}.tra .the p,.chon .the p{text-wrap:pretty}
 @media(max-width:350px){.tra .field{font-size:20px}}
+.tra .chop{animation:none}
+/* Đã gõ: mèo và cảnh thu lại, để ô gõ và nghĩa đầu tiên cùng nằm trên bàn phím */
+.man.gon .dau{padding-block:4px}.man.gon .giua{padding-top:2px}.man.gon .meo{display:block;top:-29px;left:auto;right:18px;translate:none;width:62px}
+.gon label{gap:0}.gon label span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.man.gon .the{padding:14px 20px 20px;gap:10px}.gon .field{height:50px}.gon .entry{gap:6px}.gon .entry .en{font-size:28px}
+@media(max-height:330px){.gon .entry>.small{display:none}.man.gon .field{height:44px}.man.gon .the{padding-top:10px;gap:6px}}
+/* Màn lọc: bốn nút đứng yên một chỗ, bấm nhanh không bị phóng to */
+.nut button{touch-action:manipulation}
+.loc .btn{flex:1 0 calc(50% - 6px)}.loc .text{flex:1 0 calc(50% - 6px);text-align:center}.loc .text:disabled{visibility:hidden}
 .tra .entry .en{font:800 clamp(28px,8vw,38px)/1.1 var(--display)}.tra .senses li+li{border-top:2px dashed #D9C7A0}
 .sheet{background:url(../hinh/van-giay.webp) 0 0/240px,#FCF5E4}
 

@@ -1,6 +1,6 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
 import { ICON } from './art.js';
-import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, peek } from './ui.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, peek, setCount } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
@@ -71,6 +71,7 @@ const known = list => list.filter(w => has(w.id)).length;
 const levelPage = (heading, back, card, ...below) => show(h('div.chon', {},
   h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(), h('div.chop', {}, card))),
   h('div.duoi', {}, below)));
+const isPart = x => x.n > 0 && x.n < x.p.length;
 /** Thẻ giấy mời lọc bộ kế tiếp. */
 const packCard = (next, note, heading, text) => h('article.the', {}, h('b.code', { 'aria-hidden': 'true' }, next.level), h('div', {}, h('p', {}, note), h('h2', {}, heading), h('p', {}, text)),
   link(next.known ? `Lọc tiếp ${next.words.length - next.known} từ` : `Lọc ${next.words.length} từ`, `#/tuvung/${next.level}-${next.n}/hoc`, '.btn.main'));
@@ -80,7 +81,7 @@ export function levelsScreen(level) {
     const next = nextPack(app.state.cards);
     levelPage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
       : next.first ? packCard(next, 'Chưa rõ mình ở bậc nào?', `Thử ${next.level}`, 'Biết gần hết thì lên bậc trên.')
-      : packCard(next, next.known ? 'Đang lọc dở' : 'Bộ tiếp theo', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : LEVELS.find(l => l[0] === next.level)[1]),
+      : packCard(next, next.known ? 'Đang học dở' : 'Bộ tiếp theo', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : LEVELS.find(l => l[0] === next.level)[1]),
     h('section', {}, h('h2', {}, 'Chọn bậc'),
       h('ul.ladder', {}, LEVELS.map(([id, name, text]) => { const all = byLevel[id], n = known(all); return h('li', {}, h('a', { href: `#/bac/${id}` }, h('b.code', {}, id), h('div', {}, h('h3', {}, name), h('p', {}, text), h('div.meter', {}, h('i', { style: `width:${n / all.length * 100}%` })), h('span', {}, `${vn(n)}/${vn(all.length)} từ`)))); }))),
     h('p.small', {}, 'Bậc của từ lấy từ CEFR-J và Octanove. Nghĩa do app tự soạn, mỗi từ chỉ ghi nghĩa hay gặp nhất. Phần này chưa có câu ví dụ.'));
@@ -89,10 +90,10 @@ export function levelsScreen(level) {
   if (at < 0) return go('#/bac');
   withLevels(() => {
     const next = nextPack(app.state.cards, level);
-    levelPage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang lọc dở' : next.n > 1 ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : 'Từ hay gặp nằm ở các bộ đầu.')
+    levelPage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : 'Từ hay gặp nằm ở các bộ đầu.')
       : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
     h('section', {}, h('h2', {}, 'Chọn bộ từ'),
-      h('ul.packs', {}, packsOf(level).map((p, i) => { const n = known(p); return h('li' + (n === p.length ? '.full' : ''), {}, h('a', { href: `#/tuvung/${level}-${i + 1}` }, h('b', {}, `Bộ ${i + 1}`), h('span', { lang: 'en' }, p.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, n === p.length ? 'Xong' : `${n}/${p.length} từ`))); }))));
+      h('ul.packs', {}, packsOf(level).map((p, i) => ({ p, i, n: known(p) })).sort((a, b) => isPart(b) - isPart(a)).map(({ p, i, n }) => h('li' + (n === p.length ? '.full' : n ? '.dang' : ''), {}, h('a', { href: `#/tuvung/${level}-${i + 1}` }, h('b', {}, `Bộ ${i + 1}`), h('span', { lang: 'en' }, p.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, n === p.length ? 'Xong' : n ? `Đang dở, ${n}/${p.length} từ` : `${p.length} từ`)))))));
   }, '#/bac');
 }
 /** Lọc: từ nào biết rồi thì bỏ qua, từ chưa biết gom lại học. */
@@ -101,25 +102,33 @@ export function siftScreen(set, back) {
   if (!total) return go(back);
   let i = 0;
   const learn = () => learnWords(back, set.name, unknown, text => finished(`Xong ${set.name}`, text, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', link('Xem lại bộ này', back, '.btn')));
-  const choose = (id, knew) => {
-    if (knew) { app.state.cards[id] = { step: 4, due: KNOWN, lapses: 0 }; persist(); } else unknown.push(id);
-    done.push(knew); i++; step();
-  };
+  const word = h('article.card.truoc', { 'aria-live': 'polite' });
+  const peekButton = button('Xem nghĩa', () => { word.append(h('p.vi.big.mean', {}, levelWord(queue[i]).vi)); peekButton.disabled = true; }, '.text');
   const undo = () => {
     i--; if (done.pop()) { delete app.state.cards[queue[i]]; persist(); } else unknown.pop();
     step();
   };
-  const undoButton = cls => i > 0 && button('Hoàn tác', undo, cls);
+  const undoButton = button('Hoàn tác', undo, '.text');
+  // Chỉ thay chữ trên thẻ, không dựng lại màn, nên bấm liền tay được.
+  const choose = knew => {
+    if (i >= total) return;
+    if (knew) { app.state.cards[queue[i]] = { step: 4, due: KNOWN, lapses: 0 }; persist(); } else unknown.push(queue[i]);
+    done.push(knew); i++; step();
+  };
+  const bar = h('div.nut.loc', {}, button('Chưa biết', () => choose(false), '.btn'), button('Biết rồi', () => choose(true), '.btn.main'), peekButton, undoButton);
   const step = () => {
     stopAll(); app.view++;
     if (i === total) {
-      if (!unknown.length) return finished('Biết hết rồi', `Cả ${total} từ bạn đều biết. Vài bộ liền như vậy thì nên lên bậc cao hơn.`, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [link('Chọn bậc khác', '#/bac', '.btn'), undoButton('.btn')]);
-      return finished(`Còn ${unknown.length} từ cần học`, `Bạn đã biết ${total - unknown.length}/${total} từ. Học nốt các từ còn lại ngay bây giờ nhé.`, back, 'Để sau', button(`Học ${unknown.length} từ`, learn, '.btn.main'), true, undoButton('.btn'));
+      if (!unknown.length) finished('Biết hết rồi', `Cả ${total} từ bạn đều biết. Vài bộ liền như vậy thì nên lên bậc cao hơn.`, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [link('Chọn bậc khác', '#/bac', '.btn'), button('Hoàn tác', undo)]);
+      else finished(`Còn ${unknown.length} từ cần học`, `Bạn đã biết ${total - unknown.length}/${total} từ. Học nốt các từ còn lại ngay bây giờ nhé.`, back, 'Để sau', button(`Học ${unknown.length} từ`, learn, '.btn.main'), true, button('Hoàn tác', undo));
+      // Đang bấm nhanh thì cú bấm thừa không được trúng nút chính của màn này
+      const main = document.querySelector('.bao-xong .main'); main.inert = true; setTimeout(() => { main.inert = false; }, 500);
+      return;
     }
-    const w = levelWord(queue[i]), meaning = h('p.vi.big.mean', { hidden: true }, w.vi);
-    const peek = button('Xem nghĩa', () => { meaning.hidden = false; peek.hidden = true; }, '.text');
-    stage({ u: back, name: set.name, guide: 'Bạn biết từ này chưa?', count: `${i + 1}/${total}` }, h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), meaning, peek),
-      h('div.nut', {}, undoButton('.text'), button('Chưa biết', () => choose(w.id, false), '.btn'), button('Biết rồi', () => choose(w.id, true), '.btn.main')));
+    const w = levelWord(queue[i]), count = `${i + 1}/${total}`;
+    word.replaceChildren(wordHead(w.word, ipaLine(w), () => say(w.word)));
+    peekButton.disabled = false; undoButton.disabled = i === 0;
+    if (word.isConnected) setCount(count); else stage({ u: back, name: set.name, guide: 'Bạn biết từ này chưa?', count }, word, bar);
   };
   step();
 }

@@ -40,4 +40,10 @@ test('chọn bộ từ học tiếp', async () => {
   assert.deepEqual(at(cards(['B1', 45], ['B2', 25])), ['A1', 1, 0]);
   assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at(cards(['B1', 45]), 'B1'), null);
   assert.equal(at(cards(['A1', 20], ['B1', 45], ['B2', 25])), null);
+  assert.deepEqual(at({ [byLevel.B1[41].id]: {} }, 'B1'), ['B1', 3, 1]); // bộ đang dở đứng trước bộ chưa học
+});
+test('nhận ra chữ tiếng Việt có dấu', async () => {
+  const { isVietnamese } = await import('../js/dict.js');
+  for (const w of ['chạy', 'bàn', 'đi', 'xin chào', 'ăn', 'nước', 'bán', 'cà phê', 'chạy'.normalize('NFD')]) assert.ok(isVietnamese(w), w);
+  for (const w of ['get', 'café', 'naïve', 'jalapeño', 'fiancée', "it's", 'well-known', 'à la carte', '']) assert.ok(!isVietnamese(w), w);
 });

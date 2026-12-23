@@ -60,10 +60,16 @@ export const peek = () => h('img.meo', { src: 'hinh/meo.webp', alt: '', width: 3
  * count như “3/5”; chuỗi rỗng thì giữ vạch cũ. tag: nhãn dán ở mép thẻ. bar: hàng nút, bỏ trống nếu nút nằm trong thẻ.
  */
 let kept = {};
+const marks = at => at[1] <= 10 ? Array.from({ length: at[1] }, (_, i) => h('i' + (i + 1 < at[0] ? '.xong' : i + 1 === at[0] ? '.dang' : ''))) : h('i', {}, h('u', { style: `width:${Math.max((at[0] - 1) / at[1] * 100, 2)}%` }));
+/** Đổi số thứ tự mà không dựng lại màn. */
+export function setCount(count) {
+  const at = count.split('/').map(Number); kept = { key: location.hash, at };
+  main.querySelector('.vach').replaceChildren(...[marks(at)].flat()); main.querySelector('.dau b').lastChild.data = count;
+}
 export function stage({ u, name, guide, count, tag }, card, bar) {
   const m = /(\d+)\/(\d+)/.exec(count), key = location.hash, at = m ? [+m[1], +m[2]] : kept.key === key ? kept.at : null;
   kept = { key, at };
-  const line = at && (at[1] <= 10 ? Array.from({ length: at[1] }, (_, i) => h('i' + (i + 1 < at[0] ? '.xong' : i + 1 === at[0] ? '.dang' : ''))) : h('i', {}, h('u', { style: `width:${Math.max((at[0] - 1) / at[1] * 100, 2)}%` })));
+  const line = at && marks(at);
   card.classList.add('the'); if (tag) card.prepend(h('p.nhan', {}, tag));
   show(h('div.man', {}, h('header.dau', {}, h('a.back', { href: typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', 'aria-label': 'Quay lại', html: ICON.back }), title(name, '.sr'), h('div.vach', { 'aria-hidden': 'true' }, line), m && h('b', {}, h('span.sr', {}, 'Mục '), m[0])),
     h('p.sr', {}, guide), h('div.giua', {}, peek(), h('div.chop', {}, card)), bar));
