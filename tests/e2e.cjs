@@ -161,7 +161,19 @@ const fake = mode => {
   await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('am ap'); assert.equal(await p.locator('.bank li').count(), 1);
   const q = await open('calm', { width: 320, height: 568 }); for (const x of ['', '/them', '/toi', '/bai-hoc', ...TOPICS.flatMap(t => ['/' + t.id, `/${t.id}/hoc`])]) { await q.goto(url + '#/tuvung' + x); await q.locator('.lesson').waitFor(); await fits(q, 'tuvung' + x); }
   };
-  await Promise.all([vocab(), course(), full(), noMic(), trouble(), narrow()]);
+  // 8. Không làm mất dữ liệu
+  const safety = async () => {
+  const add = async (p, w) => { await p.getByLabel('Từ hoặc cụm từ').fill(w); await p.getByLabel('Nghĩa tiếng Việt').fill('nghĩa'); await tap(p, 'Thêm từ'); };
+  let p = await open('ok', phone, '#/tuvung/them'); const p2 = await p.context().newPage(); await p2.goto(url + '#/tuvung/them');
+  await add(p2, 'tabtwo'); await p.waitForTimeout(200); await add(p, 'tabone'); assert.deepEqual((await st(p)).own.map(w => w.word), ['tabone', 'tabtwo'], 'hai cửa sổ không được ghi đè nhau');
+  await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').pressSequentially('My draft.'); await p.reload(); assert.equal(await p.locator('textarea').inputValue(), 'My draft.', 'bài đang viết phải còn');
+  await p.goto(url + '#/hoc/mot-ngay/ngu-phap'); await tap(p, 'Làm 5 câu'); await tap(p, 'gets'); await tap(p, 'Tiếp'); await p.goto(url + '#/'); await p.goto(url + '#/hoc/mot-ngay/ngu-phap'); await p.getByText('Câu 2/5').waitFor();
+  await p.goto(url + '#/hoc/mot-ngay/nghe'); await tap(p, 'Không biết'); await tap(p, 'Tiếp'); await p.reload(); await p.getByText('Câu 2/4').waitFor();
+  await p.goto(url + '#/hoc/mot-ngay/doc'); await tap(p, 'Trả lời 3 câu hỏi'); await p.locator('.option').first().click(); await tap(p, 'Tiếp'); await p.reload(); await p.getByText('Câu 2/3').waitFor();
+  await p.goto(url + '#/hoc/mot-ngay/tu'); for (let i = 0; i < 8; i++) { if (await p.locator('.answer input').count()) { const vi = await p.locator('.card > .vi.big').innerText(), w = UNITS[0].words.find(x => x.vi === vi); await p.locator('.answer input').fill(w.word); await tap(p, 'Kiểm tra'); } await tap(p, 'Tiếp'); } await p.reload(); await p.getByText('Từ 5/8').waitFor();
+  p = await open('ok', phone, '#/tuvung/them'); await p.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('đầy'); }; }); await add(p, 'full'); await p.waitForTimeout(100); assert.match(await p.locator('#toast').innerText(), /không cho lưu/);
+  };
+  await Promise.all([safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
   // 7. Có bản mới: đang học thì không bị cắt ngang, về bản đồ thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
   await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;

@@ -1,6 +1,6 @@
 import { COURSE, UNITS } from './course.js';
 import { PHRASES } from './lessons.js';
-import { exportText, parseImport } from './store.js';
+import { KEY, load, exportText, parseImport } from './store.js';
 import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
 import { cat, SCENES, STOPS } from './art.js';
 import { app, h, button, link, toast, persist, say, show, title, top } from './ui.js';
@@ -118,6 +118,10 @@ app.route = () => {
 };
 addEventListener('hashchange', app.route);
 addEventListener('pagehide', stopAll);
+// App mở ở hai nơi: luôn làm việc trên bản lưu mới nhất để không ghi đè nhau.
+const sync = () => { try { if (localStorage.getItem(KEY)) app.state = load(); } catch { /* không đọc được thì giữ bản đang có */ } };
+addEventListener('storage', e => { if (e.key === KEY) sync(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
 onVoices(() => { if (location.hash === '#/caidat') settingsScreen(); });
 // Có bản mới thì tự tải lại, nhưng chỉ khi đang ở bản đồ để không cắt ngang bài học.
 let stale = false;

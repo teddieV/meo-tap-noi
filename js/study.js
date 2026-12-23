@@ -28,7 +28,10 @@ export const record = (id, ok) => { app.state.cards[id] = review(app.state.cards
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const verdict = (ok, text) => h('p.verdict' + (ok ? '.good' : '.bad'), {}, text);
 const nextButton = (fn, label = 'Tiếp') => h('div.row', {}, button(label, fn, '.btn.main'));
-const focusNext = out => out.querySelector('.btn.main')?.focus({ preventScroll: false });
+// Chờ một nhịp để giữ phím Enter không nhảy qua phần giải thích.
+const focusNext = out => setTimeout(() => out.querySelector('.btn.main')?.focus(), 250);
+const spot = (u, part) => app.state.at[`${u.id}/${part}`];
+const mark = (u, part, i, right) => { app.state.at[`${u.id}/${part}`] = { i, right }; persist(); };
 
 /* ---------- Trang của một bài ---------- */
 export function unitScreen(id) {
@@ -48,6 +51,7 @@ export function partScreen(id, part) {
     stopAll();
     const before = unitDone(id), was = nextUnit()?.id, list = app.state.parts[id] ??= [];
     if (!list.includes(part)) list.push(part);
+    delete app.state.at[`${id}/${part}`];
     persist();
     if (!before && unitDone(id)) {
       if (was === id) app.walkFrom = id;
@@ -106,16 +110,17 @@ export function recallCard(w, done, listen = false) {
     } }));
 }
 function wordsPart(u, done) {
-  learnWords(u, 'Từ mới', u.words.map((_, i) => `tu-${u.id}-${i + 1}`), done);
+  const ids = u.words.map((_, i) => `tu-${u.id}-${i + 1}`), at = spot(u, 'tu');
+  learnWords(u, 'Từ mới', ids, done, { from: at?.i ?? 0, wrong: at?.right ?? 0, save: (i, wrong) => mark(u, 'tu', i, wrong) });
 }
 /** Xem vài từ rồi gõ lại. Từ sai quay lại trước khi xong. */
-export function learnWords(u, name, ids, done) {
+export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {}) {
   const plan = [], size = ids.length > 5 ? 4 : 5;
-  for (let i = 0; i < ids.length; i += size) { const group = ids.slice(i, i + size); plan.push(...group.map(id => ['xem', id]), ...shuffle(group).map(id => ['nho', id])); }
-  let wrong = 0;
+  for (let i = from; i < ids.length; i += size) { if (i > from) plan.push(['moc', i]); const group = ids.slice(i, i + size); plan.push(...group.map(id => ['xem', id]), ...shuffle(group).map(id => ['nho', id])); }
   const step = () => {
     stopAll(); app.view++;
     if (!plan.length) return done(wrong ? `Bạn còn quên ${wrong} từ. Chúng sẽ quay lại vào ngày mai.` : `Nhớ đủ ${ids.length} từ. Giỏi lắm!`);
+    if (plan[0][0] === 'moc') save?.(plan.shift()[1], wrong);
     const [kind, id] = plan.shift(), w = wordOf(id);
     if (kind === 'xem') {
       frame(u, name, 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
@@ -124,7 +129,7 @@ export function learnWords(u, name, ids, done) {
       if (!noEnglishVoice()) say(w.word);
     } else frame(u, name, kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {
       if (kind === 'nho') { record(id, ok); if (!ok) wrong++; }
-      if (!ok) plan.splice(Math.min(2, plan.length), 0, ['lai', id]);
+      if (!ok) { const end = plan.findIndex(x => x[0] === 'moc'); plan.splice(Math.min(2, end < 0 ? plan.length : end), 0, ['lai', id]); }
       step();
     }));
   };
@@ -147,13 +152,13 @@ function taskCard(t, done) {
 const rules = g => h('ul.rules', {}, g.points.map(([vi, en]) => h('li', {}, h('p', {}, vi), h('p.en.small-en', { lang: 'en' }, en))));
 function grammarPart(u, done) {
   const g = u.grammar;
-  let i = -1, right = 0;
+  let { i, right } = spot(u, 'ngu-phap') ?? { i: -1, right: 0 };
   const step = () => {
     stopAll(); app.view++;
     if (i < 0) return frame(u, 'Ngữ pháp', g.title, '', h('div.card', {}, rules(g), nextButton(() => { i++; step(); }, 'Làm 5 câu')));
     if (i === g.tasks.length) return done(`Đúng ${right}/${g.tasks.length} câu. ${right < g.tasks.length ? 'Câu sai sẽ quay lại vào ngày mai.' : 'Không sai câu nào!'}`);
     const id = `np-${u.id}-${i + 1}`;
-    frame(u, 'Ngữ pháp', g.title, `Câu ${i + 1}/${g.tasks.length}`, taskCard(TASKS[id], ok => { record(id, ok); if (ok) right++; i++; step(); }),
+    frame(u, 'Ngữ pháp', g.title, `Câu ${i + 1}/${g.tasks.length}`, taskCard(TASKS[id], ok => { record(id, ok); if (ok) right++; mark(u, 'ngu-phap', ++i, right); step(); }),
       h('details.gap', {}, h('summary', {}, 'Xem lại quy tắc'), rules(g)));
   };
   step();
@@ -162,7 +167,7 @@ function grammarPart(u, done) {
 /* ---------- Đọc hiểu ---------- */
 function readingPart(u, done) {
   const r = u.reading;
-  let i = -1, right = 0, reading = 0;
+  let { i, right } = spot(u, 'doc') ?? { i: -1, right: 0 }, reading = 0;
   const text = () => h('div.passage', { lang: 'en' }, h('h2', {}, r.title), r.text.map(p => h('p', {}, slots(p))));
   const listenAll = async () => {
     const mine = ++reading, view = app.view;
@@ -179,7 +184,7 @@ function readingPart(u, done) {
     if (i === r.questions.length) return done(`Đúng ${right}/${r.questions.length} câu hỏi.`);
     const q = r.questions[i];
     frame(u, 'Đọc hiểu', 'Chọn câu trả lời đúng.', `Câu ${i + 1}/${r.questions.length}`, h('div.card', {}, h('p.en.small-en', { lang: 'en' }, q.q),
-      choices(q.options, (ok, out) => { if (ok) right++; out.append(verdict(ok, ok ? 'Đúng rồi!' : 'Chưa đúng.'), h('p', {}, q.why), nextButton(() => { i++; step(); })); })),
+      choices(q.options, (ok, out) => { if (ok) right++; out.append(verdict(ok, ok ? 'Đúng rồi!' : 'Chưa đúng.'), h('p', {}, q.why), nextButton(() => { mark(u, 'doc', ++i, right); step(); })); })),
       h('details.gap', {}, h('summary', {}, 'Xem lại bài đọc'), text()));
   };
   step();
@@ -189,7 +194,7 @@ function readingPart(u, done) {
 function dictationPart(u, done) {
   if (noEnglishVoice()) return frame(u, 'Nghe và gõ lại', 'Máy chưa có giọng đọc tiếng Anh.', '', h('div.card', {}, h('p', {}, 'Vào Cài đặt để xem cách cài giọng. Bạn có thể bỏ qua phần này trước.'),
     h('div.row', {}, link('Mở Cài đặt', '#/caidat', '.btn.main'), button('Bỏ qua', () => done(), '.btn'))));
-  let i = 0, right = 0;
+  let { i, right } = spot(u, 'nghe') ?? { i: 0, right: 0 };
   const step = () => {
     stopAll(); app.view++;
     if (i === u.dictation.length) return done(`Nghe đúng ${right}/${u.dictation.length} câu.`);
@@ -198,7 +203,7 @@ function dictationPart(u, done) {
       typeBox({ label: 'Bạn nghe được gì?', check(text, out) {
         const r = compare(en, text), all = same(en, text);
         if (r.pass) right++;
-        out.append(verdict(r.pass, all ? 'Đúng cả câu!' : r.pass ? 'Gần đúng, xem lại bên dưới.' : 'Còn thiếu vài từ.'), colored(r), !all && text && h('p.heard', {}, `Bạn gõ: “${text}”`), h('p.vi', {}, vi), nextButton(() => { i++; step(); }));
+        out.append(verdict(r.pass, all ? 'Đúng cả câu!' : r.pass ? 'Gần đúng, xem lại bên dưới.' : 'Còn thiếu vài từ.'), colored(r), !all && text && h('p.heard', {}, `Bạn gõ: “${text}”`), h('p.vi', {}, vi), nextButton(() => { mark(u, 'nghe', ++i, right); step(); }));
       } })));
     say(en);
   };
@@ -209,8 +214,7 @@ function dictationPart(u, done) {
 function writingPart(u, done) {
   const w = u.writing, out = h('div.result', { 'aria-live': 'polite' });
   const area = h('textarea.field', { rows: 7, maxLength: 3000, lang: 'en', value: app.state.writing[u.id] ?? '', 'aria-label': 'Bài viết của bạn' });
-  area.addEventListener('input', () => { app.state.writing[u.id] = area.value; });
-  area.addEventListener('change', persist);
+  area.addEventListener('input', () => { app.state.writing[u.id] = area.value; persist(); });
   const used = () => { const t = ' ' + tokens(area.value).join(' ') + ' '; return u.words.filter(x => { const stem = tokens(x.word)[0], short = stem.length > 4 ? stem.replace(/[ey]$/, '') : stem; return t.includes(' ' + short) || t.includes(' ' + tokens(form(x))[0] + ' '); }); };
   const check = () => {
     persist();

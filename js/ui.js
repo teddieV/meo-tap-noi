@@ -24,7 +24,7 @@ export function toast(text) {
   const t = document.querySelector('#toast'); t.textContent = text; t.hidden = false;
   clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 5000);
 }
-export const persist = () => { if (!save(app.state)) toast('Máy không cho lưu tiến độ. Hãy tắt chế độ ẩn danh hoặc giải phóng bộ nhớ.'); };
+export const persist = () => { const ok = save(app.state); if (!ok) toast('Máy không cho lưu tiến độ. Hãy tắt chế độ ẩn danh hoặc giải phóng bộ nhớ.'); return ok; };
 export const go = hash => { if (location.hash === hash) app.route(); else location.hash = hash; };
 export async function say(text, slow = false) {
   if (noEnglishVoice()) return void toast('Máy chưa có giọng đọc tiếng Anh. Xem cách cài trong Cài đặt.');

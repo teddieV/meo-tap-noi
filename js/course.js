@@ -306,7 +306,7 @@ export const COURSE = [
         ['We should deal with this customer first.', 'Chúng ta nên giải quyết cho khách này trước.'],
       ],
       writing: { prompt: 'Viết vài quy tắc cho một nơi bạn biết: chỗ làm, trường học, hoặc nhà bạn.', starters: ['You have to …', 'You don’t have to …', 'You mustn’t …'],
-        sample: 'In my house, you have to take off your shoes. You don’t have to cook, but you should help with the dishes. You mustn’t make noise after ten. My father is in charge of the garden, so ask him before you pick any flowers.' } },
+        sample: 'At my café, you have to be on time for every shift. You don’t have to wear a uniform, but your clothes should be clean. You mustn’t shout at a customer. If there is a problem, my colleague Lan will deal with it, because she is in charge of the team.' } },
 
     { id: 'ly-ca-phe', title: 'Ly cà phê từ đâu đến', talk: 'khoang-trong',
       words: [

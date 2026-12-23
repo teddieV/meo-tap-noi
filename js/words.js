@@ -80,9 +80,9 @@ function editScreen(id) {
     const next = old?.id ?? `toi-${Math.max(0, ...app.state.own.map(w => +w.id.slice(4))) + 1}`;
     const w = cleanWord({ id: next, word: word.value, vi: vi.value, en: en.value });
     if (!w) return fail('Từ này chưa dùng được. Thử gõ lại.', word);
-    if (old) { app.state.own = app.state.own.map(x => x.id === id ? w : x); persist(); toast('Đã lưu.'); return go(`${HOME}/toi`); }
+    if (old) { app.state.own = app.state.own.map(x => x.id === id ? w : x); if (persist()) toast('Đã lưu.'); return go(`${HOME}/toi`); }
     app.state.own.unshift(w); app.state.cards[w.id] = { step: 0, due: dayKey(), lapses: 0 };
-    persist(); toast(`Đã thêm “${w.word}”. Từ này sẽ có trong “Chỉ 5 phút”.`);
+    if (persist()) toast(`Đã thêm “${w.word}”. Từ này sẽ có trong “Chỉ 5 phút”.`);
     word.value = vi.value = en.value = ''; word.focus();
   };
   show(top(old ? 'Sửa từ' : 'Thêm từ của tôi', old ? `${HOME}/toi` : HOME), h('form.lesson.form', { onsubmit: submit, noValidate: true }, l1, l2, l3,

@@ -71,8 +71,7 @@ function phraseCard(p, mode, done) {
       if (i % 2 === 0) return x;
       const input = h('input', { type: 'text', maxLength: 80, value: saved[(i - 1) / 2] ?? '', placeholder: x, 'aria-label': `Chi tiết của bạn, thay cho “${x}”` });
       const fit = () => { input.style.width = Math.max(4, (input.value || x).length + 1) + 'ch'; };
-      input.addEventListener('input', () => { fit(); app.state.mine[p.id] = inputs.map(e => e.value); });
-      input.addEventListener('change', persist);
+      input.addEventListener('input', () => { fit(); app.state.mine[p.id] = inputs.map(e => e.value); persist(); });
       fit(); inputs.push(input); return input;
     }));
     say3 = () => parts.map((x, i) => i % 2 ? inputs[(i - 1) / 2].value.trim() || x : x).join('');
