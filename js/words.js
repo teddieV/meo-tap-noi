@@ -9,13 +9,14 @@ import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.j
 import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
+import { known, slot, twin } from './trung.js';
 import { reactNext } from './meo.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
 
 const HOME = '#/tuvung', NEW = 5, ROUND = 10;
 const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ' };
-const learned = id => Object.hasOwn(app.state.cards, id);
+const learned = id => known(app.state.cards, id);
 /** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
 function setOf(key) {
   const level = /^nen2?-\d+$/.test(key) ? 'A1' : /^(?:them-)?([ABC][12])-\d+$/.exec(key)?.[1];
@@ -24,7 +25,7 @@ function setOf(key) {
   if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
   if (key === 'toi') return { name: 'Từ của tôi', ids: own };
   if (key === 'bai-hoc') return { name: 'Từ trong bài học', ids: Object.keys(WORDS) };
-  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isPackId)] };
+  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(id => isPackId(id) && !twin(id))] };
 }
 export function vocabScreen(key, mode) {
   if (/^((them-)?[ABC][12]|nen2?)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
@@ -46,7 +47,7 @@ export const topicImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, a
 /** Ô chủ đề trong lưới. */
 const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, progress(n, all, 'học')), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
 /** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
-export const topicGrid = (topics, most = topics.length) => { const rank = t => { const n = knownIn(t); return n === t.words.length ? 2 : n ? 0 : 1; }; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).slice(0, most).map(topicTile)); };
+export const topicGrid = (topics, most = topics.length) => { const rank = t => knownIn(t) === t.words.length ? 2 : t.words.some(w => Object.hasOwn(app.state.cards, w.id)) ? 0 : 1; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).slice(0, most).map(topicTile)); };
 
 function homeScreen() {
   const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length, next = nextTopic(app.state.cards), t = next?.topic;
@@ -79,7 +80,7 @@ function setScreen(key, set) {
   scenePage(set.name, set.level ? `#/bac/${set.level}` : HOME, h('article.the' + (face ? '' : '.het'), {}, face, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), act),
     known.length > 0 && h('section', {}, h('h2', {}, set.level ? 'Luyện các từ đã qua' : 'Luyện các từ đã học'), modeButtons(key)),
     shown.length > 0 && h('section', {}, h('h2', {}, set.topic ? 'Các từ trong bộ' : 'Danh sách từ'), h('ul.bank', {}, shown.map(id => { const w = wordOf(id); return h('li', {},
-      h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, w.word), ' ', ipaOf(w) && h('span.ipa', {}, ipaText(w)), ' ', set.topic && learned(id) && (app.state.cards[id].due === KNOWN ? h('i.tick.inline.biet', {}, 'Đã biết') : h('i.tick.inline', {}, 'Đã học'))), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
+      h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, w.word), ' ', ipaOf(w) && h('span.ipa', {}, ipaText(w)), ' ', set.topic && learned(id) && (app.state.cards[slot(app.state.cards, id)].due === KNOWN ? h('i.tick.inline.biet', {}, 'Đã biết') : h('i.tick.inline', {}, 'Đã học'))), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
         own && h('div.row', {}, link('Sửa', `${HOME}/them/${id}`, '.text'), button('Xóa', () => remove(w), '.text'))),
       iconButton(`Nghe “${w.word}”`, () => say(w.en ? `${w.word}. ${plain(w.en)}` : w.word), 'play')); }))));
 }
@@ -122,7 +123,7 @@ function learnScreen(key, set) {
 }
 /** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */
 function choose(ids) {
-  const today = dayKey(), c = app.state.cards, rank = id => c[id].due <= today ? 0 : c[id].due === KNOWN ? 3 : c[id].lapses ? 1 : 2;
+  const today = dayKey(), c = app.state.cards, rank = id => { const { due, lapses } = c[slot(c, id)]; return due <= today ? 0 : due === KNOWN ? 3 : lapses ? 1 : 2; };
   return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function flashCard(w, done) {

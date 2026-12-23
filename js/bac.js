@@ -1,6 +1,7 @@
 import { BASE, GROUPS, SHARED } from './nen-tang.js';
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
+import { known as isKnown } from './trung.js';
 // Từ vựng theo bậc CEFR, nằm trong data/tu-theo-bac.txt. Riêng nhóm nền tảng của A1 và từ bổ sung của A2, B1 nằm trong nen-tang.js. Chỉ tải khi cần. Thẻ ôn lưu theo chữ nên thứ tự trong file đổi cũng không sao.
 export const PACK = 20;
 export const TOTAL = 4225;
@@ -35,11 +36,11 @@ export const setsOf = level => [...basics.filter(s => s.level === level).map(({ 
 export const wordsOf = level => [...basics.flatMap(s => s.level === level ? fill(s.list) : []), ...byLevel[level]];
 /** Bộ nên học tiếp, bộ đang dở trước: trong một bậc, hoặc ở bậc đang học nhiều nhất. Chưa học gì thì thử từ B1. Hết từ thì trả null. */
 export function nextPack(cards, level) {
-  const known = list => list.filter(w => Object.hasOwn(cards, w.id)).length;
+  const known = list => list.filter(w => isKnown(cards, w.id)).length, here = list => list.filter(w => Object.hasOwn(cards, w.id)).length; // here: học ngay ở bậc, không tính từ học bên chủ đề
   const own = (list, at) => list.filter(w => !SHARED.has(w.id) || w.level === at); // thẻ dùng chung học ở nơi khác thì không tính là đang học bậc hay bộ này
-  const levels = Object.keys(byLevel).sort().map(id => ({ id, known: known(wordsOf(id)), mine: known(own(wordsOf(id), id)), all: wordsOf(id).length }));
+  const levels = Object.keys(byLevel).sort().map(id => ({ id, known: known(wordsOf(id)), mine: here(own(wordsOf(id), id)), all: wordsOf(id).length }));
   const open = levels.filter(l => l.known < l.all), full = levels.findLastIndex(l => l.known === l.all);
   const id = level ?? (levels.every(l => !l.mine) ? 'B1' : open.some(l => l.mine) ? open.reduce((a, b) => b.mine >= a.mine ? b : a).id : (open.find(l => levels.indexOf(l) > full) ?? open[0])?.id);
-  const sets = id ? setsOf(id).map(s => ({ ...s, known: known(s.words) })) : [], set = sets.find(s => s.known < s.words.length && known(s.group ? own(s.words, id) : s.words)) ?? sets.find(s => s.known < s.words.length);
+  const sets = id ? setsOf(id).map(s => ({ ...s, known: known(s.words) })) : [], set = sets.find(s => s.known < s.words.length && here(s.group ? own(s.words, id) : s.words)) ?? sets.find(s => s.known < s.words.length);
   return set ? { ...set, first: levels.every(l => !l.mine) } : null;
 }

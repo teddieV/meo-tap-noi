@@ -19,3 +19,8 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 - 71 từ đã xuất hiện thêm ở đúng bậc: 45 từ ở nhóm "Từ bổ sung A2", 26 từ ở nhóm "Từ bổ sung B1". 52 từ dùng chung thẻ cũ, 19 từ có thẻ riêng vì khác nghĩa hoặc khác cách đọc.
 - Bốn từ bỏ lại vì nghĩa ở bậc thấp rất hiếm gặp: counter (phản bác), soil (làm bẩn), oral (kỳ thi nói), slight (sự coi thường). Đề xuất: bỏ luôn.
 - Nhóm bổ sung đứng đầu bậc, nên học xong bộ đang dở thì app mời nhóm này trước. Đề xuất: giữ, vì toàn từ hay gặp.
+
+## Bước 6: từ có ở cả chủ đề và bậc
+- Làm được mà không phải sửa tiến độ đã lưu: app chỉ coi hai khóa là một lúc đọc. 219 cặp cùng nghĩa đã ghép.
+- Máy nào đã học cùng một từ ở cả hai nơi thì cả hai thẻ vẫn còn, app chỉ ôn thẻ của chủ đề vì có câu ví dụ.
+- 17 cặp để học riêng vì nghĩa đứng đầu khác nhau: promote, fit, full, hurt, crash, relative, record, coverage, commit, sentence, fine, review, background, book, last, grow, dry. Chưa chắc nhất là hurt, grow và background. Đề xuất: giữ riêng.

@@ -306,9 +306,18 @@ const undoSift = async () => {
     // giảm chuyển động: chỉ đổi ảnh
     const r = await start(phone, '#/5phut', { reducedMotion: 'reduce' }); await r.locator('.answer input').fill('zz'); await tap(r, 'Kiểm tra'); await isFace(r, '-nghieng'); assert.equal(await r.evaluate(() => document.querySelector('.meo').getAnimations().length), 0); await r.context().close();
   };
-  const parts = { reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
+  // Từ có ở cả chủ đề và bậc: học một nơi tính cả hai nơi, ôn một lần, tiến độ đã lưu không bị sửa
+  const twins = async () => {
+    const old = { step: 0, due: '2020-01-01', lapses: 0 }, cards = { 'bac-skill': old, 'cd-cong-viec-5': old, 'bac-meeting': { ...old, step: 1 }, 'cd-cong-viec-7': old };
+    const p = await (await b.newContext({ viewport: phone })).newPage(); p.setDefaultTimeout(6000); p.on('pageerror', e => errors.push(e.message)); await p.goto(url); await p.evaluate(s => localStorage.setItem('meo-tap-noi', s), JSON.stringify({ cards })); await p.goto('about:blank'); await p.goto(url);
+    await p.getByRole('heading', { name: '3 từ cần ôn' }).waitFor(); await p.getByText('Đã qua 3/4.340 từ').waitFor(); await p.goto(url + '#/tuvung/cong-viec'); await p.getByText('Đã học 3/').first().waitFor(); assert.equal(await p.locator('.tick', { hasText: 'Đã học' }).count(), 3);
+    await p.goto(url + '#/5phut'); for (let i = 0; i < 3; i++) { await p.locator('.answer input').fill({ 'cuộc họp': 'meeting', 'kỹ năng': 'skill' }[await p.locator('.card > .vi.big').innerText()] ?? 'hire'); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); await tap(p, i === 2 ? 'Xem kết quả' : 'Từ tiếp theo'); }
+    const after = await p.evaluate(() => JSON.parse(localStorage.getItem('meo-tap-noi')).cards); assert.deepEqual(Object.keys(after).sort(), Object.keys(cards).sort()); assert.deepEqual(after['bac-meeting'], cards['bac-meeting'], 'thẻ trùng để nguyên'); assert.equal(after['cd-cong-viec-5'].step, 1); assert.equal(after['bac-skill'].step, 1);
+    await p.goto(url + '#/kho'); await p.locator('.bank li').first().waitFor(); assert.equal(await p.locator('.bank li').count(), 3); await p.goto(url + '#/tuvung/tat-ca/the'); await p.getByText('1/3').waitFor(); await p.context().close();
+  };
+  const parts = { twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' ')); process.exitCode = 1; }); await b.close(); return server.close(); }
-  await Promise.all([reactions(), basics(), noNull(), reviewMore(), dueCount(), undoSift(), readings(), grammar(), levels(), reference(), reader(), writer(), safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
+  await Promise.all([twins(), reactions(), basics(), noNull(), reviewMore(), dueCount(), undoSift(), readings(), grammar(), levels(), reference(), reader(), writer(), safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
   await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;

@@ -3,14 +3,15 @@ import { WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_TASKS } from './ngu-phap.js';
 import { isPackId, KNOWN } from './bac.js';
+import { slot } from './trung.js';
 import { dayKey, addDays } from './srs.js';
 
 /** Câu hỏi ngữ pháp theo id, của cả khóa 10 bài lẫn ngữ pháp theo bậc. */
 export const QUESTIONS = { ...TASKS, ...GRAMMAR_TASKS };
 const isQuestion = id => Object.hasOwn(QUESTIONS, id);
 const isWord = id => Object.hasOwn(WORDS, id) || Object.hasOwn(TOPIC_WORDS, id) || isPackId(id) || id.startsWith('toi-');
-/** Câu luyện nói có chỗ ôn riêng nên không tính ở đây. */
-export const reviewable = cards => Object.fromEntries(Object.entries(cards).filter(([id]) => isWord(id) || isQuestion(id)));
+/** Câu luyện nói có chỗ ôn riêng nên không tính ở đây. Từ có hai khóa thì chỉ ôn một khóa. */
+export const reviewable = cards => Object.fromEntries(Object.entries(cards).filter(([id]) => (isWord(id) || isQuestion(id)) && slot(cards, id) === id));
 export function dueNow(cards, today = dayKey()) {
   const ids = Object.entries(reviewable(cards)).filter(([, c]) => c.due <= today).map(([id]) => id), questions = ids.filter(isQuestion).length;
   return { words: ids.length - questions, questions, total: ids.length };

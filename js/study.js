@@ -5,6 +5,7 @@ import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { synonymHint } from './dong-nghia.js';
+import { slot } from './trung.js';
 import { react, lookDown } from './meo.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
@@ -38,7 +39,7 @@ const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
 /** Thứ tự các thẻ đã trả lời từ lúc mở app, để “Ôn thêm” không lặp lại ngay. Không lưu vào máy. */
 export const seen = new Map();
 let turn = 0;
-export const record = (id, ok) => { seen.set(id, ++turn); app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
+export const record = (id, ok) => { const at = slot(app.state.cards, id); seen.set(at, ++turn); app.state.cards[at] = review(app.state.cards[at], ok); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 /** Dòng chấm. Màn có mèo thì mèo phản ứng theo. */
 export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
@@ -308,7 +309,7 @@ export async function quickScreen() {
 
 /* ---------- Tìm từ đã học ---------- */
 export function bankScreen() {
-  const items = Object.keys(app.state.cards).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
+  const items = Object.keys(app.state.cards).filter(id => slot(app.state.cards, id) === id).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
   if (!items.length) return show(top('Từ đã học', '#/tuvung'), h('div.finish', {}, h('div.listener', { html: cat() }), h('p', {}, 'Từ bạn học sẽ nằm ở đây.'), h('div.row', {}, link('Học từ mới', `#/hoc/${(nextUnit() ?? UNITS[0]).id}/tu`, '.btn.main'))));
   const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' });
   const draw = q => {
