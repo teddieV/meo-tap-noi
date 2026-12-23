@@ -3,7 +3,7 @@ import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { cat, ICON } from './art.js';
 
-const NAME = 'Mèo Học Tiếng Anh';
+const NAME = 'Anh Việt Học Tiếng Anh';
 const main = document.querySelector('main');
 export const app = { state: load(), view: 0, walkFrom: null, route: null };
 

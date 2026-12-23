@@ -285,6 +285,11 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .brand{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:16px 0}
 .logo{width:38px}
 .brand h1{font-size:20px;letter-spacing:-.01em}
+.name-card{display:inline-grid;vertical-align:middle;margin-right:3px;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;cursor:pointer;perspective:420px}
+.name-card span{grid-area:1/1;padding:7px 10px;border-radius:8px;background:var(--deep);color:#fff;white-space:nowrap;backface-visibility:hidden;transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
+.name-card span+span{background:var(--sun);color:var(--ink);transform:rotateX(-180deg)}
+.name-card.flipped span{transform:rotateX(180deg)}.name-card.flipped span+span{transform:none}
+@media(prefers-reduced-motion:reduce){.name-card span{transition:none}}
 .brand nav{display:flex;gap:4px;margin-left:auto}
 .brand nav a{padding:10px 12px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap}
 .brand nav a:hover{background:var(--mint)}
@@ -307,6 +312,7 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .sheet-link:hover{box-shadow:0 0 0 1.5px var(--deep)}
 .sheet-link b{font-size:18px;align-self:end}.sheet-link span:last-child{align-self:start;font-size:15px;color:var(--soft)}
 .glyphs{grid-row:1/3;font:700 20px/1 "Segoe UI","Noto Sans",Roboto,system-ui,sans-serif;color:var(--brick)}
+@media(max-width:350px){.brand h1{font-size:18px}}
 @media(max-width:619px){.brand nav{width:100%;margin:0 -12px}}
 @media(min-width:620px) and (max-width:899px){.subjects a{grid-template:none;grid-template-columns:260px 1fr}.field-art{height:100%;min-height:180px}}
 @media(min-width:900px){

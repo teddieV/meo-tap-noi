@@ -1,4 +1,4 @@
-# Mèo Học Tiếng Anh
+# Anh Việt Học Tiếng Anh
 
 App tự học tiếng Anh cho người Việt: ngữ pháp theo bậc A1–C2, từ vựng theo chủ đề, từ vựng theo bậc, tra từ, bảng IPA và bảng công thức. Có thêm khóa 10 bài và phần luyện nói. Miễn phí, chạy trên Chrome hoặc Edge, cài được trên Windows và Android.
 
