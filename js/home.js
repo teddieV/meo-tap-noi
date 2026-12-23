@@ -13,9 +13,9 @@ import { stopAll } from './speech.js';
 const vn = n => n.toLocaleString('vi-VN');
 const has = id => Object.hasOwn(app.state.cards, id);
 
-/** Tên app là một tấm thẻ: bấm thì lật giữa “Anh Việt” và “Việt Anh”. */
+/** Tên app là một tấm thẻ: bấm thì lật giữa “Anh - Việt” và “Việt - Anh”. */
 function nameCard() {
-  const front = h('span', {}, 'Anh Việt'), back = h('span', { 'aria-hidden': 'true' }, 'Việt Anh');
+  const front = h('span', {}, '“Anh - Việt”'), back = h('span', { 'aria-hidden': 'true' }, '“Việt - Anh”');
   const card = h('button.name-card', { type: 'button', title: 'Bấm để lật', onclick: () => {
     const flipped = card.classList.toggle('flipped');
     front.setAttribute('aria-hidden', String(flipped)); back.setAttribute('aria-hidden', String(!flipped));
@@ -30,7 +30,7 @@ export function homeScreen() {
   const card = (kind, href, name, text, note) => h('li.' + kind, {}, h('a', { href }, h('div.field-art', { html: HOME_ART[kind] }), h('div.about', {}, h('h2', {}, name), h('p', {}, text), h('span', {}, note))));
   const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ tiếng Anh cần tra' });
   show(h('div.front', {},
-    h('header.brand', {}, h('div.logo', { html: cat() }), title([nameCard(), ' Học Tiếng Anh']), h('nav', { 'aria-label': 'Mục khác' }, link('Từ của tôi', '#/tuvung/toi'), link('Luyện thêm', '#/luyenthem'), link('Cài đặt', '#/caidat'))),
+    h('header.brand', {}, h('div.logo', { html: cat() }), title(['Từ điển ', nameCard()]), h('nav', { 'aria-label': 'Mục khác' }, link('Từ của tôi', '#/tuvung/toi'), link('Luyện thêm', '#/luyenthem'), link('Cài đặt', '#/caidat'))),
     ids.length > 0 && h('a.review', { href: '#/5phut' }, h('b', {}, 'Chỉ 5 phút'), h('span', {}, due ? `${vn(due)} mục đến hạn ôn, mỗi lượt 5 mục` : 'Hôm nay chưa có mục nào đến hạn, ôn thêm nếu thích')),
     h('ul.subjects', {},
       card('grammar', '#/nguphap', 'Ngữ pháp theo bậc', `${GRAMMAR.length} bài từ A1 tới C2. Đọc công thức và ví dụ, rồi làm bài kiểm tra Dễ, Vừa, Khó.`, tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : 'Chưa học bài nào'),
@@ -55,9 +55,9 @@ export const moreScreen = () => {
 /* ---------- Từ theo bậc ---------- */
 /** Tải danh sách từ rồi mới vẽ. Lỗi mạng thì cho thử lại. */
 export async function withLevels(draw, back = '#/') {
-  const mine = app.view;
-  try { await loadLevels(); } catch { if (mine === app.view) failedScreen('Từ vựng theo bậc', back); return; }
-  if (mine === app.view) draw();
+  const mine = app.view, hash = location.hash, still = () => mine === app.view && hash === location.hash; // địa chỉ đổi trước khi trang mới kịp vẽ
+  try { await loadLevels(); } catch { if (still()) failedScreen('Từ vựng theo bậc', back); return; }
+  if (still()) draw();
 }
 export function levelsScreen(level) {
   if (!level) return withLevels(() => show(top('Từ vựng theo bậc'), h('div.lesson.wide', {},

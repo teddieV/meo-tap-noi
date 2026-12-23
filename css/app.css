@@ -285,7 +285,7 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .brand{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:16px 0}
 .logo{width:38px}
 .brand h1{font-size:20px;letter-spacing:-.01em}
-.name-card{display:inline-grid;vertical-align:middle;margin-right:3px;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;cursor:pointer;perspective:420px}
+.name-card{display:inline-grid;vertical-align:middle;margin-left:3px;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;cursor:pointer;perspective:420px}
 .name-card span{grid-area:1/1;padding:7px 10px;border-radius:8px;background:var(--deep);color:#fff;white-space:nowrap;backface-visibility:hidden;transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
 .name-card span+span{background:var(--sun);color:var(--ink);transform:rotateX(-180deg)}
 .name-card.flipped span{transform:rotateX(180deg)}.name-card.flipped span+span{transform:none}

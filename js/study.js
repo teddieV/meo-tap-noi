@@ -262,8 +262,8 @@ function writingPart(u, done) {
 
 /* ---------- Chỉ 5 phút ---------- */
 export async function quickScreen() {
-  const mine = app.view, bank = { ...TASKS, ...GRAMMAR_TASKS };
-  if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view) return; }
+  const mine = app.view, hash = location.hash, bank = { ...TASKS, ...GRAMMAR_TASKS };
+  if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view || hash !== location.hash) return; }
   const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id, c]) => c.due !== KNOWN && (wordOf(id) || Object.hasOwn(bank, id))));
   const ids = pick(cards);
   if (!ids.length) return go('#/bac');
