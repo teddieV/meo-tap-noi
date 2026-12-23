@@ -11,7 +11,7 @@ import { cat } from './art.js';
 import { picture } from './story-art.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
 import { ipaLine, tappable, tapTip, aloud } from './look.js';
-import { app, h, button, iconButton, link, persist, go, say, show, top, slots, finished, frame, stage, wordHead } from './ui.js';
+import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead } from './ui.js';
 import { colored, listenButtons } from './talk.js';
 
 /** Từ người học thêm: nếu câu ví dụ có chứa từ đó thì khoét chỗ trống như từ có sẵn. */
@@ -106,14 +106,14 @@ export function choices(options, done) {
 /* ---------- Từ mới ---------- */
 const form = w => (w.en.match(/\{[^}]+\}/g) ?? []).map(x => x.slice(1, -1)).join(' ') || w.word;
 const cap = s => s.toLowerCase();
-/** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất. */
-export function recallCard(w, done, listen = false) {
+/** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất. next(ok): chữ trên nút đi tiếp. */
+export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp theo' } = {}) {
   const gap = w.en.includes('{');
   const want = form(w), first = want.split(' ').map(x => x[0] + '…').join(' ');
   const clue = listen ? [h('p.hoi', {}, 'Bạn nghe được từ gì?'), h('div.row.ba', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))]
-    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), gap && w.exVi && h('p.vi.dich', {}, w.exVi)];
+    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)];
   if (listen) say(want);
-  const label = listen ? 'Bạn nghe được từ gì?' : want.includes(' ') ? `Gõ cả cụm (${first})` : gap ? `Gõ từ còn thiếu (${first})` : `Gõ từ (${first}, ${want.length} chữ cái)`;
+  const label = listen ? 'Bạn nghe được từ gì?' : `Gõ tiếng Anh: ${first}${gap || want.includes(' ') ? '' : `, ${want.length} chữ cái`}`;
   const input = h('input.field', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: false, autocorrect: 'off', enterKeyHint: 'done', lang: 'en', maxLength: 200, 'aria-label': label, placeholder: listen ? 'Gõ từ bạn nghe được' : label });
   const card = h('article.card', { 'aria-live': 'polite' }, clue, h('div.answer', {}, input)), bar = h('div.nut');
   let locked = false;
@@ -122,11 +122,11 @@ export function recallCard(w, done, listen = false) {
     if (locked || (!skip && !text)) return input.focus();
     locked = true;
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
-    card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi!' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
+    card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
       h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en))].filter(Boolean));
     card.closest('.man')?.classList.add('xong');
-    bar.replaceChildren(button('Tiếp', () => done(ok), '.btn.main')); focusNext(bar);
+    bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); send(false); } });
   bar.append(button('Không biết', () => send(true), '.btn'), button('Kiểm tra', () => send(false), '.btn.main'));
@@ -134,7 +134,7 @@ export function recallCard(w, done, listen = false) {
   return [card, bar];
 }
 /** Thẻ đã lật: từ, phiên âm, nghĩa, câu ví dụ. */
-export const openCard = (w, hear = false) => h('article.card', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
+export const openCard = (w, hear = false) => h('article.card.sau', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
   w.en && h('div.dong', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi.dich', {}, w.exVi)), hear && iconButton('Nghe câu', () => say(plain(w.en)), 'play')));
 function wordsPart(u, done) {
   const ids = u.words.map((_, i) => `tu-${u.id}-${i + 1}`), at = spot(u, 'tu');
@@ -156,7 +156,7 @@ export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {
       if (kind === 'nho') { record(id, ok); if (!ok) wrong++; }
       if (!ok) { const end = plan.findIndex(x => x[0] === 'moc'); plan.splice(Math.min(2, end < 0 ? plan.length : end), 0, ['lai', id]); }
       step();
-    }));
+    }, { next: ok => ok && !plan.length ? 'Xem kết quả' : 'Từ tiếp theo' }));
   };
   step();
 }
@@ -177,7 +177,7 @@ export function taskCard(t, done) {
   const answer = t.options ? t.options[0] : t.answers[0];
   const full = fill(t, answer);
   const tell = (ok, out) => out.append(verdict(ok, ok ? 'Đúng rồi!' : `Đáp án: ${answer}`), ...(full ? [h('p.en.small-en', { lang: 'en' }, full)] : []), h('p', {}, t.why), nextButton(() => done(ok)));
-  return h('div.card', {}, h('p.en.small-en', {}, t.q.replace(/___/g, '_____')),
+  return h('div.card', {}, h('p.en.small-en', {}, gaps(t.q, '___')),
     t.options ? choices(t.options, tell) : typeBox({ label: 'Câu trả lời', check: (text, out) => {
       const ok = t.answers.some(a => same(a, text));
       if (!ok && text) out.append(h('p.heard', {}, `Bạn gõ: “${text}”`));
@@ -288,7 +288,7 @@ export async function quickScreen() {
     stopAll(); app.view++;
     if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về trang chính', button('Ôn thêm', quickScreen, '.btn'));
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
-    if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done));
+    if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done, { next: () => i + 1 === ids.length ? 'Xem kết quả' : bank[ids[i + 1]] ? 'Câu tiếp theo' : 'Từ tiếp theo' }));
     else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
   };
   step();

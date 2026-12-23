@@ -88,7 +88,7 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 
 1. Sửa 3 lỗi ở mục 1. **Đã xong.**
 2. Màu, chữ, nút, thẻ dùng chung. **Đã xong.** Thẻ giấy là lớp `.flash`, nút giấy là `.btn.main` trong `css/app.css`.
-3. Trang chính. **Đã xong.** Cảnh lấy `hinh/tall.webp` hoặc `hinh/wide.webp`; mèo trong ảnh ngồi trên mép thẻ mời.
+3. Trang chính. **Đã xong.** Cảnh lấy `hinh/tall.webp` hoặc `hinh/wide.webp`; thẻ mời treo hai khuy, mép xé bằng `hinh/khuy.webp`, `hinh/mep-ngang.webp`, `hinh/mep-doc.webp` lặp lại nên thẻ vẫn giãn theo chữ.
 4. Lượt ôn: **thẻ ôn và gõ đáp án đã xong.** Màn hình hoàn thành và nút “Ôn tiếp, còn N mục” chưa làm.
 5. Chủ đề: **đã xong.** Bậc và tra từ chưa làm.
 6. Các trang còn lại.

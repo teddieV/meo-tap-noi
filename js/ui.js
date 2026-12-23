@@ -68,8 +68,12 @@ export function stage({ u, name, guide, count, tag }, card, bar) {
   show(h('div.man', {}, h('header.dau', {}, h('a.back', { href: typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', 'aria-label': 'Quay lại', html: ICON.back }), title(name, '.sr'), h('div.vach', { 'aria-hidden': 'true' }, line), m && h('b', {}, h('span.sr', {}, 'Mục '), m[0])),
     h('p.sr', {}, guide), h('div.giua', {}, peek(), h('div.chop', {}, card)), bar));
 }
+/** Bề ngang ước chừng của một từ: m, w rộng hơn; i, l, t, r hẹp hơn. Từ quá rộng thì thu chữ để không gãy giữa từ. */
+const wide = word => word.split(/[\s-]/).some(x => [...x].reduce((n, c) => n + (/[mw]/i.test(c) ? 1.5 : /[ijltrf]/i.test(c) ? .6 : 1), 0) > 10.5);
 /** Từ, phiên âm và nút nghe nằm cùng hàng. */
-export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h('p.en.tu', { lang: 'en' }, word), ipa), h('button.nghe', { type: 'button', onclick: listen, 'aria-label': `Nghe “${word}”`, html: ICON.play }));
+export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h('p.en.tu' + (wide(word) ? '.dai' : ''), { lang: 'en' }, word), ipa), h('button.nghe', { type: 'button', onclick: listen, 'aria-label': `Nghe “${word}”`, html: ICON.play }));
+/** Chỗ trống trong câu: một gạch đậm, trình đọc màn hình đọc là “chỗ trống”. */
+export const gaps = (text, mark) => text.split(mark).flatMap((x, i) => i ? [h('span.trong', { role: 'img', 'aria-label': 'chỗ trống', lang: 'vi' }, '_____'), x] : x);
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
 /** Màn hình báo xong. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */

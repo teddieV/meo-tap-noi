@@ -26,7 +26,7 @@ const fake = mode => {
   const shot = async (p, n) => { if (shots) await p.screenshot({ path: `${shots}/${n}.png` }); };
   const fits = async (p, n) => assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'tràn ngang: ' + n);
   const st = p => p.evaluate(() => JSON.parse(localStorage.getItem('meo-tap-noi')));
-  const tap = (p, name) => p.getByRole('button', { name, exact: true }).click();
+  const tap = (p, name) => p.getByRole('button', name === 'Tiếp' ? { name: /^(Tiếp|Từ tiếp theo|Câu tiếp theo|Xem kết quả)$/ } : { name, exact: true }).click();
   const phone = { width: 390, height: 844 }, desk = { width: 1366, height: 768 };
 
   // 1. Điện thoại, có micro: trọn bài đầu
@@ -233,7 +233,7 @@ const fake = mode => {
   const reviewMore = async () => {
   const { TOPICS } = await import('../js/vocab.js'), words = TOPICS.flatMap(t => t.words).slice(0, 12), p = await open('ok', phone);
   await seed(p, { cards: Object.fromEntries(words.map(w => [w.id, { step: 1, due: '2099-01-01', lapses: 0 }])) }); await p.goto(url + '#/5phut');
-  const round = async () => { const met = []; for (let i = 1; i <= 5; i++) { await p.getByText(`${i}/5`).waitFor(); const vi = await p.locator('.card > .vi.big').innerText(), w = words.find(x => x.vi === vi); met.push(w.word); await p.locator('.answer input').fill(w.word); await tap(p, 'Kiểm tra'); await tap(p, 'Tiếp'); } return met; };
+  const round = async () => { const met = []; for (let i = 1; i <= 5; i++) { await p.getByText(`${i}/5`).waitFor(); const vi = await p.locator('.card > .vi.big').innerText(), w = words.find(x => x.vi === vi); met.push(w.word); await p.locator('.answer input').fill(w.word); await tap(p, 'Kiểm tra'); await tap(p, i < 5 ? 'Từ tiếp theo' : 'Xem kết quả'); } return met; };
   const one = await round(); await tap(p, 'Ôn thêm'); const two = await round(); assert.deepEqual(two.filter(w => one.includes(w)), [], 'Ôn thêm phải ra từ khác');
   };
   const dueCount = async () => {

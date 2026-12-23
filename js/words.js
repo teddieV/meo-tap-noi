@@ -44,7 +44,7 @@ const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, 
 const knownIn = t => t.words.filter(w => learned(w.id)).length;
 export const topicImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, alt: '', width: 320, height: 320, decoding: 'async', onerror: e => { e.target.style.visibility = 'hidden'; } });
 /** Ô chủ đề trong lưới. */
-const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, n === all ? 'Đã học hết' : n ? `Đã học ${n}/${all} từ` : `${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
+const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, n === all ? 'Đã học hết' : n ? `${n}/${all} từ` : `${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
 /** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
 export const topicGrid = (topics, most = topics.length) => { const rank = t => { const n = knownIn(t); return n === t.words.length ? 2 : n ? 0 : 1; }; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).slice(0, most).map(topicTile)); };
 
@@ -126,7 +126,7 @@ function choose(ids) {
 function flashCard(w, done) {
   const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
-    card.classList.remove('truoc'); card.replaceChildren(...openCard(w).childNodes);
+    card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes);
     bar.replaceChildren(button('Chưa nhớ', () => done(false), '.btn'), button('Nhớ', () => done(true), '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
   }, '.btn.main'));
   setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);
@@ -144,7 +144,7 @@ function practiceScreen(key, set, mode) {
     if (first) seen++;
     const done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok) queue.splice(Math.min(2, queue.length), 0, [id, false]); step(); };
     stage({ u: back, name: set.name, guide: { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: 'Nghe rồi gõ lại từ.' }[mode], count: first ? `${seen}/${total}` : '', tag: !first && 'Thử lại từ vừa quên' },
-      ...(mode === 'the' ? flashCard(w, done) : recallCard(w, done, mode === 'nghe')));
+      ...(mode === 'the' ? flashCard(w, done) : recallCard(w, done, { listen: mode === 'nghe', next: ok => ok && !queue.length ? 'Xem kết quả' : 'Từ tiếp theo' })));
   };
   step();
 }
