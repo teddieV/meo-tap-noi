@@ -1,7 +1,7 @@
 // Những thứ mọi màn hình dùng chung. app.state là tiến độ của người học.
 import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
-import { cat, ICON } from './art.js';
+import { ICON } from './art.js';
 
 export const NAME = 'Mèo Học Tiếng Anh';
 const main = document.querySelector('main');
@@ -83,4 +83,5 @@ export function finished(heading, text, back = '#/', label = 'Về trang chính'
   main.className = 'btn main'; for (const x of rest) x.className = 'text';
   show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
 }
-export const failedScreen = (name, back) => show(top(name, back), h('div.lesson', {}, h('p.warn', {}, 'Chưa tải được danh sách từ. Kiểm tra mạng rồi thử lại, chỉ cần tải một lần.'), h('div.row.gap', {}, button('Thử lại', () => app.route(), '.btn.main'))));
+export const failedScreen = back => show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title('Chưa tải được từ'), h('p', {}, 'Kiểm tra mạng rồi thử lại. Chỉ cần tải một lần.')))),
+  h('div.nut', {}, button('Thử lại', () => app.route(), '.btn.main'), link('Quay lại', back, '.text'))));

@@ -16,3 +16,12 @@ export function useLevels(text) {
 export const loadLevels = () => loading ??= fetch('data/tu-theo-bac.txt').then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(useLevels).catch(e => { loading = null; throw e; });
 export const levelWord = id => words?.get(id);
 export const packsOf = level => Array.from({ length: Math.ceil((byLevel[level]?.length ?? 0) / PACK) }, (_, i) => byLevel[level].slice(i * PACK, (i + 1) * PACK));
+/** Bộ nên học tiếp: trong một bậc, hoặc ở bậc đang học nhiều nhất. Chưa học gì thì thử từ B1. Hết từ thì trả null. */
+export function nextPack(cards, level) {
+  const known = list => list.filter(w => Object.hasOwn(cards, w.id)).length;
+  const levels = Object.keys(byLevel).sort().map(id => ({ id, known: known(byLevel[id]), all: byLevel[id].length }));
+  const open = levels.filter(l => l.known < l.all), full = levels.findLastIndex(l => l.known === l.all);
+  const id = level ?? (levels.every(l => !l.known) ? 'B1' : open.some(l => l.known) ? open.reduce((a, b) => b.known >= a.known ? b : a).id : (open.find(l => levels.indexOf(l) > full) ?? open[0])?.id);
+  const packs = id ? packsOf(id) : [], i = packs.findIndex(p => known(p) < p.length);
+  return i < 0 ? null : { level: id, n: i + 1, words: packs[i], known: known(packs[i]), first: levels.every(l => !l.known) };
+}

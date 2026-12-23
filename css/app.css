@@ -281,7 +281,7 @@ section.gap{display:grid;gap:12px}
 .chon .the h2{margin:2px 0 4px;font-size:clamp(26px,8.4vw,34px);line-height:1.04;text-wrap:balance}.chon .the h2.dai{font-size:26px;line-height:1.08}
 .the>.btn.main{grid-column:1/-1;min-height:56px;border-radius:5px;font-weight:800;font-size:20px;box-shadow:inset 0 1px 0 #ffffff59,0 4px 0 #741C14,0 10px 18px #0006}
 .chon .het>div{grid-column:1/-1;padding-top:8px}
-.duoi{display:grid;gap:34px;padding:22px 20px 48px}
+.duoi{display:grid;align-content:start;gap:34px;padding:22px 20px 48px}
 .duoi section{display:grid;gap:12px}.duoi h2{font-size:22px}.duoi .list{margin:0}
 .luoi{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .luoi a{display:grid;grid-template-rows:64px 1fr auto;gap:6px;height:100%;padding:12px 14px 14px;border-radius:8px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 3px 0 var(--line);text-decoration:none}
@@ -434,16 +434,31 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 @media(min-width:760px){.lessons{grid-template-columns:1fr 1fr}.tiers{grid-template-columns:repeat(3,1fr)}.tiers a{grid-template-columns:1fr;gap:4px;justify-items:start}.tiers span,.tiers i{grid-area:auto}}
 
 /* Từ theo bậc */
-.ladder{display:grid;gap:12px;margin-top:16px}
-.ladder a{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;padding:16px 18px;border-radius:12px;background:var(--card);box-shadow:0 0 0 1px var(--line);text-decoration:none}
-.code{display:grid;place-items:center;width:64px;height:64px;border-radius:12px;font-size:24px;font-weight:800;background:#FFDCC2;color:#7A2410}
+.ladder{display:grid;gap:12px;}
+.ladder a{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;height:100%;padding:14px 16px;border-radius:8px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 3px 0 var(--line);text-decoration:none}
+.code{display:grid;place-items:center;width:64px;height:64px;border-radius:5px;font:800 28px/1 var(--display);background:#FFDCC2;color:#7A2410}
 .ladder li:nth-child(n+3) .code{background:#F2A37F;color:#4A1407}.ladder li:nth-child(n+5) .code{background:var(--brick);color:#fff}
-.ladder h2{font-size:18px;font-weight:800}.ladder p,.ladder span{font-size:15px;color:var(--soft)}
-.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
-.packs a{display:grid;gap:2px;height:100%;padding:13px 15px;border-radius:12px;background:var(--card);box-shadow:0 0 0 1px var(--line);text-decoration:none}
+.ladder h3{margin:0;font:800 20px/1.2 var(--display)}.ladder p,.ladder span{font-size:15px;color:var(--soft)}
+.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.packs a{display:grid;gap:2px;height:100%;padding:12px 14px 14px;border-radius:8px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 3px 0 var(--line);text-decoration:none}
 .packs span{font-size:15px;color:var(--soft);overflow-wrap:anywhere}.packs small{align-self:end;font-size:14px;font-weight:700}
+.packs b{font:800 19px/1.2 var(--display)}
 .packs .full a{background:var(--mint)}
 @media(min-width:760px){.ladder{grid-template-columns:1fr 1fr}}
+/* Ô giấy ghi tên bậc, thay cho hình chủ đề */
+.chon .the .code{width:88px;height:88px;border-radius:5px;rotate:-3deg;background:url(../hinh/van-giay.webp) 0 0/240px,#235A52;box-shadow:inset 0 1px 0 #ffffff59,0 2px 3px #0005,0 6px 10px #0003;color:#FFF3DA;font:800 42px/1 var(--display)}
+@media(min-width:900px){.chon .the .code{width:128px;height:128px;margin-top:4px;font-size:62px}}
+@media(min-width:900px) and (max-height:640px){.chon .the .code{width:84px;height:84px;font-size:40px}}
+
+/* Tra từ: ô gõ và nghĩa nằm chung một thẻ, thẻ dài ra theo nội dung */
+.tra{grid-template-rows:auto 1fr}.tra .giua{margin:0 auto;padding-bottom:40px}
+.tra .the{justify-items:stretch;gap:16px}.tra .the>div:empty{display:none}
+.tra .field{height:58px;border:0;border-radius:4px;background:#fff;box-shadow:inset 0 2px 4px #8a745040,inset 0 0 0 2px #8A7A66;font:800 24px var(--display)}
+.tra .field:focus-visible{outline-color:var(--ink)}
+.tra .the::before{rotate:.6deg}.tra .the::after{rotate:-.5deg}.tra .the p,.chon .the p{text-wrap:pretty}
+@media(max-width:350px){.tra .field{font-size:20px}}
+.tra .entry .en{font:800 clamp(28px,8vw,38px)/1.1 var(--display)}.tra .senses li+li{border-top:2px dashed #D9C7A0}
+.sheet{background:url(../hinh/van-giay.webp) 0 0/240px,#FCF5E4}
 
 /* Bảng tra cứu */
 .gap-s{margin-top:14px}

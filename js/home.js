@@ -1,9 +1,10 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen } from './ui.js';
+import { ICON } from './art.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, peek } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
-import { TOTAL, KNOWN, isLevelId, loadLevels, byLevel, packsOf, levelWord } from './bac.js';
+import { TOTAL, KNOWN, isLevelId, loadLevels, byLevel, packsOf, levelWord, nextPack } from './bac.js';
 import { learnWords } from './study.js';
 import { ipaLine } from './look.js';
 import { dueNow, homeState } from './on-tap.js';
@@ -63,18 +64,36 @@ export const moreScreen = () => {
 /** Tải danh sách từ rồi mới vẽ. Lỗi mạng thì cho thử lại. */
 export async function withLevels(draw, back = '#/') {
   const mine = app.view, hash = location.hash, still = () => mine === app.view && hash === location.hash; // địa chỉ đổi trước khi trang mới kịp vẽ
-  try { await loadLevels(); } catch { if (still()) failedScreen('Từ vựng theo bậc', back); return; }
+  try { await loadLevels(); } catch { if (still()) failedScreen(back); return; }
   if (still()) draw();
 }
+const known = list => list.filter(w => has(w.id)).length;
+const levelPage = (heading, back, card, ...below) => show(h('div.chon', {},
+  h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(), h('div.chop', {}, card))),
+  h('div.duoi', {}, below)));
+/** Thẻ giấy mời lọc bộ kế tiếp. */
+const packCard = (next, note, heading, text) => h('article.the', {}, h('b.code', { 'aria-hidden': 'true' }, next.level), h('div', {}, h('p', {}, note), h('h2', {}, heading), h('p', {}, text)),
+  link(next.known ? `Lọc tiếp ${next.words.length - next.known} từ` : `Lọc ${next.words.length} từ`, `#/tuvung/${next.level}-${next.n}/hoc`, '.btn.main'));
+const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), link(label, href, '.btn.main'));
 export function levelsScreen(level) {
-  if (!level) return withLevels(() => show(top('Từ vựng theo bậc'), h('div.lesson.wide', {},
-    h('p', {}, 'Chưa rõ mình ở bậc nào thì mở thử một bộ. Biết gần hết thì lên bậc trên.'),
-    h('ul.ladder', {}, LEVELS.map(([id, name, text]) => { const all = byLevel[id], n = all.filter(w => has(w.id)).length; return h('li', {}, h('a', { href: `#/bac/${id}` }, h('b.code', {}, id), h('div', {}, h('h2', {}, name), h('p', {}, text), h('div.meter', {}, h('i', { style: `width:${n / all.length * 100}%` })), h('span', {}, `${vn(n)}/${vn(all.length)} từ`)))); })),
-    h('p.small.gap', {}, 'Bậc của từ lấy từ CEFR-J và Octanove. Nghĩa do app tự soạn, mỗi từ chỉ ghi nghĩa hay gặp nhất. Phần này chưa có câu ví dụ.'))));
-  if (!LEVELS.some(l => l[0] === level)) return go('#/bac');
-  withLevels(() => show(top(`Từ bậc ${level}`, '#/bac'), h('div.lesson.wide', {},
-    h('p', {}, 'Từ hay gặp nằm ở các bộ đầu.'),
-    h('ul.packs', {}, packsOf(level).map((p, i) => { const n = p.filter(w => has(w.id)).length; return h('li' + (n === p.length ? '.full' : ''), {}, h('a', { href: `#/tuvung/${level}-${i + 1}` }, h('b', {}, `Bộ ${i + 1}`), h('span', { lang: 'en' }, p.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, n === p.length ? 'Xong' : `${n}/${p.length} từ`))); })))), '#/bac');
+  if (!level) return withLevels(() => {
+    const next = nextPack(app.state.cards);
+    levelPage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
+      : next.first ? packCard(next, 'Chưa rõ mình ở bậc nào?', `Thử ${next.level}`, 'Biết gần hết thì lên bậc trên.')
+      : packCard(next, next.known ? 'Đang lọc dở' : 'Bộ tiếp theo', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : LEVELS.find(l => l[0] === next.level)[1]),
+    h('section', {}, h('h2', {}, 'Chọn bậc'),
+      h('ul.ladder', {}, LEVELS.map(([id, name, text]) => { const all = byLevel[id], n = known(all); return h('li', {}, h('a', { href: `#/bac/${id}` }, h('b.code', {}, id), h('div', {}, h('h3', {}, name), h('p', {}, text), h('div.meter', {}, h('i', { style: `width:${n / all.length * 100}%` })), h('span', {}, `${vn(n)}/${vn(all.length)} từ`)))); }))),
+    h('p.small', {}, 'Bậc của từ lấy từ CEFR-J và Octanove. Nghĩa do app tự soạn, mỗi từ chỉ ghi nghĩa hay gặp nhất. Phần này chưa có câu ví dụ.'));
+  });
+  const at = LEVELS.findIndex(l => l[0] === level), up = LEVELS[at + 1];
+  if (at < 0) return go('#/bac');
+  withLevels(() => {
+    const next = nextPack(app.state.cards, level);
+    levelPage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang lọc dở' : next.n > 1 ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : 'Từ hay gặp nằm ở các bộ đầu.')
+      : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
+    h('section', {}, h('h2', {}, 'Chọn bộ từ'),
+      h('ul.packs', {}, packsOf(level).map((p, i) => { const n = known(p); return h('li' + (n === p.length ? '.full' : ''), {}, h('a', { href: `#/tuvung/${level}-${i + 1}` }, h('b', {}, `Bộ ${i + 1}`), h('span', { lang: 'en' }, p.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, n === p.length ? 'Xong' : `${n}/${p.length} từ`))); }))));
+  }, '#/bac');
 }
 /** Lọc: từ nào biết rồi thì bỏ qua, từ chưa biết gom lại học. */
 export function siftScreen(set, back) {

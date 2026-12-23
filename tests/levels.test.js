@@ -27,3 +27,17 @@ test('bảng tra: 44 âm, cặp âm có trong bảng, công thức trỏ đúng 
   assert.ok(VERBS.every(v => v.length === 4 && v.every(Boolean))); assert.equal(new Set(VERBS.map(v => v[0])).size, VERBS.length);
 });
 test('mọi file js đều được lưu để dùng khi mất mạng', () => { const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8'); for (const f of readdirSync(new URL('../js/', import.meta.url))) assert.ok(sw.includes(`'js/${f}'`), f); });
+test('chọn bộ từ học tiếp', async () => {
+  const { useLevels, byLevel, nextPack } = await import('../js/bac.js');
+  const rows = (level, n) => Array.from({ length: n }, (_, i) => `${level}\t${level}x${i}\t\t\tnghĩa`);
+  useLevels([...rows('A1', 20), ...rows('B1', 45), ...rows('B2', 25)].join('\n'));
+  const cards = (...picks) => Object.fromEntries(picks.flatMap(([l, n]) => byLevel[l].slice(0, n).map(w => [w.id, {}])));
+  const at = (c, level) => { const p = nextPack(c, level); return p && [p.level, p.n, p.known]; };
+  assert.deepEqual(at({}), ['B1', 1, 0]); assert.equal(nextPack({}).first, true);
+  assert.deepEqual(at(cards(['B1', 25])), ['B1', 2, 5]); assert.equal(nextPack(cards(['B1', 25])).first, false);
+  assert.deepEqual(at(cards(['B1', 20], ['B2', 3])), ['B1', 2, 0]); // theo bậc học nhiều nhất
+  assert.deepEqual(at(cards(['B1', 45])), ['B2', 1, 0]); // xong bậc thì lên bậc trên
+  assert.deepEqual(at(cards(['B1', 45], ['B2', 25])), ['A1', 1, 0]);
+  assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at(cards(['B1', 45]), 'B1'), null);
+  assert.equal(at(cards(['A1', 20], ['B1', 45], ['B2', 25])), null);
+});

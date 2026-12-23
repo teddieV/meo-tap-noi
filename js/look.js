@@ -1,4 +1,5 @@
 // Tra từ: trang Tra từ, chạm vào từ trong bài đọc, và đọc bài người học tự dán.
+import { ICON } from './art.js';
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { IPA } from './ipa.js';
@@ -7,7 +8,7 @@ import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll } from './speech.js';
-import { app, h, button, link, iconButton, toast, persist, say, show, top } from './ui.js';
+import { app, h, button, link, iconButton, toast, persist, say, show, title, top, peek } from './ui.js';
 
 const keyOf = w => tokens(w).join(' ');
 const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
@@ -99,8 +100,9 @@ export function lookupScreen(first = '') {
     more.replaceChildren(...others.map(n => h('li', {}, button(n, () => { input.value = n; draw(); }, '.chip'))));
   };
   input.addEventListener('input', draw);
-  show(top('Tra từ'), h('div.lesson', {}, h('label', {}, 'Từ hoặc cụm từ tiếng Anh', input), h('div.gap', {}, out), more,
-    h('p.small.gap', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.')));
+  show(h('div.man.tra', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Tra từ')),
+    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, 'Từ hoặc cụm từ tiếng Anh', input), out, more,
+      h('p.small', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.'))))));
   if (start) draw(); else input.focus({ preventScroll: true });
 }
 
