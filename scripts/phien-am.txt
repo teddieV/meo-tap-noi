@@ -51,7 +51,7 @@ affiliate|əˈfɪlieɪt~liên kết;əˈfɪliət~chi nhánh
 aged|eɪdʒd~ở độ tuổi;ˈeɪdʒɪd~cao tuổi|1
 aggregate|ˈægrəgət~tổng gộp;ˈægrəgeɪt~gộp lại
 ally|ˈælaɪ~đồng minh;əˈlaɪ~liên minh với|1
-alternate|ˈɔltərnət~luân phiên;ˈɔltərneɪt~thay phiên nhau|1
+alternate|ˈɔltərneɪt~thay phiên nhau;ˈɔltərnət~luân phiên|1
 animate|ˈænəmeɪt~làm sinh động;ˈænəmət~có sự sống
 annex|ˈæneks~tòa nhà phụ;əˈneks~sáp nhập|1
 appropriate|əˈproʊpriət~phù hợp;əˈproʊprieɪt~chiếm đoạt|1
@@ -414,3 +414,46 @@ up-to-date|ˌʌp tə ˈdeɪt
 out-of-date|ˌaʊt əv ˈdeɪt
 well-dressed|ˌwel ˈdrest
 face to face|ˌfeɪs tə ˈfeɪs
+
+# Rà bậc B2: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+so-called|ˌsoʊ ˈkɔld
+long-term|ˌlɔŋ ˈtɜrm
+short-term|ˌʃɔrt ˈtɜrm
+lower|ˈloʊər
+son-in-law|ˈsʌn ɪn lɔ
+father-in-law|ˈfɑðər ɪn lɔ
+mother-in-law|ˈmʌðər ɪn lɔ
+brother-in-law|ˈbrʌðər ɪn lɔ
+sister-in-law|ˈsɪstər ɪn lɔ
+growing|ˈgroʊɪŋ
+last-minute|ˌlæst ˈmɪnət
+trial|ˈtraɪəl
+prior|ˈpraɪər
+proposed|prəˈpoʊzd
+grown-up|ˈgroʊn ʌp
+high-tech|ˌhaɪ ˈtek
+remaining|rɪˈmeɪnɪŋ
+estimated|ˈestəmeɪtɪd
+X-ray|ˈeks reɪ
+somewhat|ˈsʌmwʌt
+client|ˈklaɪənt
+worldwide|ˌwɜrldˈwaɪd
+adopted|əˈdɑptɪd
+DNA|ˌdi en ˈeɪ
+alongside|əˌlɔŋˈsaɪd
+designer|dɪˈzaɪnər
+genuine|ˈdʒenjuɪn
+programming|ˈproʊgræmɪŋ
+impressed|ɪmˈprest
+coaching|ˈkoʊtʃɪŋ
+overseas|ˌoʊvərˈsiz
+fluid|ˈfluɪd
+motivated|ˈmoʊtəveɪtɪd
+infected|ɪnˈfektɪd
+nationwide|ˌneɪʃənˈwaɪd
+temporarily|ˌtempəˈrerəli
+well-paid|ˌwel ˈpeɪd
+semi-final|ˌsemi ˈfaɪnəl
+upside down|ˌʌpsaɪd ˈdaʊn
+fed up|ˌfed ˈʌp
+implement|ˈɪmpləment~triển khai;ˈɪmpləmənt~dụng cụ|1

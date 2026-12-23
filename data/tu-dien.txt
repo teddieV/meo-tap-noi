@@ -573,7 +573,7 @@ after-care	ˈæftər ker	n~sự trông nom chăm sóc sau thời gian điều tr
 after-effect	ˈæftər ɪˈfekt	n~hậu quả|n~kết quả về sau (của thuốc...)
 after-fermentation	ˈæftər fərmənˈteɪʃən	n~sự lên men tiếp; sự lên men thêm
 after-grass	ˈæftər græs	n~cỏ mọc lại, cọ tái sinh
-after-growing	ˈæftər groʊɪŋ	n~sự lớn tiếp; sự lớn thêm
+after-growing	ˈæftər ˈgroʊɪŋ	n~sự lớn tiếp; sự lớn thêm
 after-hours	ˈæftər aʊərz	a~làm sau thời gian kết thúc
 after-life	ˈæftər laɪf	n~kiếp sau, đời sau|n~lúc cuối đời
 after-pains	ˈæftər peɪnz	n~chứng đau bóp tử cung sau hậu sản
@@ -820,7 +820,7 @@ aloft	əˈlɔft	a~cao, ở trên cao|a~trên cột buồm
 alone	əˈloʊn	a~một mình|r~một mình, trơ trọi, cô độc, đơn độc|r~riêng, chỉ có
 along	əˈlɔŋ	r~theo chiều dài, suốt theo|r~tiến lên, về phía trước|p~dọc theo, theo
 Along for the ride	əˈlɔŋ fər ðə raɪd	d~đi theo cho vui, tham gia mà không đóng vai trò gì
-alongside	əˈlɔŋˈsaɪd	r~sát cạnh, kế bên, dọc theo, dọc|r~sát mạn tàu, dọc theo mạn tàu|r~song song với, cùng, đồng thời
+alongside	əˌlɔŋˈsaɪd	r~sát cạnh, kế bên, dọc theo, dọc|r~sát mạn tàu, dọc theo mạn tàu|r~song song với, cùng, đồng thời
 aloof	əˈluf	a~ở xa, tách xa|a~xa rời, tách rời|a~xa rời, lánh xa, cách biệt|a~ở ngoài khơi lộng gió
 aloud	əˈlaʊd	r~lớn tiếng to|r~oang oang, inh lên, ầm ầm|r~thấy rõ, rõ rành rành
 alp	ˈælp	n~ngọn núi|n~cánh đồng cỏ trên sườn núi (ở Thụy sĩ)
@@ -851,7 +851,7 @@ altar-cloth	ˈɔltər klɔθ	n~khăn trải bàn thờ
 alter	ˈɔltər	v~thay đổi, biến đổi, đổi|v~thay đổi; sửa đổi, sửa lại|v~thiến, hoạn (súc vật)
 alteration	ɔltərˈeɪʃən	n~sự thay đổi, sự đổi; sự sửa đổi, sự sửa lại, sự biến đổi|n~sự sửa quần áo; sự may quần áo
 altercation	ɑltərˈkeɪʃən	n~cuộc cãi nhau|n~cuộc cãi lộn, cuộc đấu khẩu
-alternate	ˈɔltərnət~luân phiên;ˈɔltərneɪt~thay phiên nhau	a~xen kẽ, xen nhau, luân phiên nhau, thay phiên|a~so le|n~người thay phiên, người thay thế, người dự khuyết|v~để xen nhau, xen kẽ, xen nhau; luân phiên, lần lượt kế tiếp nhau
+alternate	ˈɔltərneɪt~thay phiên nhau;ˈɔltərnət~luân phiên	a~xen kẽ, xen nhau, luân phiên nhau, thay phiên|a~so le|n~người thay phiên, người thay thế, người dự khuyết|v~để xen nhau, xen kẽ, xen nhau; luân phiên, lần lượt kế tiếp nhau
 alternately	ˈɔltərnətli	r~lần lượt nhau, luân phiên nhau
 alternating	ˈɔltərneɪtɪŋ	a~xen kẽ, xen nhau; thay phiên nhau, luân phiên nhau|a~xoay chiều|a~qua lại
 alternative	ɔlˈtɜrnətɪv	n~lựa chọn khác|n~vật thay thế|n~sự lựa chọn (một trong hai)|n~con đường, chước cách|a~xen nhau; thay đổi nhau, thay phiên nhau
@@ -1444,7 +1444,7 @@ as	æz;əz~lướt	p~như, với vai trò|c~khi; vì|c~lúc khi, trong khi mà; 
 as a function of	æz ə ˈfʌŋkʃən əv	~là hàm của; theo
 As easy as ABC	æz ˈizi æz ˈeɪbisi	d~dễ như trở bàn tay, dễ như ăn kẹo
 As easy as pie	æz ˈizi æz paɪ	d~dễ như ăn bánh, dễ như trở bàn tay
-As genuine as a three-dollar bill	æz ˈdʒenˈjuwaɪn æz ə θri ˈdɑlər bɪl	d~giả tạo, hoàn toàn không đáng tin
+As genuine as a three-dollar bill	æz ˈdʒenjuɪn æz ə θri ˈdɑlər bɪl	d~giả tạo, hoàn toàn không đáng tin
 As quiet as a mouse	æz ˈkwaɪət æz ə maʊs	d~im lặng như tờ, im lặng như chuột
 As right as rain	æz raɪt æz reɪn	d~khỏe mạnh trở lại, hoàn toàn ổn thỏa
 as well	æz wel	~cũng, cũng vậy hoặc cũng như
@@ -4819,9 +4819,9 @@ click through	klɪk θru	v~nhấp vào quảng cáo trên mạng
 click-beetle	klɪk ˈbitəl	n~con bổ củi
 clicks	klɪks	n~cách (tiếng lách cách)
 client	ˈklaɪənt	n~khách hàng (của luật sư, cửa hàng...)
-client application	klaɪənt æpləˈkeɪʃən	n~ứng dụng khách/ngoài
-client area	klaɪənt ˈeriə	n~khu vực khách (người dùng đánh thông tin và chọn)
-client-server architecture	klaɪənt ˈsɜrvər ˈɑrkətektʃər	n~cấu trúc khách-chủ
+client application	ˈklaɪənt æpləˈkeɪʃən	n~ứng dụng khách/ngoài
+client area	ˈklaɪənt ˈeriə	n~khu vực khách (người dùng đánh thông tin và chọn)
+client-server architecture	ˈklaɪənt ˈsɜrvər ˈɑrkətektʃər	n~cấu trúc khách-chủ
 clientele	klaɪənˈtel	n~một nhóm khách hàng|n~khách hàng; nhóm khách quen|n~một nhóm khách hàng châu á|n~những khách quen, thân chủ của một nhà hát hoặc nhà hàng
 cliff	klɪf	n~vách đá (nhô ra biển)
 cliff-dwelling	klɪf ˈdwelɪŋ	n~việc ở hang đá
@@ -8258,7 +8258,7 @@ diy	ˌdiː aɪ ˈwaɪ	n~từ viết tắt từ chữ đầu với cách đọc t
 dizziness	ˈdɪzinəs	n~sự hoa mắt, sự choáng váng, sự chóng mặt
 dizzy	ˈdɪzi	a~hoa mắt, choáng váng, chóng mặt; làm hoa mắt, làm choáng váng, làm chóng mặt|a~cao ngất (làm chóng mặt...)|a~quay tít, xoáy cuộn (làm chóng mặt)|v~làm hoa mắt, làm chóng mặt
 dj	ˈdiˈdʒeɪ	~áo vét đi ăn tối (dinner- jacket)|~người giới thiệu các ca khúc trên radio (disk-jockey)
-dna	ˈdieˈneɪ	~cấu tử cơ bản của tế bào di truyền (acid deoxyribonucleic)|n~phân tử mang thông tin di truyền mã hóa, xem ADN
+dna	ˌdi en ˈeɪ	~cấu tử cơ bản của tế bào di truyền (acid deoxyribonucleic)|n~phân tử mang thông tin di truyền mã hóa, xem ADN
 do	du;də~lướt	v~làm|v~làm, thực hiện|v~làm, làm cho, gây cho|v~làm, học (bài...); giải (bài toán); dịch|v~làm xong, xong, hết
 Do a number on something	du ə ˈnʌmbər ɑn ˈsʌmθɪŋ	d~gây tổn hại nghiêm trọng, tàn phá
 do away with	du əˈweɪ wɪð	v~bãi bỏ, loại bỏ
@@ -11353,7 +11353,7 @@ flint	flɪnt	n~đá lửa; viên đá lửa|n~vật cứng rắn
 flint-dried	flɪnt draɪd	a~khô rang
 flint-glass	flɪnt glæs	n~thuỷ tinh flin
 flint-hearted	flɪnt ˈhɑrtəd	a~có trái tim sắt đá
-flint-implement	flɪnt ˈɪmpləmənt	n~đồ đá; dụng cụ bằng đá
+flint-implement	flɪnt ˈɪmpləment	n~đồ đá; dụng cụ bằng đá
 flint-lock	flɪnt lɑk	n~súng kíp
 flip	flɪp	v~búng|v~đánh nhẹ|v~quất nhẹ (roi), phẩy (quạt); giật giật (mồi câu)|v~bật bật ngón tay|v~quất, vụt|n~flíp (bia trộn rượu pha đường hâm nóng)|n~cái búng|n~cái vụt nhẹ; cú đánh nhẹ mà đau|n~chuyến bay ngắn
 flip off	flɪp ɔf	v~giơ ngón tay giữa như một cử chỉ khinh miệt
@@ -11460,8 +11460,8 @@ fluently	ˈfluəntli	r~trôi chảy; lưu loát
 fluff	flʌf	v~làm (mặt trái da) cho mịn những đám nùi bông|v~(từ lóng) không thuộc vở|v~(từ lóng) đọc sai
 fluffy	ˈflʌfi	a~như nùi bông|a~có lông tơ, phủ lông tơ|a~mịn mượt
 fluid	ˈfluɪd	a~lỏng, dễ cháy|a~hay thay đổi|a~di động (mặt trận...)|n~chất lưu (gồm chất lỏng và chất khí)
-fluid mechanics	fluɪd məˈkænɪks	n~cơ học chất lưu
-fluid-tight	fluɪd taɪt	a~không thấm chất lỏng; không thấm dịch
+fluid mechanics	ˈfluɪd məˈkænɪks	n~cơ học chất lưu
+fluid-tight	ˈfluɪd taɪt	a~không thấm chất lỏng; không thấm dịch
 fluidity	fluˈɪdəti	n~trạng thái lỏng|n~tính lỏng; độ lỏng|n~tính lưu động; độ chảy loãng
 fluke	fluk	n~sán lá, sán gan (trong gan cừu)|n~khoai tây bầu dục|n~cá bơn|n~đầu càng mỏ neo|n~đầu đinh ba (có mấu)|n~thuỳ đuôi cá voi; (số nhiều) đuôi cá voi|v~may mà trúng, may mà thắng
 fluke-worm	fluk wɜrm	n~sán lá; sán lá gan
@@ -12106,7 +12106,7 @@ fruit-bearing	frut ˈberɪŋ	a~mang quả; ra quả
 fruit-body	frut ˈbɑdi	n~thể quả
 fruit-cake	frut keɪk	n~bánh trái cây
 fruit-grower	frut groʊər	n~người trồng cây ăn quả
-fruit-growing	frut groʊɪŋ	n~việc trồng cây ăn quả
+fruit-growing	frut ˈgroʊɪŋ	n~việc trồng cây ăn quả
 fruit-knife	frut naɪf	n~dao cắt quả (lưỡi bằng bạc... cho khỏi gỉ)
 fruit-machine	frut məˈʃin	n~máy đánh bạc có những biểu tượng hình trái cây
 fruit-piece	frut pis	n~tranh vẽ hoa quả
@@ -12600,7 +12600,7 @@ gentlemen	ˈdʒenəlmɪn	n~quý ông (số nhiều)
 gently	ˈdʒentli	r~nhẹ nhàng, êm ái, dịu dàng|r~chầm chậm
 gentry	ˈdʒentri	n~tầng lớp quý tộc nhỏ|n~hạng người
 gents	dʒents	n~nhà vệ sinh đàn ông
-genuine	ˈdʒenˈjuwaɪn	a~thật, chính cống, xác thực|a~thành thật, chân thật
+genuine	ˈdʒenjuɪn	a~thật, chính cống, xác thực|a~thành thật, chân thật
 genuinely	ˈdʒenjəwənli	r~thành thật, chân thật
 genus	ˈdʒinəs	n~chi|n~loại
 geographic	dʒiəˈgræfɪk	a~địa lý
@@ -13477,9 +13477,9 @@ grow up on	groʊ ʌp ɑn	v~có hoặc làm gì đó khi còn nhỏ
 grow upon	groʊ əˈpɑn	v~dần thích thứ gì đó mà ban đầu không thích|v~có sức ảnh hưởng lớn hơn hoặc được chấp nhận nhiều hơn|v~dần dần trở nên rõ ràng hơn
 grower	ˈgroʊər	n~người trồng|n~cây trồng
 growing	ˈgroʊɪŋ	a~đang lớn lên|a~những khó khăn mới (của kế hoạch mới, của sự phát triển mau chóng)|a~giúp cho sự lớn lên|n~sự lớn lên|n~sự nuôi; sự trồng
-growing process	groʊɪŋ ˈprɑses	n~tiến trình tăng trưởng
+growing process	ˈgroʊɪŋ ˈprɑses	n~tiến trình tăng trưởng
 growl	graʊl	n~tiếng gầm, tiếng gầm gừ|n~tiếng càu nhàu, tiếng lẩm bẩm (giận dữ), tiếng làu bàu|v~gầm, gầm gừ, rền (thú vật, sấm)|v~càu nhàu, lẩm bẩm, làu bàu
-grown-up	groʊn ʌp	a~đã lớn, đã trưởng thành|n~người lớn, người đã trưởng thành
+grown-up	ˈgroʊn ʌp	a~đã lớn, đã trưởng thành|n~người lớn, người đã trưởng thành
 growth	groʊθ	n~sự tăng trưởng, phát triển|n~sự lớn mạnh, sự phát triển|n~sự tăng tiến, sự tăng lên, sự khuếch trương|n~sự sinh trưởng|n~sự trồng trọt, vụ mùa màng
 growth path	groʊθ pæθ	n~đường tăng trưởng
 growth rate	groʊθ reɪt	n~tốc độ tăng trưởng
@@ -14365,7 +14365,7 @@ high-spirited	haɪ ˈspɪrɪtɪd	a~dũng cảm, can đảm|a~cao quý, cao thư�
 high-stepping	haɪ ˈstepɪŋ	a~giơ cao chân
 high-strung	haɪ strʌŋ	a~rất khoẻ, rất sung sức|a~dễ xúc động, dễ xúc cảm; dễ bị kích động thần kinh ((cũng) high-keyed)
 high-tail	haɪ teɪl	v~(thông tục) rút lui hết sức nhanh, rút lui bán sống bán chết
-high-tech	haɪ tek	a~sản xuất theo công nghệ cao
+high-tech	ˌhaɪ ˈtek	a~sản xuất theo công nghệ cao
 high-tension	haɪ ˈtenʃən	a~có thế cao, cao thế
 high-test	haɪ test	a~qua một thử thách khó khăn|a~điểm cao nhất; đỉnh điểm; tột điểm
 high-toned	haɪ toʊnd	a~có những tình cảm cao thượng; có cái nhìn cao cả|a~khoa trương, kiểu cách; tự cao tự đại, kiêu căng, tự phụ|a~cao giọng
@@ -14984,7 +14984,7 @@ id	ɪd	n~giấy tờ tùy thân|n~ít (đơn vị chất giống)|n~xung động
 ide	aɪd	n~cá chép đỏ
 idea	aɪˈdiə	n~ý tưởng|n~quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến|n~ý niệm, khái niệm, sự hiểu biết qua|n~sự hình dung, sự tưởng tượng; điều tưởng tượng|n~ý định, kế hoạch hành động, ý đồ
 ideal	aɪˈdil	a~quan niệm, (thuộc) tư tưởng|a~chỉ có trong ý nghĩ, chỉ có trong trí tưởng tượng, tưởng tượng|a~lý tưởng|a~mẫu mực lý tưởng (theo Pla-ton)|a~(triết học) duy tâm|n~người lý tưởng; vật lý tưởng|n~cái tinh thần; điều chỉ có trong tâm trí|n~iddêan
-ideal fluid	aɪˈdil fluɪd	n~chất lưu lý tưởng
+ideal fluid	aɪˈdil ˈfluɪd	n~chất lưu lý tưởng
 ideal gas	aɪˈdil gæs	n~khí lý tưởng
 ideal gas law	aɪˈdil gæs lɔ	n~định luật khí lý tưởng
 idealism	aɪˈdilɪzəm	n~chủ nghĩa duy tâm|n~chủ nghĩa lý tưởng
@@ -15157,7 +15157,7 @@ impetus	ˈɪmpətəs	n~sức xô tới, sức đẩy tới|n~sự thúc đẩy
 implant	ɪmˈplænt~cấy vào;ˈɪmplænt~vật cấy ghép	v~đóng sâu vào, cắm chặt vào|v~ghi khắc, in sâu (vào tâm trí...); gây, làm nhiễm (những thói quen)|v~trồng|v~cấy dưới da|n~mô cấy|n~ống phóng xạ (chữa ung thư...)
 implantation	ɪmplænˈteɪʃən	n~sự đóng sâu vào, sự cắm chặt vào|n~sự ghi nhớ, sự ghi khắc (vào trí óc...)|n~sự trồng|n~sự cấy dưới da
 implausible	ɪmˈplɔzəbəl	a~không có vẻ hợp lý, không có vẻ thật, đáng ngờ
-implement	ˈɪmpləmənt	v~thi hành, thực hiện đầy đủ (giao kèo, khế ước...)|v~cung cấp dụng cụ|v~triển khai (đưa vào áp dụng thực tế một phương pháp, một dự án...)|v~bổ sung|n~đồ dùng (đồ đạc quần áo...), dụng cụ, công cụ; phương tiện|n~sự thi hành, sự thực hiện đầy đủ (giao kèo...)
+implement	ˈɪmpləment~triển khai;ˈɪmpləmənt~dụng cụ	v~thi hành, thực hiện đầy đủ (giao kèo, khế ước...)|v~cung cấp dụng cụ|v~triển khai (đưa vào áp dụng thực tế một phương pháp, một dự án...)|v~bổ sung|n~đồ dùng (đồ đạc quần áo...), dụng cụ, công cụ; phương tiện|n~sự thi hành, sự thực hiện đầy đủ (giao kèo...)
 implementation	ɪmpləmenˈteɪʃən	n~sự thi hành, sự thực hiện đây đủ|n~sự bổ sung
 implicate	ˈɪmplɪkeɪt	v~lôi kéo vào, làm vướng vào, làm liên can vào, làm dính líu vào|v~ngụ ý, bao hàm, ám chỉ|v~bện lại, tết lại, xoắn lại|n~ẩn ý, điều ngụ ý; điều ngụ ý
 implication	ɪmpləˈkeɪʃən	n~sự lôi kéo vào; sự liên can, sự dính líu; ẩn ý, điều ngụ ý; điều gợi ý|n~quan hệ mật thiết|n~sự bện lại, sự tết lại, sự xoắn lại
@@ -17502,7 +17502,7 @@ long-sighted	lɔŋ ˈsaɪtɪd	a~viễn thị|a~nhìn sâu sắc, nhìn xa thấy
 long-sleeved	lɔŋ slivd	a~có tay áo dài (áo)
 long-standing	lɔŋ ˈstændɪŋ	a~có từ lâu đời
 long-suffering	lɔŋ ˈsʌfərɪŋ	a~nhẫn nại, kiên nhẫn, chịu đựng
-long-term	lɔŋ tɜrm	a~dài hạn, dài ngày, lâu dài
+long-term	ˌlɔŋ ˈtɜrm	a~dài hạn, dài ngày, lâu dài
 long-time	lɔŋ taɪm	a~có từ lâu đời
 long-winded	lɔŋ ˈwɪndɪd	a~dài hơi|a~dài dòng, chán ngắt
 longer	ˈlɔŋgər	r~nữa, hơn nữa, lâu hơn nữa
@@ -17668,7 +17668,7 @@ low-silhouette	loʊ sɪləˈwet	a~xem low profile
 low-speed	loʊ spid	n~tốc độ chậm
 low-spirited	loʊ ˈspɪrɪtɪd	a~chán nản
 lower	ˈloʊər	a~thấp hơn|v~hạ xuống|v~hạ thấp, hạ xuống, kéo xuống|v~giảm, hạ (giá cả)|v~làm yếu đi, làm giảm đi|v~làm xấu đi, làm thành hèn hạ, làm giảm giá trị
-lower-class	loʊər klæs	a~thuộc giai cấp dưới|a~thuộc học sinh (sinh viên) lớp dưới
+lower-class	ˈloʊər klæs	a~thuộc giai cấp dưới|a~thuộc học sinh (sinh viên) lớp dưới
 lowering	ˈloʊərɪŋ	a~làm yếu, làm suy (cơ thể)|a~cau lại; có vẻ đe doạ (vẻ mặt)|a~tối sầm (trời, mây)
 lowest	ˈloʊəst	a~thấp nhất; nhỏ nhất
 lowland	ˈloʊlænd	n~đồng bằng, vùng đất thấp, đê địa, lưu vực
@@ -19210,7 +19210,7 @@ nationalism	ˈnæʃənəlɪzəm	n~chủ nghĩa dân tộc
 nationalist	ˈnæʃnəlɪst	n~người theo chủ nghĩa dân tộc|a~dân tộc chủ nghĩa
 nationality	næʃəˈnæləti	n~tính chất dân tộc; tính chất quốc gia|n~dân tộc; quốc gia|n~quốc tịch
 nationally	ˈnæʃnəli	r~về mặt dân tộc; về mặt quốc gia|r~toàn quốc
-nationwide	ˈneɪʃənˈwaɪd	a~khắp cả nước; toàn quốc
+nationwide	ˌneɪʃənˈwaɪd	a~khắp cả nước; toàn quốc
 native	ˈneɪtɪv	a~bản xứ, bản địa|a~nơi sinh|a~tự nhiên, bẩm sinh|a~địa phương; (thuộc) thổ dân|a~tự nhiên (kim loại, khoáng chất)
 native-born	ˈneɪtɪv bɔrn	a~sinh ở địa phương
 nativity	nəˈtɪvəti	n~sự sinh đẻ|n~lễ Thánh đản|n~ảnh Chúa giáng sinh|n~số tử vi
@@ -20600,7 +20600,7 @@ override	ˈoʊvərraɪd	v~cưỡi (ngựa) đến kiệt lực|v~vượt quyền
 overriding	ˈoʊvərraɪdɪŋ	a~quan trọng hơn bất cứ nhận định nào khác
 overrun	ˈoʊvərrən	v~tràn qua, lan qua|v~tàn phá, giày xéo|v~chạy vượt quá, (hàng hải) vượt quá (nơi đỗ, kế hoạch hành trình)|v~in quá nhiều bản của (báo, sách...), in thêm bản của (báo, sách... vì nhu cầu đột xuất)|n~sự lan tràn, sự tràn ra|n~sự vượt quá, sự chạy vượt|n~số lượng (in...) thừa[, ouvə'rʌn]
 oversaw	ˈoʊvərsɔ	v~trông nom, giám thị|v~quan sát
-overseas	ˈoʊvərˈsiz	a~ngoài nước, hải ngoại
+overseas	ˌoʊvərˈsiz	a~ngoài nước, hải ngoại
 oversee	ˈoʊvərsi	v~trông nom, giám thị|v~quan sát
 overseen	ˈoʊvərsin	v~trông nom, giám thị|v~quan sát
 overseer	ˈoʊvərˈsiər	n~giám thị|n~đốc công
@@ -22660,7 +22660,7 @@ printing-office	ˈprɪntɪŋ ˈɔfɪs	n~nhà in
 printing-paper	ˈprɪntɪŋ ˈpeɪpər	n~giấy in
 printing-press	ˈprɪntɪŋ pres	n~máy in
 prior	ˈpraɪər	a~trước đó|n~trưởng tu viện|a~trước|r~prior to trước khi
-prior distribution	praɪər dɪstrəbˈjuʃən	n~phân phối trước
+prior distribution	ˈpraɪər dɪstrəbˈjuʃən	n~phân phối trước
 prioritize	praɪˈɔrətaɪz	v~dành ưu tiên
 priority	praɪˈɔrəti	n~sự ưu tiên; điều ưu tiên hàng đầu|n~quyền được trước, sự ưu tiên; điều được xét trước hết
 priory	ˈpraɪəri	n~tu viện
@@ -26082,7 +26082,7 @@ self-made	self meɪd	a~tự lập, tự tay làm nên
 self-mastery	self ˈmæstəri	n~sự tự chủ
 self-modulation	self mɑdʒəˈleɪʃən	n~tự biến điệu
 self-motion	self ˈmoʊʃən	n~sự tự thân vận động
-self-motivated	self ˈmoʊtəveɪtəd	a~năng động, năng nổ
+self-motivated	self ˈmoʊtəveɪtɪd	a~năng động, năng nổ
 self-murder	self ˈmɜrdər	n~sự tự sát, sự tự vẫn, sự quyên sinh
 self-murderer	self ˈmɜrdərər	n~kẻ tự sát
 self-observation	self ɑbzərˈveɪʃən	n~sự tự quan sát
@@ -26223,7 +26223,7 @@ semi-desert	ˈsemi ˈdezərt	n~vùng nửa sa mạc
 semi-detached	ˈsemi dɪˈtætʃt	a~cách bức tường
 semi-documentary	ˈsemi dɑkjuˈmentəri	a~nửa tài liệu nửa truyện (phim)
 semi-double	ˈsemi ˈdʌbəl	a~nửa kép (hoa chỉ có nhị phía ngoài biến thành cánh)
-semi-fluid	ˈsemi fluɪd	n~chất sền sệt, chất nửa lỏng
+semi-fluid	ˈsemi ˈfluɪd	n~chất sền sệt, chất nửa lỏng
 semi-independent	ˈsemi ɪndɪˈpendənt	a~nửa độc lập
 semi-infinite	ˈsemi ˈɪnfənət	a~nửa vô hạn
 semi-insulated	ˈsemi ˈɪnsəleɪtɪd	a~nửa cách ly
@@ -26771,7 +26771,7 @@ short-sighted	ʃɔrt ˈsaɪtɪd	a~cận thị|a~thiển cận
 short-spoken	ʃɔrt ˈspoʊkən	a~ngắn gọn
 short-staffed	ʃɔrt stæft	a~không có đủ nhân sự làm việc; thiếu nhân sự
 short-tempered	ʃɔrt ˈtempərd	a~hay cáu, nóng
-short-term	ʃɔrt tɜrm	a~ngắn hạn, ngắn kỳ (tiền cho vay...)
+short-term	ˌʃɔrt ˈtɜrm	a~ngắn hạn, ngắn kỳ (tiền cho vay...)
 short-time working	ʃɔrt taɪm ˈwɜrkɪŋ	n~làm việc ít giờ
 short-wave	ʃɔrt weɪv	n~làn sóng ngắn|a~sóng ngắn
 short-winded	ʃɔrt ˈwɪndɪd	a~ngắn hơi ((nghĩa đen) & (nghĩa bóng))
@@ -27403,7 +27403,7 @@ snug	snʌg	a~kín gió; ấm áp, ấm cúng|a~gọn gàng xinh xắn, nhỏ nh�
 snuggle	ˈsnʌgəl	v~xê gần, dịch gần, xích gần; rúc vào|v~kéo (ai) lại gần; ôm ấp|n~cái ôm ấp
 so	soʊ	c~vì vậy, nên|r~rất, đến mức|r~như thế, như vậy|r~cũng thế, cũng vậy|r~đến như thế, dường ấy, đến như vậy|r~thế (dùng trong câu hỏi)
 So far so good	soʊ fɑr soʊ gʊd	d~mọi chuyện vẫn ổn, cho đến nay mọi thứ vẫn tốt đẹp
-so-called	soʊ kɔld	a~cái gọi là
+so-called	ˌsoʊ ˈkɔld	a~cái gọi là
 so-so	soʊ soʊ	a~vừa vừa, tàm tạm, đại khái; phải chăng
 soak	soʊk	v~ngâm, nhúng|v~làm ướt đẫm|v~bòn tiền, rút tiền (của ai); cưa nặng, giã nặng, lấy giá cắt cổ|v~uống lu bù|v~(từ lóng) giáng cho một đòn|v~ngấm, thấm (đen & bóng)|n~sự ngâm, sự thấm nước, sự nhúng nước|n~nước để ngâm, nước để nhúng|n~bữa chè chén
 soaked	soʊkt	a~hoàn toàn ướt; ướt đẫm|a~đầy cái gì; ngấm cái gì
@@ -27529,7 +27529,7 @@ Something is killing me	ˈsʌmθɪŋ ɪz ˈkɪlɪŋ mi	d~đau chết đi đượ
 Something sucks	ˈsʌmθɪŋ sʌks	d~tệ hại, chán ngắt
 sometime	ˈsʌmtaɪm	r~một lúc nào đó ((cũng) some_time)|r~trước kia|a~trước kia, đã có một thời kỳ
 sometimes	ˈsʌmtaɪmz	r~thỉnh thoảng|r~đôi khi, đôi lúc, lắm lúc, lúc thì
-somewhat	ˈsʌmˈwʌt	r~hơi, gọi là, một chút
+somewhat	ˈsʌmwʌt	r~hơi, gọi là, một chút
 somewhere	ˈsʌmwer	r~ở một nơi nào đó|r~khoảng, chừng
 son	sʌn	n~con trai|n~dòng dõi|n~người con, người dân (một nước)
 sonar	ˈsoʊnɑr	n~của sound navigation ranging) thiết bị phát hiện tàu ngầm ((cũng) Asdic)
@@ -32821,7 +32821,7 @@ well-nigh	wel naɪ	r~gần, hầu, suýt
 well-off	wel ɔf	a~phong lưu, sung túc|a~may mắn
 well-oiled	wel ɔɪld	a~khen ngợi (lời nói)
 well-ordered	wel ˈɔrdərd	a~ngăn nắp
-well-paid	wel peɪd	a~được tr lưng hậu
+well-paid	ˌwel ˈpeɪd	a~được tr lưng hậu
 well-please	wel pliz	a~rất vừa lòng, rất hài lòng
 well-preserved	wel prəˈzɜrvd	a~không thể hiện các dấu hiệu của tuổi già, trông còn trẻ (người già)|a~ở trạng thái tốt (các vật cũ)
 well-read	wel red	a~có học, có học thức (người)
@@ -33322,7 +33322,7 @@ world-wide	wɜrld waɪd	a~khắp nơi, rộng khắp, khắp thế giới
 worldly	ˈwɜrldli	a~trên thế gian, (thuộc) thế gian|a~trần tục, vật chất|a~worldly-minded|a~có tính thời lưu, (thuộc) thời đại
 worldly-minded	ˈwɜrldli ˈmaɪndɪd	a~thích những cái trần tục, thích vật chất ((cũng) worldly)
 worldly-wise	ˈwɜrldli waɪz	a~lõi đời, từng trải
-worldwide	ˈwɜrldˈwaɪd	r~trên toàn thế giới
+worldwide	ˌwɜrldˈwaɪd	r~trên toàn thế giới
 worm	wɜrm	v~bò|v~chui vào, luồn vào, lẻn vào|v~tẩy giun sán cho|v~bắt sâu, trừ sâu (ở luống rau...)|v~bò vào; lần vào, chui vào, luồn qua ((nghĩa đen) & (nghĩa bóng))|v~ren (một vít)|n~giun; sâu, trùng|n~đường ren (của vít)|n~người không đáng kể, người đáng khinh, đồ giun dế
 worm-cast	wɜrm kæst	n~đống đất nhỏ hình ống do giun đùn lên mặt đất
 worm-eaten	wɜrm ˈitən	a~bị sâu đục, bị mọt ăn|a~cũ kỹ
@@ -33425,7 +33425,7 @@ X marks the spot	eks mɑrks ðə spɑt	d~chính là chỗ này, đúng ngay đi�
 x-axis	eks ˈæksəs	n~trục hoành
 x-efficiency	eks ɪˈfɪʃənsi	n~hiệu quả X
 x-rated	eks ˈreɪtɪd	a~cấm người dưới 18 tuổi xem; dành cho người lớn
-x-ray	eks reɪ	n~tia X, tia Rơngen|n~tia X|v~chụp (ảnh bằng) tia X
+x-ray	ˈeks reɪ	n~tia X, tia Rơngen|n~tia X|v~chụp (ảnh bằng) tia X
 x-ray tube	eks reɪ tub	n~ống phát tia X
 xenon	ˈzinɑn	n~xenon
 xenophobia	zenəˈfoʊbiə	n~tinh bài ngoại

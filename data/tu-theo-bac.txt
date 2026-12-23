@@ -2927,14 +2927,14 @@ B1	folk	foʊk	n	dân gian; mọi người
 B1	combine	kəmˈbaɪn~kết hợp	v	kết hợp
 B1	warn	wɔrn	v	cảnh báo
 B1	advertise	ˈædvərtaɪz	v	quảng cáo
-B2	found	faʊnd	v	tìm thấy (quá khứ của find)
+B2	found	faʊnd	v	tìm thấy (quá khứ của find); thành lập
 B2	god	gɑd	n	chúa, thần
-B2	so-called	soʊ kɔld	a	cái gọi là
+B2	so-called	ˌsoʊ ˈkɔld	a	cái gọi là
 B2	united	juˈnaɪtɪd	a	thống nhất, đoàn kết
 B2	means	minz	n	phương tiện, cách thức
 B2	known	noʊn	a	được biết đến
 B2	win	wɪn	n	thắng; chiến thắng
-B2	cause	kɔz	n	nguyên nhân
+B2	cause	kɔz	n	gây ra; nguyên nhân
 B2	wait	weɪt	n	chờ; sự chờ đợi
 B2	community	kəmˈjunəti	n	cộng đồng
 B2	data	ˈdeɪtə	n	dữ liệu
@@ -2946,39 +2946,39 @@ B2	health care	helθ ker	n	chăm sóc sức khỏe
 B2	inside	ɪnˈsaɪd	a	bên trong
 B2	sound	saʊnd	a	vững chắc, hợp lý
 B2	federal	ˈfedərəl	a	thuộc liên bang
-B2	long-term	lɔŋ tɜrm	a	dài hạn
-B2	trust	trʌst	n	lòng tin
+B2	long-term	ˌlɔŋ ˈtɜrm	a	dài hạn
+B2	trust	trʌst	n	tin tưởng; lòng tin
 B2	lower	ˈloʊər	v	hạ xuống
 B2	hell	hel	n	địa ngục
 B2	related	rɪˈleɪtɪd	a	có liên quan
 B2	version	ˈvɜrʒən	n	phiên bản
-B2	well-paid	wel peɪd	a	được trả lương cao
+B2	well-paid	ˌwel ˈpeɪd	a	được trả lương cao
 B2	first language	fɜrst ˈlæŋgwɪdʒ	n	tiếng mẹ đẻ
-B2	son-in-law	sʌn ɪn lɔ	n	con rể
+B2	son-in-law	ˈsʌn ɪn lɔ	n	con rể
 B2	deep	dip	a	sâu
 B2	father-in-law	ˈfɑðər ɪn lɔ	n	bố chồng, bố vợ
 B2	mine	maɪn	n	mỏ
 B2	minister	ˈmɪnɪstər	n	bộ trưởng
 B2	mother-in-law	ˈmʌðər ɪn lɔ	n	mẹ chồng, mẹ vợ
 B2	point of view	pɔɪnt əv vju	n	quan điểm
-B2	standard	ˈstændərd	a	tiêu chuẩn, thông thường
+B2	standard	ˈstændərd	a	tiêu chuẩn; thông thường
 B2	moving	ˈmuvɪŋ	a	cảm động
-B2	beat	bit	n	nhịp
+B2	beat	bit	n	đánh bại; đánh, đập; nhịp
 B2	conference	ˈkɑnfərəns	n	hội nghị
-B2	potential	pəˈtenʃəl	a	tiềm năng, có thể
+B2	potential	pəˈtenʃəl	a	tiềm năng; có thể xảy ra
 B2	western	ˈwestərn	a	thuộc phương Tây
 B2	campaign	kæmˈpeɪn	n	chiến dịch
 B2	content	kənˈtent~hài lòng	a	hài lòng
 B2	focus	ˈfoʊkəs	n	tập trung; trọng tâm
 B2	particular	pərˈtɪkjələr	a	cụ thể, riêng biệt
 B2	hard drive	hɑrd draɪv	n	ổ cứng
-B2	short-term	ʃɔrt tɜrm	a	ngắn hạn
+B2	short-term	ˌʃɔrt ˈtɜrm	a	ngắn hạn
 B2	expected	ɪkˈspektɪd	a	được mong đợi
 B2	human rights	ˈhjumən raɪts	n	nhân quyền
 B2	brother-in-law	ˈbrʌðər ɪn lɔ	n	anh rể, em rể; anh chồng, anh vợ
 B2	contract	ˈkɑntrækt~hợp đồng	n	hợp đồng
 B2	growing	ˈgroʊɪŋ	a	đang tăng
-B2	last-minute	læst ˈmɪnət	a	vào phút chót
+B2	last-minute	ˌlæst ˈmɪnət	a	vào phút chót
 B2	master	ˈmæstər	n	bậc thầy; thạc sĩ
 B2	stock	stɑk	n	hàng tồn kho; cổ phiếu
 B2	daughter-in-law	ˈdɔtər ɪn lɔ	n	con dâu
@@ -3001,7 +3001,7 @@ B2	species	ˈspiʃiz	n	loài
 B2	investment	ɪnˈvestmənt	n	sự đầu tư
 B2	previously	ˈpriviəsli	r	trước đây
 B2	sister-in-law	ˈsɪstər ɪn lɔ	n	chị dâu, em dâu; chị chồng, chị vợ
-B2	budget	ˈbʌdʒɪt	a	giá rẻ
+B2	budget	ˈbʌdʒɪt	a	ngân sách; giá rẻ
 B2	estate	ɪˈsteɪt	n	bất động sản (real estate); tài sản
 B2	faith	feɪθ	n	niềm tin
 B2	profile	ˈproʊfaɪl	n	hồ sơ, trang cá nhân
@@ -3013,7 +3013,7 @@ B2	marketing	ˈmɑrkətɪŋ	n	tiếp thị
 B2	shooting	ˈʃutɪŋ	n	vụ nổ súng; việc quay phim
 B2	stock market	stɑk ˈmɑrkɪt	n	thị trường chứng khoán
 B2	tough	tʌf	a	khó khăn; dai
-B2	fellow	ˈfeloʊ	a	cùng nhóm, cùng cảnh
+B2	fellow	ˈfeloʊ	a	cùng nhóm, cùng cảnh (fellow students); anh chàng
 B2	stick	stɪk	n	cây gậy, que
 B2	billion	ˈbɪljən	n	tỷ
 B2	existing	ɪgˈzɪstɪŋ	a	hiện có
@@ -3025,20 +3025,20 @@ B2	reference	ˈrefrəns	n	tài liệu tham khảo; người giới thiệu
 B2	core	kɔr	n	cốt lõi
 B2	reaction	riˈækʃən	n	phản ứng
 B2	initial	ɪˈnɪʃəl	a	ban đầu
-B2	transfer	ˈtrænsfər~sự chuyển giao	n	sự chuyển giao
+B2	transfer	ˈtrænsfər~sự chuyển giao	n	chuyển; sự chuyển giao
 B2	willing	ˈwɪlɪŋ	a	sẵn lòng
-B2	mix	mɪks	n	hỗn hợp
-B2	proposed		a	được đề xuất
-B2	purchase	ˈpɜrtʃəs	n	việc mua; món đồ mua
+B2	mix	mɪks	n	trộn; hỗn hợp
+B2	proposed	prəˈpoʊzd	a	được đề xuất
+B2	purchase	ˈpɜrtʃəs	n	mua; việc mua; món đồ mua
 B2	crew	kru	n	đội, phi hành đoàn
 B2	fixed	fɪkst	a	cố định
 B2	profit	ˈprɑfɪt	n	lợi nhuận
 B2	domestic	dəˈmestɪk	a	trong nước; trong nhà
 B2	jump	dʒʌmp	n	nhảy; cú nhảy
 B2	originally	ərˈɪdʒənəli	r	ban đầu
-B2	update	ˈʌpdeɪt~bản cập nhật	n	bản cập nhật
+B2	update	ˈʌpdeɪt~bản cập nhật	n	cập nhật; bản cập nhật
 B2	user	ˈjuzər	n	người dùng
-B2	download	ˈdaʊnloʊd	n	bản tải xuống
+B2	download	ˈdaʊnloʊd	n	tải xuống; bản tải xuống
 B2	loan	loʊn	n	khoản vay
 B2	factor	ˈfæktər	n	yếu tố
 B2	route	rut	n	tuyến đường
@@ -3048,14 +3048,14 @@ B2	candidate	ˈkænədɪt	n	ứng viên
 B2	developing	dɪˈveləpɪŋ	a	đang phát triển
 B2	facilities	fəˈsɪlətiz	n	cơ sở vật chất
 B2	fox	fɑks	n	con cáo
-B2	grown-up	groʊn ʌp	a	trưởng thành
+B2	grown-up	ˈgroʊn ʌp	a	trưởng thành
 B2	liberal	ˈlɪbərəl	a	tự do, cởi mở
 B2	payment	ˈpeɪmənt	n	khoản thanh toán
 B2	sector	ˈsektər	n	lĩnh vực, khu vực kinh tế
-B2	advance	ədˈvæns	n	sự tiến bộ
+B2	advance	ədˈvæns	n	tiến lên, tiến bộ; sự tiến bộ
 B2	climate change	ˈklaɪmət tʃeɪndʒ	n	biến đổi khí hậu
-B2	finance	ˈfaɪnæns	n	tài chính
-B2	high-tech	haɪ tek	a	công nghệ cao
+B2	finance	ˈfaɪnæns	n	tài chính; cấp vốn
+B2	high-tech	ˌhaɪ ˈtek	a	công nghệ cao
 B2	specifically	spəˈsɪfɪkli	r	cụ thể là; đặc biệt
 B2	urban	ˈɜrbən	a	thuộc đô thị
 B2	aircraft	ˈerkræft	n	máy bay
@@ -3065,8 +3065,8 @@ B2	determined	dɪˈtɜrmənd	a	quyết tâm
 B2	friendly	ˈfrendli	a	thân thiện
 B2	phase	feɪz	n	giai đoạn
 B2	revenue	ˈrevənju	n	doanh thu
-B2	remaining		a	còn lại
-B2	estimated		a	ước tính
+B2	remaining	rɪˈmeɪnɪŋ	a	còn lại
+B2	estimated	ˈestəmeɪtɪd	a	ước tính
 B2	theme	θim	n	chủ đề
 B2	assembly	əˈsembli	n	cuộc họp; sự lắp ráp
 B2	draft	dræft	n	bản nháp
@@ -3088,10 +3088,10 @@ B2	navy	ˈneɪvi	n	hải quân
 B2	scheme	skim	n	kế hoạch, chương trình
 B2	shift	ʃɪft	n	ca làm việc
 B2	ultimately	ˈʌltəmətli	r	cuối cùng thì
-B2	X-ray	eks reɪ	n	tia X; phim chụp X-quang
+B2	X-ray	ˈeks reɪ	n	tia X; phim chụp X-quang
 B2	counter	ˈkaʊntər	n	quầy
 B2	creation	kriˈeɪʃən	n	sự tạo ra
-B2	expert	ˈekspərt	a	thành thạo, chuyên môn
+B2	expert	ˈekspərt	a	chuyên gia; thành thạo
 B2	identify	aɪˈdentəfaɪ	v	nhận ra, xác định
 B2	latter	ˈlætər	a	cái sau (trong hai)
 B2	manufacturing	mænjəˈfæktʃərɪŋ	n	ngành sản xuất
@@ -3103,19 +3103,19 @@ B2	carbon	ˈkɑrbən	n	các-bon
 B2	deputy	ˈdepjuti	n	cấp phó
 B2	interior	ɪnˈtɪriər	n	bên trong, nội thất
 B2	legislation	ledʒəˈsleɪʃən	n	luật pháp
-B2	mate	meɪt	n	bạn (Anh)
+B2	mate	meɪt	n	bạn (Anh-Anh, ở Mỹ nói buddy)
 B2	panel	ˈpænəl	n	ban, nhóm chuyên gia; tấm
 B2	relief	rɪˈlif	n	sự nhẹ nhõm; cứu trợ
 B2	resistance	rɪˈzɪstəns	n	sự kháng cự
 B2	self-confidence	self ˈkɑnfədəns	n	sự tự tin
-B2	somewhat	ˈsʌmˈwʌt	r	hơi, phần nào
+B2	somewhat	ˈsʌmwʌt	r	hơi, phần nào
 B2	cable	ˈkeɪbəl	n	dây cáp
 B2	client	ˈklaɪənt	n	khách hàng
 B2	constant	ˈkɑnstənt	a	không đổi, liên tục
 B2	dumb	dʌm	a	ngu ngốc
 B2	expansion	ɪkˈspænʃən	n	sự mở rộng
 B2	significantly	sɪgˈnɪfɪkəntli	r	đáng kể
-B2	worldwide	ˈwɜrldˈwaɪd	a	trên toàn thế giới
+B2	worldwide	ˌwɜrldˈwaɪd	a	trên toàn thế giới
 B2	peak	pik	n	đỉnh, cao điểm
 B2	portion	ˈpɔrʃən	n	phần, khẩu phần
 B2	reform	rɪˈfɔrm	n	cải cách
@@ -3130,21 +3130,21 @@ B2	external	ɪkˈstɜrnəl	a	bên ngoài
 B2	presidential	prezəˈdenʃəl	a	thuộc tổng thống
 B2	shipping	ˈʃɪpɪŋ	n	việc vận chuyển hàng
 B2	therapy	ˈθerəpi	n	liệu pháp
-B2	witness	ˈwɪtnəs	n	nhân chứng
-B2	adopted		a	được nhận nuôi
+B2	witness	ˈwɪtnəs	n	chứng kiến; nhân chứng
+B2	adopted	əˈdɑptɪd	a	được nhận nuôi
 B2	commander	kəˈmændər	n	chỉ huy
-B2	defeat	dɪˈfit	n	thất bại
+B2	defeat	dɪˈfit	n	đánh bại; thất bại
 B2	detailed	dɪˈteɪld	a	chi tiết
 B2	injured	ˈɪndʒərd	a	bị thương
-B2	quote	kwoʊt	n	câu trích dẫn; báo giá
+B2	quote	kwoʊt	n	trích dẫn; câu trích dẫn; báo giá
 B2	convention	kənˈvenʃən	n	hội nghị; quy ước
 B2	employee	ɪmˈplɔɪi	n	nhân viên
-B2	fed up		a	chán ngấy
+B2	fed up	ˌfed ˈʌp	a	chán ngấy
 B2	gang	gæŋ	n	băng nhóm
-B2	cabinet	ˈkæbnət	n	nội các; tủ
+B2	cabinet	ˈkæbnət	n	tủ; nội các
 B2	contemporary	kənˈtempəreri	a	đương đại
 B2	criticism	ˈkrɪtɪsɪzəm	n	lời chỉ trích
-B2	DNA	ˈdieˈneɪ	n	ADN
+B2	DNA	ˌdi en ˈeɪ	n	ADN
 B2	effectively	ɪˈfektɪvli	r	một cách hiệu quả
 B2	extensive	ɪkˈstensɪv	a	rộng lớn, nhiều
 B2	formation	fɔrˈmeɪʃən	n	sự hình thành
@@ -3158,7 +3158,7 @@ B2	regardless	rəˈgɑrdləs	r	bất kể (regardless of)
 B2	circuit	ˈsɜrkət	n	mạch điện; vòng đua
 B2	clothing	ˈkloʊðɪŋ	n	quần áo
 B2	divided	dɪˈvaɪdɪd	a	bị chia rẽ
-B2	harm	hɑrm	n	tác hại
+B2	harm	hɑrm	n	làm hại; tác hại
 B2	province	ˈprɑvɪns	n	tỉnh
 B2	recognition	rekəgˈnɪʃən	n	sự công nhận
 B2	assessment	əˈsesmənt	n	sự đánh giá
@@ -3169,7 +3169,7 @@ B2	sensitive	ˈsensətɪv	a	nhạy cảm
 B2	transition	trænˈzɪʃən	n	sự chuyển tiếp
 B2	acid	ˈæsəd	n	axit
 B2	administrative	ədˈmɪnəstreɪtɪv	a	thuộc hành chính
-B2	alongside	əˈlɔŋˈsaɪd	p	bên cạnh, cùng với
+B2	alongside	əˌlɔŋˈsaɪd	p	bên cạnh, cùng với
 B2	penalty	ˈpenəlti	n	hình phạt; quả phạt đền
 B2	publication	pəblɪˈkeɪʃən	n	ấn phẩm; sự xuất bản
 B2	scheduled	ˈskedʒuld	a	đã lên lịch
@@ -3178,23 +3178,23 @@ B2	concrete	ˈkɑnkrit	a	cụ thể; bằng bê tông
 B2	legend	ˈledʒənd	n	truyền thuyết; huyền thoại
 B2	procedure	prəˈsidʒər	n	thủ tục, quy trình
 B2	replacement	rɪˈpleɪsmənt	n	sự thay thế; người thay
-B2	semi-final	ˈsemi ˈfaɪnəl	n	trận bán kết
+B2	semi-final	ˌsemi ˈfaɪnəl	n	trận bán kết
 B2	tag	tæg	n	nhãn, thẻ
 B2	thread	θred	n	sợi chỉ; chuỗi bài đăng
 B2	wage	weɪdʒ	n	tiền công
 B2	label	ˈleɪbəl	n	nhãn mác
 B2	output	ˈaʊtpʊt	n	sản lượng, đầu ra
-B2	pitch	pɪtʃ	n	sân bóng; bài chào hàng
+B2	pitch	pɪtʃ	n	sân bóng (Anh-Anh, ở Mỹ nói field); bài chào hàng
 B2	rear	rɪr	a	phía sau
 B2	welfare	ˈwelfer	n	phúc lợi
-B2	designer		a	do nhà thiết kế nổi tiếng làm
+B2	designer	dɪˈzaɪnər	a	nhà thiết kế; hàng hiệu
 B2	essentially	eˈsenʃəli	r	về bản chất
 B2	hunting	ˈhʌntɪŋ	n	việc săn bắn
 B2	odd	ɑd	a	kỳ lạ; lẻ
 B2	racist	ˈreɪsɪst	n	người phân biệt chủng tộc
 B2	soil	sɔɪl	n	đất trồng
 B2	suck	sʌk	v	mút; rất tệ (văn nói)
-B2	boost	bust	n	sự thúc đẩy
+B2	boost	bust	n	thúc đẩy; sự thúc đẩy
 B2	crack	kræk	n	vết nứt
 B2	deck	dek	n	boong tàu; bộ bài
 B2	evolution	evəˈluʃən	n	sự tiến hóa
@@ -3223,15 +3223,15 @@ B2	vital	ˈvaɪtəl	a	sống còn, rất quan trọng
 B2	commerce	ˈkɑmərs	n	thương mại
 B2	creek	krik	n	con lạch
 B2	fraud	frɔd	n	sự gian lận, lừa đảo
-B2	genuine	ˈdʒenˈjuwaɪn	a	thật; chân thành
+B2	genuine	ˈdʒenjuɪn	a	thật; chân thành
 B2	hook	hʊk	n	cái móc
-B2	programming		n	lập trình
-B2	regret	rɪˈgret	n	sự hối tiếc
+B2	programming	ˈproʊgræmɪŋ	n	lập trình
+B2	regret	rɪˈgret	n	hối tiếc; sự hối tiếc
 B2	reverse	rɪˈvɜrs	v	đảo ngược; lùi xe
 B2	self-confident	self ˈkɑnfədənt	a	tự tin
 B2	comprehensive	kɑmpriˈhensɪv	a	toàn diện
 B2	consent	kənˈsent	n	sự đồng ý
-B2	divorce	dɪˈvɔrs	n	sự ly hôn
+B2	divorce	dɪˈvɔrs	n	ly hôn; sự ly hôn
 B2	fate	feɪt	n	số phận
 B2	headquarters	ˈhedkwɔrtərz	n	trụ sở chính
 B2	heritage	ˈherɪtɪdʒ	n	di sản
@@ -3244,18 +3244,18 @@ B2	ambassador	æmˈbæsədər	n	đại sứ
 B2	corruption	kərˈʌpʃən	n	sự tham nhũng
 B2	exception	ɪkˈsepʃən	n	ngoại lệ
 B2	input	ˈɪnpʊt	n	đầu vào; ý kiến đóng góp
-B2	luxury	ˈlʌgʒəri	a	sang trọng
+B2	luxury	ˈlʌgʒəri	a	sự xa xỉ; sang trọng
 B2	lyrics	ˈlɪrɪks	n	lời bài hát
 B2	outcome	ˈaʊtkəm	n	kết quả
 B2	wolf	wʊlf	n	con sói
 B2	commonwealth	ˈkɑmənwelθ	n	khối thịnh vượng chung
 B2	ease	iz	n	sự dễ dàng
 B2	fame	feɪm	n	sự nổi tiếng
-B2	impressed		a	thấy ấn tượng
+B2	impressed	ɪmˈprest	a	thấy ấn tượng
 B2	rally	ˈræli	n	cuộc mít tinh
-B2	swing	swɪŋ	n	xích đu; sự dao động
+B2	swing	swɪŋ	n	đu đưa, vung; xích đu; sự dao động
 B2	tail	teɪl	n	cái đuôi
-B2	alert	əˈlɜrt	v	báo động, cảnh báo
+B2	alert	əˈlɜrt	v	cảnh báo; tỉnh táo
 B2	arena	ərˈinə	n	đấu trường
 B2	compensation	kɑmpənˈseɪʃən	n	tiền bồi thường
 B2	ethnic	ˈeθnɪk	a	thuộc dân tộc
@@ -3264,7 +3264,7 @@ B2	fundamental	fəndəˈmentəl	a	cơ bản, nền tảng
 B2	genius	ˈdʒinjəs	n	thiên tài
 B2	participation	pɑrtɪsəˈpeɪʃən	n	sự tham gia
 B2	proven	ˈpruvən	a	đã được chứng minh
-B2	radical	ˈrædɪkəl	n	người cấp tiến
+B2	radical	ˈrædɪkəl	n	triệt để, cấp tiến; người cấp tiến
 B2	transmission	trænsˈmɪʃən	n	sự truyền; hộp số
 B2	blast	blæst	n	vụ nổ
 B2	component	kəmˈpoʊnənt	n	thành phần, linh kiện
@@ -3274,13 +3274,13 @@ B2	innovation	ɪnəˈveɪʃən	n	sự đổi mới
 B2	legislative	ˈledʒəsleɪtɪv	a	thuộc lập pháp
 B2	manual	ˈmænjuəl	a	thủ công, bằng tay
 B2	operator	ˈɑpəreɪtər	n	người vận hành; tổng đài viên
-B2	punch	pʌntʃ	n	cú đấm
+B2	punch	pʌntʃ	n	đấm; cú đấm
 B2	trailer	ˈtreɪlər	n	xe moóc; đoạn giới thiệu phim
 B2	underground	ˈʌndərgraʊnd	a	dưới lòng đất
 B2	versus	ˈvɜrsəs	p	đấu với, so với
 B2	amongst	əˈmʌŋst	p	giữa, trong số
 B2	biological	baɪəˈlɑdʒɪkəl	a	thuộc sinh học
-B2	chip	tʃɪp	n	con chip; miếng khoai chiên
+B2	chip	tʃɪp	n	con chip; khoai chiên (Anh), khoai lát giòn (Mỹ)
 B2	concerning	kənˈsɜrnɪŋ	p	về, liên quan đến
 B2	database	ˈdeɪtəbeɪs	n	cơ sở dữ liệu
 B2	disorder	dɪˈsɔrdər	n	sự rối loạn
@@ -3295,25 +3295,25 @@ B2	stability	stəˈbɪlɪti	n	sự ổn định
 B2	treaty	ˈtriti	n	hiệp ước
 B2	cooperation	koʊɑpərˈeɪʃən	n	sự hợp tác
 B2	devil	ˈdevəl	n	ác quỷ
-B2	edit	ˈedət	n	lần chỉnh sửa
+B2	edit	ˈedət	n	chỉnh sửa; lần chỉnh sửa
 B2	equity	ˈekwəti	n	sự công bằng; vốn chủ sở hữu
 B2	hardware	ˈhɑrdwer	n	phần cứng
 B2	intellectual	ɪntəˈlektʃuəl	a	thuộc trí tuệ
 B2	involvement	ɪnˈvɑlvmənt	n	sự tham gia
 B2	regime	reɪˈʒim	n	chế độ
-B2	seal	sil	n	con dấu; hải cẩu
+B2	seal	sil	n	con dấu; hải cẩu; dán kín
 B2	shield	ʃild	n	cái khiên
 B2	throat	θroʊt	n	cổ họng
 B2	certificate	sərˈtɪfɪkət	n	giấy chứng nhận
-B2	coaching		n	việc huấn luyện
+B2	coaching	ˈkoʊtʃɪŋ	n	việc huấn luyện
 B2	dated	ˈdeɪtɪd	a	lỗi thời
 B2	educated	ˈedʒjukeɪtɪd	a	có học thức
 B2	eligible	ˈelɪdʒəbəl	a	đủ điều kiện
 B2	estimate	ˈestəmət~con số ước tính	n	con số ước tính
 B2	execution	eksəkˈjuʃən	n	sự thực hiện; sự hành quyết
 B2	lighting	ˈlaɪtɪŋ	n	hệ thống chiếu sáng
-B2	overseas	ˈoʊvərˈsiz	a	ở nước ngoài
-B2	polish	ˈpɑlɪʃ~đánh bóng	n	chất đánh bóng
+B2	overseas	ˌoʊvərˈsiz	a	ở nước ngoài
+B2	polish	ˈpɑlɪʃ~đánh bóng	n	đánh bóng; chất đánh bóng
 B2	timing	ˈtaɪmɪŋ	n	sự chọn thời điểm
 B2	ton	tʌn	n	tấn
 B2	worship	ˈwɜrʃɪp	n	sự thờ phụng
@@ -3321,12 +3321,12 @@ B2	bloody	ˈblʌdi	a	đẫm máu
 B2	crucial	ˈkruʃəl	a	then chốt
 B2	mature	məˈtʃʊr	a	trưởng thành, chín chắn
 B2	native speaker	ˈneɪtɪv ˈspikər	n	người bản ngữ
-B2	pin	pɪn	n	cái ghim
+B2	pin	pɪn	n	cái ghim; ghim lại
 B2	prevention	priˈvenʃən	n	sự phòng ngừa
 B2	revenge	riˈvendʒ	n	sự trả thù
 B2	spare	sper	a	dự phòng; rảnh
 B2	submit	səbˈmɪt	v	nộp
-B2	volunteer	vɑlənˈtɪr	n	tình nguyện viên
+B2	volunteer	vɑlənˈtɪr	n	tình nguyện viên; tình nguyện làm
 B2	copper	ˈkɑpər	n	đồng (kim loại)
 B2	dawn	dɔn	n	bình minh
 B2	dispute	dɪˈspjut	n	sự tranh chấp
@@ -3384,9 +3384,9 @@ B2	sue	su	v	kiện
 B2	virtual reality	ˈvɜrtʃuəl riˈæləti	n	thực tế ảo
 B2	backup	ˈbækəp	n	bản sao lưu; sự hỗ trợ
 B2	evaluation	ɪvæljuˈeɪʃən	n	sự đánh giá
-B2	highlight	ˈhaɪlaɪt	n	điểm nổi bật
+B2	highlight	ˈhaɪlaɪt	n	làm nổi bật; điểm nổi bật
 B2	holder	ˈhoʊldər	n	người giữ; giá đỡ
-B2	hood	hʊd	n	mũ trùm; nắp ca-pô
+B2	hood	hʊd	n	mũ trùm; nắp ca-pô (Mỹ, ở Anh nói bonnet)
 B2	identical	aɪˈdentɪkəl	a	giống hệt
 B2	manufacturer	mænjəˈfæktʃərər	n	nhà sản xuất
 B2	skip	skɪp	v	bỏ qua
@@ -3399,7 +3399,7 @@ B2	distinguished	dɪˈstɪŋgwɪʃt	a	xuất chúng, lỗi lạc
 B2	dose	doʊs	n	liều lượng
 B2	flesh	fleʃ	n	thịt (người, quả)
 B2	flip	flɪp	v	lật
-B2	implement	ˈɪmpləmənt	n	triển khai
+B2	implement	ˈɪmpləment~triển khai	n	triển khai, thực hiện
 B2	laser	ˈleɪzər	n	tia laze
 B2	opponent	əˈpoʊnənt	n	đối thủ
 B2	patch	pætʃ	n	miếng vá; mảnh đất nhỏ
@@ -3441,7 +3441,7 @@ B2	surveillance	sərˈveɪləns	n	sự giám sát
 B2	testimony	ˈtestəmoʊni	n	lời khai
 B2	trophy	ˈtroʊfi	n	cúp
 B2	ash	æʃ	n	tro
-B2	embrace	ɪmˈbreɪs	n	cái ôm
+B2	embrace	ɪmˈbreɪs	n	ôm; đón nhận; cái ôm
 B2	exhibit	ɪgˈzɪbɪt	v	trưng bày; thể hiện
 B2	icon	ˈaɪkɑn	n	biểu tượng
 B2	marathon	ˈmerəθɑn	n	cuộc chạy marathon
@@ -3463,13 +3463,13 @@ B2	inflation	ɪnˈfleɪʃən	n	lạm phát
 B2	justify	ˈdʒʌstəfaɪ	v	biện minh
 B2	migration	maɪˈgreɪʃən	n	sự di cư
 B2	missile	ˈmɪsəl	n	tên lửa
-B2	motivated		a	có động lực
+B2	motivated	ˈmoʊtəveɪtɪd	a	có động lực
 B2	pearl	pɜrl	n	ngọc trai
 B2	peer	pɪr	n	bạn đồng lứa, đồng nghiệp
 B2	provision	prəˈvɪʒən	n	sự cung cấp
 B2	tattoo	tæˈtu	n	hình xăm
 B2	availability	əveɪləˈbɪləti	n	sự có sẵn
-B2	bend	bend	n	khúc cua
+B2	bend	bend	n	uốn cong, cúi xuống; khúc cua
 B2	consciousness	ˈkɑnʃəsnəs	n	ý thức
 B2	consultant	kənˈsʌltənt	n	nhà tư vấn
 B2	corresponding	kɔrəˈspɑndɪŋ	a	tương ứng
@@ -3479,10 +3479,10 @@ B2	eagle	ˈigəl	n	đại bàng
 B2	embassy	ˈembəsi	n	đại sứ quán
 B2	flexible	ˈfleksəbəl	a	linh hoạt
 B2	helicopter	ˈhelɪkɑptər	n	máy bay trực thăng
-B2	infected		a	bị nhiễm
+B2	infected	ɪnˈfektɪd	a	bị nhiễm
 B2	keen	kin	a	hăng hái (keen on: thích)
 B2	prospect	ˈprɑspekt	n	triển vọng
-B2	retreat	riˈtrit	n	sự rút lui; nơi nghỉ dưỡng
+B2	retreat	riˈtrit	n	rút lui; sự rút lui; nơi nghỉ dưỡng
 B2	skilled	skɪld	a	lành nghề
 B2	deer	dɪr	n	con hươu
 B2	excessive	ɪkˈsesɪv	a	quá mức
@@ -3492,14 +3492,14 @@ B2	reminder	riˈmaɪndər	n	lời nhắc
 B2	resume	rɪˈzum~tiếp tục lại	v	tiếp tục lại
 B2	tribe	traɪb	n	bộ lạc
 B2	worrying	ˈwɜriɪŋ	a	đáng lo
-B2	alternate	ˈɔltərnət~luân phiên	v	luân phiên
+B2	alternate	ˈɔltərneɪt~thay phiên nhau	v	thay phiên nhau, luân phiên
 B2	bankruptcy	ˈbæŋkrəptsi	n	sự phá sản
 B2	closure	ˈkloʊʒər	n	sự đóng cửa
 B2	convert	kənˈvɜrt~chuyển đổi	v	chuyển đổi
 B2	dental	ˈdentəl	a	thuộc răng, nha khoa
 B2	editorial	edəˈtɔriəl	n	bài xã luận
 B2	entertaining	entərˈteɪnɪŋ	a	thú vị, giải trí
-B2	grip	grɪp	n	sự nắm chặt
+B2	grip	grɪp	n	nắm chặt; sự nắm chặt
 B2	humble	ˈhʌmbəl	a	khiêm tốn
 B2	hybrid	ˈhaɪbrɪd	a	lai, kết hợp
 B2	openly	ˈoʊpənli	r	một cách cởi mở
@@ -3515,16 +3515,16 @@ B2	import	ɪmˈpɔrt~nhập khẩu	v	nhập khẩu
 B2	innovative	ˈɪnəveɪtɪv	a	có tính đổi mới
 B2	mighty	ˈmaɪti	a	hùng mạnh
 B2	pine	paɪn	n	cây thông
-B2	pose	poʊz	n	tư thế
+B2	pose	poʊz	n	tạo dáng; tư thế
 B2	rental	ˈrentəl	n	việc cho thuê; tiền thuê
 B2	technically	ˈteknɪkəli	r	về mặt kỹ thuật
 B2	unlimited	ənˈlɪmɪtɪd	a	không giới hạn
 B2	darling	ˈdɑrlɪŋ	a	anh yêu, em yêu
-B2	hug	hʌg	n	cái ôm
+B2	hug	hʌg	n	ôm; cái ôm
 B2	influential	ɪnfluˈenʃəl	a	có ảnh hưởng
 B2	invisible	ɪnˈvɪzəbəl	a	vô hình
 B2	lawsuit	ˈlɔsut	n	vụ kiện
-B2	leak	lik	n	chỗ rò rỉ
+B2	leak	lik	n	rò rỉ; chỗ rò rỉ
 B2	olive	ˈɑləv	n	quả ô liu
 B2	passionate	ˈpæʃənət	a	đam mê
 B2	recommendation	rekəmənˈdeɪʃən	n	sự giới thiệu, lời khuyên
@@ -3535,7 +3535,7 @@ B2	suspicious	səˈspɪʃəs	a	đáng ngờ; nghi ngờ
 B2	tender	ˈtendər	a	mềm; dịu dàng
 B2	thoroughly	ˈθɜroʊli	r	kỹ lưỡng
 B2	beneficial	benəˈfɪʃəl	a	có lợi
-B2	breed	brid	n	giống (vật nuôi)
+B2	breed	brid	n	giống (vật nuôi); nhân giống
 B2	bud	bʌd	n	nụ hoa
 B2	console	kənˈsoʊl~an ủi	v	an ủi
 B2	fabric	ˈfæbrɪk	n	vải
@@ -3555,10 +3555,10 @@ B2	assess	əˈses	v	đánh giá
 B2	assumption	əˈsʌmpʃən	n	giả định
 B2	capability	keɪpəˈbɪləti	n	năng lực
 B2	charming	ˈtʃɑrmɪŋ	a	quyến rũ, duyên dáng
-B2	drain	dreɪn	n	cống thoát nước
+B2	drain	dreɪn	n	thoát nước, rút cạn; cống thoát nước
 B2	flame	fleɪm	n	ngọn lửa
 B2	hint	hɪnt	n	lời gợi ý
-B2	nationwide	ˈneɪʃənˈwaɪd	a	trên toàn quốc
+B2	nationwide	ˌneɪʃənˈwaɪd	a	trên toàn quốc
 B2	nicely	ˈnaɪsli	r	một cách tốt đẹp
 B2	nomination	nɑməˈneɪʃən	n	sự đề cử
 B2	obligation	ɑbləˈgeɪʃən	n	nghĩa vụ
@@ -3569,7 +3569,7 @@ B2	accommodation	əkɑməˈdeɪʃən	n	chỗ ở
 B2	assure	əˈʃʊr	v	cam đoan
 B2	ballot	ˈbælət	n	lá phiếu
 B2	cemetery	ˈseməteri	n	nghĩa trang
-B2	cheat	tʃit	v	kẻ gian lận
+B2	cheat	tʃit	v	gian lận, lừa dối; kẻ gian lận
 B2	deficit	ˈdefəsət	n	sự thâm hụt
 B2	fiber	ˈfaɪbər	n	chất xơ; sợi
 B2	independently	ɪndɪˈpendəntli	r	một cách độc lập
@@ -3578,7 +3578,7 @@ B2	intimate	ˈɪntəmət~thân mật	a	thân mật
 B2	laundry	ˈlɔndri	n	đồ giặt
 B2	presumably	prɪˈzuməbli	r	có lẽ, chắc là
 B2	pulse	pʌls	n	mạch, nhịp tim
-B2	temporarily		r	tạm thời
+B2	temporarily	ˌtempəˈrerəli	r	tạm thời
 B2	adequate	ˈædəkwət	a	đủ, thỏa đáng
 B2	alter	ˈɔltər	v	thay đổi
 B2	buzz	bʌz	n	tiếng vo ve; sự xôn xao
@@ -3607,7 +3607,7 @@ B2	likewise	ˈlaɪkwaɪz	r	tương tự vậy
 B2	mathematical	mæθəˈmætɪkəl	a	thuộc toán học
 B2	nut	nʌt	n	quả hạch; đai ốc
 B2	recreation	rekriˈeɪʃən	n	sự giải trí
-B2	sketch	sketʃ	v	phác họa
+B2	sketch	sketʃ	v	phác họa; bản phác họa
 B2	spite	spaɪt	n	sự ác ý (in spite of: mặc dù)
 B2	analyst	ˈænəlɪst	n	nhà phân tích
 B2	arctic	ˈɑrktɪk	a	thuộc Bắc Cực
@@ -3620,7 +3620,7 @@ B2	navigation	nævəˈgeɪʃən	n	sự định vị, điều hướng
 B2	profitable	ˈprɑfətəbəl	a	có lãi
 B2	reasonably	ˈrizənəbli	r	khá, một cách hợp lý
 B2	supplement	ˈsʌpləmənt~phần bổ sung	n	chất bổ sung
-B2	trunk	trʌŋk	n	thân cây; cốp xe
+B2	trunk	trʌŋk	n	thân cây; cốp xe (Mỹ, ở Anh nói boot); vòi voi
 B2	varied	ˈverid	a	đa dạng
 B2	accordingly	əˈkɔrdɪŋli	r	theo đó, cho phù hợp
 B2	anchor	ˈæŋkər	n	mỏ neo
@@ -3628,7 +3628,7 @@ B2	arch	ɑrtʃ	n	mái vòm
 B2	axis	ˈæksəs	n	trục
 B2	badge	bædʒ	n	huy hiệu, thẻ tên
 B2	bizarre	bɪˈzɑr	a	kỳ quái
-B2	bounce	baʊns	n	nảy lên
+B2	bounce	baʊns	n	nảy lên; sự nảy lên
 B2	complexity	kəmˈpleksəti	n	sự phức tạp
 B2	deliberately	dɪˈlɪbərətli	r	cố ý
 B2	dignity	ˈdɪgnəti	n	phẩm giá
@@ -3645,7 +3645,7 @@ B2	ritual	ˈrɪtʃuəl	n	nghi thức
 B2	slam	slæm	v	đóng sầm
 B2	utterly	ˈʌtərli	r	hoàn toàn
 B2	width	wɪdθ	n	chiều rộng
-B2	aluminum	əˈlumənəm	n	nhôm
+B2	aluminum	əˈlumənəm	n	nhôm (ở Anh viết aluminium)
 B2	evaluate	ɪˈvæljueɪt	v	đánh giá
 B2	junk food	dʒʌŋk fud	n	đồ ăn vặt không lành mạnh
 B2	massage	məˈsɑʒ	n	mát-xa
@@ -3666,9 +3666,9 @@ B2	dash	dæʃ	n	dấu gạch ngang; cú lao nhanh
 B2	disposal	dɪˈspoʊzəl	n	sự vứt bỏ, xử lý
 B2	donation	doʊˈneɪʃən	n	khoản quyên góp
 B2	global warming	ˈgloʊbəl ˈwɔrmɪŋ	n	sự nóng lên toàn cầu
-B2	outlet	ˈaʊtlet	n	ổ cắm; cửa hàng
+B2	outlet	ˈaʊtlet	n	ổ cắm điện (Mỹ, ở Anh nói socket); cửa hàng
 B2	publicity	pəˈblɪsəti	n	sự quảng bá
-B2	upside down	ˈʌpˈsaɪd daʊn	a	lộn ngược
+B2	upside down	ˌʌpsaɪd ˈdaʊn	a	lộn ngược
 B2	vaccine	vækˈsin	n	vắc-xin
 B2	barn	bɑrn	n	nhà kho (trang trại)
 B2	cathedral	kəˈθidrəl	n	nhà thờ lớn
