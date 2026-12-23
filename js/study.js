@@ -1,6 +1,7 @@
 // Khóa học chính: từ mới, ngữ pháp, đọc, nghe, viết. Không cần micro.
 import { UNITS, PARTS, WORDS, TASKS, SOURCES } from './course.js';
 import { PHRASES } from './lessons.js';
+import { TOPIC_WORDS } from './vocab.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { review, pick } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
@@ -8,13 +9,24 @@ import { cat } from './art.js';
 import { app, h, button, link, persist, go, say, show, top, slots, finished } from './ui.js';
 import { colored, listenButtons } from './talk.js';
 
+/** Từ người học thêm: nếu câu ví dụ có chứa từ đó thì khoét chỗ trống như từ có sẵn. */
+export function ownWord(w) {
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])${w.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu');
+  return { ...w, own: true, en: w.en.replace(re, '{$&}') };
+}
+export function wordOf(id) {
+  if (Object.hasOwn(WORDS, id)) return WORDS[id];
+  if (Object.hasOwn(TOPIC_WORDS, id)) return TOPIC_WORDS[id];
+  const own = app.state.own.find(w => w.id === id);
+  return own && ownWord(own);
+}
 export const unitDone = id => PARTS.every(([p]) => app.state.parts[id]?.includes(p));
 export const nextUnit = () => UNITS.find(u => !unitDone(u.id));
 const nextPart = id => PARTS.find(([p]) => !app.state.parts[id]?.includes(p));
 const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
-const record = (id, ok) => { app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
-const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const verdict = (ok, text) => h('p.verdict' + (ok ? '.good' : '.bad'), {}, text);
+export const record = (id, ok) => { app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
+export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+export const verdict = (ok, text) => h('p.verdict' + (ok ? '.good' : '.bad'), {}, text);
 const nextButton = (fn, label = 'Tiếp') => h('div.row', {}, button(label, fn, '.btn.main'));
 const focusNext = out => out.querySelector('.btn.main')?.focus({ preventScroll: false });
 
@@ -47,10 +59,10 @@ export function partScreen(id, part) {
   ({ tu: wordsPart, 'ngu-phap': grammarPart, doc: readingPart, nghe: dictationPart, viet: writingPart })[part](u, done);
 }
 /** Khung chung: tên phần, hướng dẫn, số thứ tự. */
-const frame = (u, name, guide, count, ...body) => show(top(name, u ? `#/hoc/${u.id}` : '#/'), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
+export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/'), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 
 /* ---------- Ô trả lời dùng chung ---------- */
-function typeBox({ label, check }) {
+export function typeBox({ label, check }) {
   const input = h('input.field', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: false, autocorrect: 'off', lang: 'en', maxLength: 200, 'aria-label': label });
   const out = h('div.result', { 'aria-live': 'polite' });
   let locked = false;
@@ -76,34 +88,41 @@ function choices(options, done) {
 }
 
 /* ---------- Từ mới ---------- */
-const form = w => (w.en.match(/\{[^}]+\}/g) ?? []).map(x => x.slice(1, -1)).join(' ');
+const form = w => (w.en.match(/\{[^}]+\}/g) ?? []).map(x => x.slice(1, -1)).join(' ') || w.word;
 const cap = s => s.toLowerCase();
 /** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất. */
-function recallCard(w, done) {
+export function recallCard(w, done, listen = false) {
+  const gap = w.en.includes('{');
   const want = form(w), first = want.split(' ').map(x => x[0] + '…').join(' ');
-  return h('div.card', {}, h('p.vi.big', {}, w.vi), h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), h('p.vi', {}, w.exVi),
-    typeBox({ label: want.includes(' ') ? `Gõ cả cụm (${first})` : `Gõ từ còn thiếu (${first})`, check(text, out) {
+  const clue = listen ? h('div.row', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))
+    : [h('p.vi.big', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, w.en.replace(/\{[^}]+\}/g, '_____')), gap && w.exVi && h('p.vi', {}, w.exVi)];
+  if (listen) say(want);
+  return h('div.card', {}, clue,
+    typeBox({ label: listen ? 'Bạn nghe được từ gì?' : want.includes(' ') ? `Gõ cả cụm (${first})` : `Gõ từ còn thiếu (${first})`, check(text, out) {
       const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
       out.append(verdict(ok, exact ? 'Đúng rồi!' : base ? `Đúng từ. Trong câu này viết là “${want}”.` : text ? 'Chưa đúng.' : 'Không sao, xem lại nhé.'),
-        h('p.en.small-en', { lang: 'en' }, slots(w.en)), !ok && text && h('p.heard', {}, `Bạn gõ: “${text}”`),
-        h('div.row', {}, button('Nghe', () => say(plain(w.en)), '.btn', 'play'), button('Tiếp', () => done(ok), '.btn.main')));
+        listen && h('p', {}, h('b', { lang: 'en' }, want), `: ${w.vi}`), gap ? h('p.en.small-en', { lang: 'en' }, slots(w.en)) : !listen && h('p.en.small-en', { lang: 'en' }, want), !ok && text && h('p.heard', {}, `Bạn gõ: “${text}”`),
+        h('div.row', {}, button('Nghe', () => say(plain(w.en) || w.word), '.btn', 'play'), button('Tiếp', () => done(ok), '.btn.main')));
     } }));
 }
 function wordsPart(u, done) {
-  // Học 4 từ rồi gõ lại 4 từ. Từ sai quay lại trước khi xong.
-  const ids = u.words.map((_, i) => `tu-${u.id}-${i + 1}`), plan = [];
-  for (const group of [ids.slice(0, 4), ids.slice(4)]) plan.push(...group.map(id => ['xem', id]), ...shuffle(group).map(id => ['nho', id]));
+  learnWords(u, 'Từ mới', u.words.map((_, i) => `tu-${u.id}-${i + 1}`), done);
+}
+/** Xem vài từ rồi gõ lại. Từ sai quay lại trước khi xong. */
+export function learnWords(u, name, ids, done) {
+  const plan = [], size = ids.length > 5 ? 4 : 5;
+  for (let i = 0; i < ids.length; i += size) { const group = ids.slice(i, i + size); plan.push(...group.map(id => ['xem', id]), ...shuffle(group).map(id => ['nho', id])); }
   let wrong = 0;
   const step = () => {
     stopAll(); app.view++;
-    if (!plan.length) return done(wrong ? `Bạn còn quên ${wrong} từ. Chúng sẽ quay lại vào ngày mai.` : 'Nhớ đủ 8 từ. Giỏi lắm!');
-    const [kind, id] = plan.shift(), w = WORDS[id];
+    if (!plan.length) return done(wrong ? `Bạn còn quên ${wrong} từ. Chúng sẽ quay lại vào ngày mai.` : `Nhớ đủ ${ids.length} từ. Giỏi lắm!`);
+    const [kind, id] = plan.shift(), w = wordOf(id);
     if (kind === 'xem') {
-      frame(u, 'Từ mới', 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
+      frame(u, name, 'Đọc, nghe rồi đọc nhẩm theo.', `Từ ${ids.indexOf(id) + 1}/${ids.length}`, h('div.card', {},
         h('p.en', { lang: 'en' }, w.word), h('p.vi.big', {}, w.vi), h('p.en.small-en', { lang: 'en' }, slots(w.en)), h('p.vi', {}, w.exVi),
         h('div.row', {}, button('Nghe từ', () => say(w.word), '.btn', 'play'), button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'), button('Tiếp', step, '.btn.main'))));
       if (!noEnglishVoice()) say(w.word);
-    } else frame(u, 'Từ mới', kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {
+    } else frame(u, name, kind === 'lai' ? 'Thử lại từ vừa quên.' : 'Nhìn nghĩa, tự nhớ lại từ.', '', recallCard(w, ok => {
       if (kind === 'nho') { record(id, ok); if (!ok) wrong++; }
       if (!ok) plan.splice(Math.min(2, plan.length), 0, ['lai', id]);
       step();
@@ -210,7 +229,7 @@ function writingPart(u, done) {
 
 /* ---------- Chỉ 5 phút ---------- */
 export function quickScreen() {
-  const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id]) => Object.hasOwn(WORDS, id) || Object.hasOwn(TASKS, id)));
+  const cards = Object.fromEntries(Object.entries(app.state.cards).filter(([id]) => wordOf(id) || Object.hasOwn(TASKS, id)));
   const ids = pick(cards);
   if (!ids.length) return go(`#/hoc/${UNITS[0].id}/tu`);
   let i = 0, right = 0;
@@ -218,24 +237,24 @@ export function quickScreen() {
     stopAll(); app.view++;
     if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về bản đồ', button('Ôn thêm', quickScreen, '.btn'));
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
-    if (WORDS[id]) frame(null, 'Chỉ 5 phút', 'Nhìn nghĩa, tự nhớ lại từ.', `${i + 1}/${ids.length}`, recallCard(WORDS[id], done));
+    if (!TASKS[id]) frame(null, 'Chỉ 5 phút', 'Nhìn nghĩa, tự nhớ lại từ.', `${i + 1}/${ids.length}`, recallCard(wordOf(id), done));
     else frame(null, 'Chỉ 5 phút', TASKS[id].about, `${i + 1}/${ids.length}`, taskCard(TASKS[id], done));
   };
   step();
 }
 
-/* ---------- Kho từ ---------- */
+/* ---------- Tìm từ đã học ---------- */
 export function bankScreen() {
-  const items = Object.keys(app.state.cards).filter(id => WORDS[id] || PHRASES[id]).map(id => WORDS[id] ?? PHRASES[id]);
-  if (!items.length) return show(top('Kho từ'), h('div.finish', {}, h('div.listener', { html: cat() }), h('p', {}, 'Từ bạn học sẽ nằm ở đây.'), h('div.row', {}, link('Học từ mới', `#/hoc/${(nextUnit() ?? UNITS[0]).id}/tu`, '.btn.main'))));
+  const items = Object.keys(app.state.cards).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
+  if (!items.length) return show(top('Từ đã học', '#/tuvung'), h('div.finish', {}, h('div.listener', { html: cat() }), h('p', {}, 'Từ bạn học sẽ nằm ở đây.'), h('div.row', {}, link('Học từ mới', `#/hoc/${(nextUnit() ?? UNITS[0]).id}/tu`, '.btn.main'))));
   const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' });
   const draw = q => {
     const found = items.filter(x => fold(plain([x.word, x.en, x.vi].join(' '))).includes(fold(q.trim())));
     count.textContent = found.length ? `${found.length} mục` : 'Không có mục nào khớp. Thử từ ngắn hơn.';
-    list.replaceChildren(...found.map(x => h('li', {}, x.word ? [h('p.en', { lang: 'en' }, x.word), h('p', {}, x.vi), h('p.vi', { lang: 'en' }, slots(x.en))] : [h('p.en', { lang: 'en' }, slots(x.en)), h('p.vi', {}, plain(x.vi))],
+    list.replaceChildren(...found.map(x => h('li', {}, x.word ? [h('p.en', { lang: 'en' }, x.word), h('p', {}, x.vi), x.en && h('p.vi', { lang: 'en' }, slots(x.en))] : [h('p.en', { lang: 'en' }, slots(x.en)), h('p.vi', {}, plain(x.vi))],
       h('div.row', {}, button('Nghe', () => say(plain(x.word ? `${x.word}. ${x.en}` : x.en)), '.btn', 'play'), !x.word && link('Nói lại', `#/cau/${x.id}`, '.btn')))));
   };
-  show(top('Kho từ'), h('div.lesson', {}, h('label', {}, 'Tìm từ, gõ không dấu cũng được', h('input.field', { type: 'search', oninput: e => draw(e.target.value) })), count, list));
+  show(top('Từ đã học', '#/tuvung'), h('div.lesson', {}, h('label', {}, 'Tìm từ, gõ không dấu cũng được', h('input.field', { type: 'search', oninput: e => draw(e.target.value) })), count, list));
   draw('');
 }
 

@@ -5,6 +5,7 @@ import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
 import { cat, SCENES, STOPS } from './art.js';
 import { app, h, button, link, toast, persist, say, show, title, top } from './ui.js';
 import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
+import { vocabScreen } from './words.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 
 const main = document.querySelector('main');
@@ -23,7 +24,7 @@ function mapScreen() {
     })));
   show(h('div.home', {},
     h('div.hero', {}, title('Mèo Học Tiếng Anh'),
-      h('nav', { 'aria-label': 'Mục khác' }, link('Kho từ', '#/kho'), link('Đọc nghe thêm', '#/them'), link('Luyện nói', '#/noi'), link('Cài đặt', '#/caidat'))),
+      h('nav', { 'aria-label': 'Mục khác' }, link('Từ vựng', '#/tuvung'), link('Đọc nghe thêm', '#/them'), link('Luyện nói', '#/noi'), link('Cài đặt', '#/caidat'))),
     h('div.world', {}, lands),
     h('div.actions', {},
       h('div', {}, next ? link(app.state.parts[next.id]?.length ? 'Học tiếp' : 'Học bài tiếp', `#/hoc/${next.id}`, '.btn.main') : link('Ôn lại', '#/5phut', '.btn.main'),
@@ -102,6 +103,7 @@ app.route = () => {
   switch (page) {
     case 'hoc': return part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen();
+    case 'tuvung': return vocabScreen(id, part);
     case 'kho': return bankScreen();
     case 'them': return sourcesScreen();
     case 'caidat': return settingsScreen();

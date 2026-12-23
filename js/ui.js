@@ -1,5 +1,4 @@
 // Những thứ mọi màn hình dùng chung. app.state là tiến độ của người học.
-import { plain } from './text.js';
 import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { cat, ICON } from './art.js';

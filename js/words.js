@@ -1,0 +1,126 @@
+// Mục Từ vựng: từ tự thêm, từ theo chủ đề và ba kiểu luyện.
+import { TOPICS, TOPIC_WORDS } from './vocab.js';
+import { WORDS } from './course.js';
+import { cleanWord } from './store.js';
+import { plain, tokens } from './text.js';
+import { dayKey } from './srs.js';
+import { stopAll, noEnglishVoice } from './speech.js';
+import { app, h, button, link, toast, persist, go, say, show, top, slots, finished } from './ui.js';
+import { wordOf, record, shuffle, frame, recallCard, learnWords } from './study.js';
+
+const HOME = '#/tuvung', NEW = 5, ROUND = 10;
+const MODES = { the: 'Lật thẻ', go: 'Nhìn nghĩa, gõ từ', nghe: 'Nghe rồi gõ' };
+const learned = id => Object.hasOwn(app.state.cards, id);
+/** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
+function setOf(key) {
+  const own = app.state.own.map(w => w.id), topic = TOPICS.find(t => t.id === key);
+  if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
+  if (key === 'toi') return { name: 'Từ của tôi', ids: own };
+  if (key === 'bai-hoc') return { name: 'Từ trong bài học', ids: Object.keys(WORDS) };
+  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS)] };
+}
+export function vocabScreen(key, mode) {
+  if (!key) return homeScreen();
+  if (key === 'them') return editScreen(mode);
+  const set = setOf(key);
+  if (!set) return go(HOME);
+  if (mode === 'hoc' && set.topic) return learnScreen(key, set);
+  if (Object.hasOwn(MODES, mode ?? '')) return practiceScreen(key, set, mode);
+  return setScreen(key, set);
+}
+const modeButtons = key => h('div.row', {}, Object.entries(MODES).map(([m, name]) => link(name, `${HOME}/${key}/${m}`, '.btn')));
+const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note), tick && h('i.tick', {}, tick)));
+
+function homeScreen() {
+  const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length;
+  show(top('Từ vựng'), h('div.lesson', {},
+    h('div.row', {}, link('Thêm từ của tôi', `${HOME}/them`, '.btn.main'), all.length > 0 && link('Tìm từ đã học', '#/kho', '.btn')),
+    all.length > 0 && h('section.gap', {}, h('h2.sub', {}, 'Luyện các từ đã học'), modeButtons('tat-ca')),
+    h('ul.list', {}, row(`${HOME}/toi`, 'Từ của tôi', app.state.own.length ? `${app.state.own.length} từ` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
+      row(`${HOME}/bai-hoc`, 'Từ trong bài học', fromLessons ? `Đã học ${fromLessons} từ` : 'Có khi bạn học bài đầu tiên')),
+    h('h2.sub.gap', {}, 'Từ theo chủ đề'),
+    h('ul.list', {}, TOPICS.map(t => { const n = t.words.filter(w => learned(w.id)).length; return row(`${HOME}/${t.id}`, t.name, `Đã học ${n}/${t.words.length} từ`, n === t.words.length && 'Xong'); }))));
+}
+
+function setScreen(key, set) {
+  const known = set.ids.filter(learned), own = key === 'toi', left = set.ids.length - known.length;
+  const shown = set.topic ? set.ids : known;
+  const remove = w => {
+    if (!confirm(`Xóa “${w.word}” khỏi Từ của tôi?`)) return;
+    app.state.own = app.state.own.filter(x => x.id !== w.id); delete app.state.cards[w.id];
+    persist(); app.route();
+  };
+  show(top(set.name, HOME), h('div.lesson', {},
+    own && h('div.row', {}, link('Thêm từ', `${HOME}/them`, '.btn.main')),
+    set.topic && left > 0 && h('div.row', {}, link(`Học ${Math.min(NEW, left)} từ mới`, `${HOME}/${key}/hoc`, '.btn.main')),
+    known.length > 0 && h('section.gap', {}, h('h2.sub', {}, 'Luyện từ đã học'), modeButtons(key)),
+    !shown.length && h('p.gap', {}, own ? 'Chưa có từ nào. Gặp từ hay khi đọc hoặc xem phim thì lưu vào đây.' : 'Học phần “Từ mới” của bài đầu tiên thì từ sẽ hiện ở đây.'),
+    h('ul.bank', {}, shown.map(id => { const w = wordOf(id); return h('li', {},
+      h('p.en', { lang: 'en' }, w.word, set.topic && learned(id) && h('i.tick.inline', { lang: 'vi' }, 'Đã học')), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
+      h('div.row', {}, button('Nghe', () => say(w.en ? `${w.word}. ${plain(w.en)}` : w.word), '.btn', 'play'), own && link('Sửa', `${HOME}/them/${id}`, '.btn'), own && button('Xóa', () => remove(w), '.btn'))); }))));
+}
+
+/* ---------- Thêm và sửa từ ---------- */
+function editScreen(id) {
+  const old = id && app.state.own.find(w => w.id === id);
+  if (id && !old) return go(`${HOME}/toi`);
+  const field = (label, value, max, extra = {}) => { const input = h('input.field', { type: 'text', maxLength: max, value, autocomplete: 'off', ...extra }); return [h('label', {}, label, input), input]; };
+  const [l1, word] = field('Từ hoặc cụm từ tiếng Anh', old?.word ?? '', 60, { autocapitalize: 'none', lang: 'en' });
+  const [l2, vi] = field('Nghĩa tiếng Việt', old?.vi ?? '', 120);
+  const [l3, en] = field('Câu ví dụ (không bắt buộc)', old?.en ?? '', 200, { lang: 'en' });
+  const note = h('p.warn', { role: 'alert', hidden: true });
+  const fail = (text, input) => { note.textContent = text; note.hidden = false; input.focus(); };
+  const submit = e => {
+    e.preventDefault(); note.hidden = true;
+    if (!tokens(word.value).length) return fail('Bạn chưa gõ từ tiếng Anh.', word);
+    if (!vi.value.trim()) return fail('Bạn chưa gõ nghĩa tiếng Việt.', vi);
+    const key = tokens(word.value).join(' ');
+    if (app.state.own.some(w => w.id !== id && tokens(w.word).join(' ') === key)) return fail('Từ này đã có trong Từ của tôi. Bạn có thể vào đó để sửa.', word);
+    if (!old && app.state.own.length >= 2000) return fail('Đã đủ 2.000 từ. Xóa bớt từ cũ để thêm từ mới.', word);
+    const next = old?.id ?? `toi-${Math.max(0, ...app.state.own.map(w => +w.id.slice(4))) + 1}`;
+    const w = cleanWord({ id: next, word: word.value, vi: vi.value, en: en.value });
+    if (!w) return fail('Từ này chưa dùng được. Thử gõ lại.', word);
+    if (old) { app.state.own = app.state.own.map(x => x.id === id ? w : x); persist(); toast('Đã lưu.'); return go(`${HOME}/toi`); }
+    app.state.own.unshift(w); app.state.cards[w.id] = { step: 0, due: dayKey(), lapses: 0 };
+    persist(); toast(`Đã thêm “${w.word}”. Từ này sẽ có trong “Chỉ 5 phút”.`);
+    word.value = vi.value = en.value = ''; word.focus();
+  };
+  show(top(old ? 'Sửa từ' : 'Thêm từ của tôi', old ? `${HOME}/toi` : HOME), h('form.lesson.form', { onsubmit: submit, noValidate: true }, l1, l2, l3,
+    h('p.small', {}, 'Câu ví dụ có chứa đúng từ này thì khi ôn app sẽ khoét chỗ trống cho bạn điền.'), note,
+    h('div.row', {}, h('button.btn.main', { type: 'submit' }, old ? 'Lưu' : 'Thêm từ'), !old && link('Xem Từ của tôi', `${HOME}/toi`, '.btn'))));
+  word.focus({ preventScroll: true });
+}
+
+/* ---------- Học và luyện ---------- */
+function learnScreen(key, set) {
+  const ids = set.ids.filter(id => !learned(id)).slice(0, NEW);
+  if (!ids.length) return go(`${HOME}/${key}`);
+  learnWords(`${HOME}/${key}`, set.name, ids, text => finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', link('Về bản đồ', '#/', '.btn')));
+}
+/** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */
+function choose(ids) {
+  const today = dayKey(), c = app.state.cards, rank = id => c[id].due <= today ? 0 : c[id].lapses ? 1 : 2;
+  return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
+}
+function flashCard(w, done) {
+  const back = h('div.result', { 'aria-live': 'polite', hidden: true }, h('p.vi.big', {}, w.vi), w.en && h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi', {}, w.exVi),
+    h('div.row', {}, button('Nhớ', () => done(true), '.btn.main'), button('Chưa nhớ', () => done(false), '.btn')));
+  const flip = button('Lật thẻ', () => { back.hidden = false; flip.hidden = true; back.querySelector('.btn.main').focus(); }, '.btn.main');
+  return h('div.card', {}, h('div.flash', {}, h('p.en', { lang: 'en' }, w.word), h('div.row', {}, button('Nghe', () => say(w.word), '.btn', 'play'), flip), back));
+}
+function practiceScreen(key, set, mode) {
+  const back = key === 'tat-ca' ? HOME : `${HOME}/${key}`, queue = choose(set.ids).map(id => [id, true]), total = queue.length;
+  if (!total) return go(back);
+  if (mode === 'nghe' && noEnglishVoice()) { toast('Máy chưa có giọng đọc tiếng Anh. Xem cách cài trong Cài đặt.'); return go(back); }
+  let right = 0, seen = 0;
+  const step = () => {
+    stopAll(); app.view++;
+    if (!queue.length) return finished('Xong rồi!', `Nhớ ${right}/${total} từ ngay lần đầu.`, back, 'Quay lại', button('Luyện lượt nữa', () => practiceScreen(key, set, mode), '.btn'));
+    const [id, first] = queue.shift(), w = wordOf(id);
+    if (first) seen++;
+    const done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok) queue.splice(Math.min(2, queue.length), 0, [id, false]); step(); };
+    frame(back, set.name, first ? { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: 'Nghe rồi gõ lại từ.' }[mode] : 'Thử lại từ vừa quên.', first ? `${seen}/${total}` : '',
+      mode === 'the' ? flashCard(w, done) : recallCard(w, done, mode === 'nghe'));
+  };
+  step();
+}

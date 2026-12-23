@@ -131,6 +131,35 @@ const fake = mode => {
   await p.goto(url + '#/them'); await shot(p, 'them'); await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('kiet suc'); assert.equal(await p.locator('.bank li').count(), 1);
   const d = await open('ok', desk, '#/'); await d.waitForTimeout(300); await shot(d, 'ban-do-mt'); await d.goto(url + '#/hoc/mot-ngay/doc'); await d.waitForTimeout(100); await shot(d, 'doc-mt');
   };
-  await Promise.all([course(), full(), noMic(), trouble(), narrow()]);
+  // 6. Từ vựng: thêm, sửa, xóa, học chủ đề, ba kiểu luyện
+  const vocab = async () => {
+  const p = await open('ok', phone), fill = async (w, v, e) => { await p.getByLabel('Từ hoặc cụm từ').fill(w); await p.getByLabel('Nghĩa tiếng Việt').fill(v); await p.getByLabel('Câu ví dụ').fill(e); };
+  await p.getByRole('link', { name: 'Từ vựng' }).click(); await p.getByRole('link', { name: 'Thêm từ của tôi' }).click(); await shot(p, 'them-tu');
+  await tap(p, 'Thêm từ'); await p.getByText('Bạn chưa gõ từ tiếng Anh').waitFor();
+  await fill('cozy', 'ấm cúng', 'What a Cozy little room!'); await p.keyboard.press('Enter'); await p.getByText('Đã thêm “cozy”').waitFor();
+  await fill('Cozy', 'x', ''); await tap(p, 'Thêm từ'); await p.getByText('Từ này đã có').waitFor();
+  await fill('C++ <b>x</b>', 'ngôn ngữ', 'I like C++ <b>x</b> (a lot).'); await tap(p, 'Thêm từ'); await fill('go bananas', 'phát cuồng', 'They went bananas.'); await tap(p, 'Thêm từ');
+  let s = await st(p); assert.equal(s.own.length, 3); assert.equal(Object.keys(s.cards).length, 3);
+  await p.getByRole('link', { name: 'Xem Từ của tôi' }).click(); assert.equal(await p.locator('.bank li').count(), 3); assert.equal(await p.locator('.bank b').count(), 0); assert.equal(await p.locator('.bank mark').first().innerText(), 'C++ <b>x</b>'); await shot(p, 'tu-cua-toi'); await fits(p, 'từ của tôi');
+  p.on('dialog', d => d.accept());
+  await p.locator('.bank li', { hasText: 'C++' }).getByRole('button', { name: 'Xóa' }).click(); assert.equal(await p.locator('.bank li').count(), 2); assert.equal((await st(p)).cards['toi-2'], undefined);
+  await p.locator('.bank li', { hasText: 'cozy' }).getByRole('link', { name: 'Sửa' }).click(); await p.getByLabel('Nghĩa tiếng Việt').fill('ấm áp, dễ chịu'); await tap(p, 'Lưu'); await p.locator('.bank').getByText('ấm áp, dễ chịu').waitFor();
+  // Gõ từ: một đúng, một sai rồi làm lại. Câu ví dụ không chứa đúng từ thì không hiện trước.
+  await p.getByRole('link', { name: 'Nhìn nghĩa, gõ từ' }).click();
+  for (let i = 0, bad = false; i < 3; i++) { const vi = await p.locator('.card > .vi.big').innerText(), own = vi.includes('cuồng'); if (own) assert.equal(await p.getByText('They went').count(), 0); const miss = own && !bad; if (miss) bad = true; await p.locator('.answer input').fill(miss ? 'go banana' : own ? 'go bananas' : 'cozy'); await tap(p, 'Kiểm tra'); await p.locator(miss ? '.bad' : '.good').waitFor(); await tap(p, 'Tiếp'); }
+  await p.getByText('Nhớ 1/2 từ').waitFor();
+  // Học một chủ đề, lật thẻ, nghe rồi gõ
+  await p.goto(url + '#/tuvung/an-uong'); await p.getByRole('link', { name: 'Học 5 từ mới' }).click();
+  const { TOPICS } = await import('../js/vocab.js'), T = TOPICS.find(t => t.id === 'an-uong').words; let n = 0;
+  while (!(await p.getByRole('heading', { name: 'Xong 5 từ' }).count())) { assert.ok(++n <= 10); if (await p.locator('.answer input').count()) { const vi = await p.locator('.card > .vi.big').innerText(); await p.locator('.answer input').fill(T.find(w => w.vi === vi).word); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); } await tap(p, 'Tiếp'); }
+  assert.equal(n, 10); await p.getByRole('link', { name: 'Về bộ từ' }).click(); await p.locator('.tick').first().waitFor(); assert.equal(await p.locator('.tick').count(), 5); await shot(p, 'chu-de');
+  await p.getByRole('link', { name: 'Lật thẻ' }).click(); await shot(p, 'the'); for (let i = 0; i < 5; i++) { assert.equal(await p.locator('.vi.big').isVisible(), false); await tap(p, 'Lật thẻ'); if (!i) await shot(p, 'the-lat'); await tap(p, 'Nhớ'); } await p.getByText('Nhớ 5/5 từ').waitFor();
+  await p.goto(url + '#/tuvung/an-uong/nghe'); await p.locator('.answer input').waitFor(); await shot(p, 'nghe-tu');
+  for (let i = 0; i < 5; i++) { const w = (await p.evaluate(() => __log.filter(x => x.startsWith('say:')).at(-1))).slice(4); assert.equal(await p.locator('.vi.big').count(), 0); await p.locator('.answer input').fill(w); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); await tap(p, 'Tiếp'); } await p.getByText('Nhớ 5/5 từ').waitFor();
+  await p.goto(url + '#/5phut'); await p.locator('.answer input').waitFor(); await p.goto(url + '#/tuvung'); await p.locator('.list').first().waitFor(); await shot(p, 'tu-vung'); await p.goto(url + '#/tuvung/linh-tinh/go'); await p.waitForFunction(() => location.hash === '#/tuvung');
+  await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('am ap'); assert.equal(await p.locator('.bank li').count(), 1);
+  const q = await open('calm', { width: 320, height: 568 }); for (const x of ['', '/them', '/toi', '/bai-hoc', ...TOPICS.flatMap(t => ['/' + t.id, `/${t.id}/hoc`])]) { await q.goto(url + '#/tuvung' + x); await q.locator('.lesson').waitFor(); await fits(q, 'tuvung' + x); }
+  };
+  await Promise.all([vocab(), course(), full(), noMic(), trouble(), narrow()]);
   assert.deepEqual(errors, []); console.log('E2E đạt'); await b.close(); server.close();
 })().catch(e => { console.error(e); process.exit(1); });

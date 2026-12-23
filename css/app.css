@@ -174,3 +174,11 @@ textarea.field{resize:vertical;font-size:18px;line-height:1.6}
  .land h2,.land:nth-child(2) h2{top:20px}
  .land:first-child{margin-top:-1px}
 }
+
+/* Từ vựng */
+.sub{font-size:19px;font-weight:800}
+section.gap{display:grid;gap:12px}
+.form{display:grid;gap:18px}
+.tick.inline{display:inline-block;margin-left:10px;vertical-align:middle}
+.flash{width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:28px 22px;border:2px solid var(--ink);border-radius:24px 24px 24px 4px;background:#fff}
+.flash>.en{font-size:clamp(30px,8vw,40px)}

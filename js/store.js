@@ -1,23 +1,33 @@
 import { LESSONS, PHRASES } from './lessons.js';
 import { UNITS, PARTS, WORDS, TASKS } from './course.js';
+import { TOPIC_WORDS } from './vocab.js';
+import { tokens } from './text.js';
 const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
-const CARDS = new Set([PHRASES, WORDS, TASKS].flatMap(Object.keys));
-export const fresh = () => ({ parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
+const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS].flatMap(Object.keys));
+export const fresh = () => ({ own: [], parts: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null } });
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 
+const line = (x, n) => typeof x === 'string' ? x.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim().slice(0, n) : '';
+/** Từ người học tự thêm. Trả null nếu thiếu từ hoặc nghĩa. */
+export function cleanWord(w) {
+  const out = { id: w?.id, word: line(w?.word, 60), vi: line(w?.vi, 120), en: line(w?.en, 200) };
+  return /^toi-\d{1,6}$/.test(out.id) && tokens(out.word).length && out.vi ? out : null;
+}
 /** Chỉ giữ những gì app hiểu, để file lạ không làm hỏng app. */
 export function clean(raw) {
   const s = fresh(), r = obj(raw), set = obj(r.settings);
   if (int(r.level, 1, 3)) s.level = r.level;
   if (Array.isArray(r.done)) s.done = [...new Set(r.done.filter(id => IDS.has(id)))];
+  const mine = new Set();
+  for (const w of Array.isArray(r.own) ? r.own.slice(0, 2000) : []) { const c = cleanWord(w); if (c && !mine.has(c.id)) { mine.add(c.id); s.own.push(c); } }
   for (const [id, p] of Object.entries(obj(r.parts)))
     if (UNIT_IDS.has(id) && Array.isArray(p)) { const known = PART_IDS.filter(x => p.includes(x)); if (known.length) s.parts[id] = known; }
   for (const [id, t] of Object.entries(obj(r.writing)))
     if (UNIT_IDS.has(id) && typeof t === 'string' && t) s.writing[id] = t.slice(0, 3000);
   for (const [id, c] of Object.entries(obj(r.cards)))
-    if (CARDS.has(id) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
+    if ((CARDS.has(id) || mine.has(id)) && int(c?.step, 0, 4) && /^\d{4}-\d\d-\d\d$/.test(c.due)) s.cards[id] = { step: c.step, due: c.due, lapses: int(c.lapses, 0, 1e6) ? c.lapses : 0 };
   for (const [id, p] of Object.entries(obj(r.progress)))
     if (IDS.has(id) && int(p?.step, 0, 3) && int(p.index, 0, p.step === 3 ? 1 : 4)) s.progress[id] = { step: p.step, index: p.index };
   for (const [id, m] of Object.entries(obj(r.mine)))
