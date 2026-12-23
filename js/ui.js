@@ -53,6 +53,21 @@ function track(count) {
 export const top = (text, back = '#/', count) => h('header.bar', {}, h('div.bar-in', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(text)), track(count));
 /** Khung chung: tên phần, hướng dẫn, số thứ tự. u là đường quay lại, một bài trong khóa, hoặc null. */
 export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
+/**
+ * Màn tập trung: cảnh làng giấy phía sau, một thẻ giấy ở giữa, nút nằm ở đáy.
+ * count như “3/5”; chuỗi rỗng thì giữ vạch cũ. tag: nhãn dán ở mép thẻ. bar: hàng nút, bỏ trống nếu nút nằm trong thẻ.
+ */
+let kept = {};
+export function stage({ u, name, guide, count, tag }, card, bar) {
+  const m = /(\d+)\/(\d+)/.exec(count), key = location.hash, at = m ? [+m[1], +m[2]] : kept.key === key ? kept.at : null;
+  kept = { key, at };
+  const line = at && (at[1] <= 10 ? Array.from({ length: at[1] }, (_, i) => h('i' + (i + 1 < at[0] ? '.xong' : i + 1 === at[0] ? '.dang' : ''))) : h('i', {}, h('u', { style: `width:${Math.max((at[0] - 1) / at[1] * 100, 2)}%` })));
+  card.classList.add('the'); if (tag) card.prepend(h('p.nhan', {}, tag));
+  show(h('div.man', {}, h('header.dau', {}, h('a.back', { href: typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', 'aria-label': 'Quay lại', html: ICON.back }), title(name, '.sr'), h('div.vach', { 'aria-hidden': 'true' }, line), m && h('b', {}, h('span.sr', {}, 'Mục '), m[0])),
+    h('p.sr', {}, guide), h('div.giua', {}, h('img.meo', { src: 'hinh/meo.webp', alt: '', width: 390, height: 334, onerror: e => { e.target.hidden = true; } }), h('div.chop', {}, card)), bar));
+}
+/** Từ, phiên âm và nút nghe nằm cùng hàng. */
+export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h('p.en.tu', { lang: 'en' }, word), ipa), h('button.nghe', { type: 'button', onclick: listen, 'aria-label': `Nghe “${word}”`, html: ICON.play }));
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
 /** Màn hình báo xong. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. */

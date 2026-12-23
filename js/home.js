@@ -1,5 +1,5 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { app, h, link, button, iconButton, go, say, show, title, top, finished, persist, frame, failedScreen } from './ui.js';
+import { app, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen } from './ui.js';
 import { cat, HOME_ART } from './art.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
@@ -92,8 +92,8 @@ export function siftScreen(set, back) {
     }
     const w = levelWord(queue[i]), meaning = h('p.vi.big.mean', { hidden: true }, w.vi);
     const peek = button('Xem nghĩa', () => { meaning.hidden = false; peek.hidden = true; }, '.text');
-    frame(back, set.name, 'Bạn biết từ này chưa?', `${i + 1}/${total}`, h('div.card', {}, h('div.flash.sift', {}, h('div.word-row', {}, h('div', {}, h('p.en', { lang: 'en' }, w.word), ipaLine(w)), iconButton(`Nghe “${w.word}”`, () => say(w.word), 'play')), meaning, peek),
-      h('div.pair', {}, button('Chưa biết', () => choose(w.id, false), '.btn'), button('Biết rồi', () => choose(w.id, true), '.btn.main')), undoButton('.text')));
+    stage({ u: back, name: set.name, guide: 'Bạn biết từ này chưa?', count: `${i + 1}/${total}` }, h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), meaning, peek),
+      h('div.nut', {}, undoButton('.text'), button('Chưa biết', () => choose(w.id, false), '.btn'), button('Biết rồi', () => choose(w.id, true), '.btn.main')));
   };
   step();
 }

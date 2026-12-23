@@ -41,10 +41,13 @@ Trên điện thoại 375px, nút chính phải thấy được mà không cần
 ## 2. UI
 
 ### Chất liệu
-- Hình là **ảnh dựng 3D từ mô hình giấy**, nằm trong `hinh/`. Không vẽ lại bằng SVG hay CSS, vì sẽ trở về kiểu vector phẳng.
+- Hình là **ảnh dựng 3D từ mô hình giấy**, nằm trong `hinh/`. Không vẽ lại bằng SVG hay CSS, vì sẽ trở về kiểu vector phẳng. Hình mới thì dựng bằng `nguon/lang-giay.py`, cùng đèn với mèo, và phải nhận ra được ở 64px.
+- Màn chưa có mẫu thì tự thiết kế, lấy `mau-on-tu/` làm chuẩn chất lượng. Mẫu đã duyệt nằm trong `mau/`.
 - Chữ luôn là chữ HTML đặt trên ảnh giấy, không nằm trong ảnh.
 - Giấy có vân dùng cho: cảnh trang chính, thẻ từ, nút chính, màn hình hoàn thành.
-- Thẻ giấy phải giãn theo chữ, góc và khuy giữ nguyên. Không dùng thẻ cỡ cố định như bản mẫu, vì cụm dài kèm câu ví dụ sẽ tràn.
+- Giấy là màu phẳng cộng `van-giay.webp` lặp lại 240px. Không kéo giãn ảnh thẻ hay ảnh nút, vì vân sẽ bẩn và nút bị méo.
+- Mỗi màn chỉ một thứ to nhất. Màn tập trung (ôn, học từ mới) dùng nền cảnh mờ, nút ở đáy, một con mèo; danh sách và bài đọc dùng nền kem phẳng.
+- Thẻ giấy phải giãn theo chữ. Không dùng thẻ cỡ cố định như bản mẫu, vì cụm dài kèm câu ví dụ sẽ tràn.
 - Danh sách, bảng, ô nhập và phần đọc dài dùng nền phẳng màu kem, không vân.
 - Mỗi màn hình một con mèo.
 
@@ -73,7 +76,7 @@ Chữ thường phải đạt tương phản ít nhất 4.5:1. Chữ kem #FFF3DA
 ## 3. Kỹ thuật
 - Không đổi khóa `meo-tap-noi` hay cấu trúc `localStorage`.
 - CSP hiện chỉ cho tài nguyên từ chính web, và chặn script lẫn thẻ style viết trong HTML. Bản mẫu có cả hai và tải font từ Google, nên đừng chép nguyên; tách CSS, JS ra file và dùng font trong `font/`.
-- Font, `card.webp`, `btn.webp` thêm vào `FILES` trong `sw.js` và tăng số phiên bản cache.
+- Font, `nen.webp`, `meo.webp`, `van-giay.webp` thêm vào `FILES` trong `sw.js` và tăng số phiên bản cache.
 - Điện thoại chỉ tải `tall.webp`, máy tính chỉ tải `wide.webp`. Vì vậy không đưa hai ảnh này vào `FILES`; máy dùng ảnh nào thì lưu sẵn ảnh đó để xem khi mất mạng.
 - Không thêm thư viện.
 - `nguon/lang-giay.py` là mã dựng cảnh bằng Blender, chỉ dùng khi cần xuất hình mới. Không đưa vào web.
@@ -88,7 +91,7 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 5. Chủ đề, bậc, tra từ.
 6. Các trang còn lại.
 
-20 hình chủ đề bằng giấy chưa có. Tạm giữ icon hiện tại, không tự vẽ thay thế.
+20 hình chủ đề bằng giấy: đã duyệt tô phở và xe máy, còn 18 hình, làm mỗi đợt 6 hình. Đủ 20 hình mới đưa màn chọn chủ đề vào app; trước đó giữ icon hiện tại.
 
 ## 5. Coi là xong khi
 - [ ] Từ trang chính tới từ đầu tiên cần ôn chỉ mất một lần bấm.

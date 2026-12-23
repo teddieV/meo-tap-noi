@@ -7,8 +7,8 @@ import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { ipaLine, meaningHints, findIpa, addOwn } from './look.js';
-import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, frame } from './ui.js';
-import { wordOf, record, shuffle, recallCard, learnWords } from './study.js';
+import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead } from './ui.js';
+import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
 import { byLevel, packsOf, isLevelId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
@@ -112,10 +112,13 @@ function choose(ids) {
   return shuffle(ids.filter(learned)).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function flashCard(w, done) {
-  const back = h('div.result', { 'aria-live': 'polite', hidden: true }, ipaLine(w), h('p.vi.big.mean', {}, w.vi), w.en && h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi', {}, w.exVi),
-    h('div.row', {}, button('Nhớ', () => done(true), '.btn.main'), button('Chưa nhớ', () => done(false), '.btn')));
-  const flip = button('Lật thẻ', () => { back.hidden = false; flip.hidden = true; back.querySelector('.btn.main').focus(); }, '.btn.main');
-  return h('div.card', {}, h('div.flash', {}, h('p.en', { lang: 'en' }, w.word), h('div.row', {}, button('Nghe', () => say(w.word), '.btn', 'play'), flip), back));
+  const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word))), bar = h('div.nut');
+  bar.append(button('Lật thẻ', () => {
+    card.classList.remove('truoc'); card.replaceChildren(...openCard(w).childNodes);
+    bar.replaceChildren(button('Chưa nhớ', () => done(false), '.btn'), button('Nhớ', () => done(true), '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
+  }, '.btn.main'));
+  setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);
+  return [card, bar];
 }
 function practiceScreen(key, set, mode) {
   const back = key === 'tat-ca' ? HOME : `${HOME}/${key}`, queue = choose(set.ids).map(id => [id, true]), total = queue.length;
@@ -128,8 +131,8 @@ function practiceScreen(key, set, mode) {
     const [id, first] = queue.shift(), w = wordOf(id);
     if (first) seen++;
     const done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok) queue.splice(Math.min(2, queue.length), 0, [id, false]); step(); };
-    frame(back, set.name, first ? { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: 'Nghe rồi gõ lại từ.' }[mode] : 'Thử lại từ vừa quên.', first ? `${seen}/${total}` : '',
-      mode === 'the' ? flashCard(w, done) : recallCard(w, done, mode === 'nghe'));
+    stage({ u: back, name: set.name, guide: { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: 'Nghe rồi gõ lại từ.' }[mode], count: first ? `${seen}/${total}` : '', tag: !first && 'Thử lại từ vừa quên' },
+      ...(mode === 'the' ? flashCard(w, done) : recallCard(w, done, mode === 'nghe')));
   };
   step();
 }
