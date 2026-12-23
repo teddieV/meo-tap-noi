@@ -47,3 +47,8 @@ test('nhận ra chữ tiếng Việt có dấu', async () => {
   for (const w of ['chạy', 'bàn', 'đi', 'xin chào', 'ăn', 'nước', 'bán', 'cà phê', 'chạy'.normalize('NFD')]) assert.ok(isVietnamese(w), w);
   for (const w of ['get', 'café', 'naïve', 'jalapeño', 'fiancée', "it's", 'well-known', 'à la carte', '']) assert.ok(!isVietnamese(w), w);
 });
+test('bậc A1: đủ phiên âm, tối đa 3 nghĩa, khóa từ giữ nguyên', () => {
+  const a1 = LIST.trim().split('\n').map(r => r.split('\t')).filter(r => r[0] === 'A1'); assert.equal(a1.length, 921);
+  for (const [, word, ipa, , vi] of a1) { assert.ok(ipa, 'thiếu phiên âm: ' + word); assert.ok(vi.split(';').length <= 3, word); }
+  const get = w => a1.find(r => r[1] === w); assert.equal(get('wind')[2], 'wɪnd'); assert.match(get('still')[4], /^vẫn/); useLevels(LIST); assert.ok(levelWord('bac-miss')); assert.ok(levelWord('bac-may'));
+});

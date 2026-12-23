@@ -44,6 +44,12 @@ for lv in ('A1', 'A2', 'B1', 'B2', 'C1', 'C2'):
         w, vi = item.split('=', 1)
         own[(lv, w.lower())] = vi
 
+fix = {}
+for line in (ROOT / 'scripts/bac/sua.txt').read_text('utf8').splitlines():
+    if line and not line.startswith('#'):
+        w, p, i = line.split('|')
+        fix[w.lower()] = (w, p, i)
+
 out, seen, used = defaultdict(list), set(), set()
 for r in rows:
     word = r['headword'].split('/')[0].strip()
@@ -57,7 +63,8 @@ for r in rows:
     else:
         vi = common.get(key, {}).get(pos)
     if vi:
-        out[lv].append((word, ipa.get(key, ''), pos, vi))
+        name, p, i = fix.get(key, (word, '', ''))
+        out[lv].append((name, i or ipa.get(key, ''), p or pos, vi))
 
 lines = []
 for lv in sorted(out):

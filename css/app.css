@@ -446,11 +446,14 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 .packs .full a{background:none}.packs .full small{color:var(--leaf)}
 .packs .dang a{box-shadow:0 0 0 2px var(--leaf)}
 @media(min-width:760px){.ladder{grid-template-columns:1fr 1fr}}
+.cach{gap:8px}.cach .btn{flex:1 0 auto;padding-inline:8px;font-size:17px}
+.tick.biet{background:none;box-shadow:inset 0 0 0 1.5px var(--leaf);color:var(--leaf)}
 /* Danh sách từ trong một bộ: ô kem phẳng, gọn để lướt nhanh */
 .duoi .bank{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px}
 .duoi .bank li{grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border:0;border-radius:8px;background:#FFF6E0;box-shadow:0 0 0 1px var(--line)}
 .duoi .bank b.en{font:800 21px/1.25 var(--display);overflow-wrap:anywhere}.duoi .bank .ipa{font-size:15px;white-space:nowrap}.duoi .bank .vi{margin-top:4px;font-size:16px}.duoi .bank .tick{margin:0;padding:1px 8px;border-radius:5px;font-size:13px}.duoi .bank .row{gap:14px}.duoi .bank .text{min-width:44px}
 .duoi:empty{display:none}.chon:has(.duoi:empty){grid-template-columns:1fr}.chon:has(.duoi:empty) .canh{min-height:100dvh}
+.chon:has(.duoi:empty) .canh::before{background-image:linear-gradient(#0D2D3340,#0D2D3300 22%,#0D2D3338 60%,#0D2D3366),url(../hinh/nen.webp);background-size:100% 100%,cover;background-position:0 0,32% 0}
 .packs a{align-content:start;grid-template-rows:auto 1fr auto}
 /* Ô giấy ghi tên bậc, thay cho hình chủ đề */
 .chon .the .code{width:88px;height:88px;border-radius:5px;rotate:-3deg;background:url(../hinh/van-giay.webp) 0 0/240px,#235A52;box-shadow:inset 0 1px 0 #ffffff59,0 2px 3px #0005,0 6px 10px #0003;color:#FFF3DA;font:800 42px/1 var(--display)}

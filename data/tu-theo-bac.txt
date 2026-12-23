@@ -10,12 +10,12 @@ A1	not	nɑt	r	không
 A1	by	baɪ	p	bởi; bằng; trước (thời điểm)
 A1	but	bʌt	c	nhưng
 A1	from	frʌm	p	từ
-A1	have to	hæv tə	v	phải
+A1	have to	ˈhæf tə	v	phải
 A1	my	maɪ	o	của tôi
 A1	or	ɔr	c	hoặc
 A1	we	wi	o	chúng tôi, chúng ta
 A1	your	jɔr	o	của bạn
-A1	his		o	của anh ấy
+A1	his	hɪz	o	của anh ấy
 A1	they	ðeɪ	o	họ, chúng nó
 A1	me	mi	o	tôi (tân ngữ)
 A1	if	ɪf	c	nếu
@@ -24,14 +24,14 @@ A1	will	wɪl	v	sẽ
 A1	just	dʒʌst	r	chỉ; vừa mới
 A1	out	aʊt	r	ra ngoài, ở ngoài
 A1	what	wʌt	o	cái gì
-A1	when	wen	r	khi nào
+A1	when	wen	r	khi nào; khi
 A1	no	noʊ	r	không
 A1	who	hu	o	ai
 A1	their	ðer	o	của họ
-A1	there	ðer	r	ở đó; có (there is, there are)
+A1	there	ðer	r	ở đó; có (đi với is, are)
 A1	her	hər	o	cô ấy (tân ngữ); của cô ấy
 A1	which	hwɪtʃ	o	cái nào; mà
-A1	time	taɪm	n	thời gian; lần
+A1	time	taɪm	n	thời gian; giờ; lần
 A1	get	get	v	có được, nhận được; trở nên; đến nơi
 A1	would	wʊd	v	sẽ (giả định, hoặc hỏi lịch sự)
 A1	she	ʃi	o	cô ấy, bà ấy
@@ -47,10 +47,10 @@ A1	its	ɪts	o	của nó
 A1	our	ɑr	o	của chúng tôi, của chúng ta
 A1	than	ðən	c	hơn (so sánh)
 A1	good	gʊd	a	tốt, giỏi, ngon
-A1	only	ˈoʊnli	a	duy nhất
+A1	only	ˈoʊnli	r	chỉ; duy nhất
 A1	first	fɜrst	a	đầu tiên, thứ nhất
 A1	him	hɪm	o	anh ấy (tân ngữ)
-A1	into	ɪntə	p	vào trong
+A1	into	ˈɪntu	p	vào trong
 A1	know	noʊ	v	biết
 A1	see	si	v	nhìn thấy; gặp; hiểu
 A1	two	tu	m	số hai
@@ -61,42 +61,42 @@ A1	could	kʊd	v	có thể (quá khứ của can, hoặc hỏi lịch sự)
 A1	these	ðiz	o	những cái này
 A1	us	ʌs	o	chúng tôi, chúng ta (tân ngữ)
 A1	because	bɪˈkɑz	c	bởi vì
-A1	well	wel	a	khỏe
+A1	well	wel	r	tốt, giỏi; khỏe
 A1	way	weɪ	n	cách; đường đi
-A1	much	mʌtʃ	r	nhiều
+A1	much	mʌtʃ	r	nhiều (thứ không đếm được)
 A1	where	wer	r	ở đâu
 A1	should	ʃʊd	v	nên
-A1	may	meɪ	v	có thể, có lẽ
+A1	may	meɪ	v	có thể, có lẽ; tháng Năm (viết hoa)
 A1	here	hir	r	ở đây
 A1	need	nid	v	cần
 A1	really	ˈrili	r	thật sự, rất
-A1	right	raɪt	a	đúng; bên phải
-A1	work	wɜrk	n	công việc
+A1	right	raɪt	a	đúng; bên phải; quyền
+A1	work	wɜrk	v	làm việc; công việc; hoạt động (máy)
 A1	year	jɪr	n	năm
 A1	day	deɪ	n	ngày
 A1	too	tu	r	cũng; quá
 A1	before	bɪˈfɔr	r	trước, trước khi
 A1	why	hwaɪ	r	tại sao, vì sao
-A1	still	stɪl	a	đứng yên, tĩnh lặng
+A1	still	stɪl	r	vẫn, vẫn còn; đứng yên
 A1	many	ˈmeni	o	nhiều (vật đếm được)
 A1	never	ˈnevər	r	không bao giờ
 A1	those	ðoʊz	o	những cái kia
 A1	life	laɪf	n	cuộc sống
 A1	world	wɜrld	n	thế giới
 A1	great	greɪt	a	tuyệt vời; to lớn
-A1	all right	ɔl raɪt	a	ổn, được
+A1	all right	ˌɔl ˈraɪt	a	ổn, được
 A1	best	best	a	tốt nhất
-A1	love	lʌv	n	tình yêu
+A1	love	lʌv	v	yêu, rất thích; tình yêu
 A1	man	mæn	n	người đàn ông
 A1	long	lɔŋ	a	dài; lâu
-A1	look	lʊk	n	cái nhìn; vẻ ngoài
+A1	look	lʊk	v	nhìn; trông có vẻ; vẻ ngoài
 A1	something	ˈsʌmθɪŋ	o	điều gì đó, thứ gì đó
 A1	same	seɪm	a	giống nhau, cùng
 A1	both	boʊθ	r	cả hai
 A1	every	ˈevri	o	mỗi, mọi
 A1	come	kʌm	v	đến, tới
 A1	three	θri	m	số ba
-A1	between	bɪtˈwin	p	giữa (hai thứ)
+A1	between	bɪˈtwin	p	giữa (hai thứ)
 A1	always	ˈɔlweɪz	r	luôn luôn
 A1	better	ˈbetər	a	tốt hơn
 A1	find	faɪnd	v	tìm thấy
@@ -104,7 +104,7 @@ A1	high	haɪ	a	cao
 A1	little	ˈlɪtəl	a	nhỏ; ít
 A1	old	oʊld	a	già, cũ
 A1	another	əˈnʌðər	o	một cái khác, thêm một
-A1	own	oʊn	a	của riêng mình
+A1	own	oʊn	a	của riêng mình; sở hữu
 A1	under	ˈʌndər	p	bên dưới
 A1	game	geɪm	n	trò chơi; trận đấu
 A1	thing	θɪŋ	n	thứ, điều, việc
@@ -114,7 +114,7 @@ A1	place	pleɪs	n	nơi, chỗ
 A1	school	skul	n	trường học
 A1	again	əˈgen	r	lại, lần nữa
 A1	each	itʃ	o	mỗi
-A1	Mr.		n	ông, anh (trước họ)
+A1	Mr.	ˈmɪstər	n	ông, anh (trước họ)
 A1	end	end	n	phần cuối, kết thúc
 A1	must	mʌst	v	phải
 A1	big	bɪg	a	to, lớn
@@ -126,7 +126,7 @@ A1	please	pliz	r	làm ơn
 A1	put	pʊt	v	đặt, để
 A1	money	ˈmʌni	n	tiền
 A1	free	fri	a	miễn phí; rảnh; tự do
-A1	second	ˈsekənd	a	thứ hai
+A1	second	ˈsekənd	a	thứ hai; giây
 A1	someone	ˈsʌmwən	o	ai đó
 A1	away	əˈweɪ	r	xa, đi khỏi
 A1	left	left	a	bên trái; còn lại
@@ -134,13 +134,13 @@ A1	number	ˈnʌmbər	n	số, con số
 A1	city	ˈsɪti	n	thành phố
 A1	name	neɪm	n	tên
 A1	night	naɪt	n	ban đêm
-A1	play	pleɪ	n	vở kịch
+A1	play	pleɪ	v	chơi; bật (nhạc); vở kịch
 A1	let	let	v	để, cho phép
 A1	real	ril	a	thật
 A1	different	ˈdɪfrənt	a	khác
 A1	group	grup	n	nhóm
 A1	business	ˈbɪznəs	n	việc kinh doanh; công ty
-A1	care	ker	n	sự chăm sóc
+A1	care	ker	n	sự chăm sóc; quan tâm, để ý
 A1	each other	itʃ ˈʌðər	o	lẫn nhau
 A1	week	wik	n	tuần
 A1	already	ɔlˈredi	r	đã, rồi
@@ -149,32 +149,32 @@ A1	case	keɪs	n	trường hợp; vụ việc
 A1	nothing	ˈnʌθɪŋ	o	không có gì
 A1	person	ˈpɜrsən	n	người
 A1	today	təˈdeɪ	r	hôm nay
-A1	change	tʃeɪndʒ	n	sự thay đổi; tiền lẻ
+A1	change	tʃeɪndʒ	v	thay đổi; sự thay đổi; tiền lẻ
 A1	everything	ˈevriθɪŋ	o	mọi thứ
 A1	full	fʊl	a	đầy; no
-A1	point	pɔɪnt	n	điểm; ý chính
+A1	point	pɔɪnt	n	điểm; ý chính; chỉ vào
 A1	read	rid	v	đọc
 A1	yet	jet	r	chưa (câu phủ định, câu hỏi)
 A1	bad	bæd	a	xấu, tệ, dở
 A1	four	fɔr	m	số bốn
-A1	hard	hɑrd	a	khó; cứng
-A1	once	wʌns	r	một lần; đã từng
+A1	hard	hɑrd	a	khó; cứng; chăm chỉ
+A1	once	wʌns	r	một lần; đã từng; một khi
 A1	tell	tel	v	kể, bảo
 A1	music	ˈmjuzɪk	n	âm nhạc
 A1	water	ˈwɔtər	n	nước
 A1	believe	bɪˈliv	v	tin; cho rằng
-A1	call	kɔl	n	cuộc gọi
+A1	call	kɔl	v	gọi, gọi điện; cuộc gọi
 A1	head	hed	n	đầu; người đứng đầu
 A1	small	smɔl	a	nhỏ
 A1	white	hwaɪt	a	trắng
-A1	job	dʒoʊb	n	công việc
+A1	job	dʒɑb	n	công việc
 A1	side	saɪd	n	bên, phía
 A1	yes	jes	r	vâng, có
-A1	good night		i	chúc ngủ ngon
+A1	good night	ˌgʊd ˈnaɪt	i	chúc ngủ ngon
 A1	line	laɪn	n	đường kẻ; hàng người
-A1	order	ˈɔrdər	n	đơn hàng; thứ tự
+A1	order	ˈɔrdər	v	gọi món, đặt hàng; đơn hàng; thứ tự
 A1	party	ˈpɑrti	n	bữa tiệc; đảng
-A1	open	ˈoʊpən	a	mở, đang mở cửa
+A1	open	ˈoʊpən	v	mở; đang mở cửa
 A1	thank	θæŋk	v	cảm ơn
 A1	everyone	ˈevriwən	o	mọi người
 A1	black	blæk	a	màu đen
@@ -182,33 +182,33 @@ A1	following	ˈfɑloʊɪŋ	a	tiếp theo, sau đây
 A1	together	təˈgeðər	r	cùng nhau
 A1	war	wɔr	n	chiến tranh
 A1	car	kɑr	n	ô tô
-A1	face	feɪs	n	khuôn mặt
+A1	face	feɪs	n	khuôn mặt; đối mặt
 A1	five	faɪv	m	số năm
 A1	maybe	ˈmeɪbi	r	có lẽ
 A1	story	ˈstɔri	n	câu chuyện
-A1	course	kɔrs	n	khóa học; món ăn
+A1	course	kɔrs	n	khóa học; món (trong bữa ăn); tất nhiên (đi với of)
 A1	health	helθ	n	sức khỏe
-A1	hope	hoʊp	n	niềm hy vọng
+A1	hope	hoʊp	v	hy vọng, mong; niềm hy vọng
 A1	important	ɪmˈpɔrtənt	a	quan trọng
 A1	news	njuz	n	tin tức
-A1	book	bʊk	n	sách
+A1	book	bʊk	n	sách; đặt trước (vé, phòng)
 A1	information	ɪnfərˈmeɪʃən	n	thông tin
-A1	post	poʊst	n	thư từ, bưu điện; bài đăng
-A1	thanks	θæŋks	n	lời cảm ơn
+A1	post	poʊst	v	đăng (bài); bài đăng; thư từ, bưu điện
+A1	thanks	θæŋks	i	cảm ơn (cách nói thân mật)
 A1	video	ˈvɪdioʊ	n	video, đoạn phim
 A1	young	jʌŋ	a	trẻ
 A1	ago	əˈgoʊ	r	cách đây, trước
-A1	last name		n	họ (trong họ tên)
+A1	last name	ˈlæst neɪm	n	họ (trong họ tên)
 A1	social	ˈsoʊʃəl	a	thuộc xã hội
 A1	hand	hænd	n	bàn tay
-A1	mind	maɪnd	n	tâm trí, đầu óc
+A1	mind	maɪnd	n	tâm trí, đầu óc; phiền, ngại
 A1	often	ˈɔfən	r	thường, hay
 A1	become	bɪˈkʌm	v	trở thành
 A1	body	ˈbɑdi	n	cơ thể
 A1	food	fud	n	thức ăn
 A1	guy	gaɪ	n	anh chàng, gã
 A1	office	ˈɔfɪs	n	văn phòng
-A1	pay	peɪ	n	tiền lương
+A1	pay	peɪ	v	trả tiền; tiền lương
 A1	problem	ˈprɑbləm	n	vấn đề, rắc rối
 A1	true	tru	a	đúng, thật
 A1	almost	ˈɔlmoʊst	r	gần như, suýt
@@ -219,25 +219,25 @@ A1	wrong	rɔŋ	a	sai
 A1	along	əˈlɔŋ	r	dọc theo
 A1	anyone	ˈeniwən	o	bất kỳ ai; ai đó
 A1	else	els	r	khác, nữa
-A1	girl	gɜrl	n	cô gái
-A1	matter	ˈmætər	n	vấn đề, chuyện
-A1	pretty	ˈprɪti	a	xinh
+A1	girl	gɜrl	n	cô gái, bé gái
+A1	matter	ˈmætər	n	vấn đề, chuyện; quan trọng
+A1	pretty	ˈprɪti	r	khá (mức độ); xinh
 A1	remember	rɪˈmembər	v	nhớ
 A1	friend	frend	n	bạn
 A1	nice	naɪs	a	tốt, đẹp, dễ chịu
 A1	class	klæs	n	lớp học; giờ học
-A1	close	kloʊz	a	gần; thân thiết
+A1	close	kloʊs	a	gần; thân thiết; đóng (đọc /kloʊz/)
 A1	idea	aɪˈdiə	n	ý tưởng
-A1	due	dju	a	đến hạn; do, vì (due to)
+A1	due	dju	a	đến hạn; do, vì (đi với to)
 A1	happy	ˈhæpi	a	vui, hạnh phúc
 A1	question	ˈkwestʃən	n	câu hỏi
 A1	woman	ˈwʊmən	n	phụ nữ
 A1	ask	æsk	v	hỏi; nhờ, yêu cầu
 A1	late	leɪt	a	muộn, trễ
 A1	special	ˈspeʃəl	a	đặc biệt
-A1	watch	wɑtʃ	n	đồng hồ đeo tay
-A1	either	ˈaɪðər	r	cũng không (trong câu phủ định)
-A1	light	laɪt	a	nhẹ; nhạt màu
+A1	watch	wɑtʃ	v	xem; đồng hồ đeo tay
+A1	either	ˈaɪðər	o	một trong hai; cũng không (trong câu phủ định)
+A1	light	laɪt	n	ánh sáng, đèn; nhẹ; nhạt màu
 A1	morning	ˈmɔrnɪŋ	n	buổi sáng
 A1	short	ʃɔrt	a	ngắn; thấp
 A1	age	eɪdʒ	n	tuổi; thời đại
@@ -245,10 +245,10 @@ A1	buy	baɪ	v	mua
 A1	reason	ˈrizən	n	lý do
 A1	red	red	a	màu đỏ
 A1	soon	sun	r	sớm, chẳng bao lâu
-A1	turn	tɜrn	n	lượt
+A1	turn	tɜrn	v	rẽ, quay; bật, tắt (đi với on, off); lượt
 A1	form	fɔrm	n	mẫu đơn; hình dạng
 A1	heart	hɑrt	n	trái tim
-A1	yourself	ˈjɔrself	o	chính bạn, tự bạn
+A1	yourself	jɔrˈself	o	chính bạn, tự bạn
 A1	child	tʃaɪld	n	đứa trẻ; con
 A1	fire	faɪər	n	lửa; vụ cháy
 A1	fun	fʌn	a	vui
@@ -258,7 +258,7 @@ A1	art	ɑrt	n	nghệ thuật
 A1	behind	bɪˈhaɪnd	r	phía sau
 A1	building	ˈbɪldɪŋ	n	tòa nhà
 A1	easy	ˈizi	a	dễ
-A1	plan	plæn	n	kế hoạch
+A1	plan	plæn	n	kế hoạch; lên kế hoạch, dự định
 A1	six	sɪks	m	số sáu
 A1	front	frʌnt	a	phía trước
 A1	list	lɪst	n	danh sách
@@ -270,10 +270,10 @@ A1	college	ˈkɑlɪdʒ	n	trường cao đẳng, đại học
 A1	example	ɪgˈzæmpəl	n	ví dụ
 A1	meet	mit	v	gặp
 A1	program	ˈproʊgræm	n	chương trình
-A1	type	taɪp	n	loại, kiểu
+A1	type	taɪp	n	loại, kiểu; gõ phím
 A1	baby	ˈbeɪbi	n	em bé
 A1	father	ˈfɑðər	n	bố, cha
-A1	good morning		i	chào buổi sáng
+A1	good morning	ˌgʊd ˈmɔrnɪŋ	i	chào buổi sáng
 A1	March	mɑrtʃ	n	tháng Ba; cuộc diễu hành
 A1	song	sɔŋ	n	bài hát
 A1	word	wɜrd	n	từ; lời nói
@@ -285,7 +285,7 @@ A1	field	fild	n	cánh đồng; lĩnh vực
 A1	moment	ˈmoʊmənt	n	lúc, khoảnh khắc
 A1	mother	ˈmʌðər	n	mẹ
 A1	town	taʊn	n	thị trấn
-A1	fight	faɪt	n	trận đánh, cuộc cãi nhau
+A1	fight	faɪt	v	đánh nhau, chiến đấu; trận đánh, cuộc cãi nhau
 A1	fine	faɪn	a	ổn, tốt
 A1	hear	hir	v	nghe thấy
 A1	price	praɪs	n	giá
@@ -293,17 +293,17 @@ A1	summer	ˈsʌmər	n	mùa hè
 A1	wife	waɪf	n	vợ
 A1	beautiful	ˈbjutəfəl	a	đẹp
 A1	date	deɪt	n	ngày tháng; buổi hẹn hò
-A1	Miss	mɪs	n	cô (trước tên phụ nữ chưa chồng)
+A1	miss	mɪs	v	nhớ (ai đó); lỡ, bỏ lỡ; cô (trước tên)
 A1	site	saɪt	n	địa điểm; trang web
 A1	strong	strɔŋ	a	mạnh, khỏe
 A1	June	dʒun	n	tháng Sáu
 A1	period	ˈpɪriəd	n	khoảng thời gian
 A1	club	klʌb	n	câu lạc bộ
-A1	personal	ˈpɜrsɪnəl	a	cá nhân, riêng tư
-A1	TV	ˈtiˈvi	n	tivi
+A1	personal	ˈpɜrsənəl	a	cá nhân, riêng tư
+A1	TV	ˌtiˈvi	n	tivi
 A1	April	ˈeɪprəl	n	tháng Tư
 A1	happen	ˈhæpən	v	xảy ra
-A1	player	pleɪər	n	người chơi, cầu thủ
+A1	player	ˈpleɪər	n	người chơi, cầu thủ
 A1	star	stɑr	n	ngôi sao
 A1	test	test	n	bài kiểm tra
 A1	event	ɪˈvent	n	sự kiện
@@ -311,11 +311,11 @@ A1	hour	aʊər	n	giờ
 A1	middle	ˈmɪdəl	a	ở giữa
 A1	result	rɪˈzʌlt	n	kết quả
 A1	sorry	ˈsɑri	a	xin lỗi; lấy làm tiếc
-A1	wish	wɪʃ	n	điều ước
-A1	answer	ˈænsər	n	câu trả lời
+A1	wish	wɪʃ	v	ước, mong; điều ước
+A1	answer	ˈænsər	v	trả lời; câu trả lời
 A1	boy	bɔɪ	n	cậu bé, con trai
 A1	design	dɪˈzaɪn	n	thiết kế
-A1	gold	goʊld	a	bằng vàng
+A1	gold	goʊld	n	vàng (kim loại); bằng vàng
 A1	July	dʒuˈlaɪ	n	tháng Bảy
 A1	king	kɪŋ	n	vua
 A1	learn	lɜrn	v	học
@@ -323,7 +323,7 @@ A1	bank	bæŋk	n	ngân hàng; bờ sông
 A1	church	tʃɜrtʃ	n	nhà thờ
 A1	hot	hɑt	a	nóng; cay
 A1	movie	ˈmuvi	n	phim
-A1	park	pɑrk	n	công viên
+A1	park	pɑrk	n	công viên; đỗ xe
 A1	role	roʊl	n	vai trò
 A1	cool	kul	a	mát; hay, "ngầu"
 A1	ground	graʊnd	n	mặt đất
@@ -337,20 +337,20 @@ A1	eat	it	v	ăn
 A1	fast	fæst	a	nhanh
 A1	feeling	ˈfilɪŋ	n	cảm giác, cảm xúc
 A1	green	grin	a	màu xanh lá
-A1	match	mætʃ	n	trận đấu; que diêm
+A1	match	mætʃ	n	trận đấu; khớp, hợp nhau; que diêm
 A1	picture	ˈpɪktʃər	n	bức tranh, bức ảnh
 A1	size	saɪz	n	kích cỡ
-A1	key	ki	a	chính, quan trọng
+A1	key	ki	n	chìa khóa; chính, quan trọng; phím
 A1	mom	mɑm	n	mẹ
 A1	page	peɪdʒ	n	trang
-A1	review	rivˈju	n	bài đánh giá
-A1	science	saɪəns	n	khoa học
+A1	review	rɪˈvju	v	xem lại, ôn lại; bài đánh giá
+A1	science	ˈsaɪəns	n	khoa học
 A1	brother	ˈbrʌðər	n	anh trai, em trai
 A1	character	ˈkerɪktər	n	nhân vật; tính cách
 A1	cup	kʌp	n	cái tách, cái cốc
-A1	football	ˈfʊtbɔl	n	bóng đá
+A1	football	ˈfʊtbɔl	n	bóng đá; bóng bầu dục (ở Mỹ)
 A1	October	ɑkˈtoʊbər	n	tháng Mười
-A1	vote	voʊt	n	lá phiếu
+A1	vote	voʊt	v	bỏ phiếu; lá phiếu
 A1	August	ˈɔgəst	n	tháng Tám
 A1	dog	dɔg	n	con chó
 A1	language	ˈlæŋgwɪdʒ	n	ngôn ngữ
@@ -361,16 +361,16 @@ A1	article	ˈɑrtɪkəl	n	bài báo
 A1	enjoy	ɪnˈdʒɔɪ	v	thích, tận hưởng
 A1	January	ˈdʒænjueri	n	tháng Một
 A1	kill	kɪl	v	giết
-A1	poor	pur	a	nghèo; tội nghiệp; kém
+A1	poor	pʊr	a	nghèo; tội nghiệp; kém
 A1	technology	tekˈnɑlədʒi	n	công nghệ
 A1	code	koʊd	n	mã; quy tắc
-A1	cover	ˈkʌvər	n	bìa, vỏ bọc
+A1	cover	ˈkʌvər	v	che, phủ; bìa, vỏ bọc
 A1	door	dɔr	n	cửa
 A1	foreign	ˈfɑrən	a	nước ngoài
 A1	hair	her	n	tóc
 A1	seven	ˈsevən	m	số bảy
-A1	sign	saɪn	n	dấu hiệu; biển báo
-A1	walk	wɔk	n	cuộc đi bộ
+A1	sign	saɪn	n	biển báo; dấu hiệu; ký tên
+A1	walk	wɔk	v	đi bộ; cuộc đi bộ
 A1	bed	bed	n	giường
 A1	daughter	ˈdɔtər	n	con gái
 A1	December	dɪˈsembər	n	tháng Mười Hai
@@ -382,7 +382,7 @@ A1	forget	fərˈget	v	quên
 A1	goal	goʊl	n	mục tiêu; bàn thắng
 A1	Internet	ˈɪntərnet	n	mạng internet
 A1	listen	ˈlɪsən	v	lắng nghe
-A1	practice	ˈpræktɪs	n	sự luyện tập
+A1	practice	ˈpræktɪs	n	sự luyện tập; luyện tập
 A1	sea	si	n	biển
 A1	sir	sɜr	n	thưa ông
 A1	below	bɪˈloʊ	r	bên dưới
@@ -393,10 +393,10 @@ A1	box	bɑks	n	hộp, thùng
 A1	build	bɪld	v	xây, xây dựng
 A1	card	kɑrd	n	thẻ, thiệp
 A1	dark	dɑrk	a	tối; sẫm màu
-A1	living room		n	phòng khách
+A1	living room	ˈlɪvɪŋ rum	n	phòng khách
 A1	note	noʊt	n	ghi chú
 A1	piece	pis	n	mảnh, miếng
-A1	visit	ˈvɪzɪt	n	chuyến thăm
+A1	visit	ˈvɪzɪt	v	thăm, ghé thăm; chuyến thăm
 A1	wall	wɔl	n	bức tường
 A1	culture	ˈkʌltʃər	n	văn hóa
 A1	February	ˈfebrueri	n	tháng Hai
@@ -406,7 +406,7 @@ A1	speak	spik	v	nói
 A1	tonight	təˈnaɪt	r	tối nay
 A1	write	raɪt	v	viết
 A1	album	ˈælbəm	n	album nhạc, ảnh
-A1	cold	koʊld	a	lạnh
+A1	cold	koʊld	a	lạnh; cảm lạnh
 A1	eight	eɪt	m	số tám
 A1	eye	aɪ	n	mắt
 A1	funny	ˈfʌni	a	buồn cười, hài hước
@@ -432,7 +432,7 @@ A1	sale	seɪl	n	việc bán; đợt giảm giá
 A1	minute	ˈmɪnət	n	phút
 A1	sell	sel	v	bán
 A1	agree	əˈgri	v	đồng ý
-A1	clean	klin	a	sạch
+A1	clean	klin	a	sạch; lau, dọn
 A1	computer	kəmˈpjutər	n	máy tính
 A1	favorite	ˈfeɪvərɪt	a	yêu thích nhất
 A1	photo	ˈfoʊtoʊ	n	bức ảnh
@@ -443,7 +443,7 @@ A1	collection	kəˈlekʃən	n	bộ sưu tập
 A1	Friday	ˈfraɪdeɪ	n	thứ Sáu
 A1	heavy	ˈhevi	a	nặng
 A1	subject	ˈsʌbdʒɪkt	n	môn học; chủ đề
-A1	train	treɪn	n	tàu hỏa
+A1	train	treɪn	n	tàu hỏa; luyện tập, đào tạo
 A1	dad	dæd	n	bố
 A1	hotel	hoʊˈtel	n	khách sạn
 A1	interested	ˈɪntrəstɪd	a	quan tâm, thích
@@ -460,7 +460,7 @@ A1	ship	ʃɪp	n	con tàu
 A1	weekend	ˈwikend	n	cuối tuần
 A1	band	bænd	n	ban nhạc
 A1	beach	bitʃ	n	bãi biển
-A1	fan	fæn	n	cái quạt; người hâm mộ
+A1	fan	fæn	n	người hâm mộ; cái quạt
 A1	imagine	ɪˈmædʒən	v	tưởng tượng
 A1	spring	sprɪŋ	n	mùa xuân
 A1	Sunday	ˈsʌndeɪ	n	Chủ nhật
@@ -468,15 +468,15 @@ A1	wear	wer	v	mặc, đeo, mang
 A1	address	əˈdres	n	địa chỉ
 A1	choose	tʃuz	v	chọn
 A1	color	ˈkʌlər	n	màu sắc
-A1	dream	drim	n	giấc mơ; ước mơ
+A1	dream	drim	n	giấc mơ; ước mơ; mơ
 A1	luck	lʌk	n	sự may mắn
 A1	rich	rɪtʃ	a	giàu
 A1	sweet	swit	a	ngọt; dễ thương
-A1	touch	tʌtʃ	n	sự chạm, tiếp xúc
+A1	touch	tʌtʃ	v	chạm, sờ; sự tiếp xúc
 A1	yesterday	ˈjestərdeɪ	r	hôm qua
 A1	closed	kloʊzd	a	đóng cửa
 A1	doctor	ˈdɑktər	n	bác sĩ
-A1	drink	drɪŋk	n	đồ uống
+A1	drink	drɪŋk	v	uống; đồ uống
 A1	fish	fɪʃ	n	cá
 A1	glad	glæd	a	vui, mừng
 A1	grow	groʊ	v	lớn lên; trồng; tăng
@@ -484,28 +484,28 @@ A1	machine	məˈʃin	n	máy móc
 A1	sit	sɪt	v	ngồi
 A1	trip	trɪp	n	chuyến đi
 A1	carry	ˈkæri	v	mang, bê, vác
-A1	Mrs.		n	bà (trước họ phụ nữ có chồng)
+A1	Mrs.	ˈmɪsɪz	n	bà (trước họ phụ nữ có chồng)
 A1	spot	spɑt	n	địa điểm; vết, đốm
 A1	winter	ˈwɪntər	n	mùa đông
-A1	block	blɑk	n	khối; dãy nhà
+A1	block	blɑk	n	khối; dãy nhà; chặn
 A1	broken	ˈbroʊkən	a	bị hỏng, bị vỡ
-A1	shop	ʃɑp	n	cửa hàng
+A1	shop	ʃɑp	n	cửa hàng; mua sắm
 A1	sick	sɪk	a	ốm
 A1	teacher	ˈtitʃər	n	giáo viên
 A1	camera	ˈkæmrə	n	máy ảnh, máy quay
 A1	hall	hɔl	n	hội trường; hành lang
 A1	nine	naɪn	m	số chín
 A1	pop	pɑp	n	nhạc pop
-A1	Saturday	ˈsætɪdeɪ	n	thứ Bảy
+A1	Saturday	ˈsætərdeɪ	n	thứ Bảy
 A1	weather	ˈweðər	n	thời tiết
 A1	activity	ækˈtɪvəti	n	hoạt động
 A1	coffee	ˈkɑfi	n	cà phê
 A1	evening	ˈivnɪŋ	n	buổi tối
-A1	interview	ˈɪntərvju	n	buổi phỏng vấn
+A1	interview	ˈɪntərvju	n	buổi phỏng vấn; phỏng vấn
 A1	library	ˈlaɪbreri	n	thư viện
 A1	fat	fæt	a	béo
 A1	glass	glæs	n	thủy tinh; cái ly
-A1	ride	raɪd	n	chuyến đi (xe, ngựa)
+A1	ride	raɪd	v	đi, cưỡi (xe, ngựa); chuyến đi
 A1	slow	sloʊ	a	chậm
 A1	speech	spitʃ	n	bài phát biểu; lời nói
 A1	tree	tri	n	cái cây
@@ -517,14 +517,14 @@ A1	everybody	ˈevribɑdi	o	mọi người
 A1	famous	ˈfeɪməs	a	nổi tiếng
 A1	partner	ˈpɑrtnər	n	đối tác; bạn đời
 A1	sad	sæd	a	buồn
-A1	wind	waɪnd	n	gió
-A1	worry	ˈwɜri	n	nỗi lo
+A1	wind	wɪnd	n	gió
+A1	worry	ˈwɜri	v	lo lắng; nỗi lo
 A1	bus	bʌs	n	xe buýt
 A1	mouth	maʊθ	n	miệng
 A1	owner	ˈoʊnər	n	chủ sở hữu
 A1	smart	smɑrt	a	thông minh
 A1	hill	hɪl	n	ngọn đồi
-A1	rose		n	hoa hồng
+A1	rose	roʊz	n	hoa hồng
 A1	seat	sit	n	chỗ ngồi
 A1	animal	ˈænəməl	n	động vật
 A1	memory	ˈmeməri	n	trí nhớ; kỷ niệm
@@ -534,21 +534,21 @@ A1	Monday	ˈmʌndeɪ	n	thứ Hai
 A1	stone	stoʊn	n	đá, hòn đá
 A1	window	ˈwɪndoʊ	n	cửa sổ
 A1	bag	bæg	n	túi, cặp
-A1	camp	kæmp	n	trại, khu cắm trại
-A1	correct	kərˈekt	a	đúng
+A1	camp	kæmp	n	trại; cắm trại
+A1	correct	kəˈrekt	a	đúng
 A1	television	ˈteləvɪʒən	n	tivi
 A1	cat	kæt	n	con mèo
 A1	dinner	ˈdɪnər	n	bữa tối
 A1	gift	gɪft	n	món quà
 A1	birth	bɜrθ	n	sự ra đời
 A1	bridge	brɪdʒ	n	cây cầu
-A1	copy	ˈkɑpi	n	bản sao
+A1	copy	ˈkɑpi	v	sao chép; bản sao
 A1	dear	dɪr	a	thân mến
 A1	garden	ˈgɑrdən	n	khu vườn
 A1	lucky	ˈlʌki	a	may mắn
 A1	apple	ˈæpəl	n	quả táo
 A1	birthday	ˈbɜrθdeɪ	n	sinh nhật
-A1	dress	dres	n	váy đầm
+A1	dress	dres	n	váy đầm; mặc quần áo
 A1	horse	hɔrs	n	con ngựa
 A1	map	mæp	n	bản đồ
 A1	busy	ˈbɪzi	a	bận
@@ -557,8 +557,8 @@ A1	corner	ˈkɔrnər	n	góc
 A1	driver	ˈdraɪvər	n	tài xế
 A1	farm	fɑrm	n	trang trại
 A1	file	faɪl	n	tập tin, hồ sơ
-A1	fly	flaɪ	n	con ruồi
-A1	surprise	səˈpraɪz	n	sự ngạc nhiên
+A1	fly	flaɪ	v	bay; con ruồi
+A1	surprise	səˈpraɪz	n	sự ngạc nhiên; làm ngạc nhiên
 A1	yours	jɔrz	o	cái của bạn
 A1	dry	draɪ	a	khô
 A1	excited	ɪkˈsaɪtɪd	a	hào hứng, phấn khích
@@ -575,7 +575,7 @@ A1	clothes	kloʊðz	n	quần áo
 A1	credit card	ˈkredɪt kɑrd	n	thẻ tín dụng
 A1	festival	ˈfestɪvəl	n	lễ hội
 A1	mail	meɪl	n	thư
-A1	mobile phone		n	điện thoại di động
+A1	mobile phone	ˌmoʊbəl ˈfoʊn	n	điện thoại di động
 A1	pair	per	n	đôi, cặp
 A1	plane	pleɪn	n	máy bay
 A1	prince	prɪns	n	hoàng tử
@@ -588,7 +588,7 @@ A1	terrible	ˈterəbəl	a	kinh khủng, rất tệ
 A1	tired	taɪərd	a	mệt
 A1	warm	wɔrm	a	ấm
 A1	afraid	əˈfreɪd	a	sợ
-A1	good afternoon		i	chào buổi chiều
+A1	good afternoon	ˌgʊd æftərˈnun	i	chào buổi chiều
 A1	moon	mun	n	mặt trăng
 A1	chair	tʃer	n	cái ghế
 A1	expensive	ɪkˈspensɪv	a	đắt
@@ -601,7 +601,7 @@ A1	shopping	ˈʃɑpɪŋ	n	việc mua sắm
 A1	sugar	ˈʃʊgər	n	đường (ăn)
 A1	drama	ˈdrɑmə	n	kịch, phim chính kịch
 A1	pool	pul	n	hồ bơi; bi-a
-A1	smoke	smoʊk	n	khói
+A1	smoke	smoʊk	n	khói; hút thuốc
 A1	teach	titʃ	v	dạy
 A1	angry	ˈæŋgri	a	tức giận
 A1	discuss	dɪˈskʌs	v	thảo luận
@@ -611,15 +611,15 @@ A1	holiday	ˈhɑlədeɪ	n	kỳ nghỉ; ngày lễ
 A1	leg	leg	n	chân
 A1	lunch	lʌntʃ	n	bữa trưa
 A1	milk	mɪlk	n	sữa
-A1	snow	snoʊ	n	tuyết
+A1	snow	snoʊ	n	tuyết; tuyết rơi
 A1	actor	ˈæktər	n	diễn viên
-A1	cook	kʊk	n	đầu bếp, người nấu ăn
+A1	cook	kʊk	v	nấu ăn; đầu bếp, người nấu ăn
 A1	cute	kjut	a	dễ thương
 A1	kitchen	ˈkɪtʃən	n	nhà bếp
-A1	quiet	kwaɪət	a	yên tĩnh
+A1	quiet	ˈkwaɪət	a	yên tĩnh
 A1	twenty	ˈtwenti	m	hai mươi
 A1	fill	fɪl	v	làm đầy; điền
-A1	smile	smaɪl	n	nụ cười
+A1	smile	smaɪl	v	mỉm cười; nụ cười
 A1	strange	streɪndʒ	a	lạ, kỳ lạ
 A1	truck	trʌk	n	xe tải
 A1	bird	bɜrd	n	con chim
@@ -629,8 +629,8 @@ A1	false	fɔls	a	sai
 A1	meat	mit	n	thịt
 A1	neck	nek	n	cổ
 A1	shirt	ʃɜrt	n	áo sơ mi
-A1	Tuesday	ˈtjuzdeɪ	n	thứ Ba
-A1	orange	ˈɔrɪndʒ	a	màu cam
+A1	Tuesday	ˈtuzdeɪ	n	thứ Ba
+A1	orange	ˈɔrɪndʒ	n	quả cam; màu cam
 A1	Thursday	ˈθɜrzdeɪ	n	thứ Năm
 A1	breakfast	ˈbrekfəst	n	bữa sáng
 A1	bright	braɪt	a	sáng; sáng dạ
@@ -645,7 +645,7 @@ A1	dollar	ˈdɑlər	n	đô la
 A1	Wednesday	ˈwenzdeɪ	n	thứ Tư
 A1	flag	flæg	n	lá cờ
 A1	guest	gest	n	khách
-A1	kiss	kɪs	n	nụ hôn
+A1	kiss	kɪs	v	hôn; nụ hôn
 A1	sentence	ˈsentəns	n	câu
 A1	bottle	ˈbɑtəl	n	cái chai
 A1	cheese	tʃiz	n	phô mai
@@ -653,14 +653,14 @@ A1	fruit	frut	n	trái cây
 A1	item	ˈaɪtəm	n	món, mục
 A1	parent	ˈperənt	n	bố hoặc mẹ
 A1	pleasure	ˈpleʒər	n	niềm vui, sự hài lòng
-A1	T-shirt	ti ʃɜrt	n	áo thun
+A1	T-shirt	ˈti ʃɜrt	n	áo thun
 A1	tight	taɪt	a	chật, chặt
 A1	yard	jɑrd	n	sân
 A1	anybody	ˈenibədi	o	bất kỳ ai
 A1	basketball	ˈbæskətbɔl	n	bóng rổ
 A1	button	ˈbʌtən	n	nút bấm; cúc áo
-A1	describe	dɪsˈkraɪb	v	mô tả
-A1	excuse	ɪkˈskjus	n	lý do, cái cớ
+A1	describe	dɪˈskraɪb	v	mô tả
+A1	excuse	ɪkˈskjuz	v	thứ lỗi (đi với me); cái cớ (đọc /ɪkˈskjus/)
 A1	tool	tul	n	dụng cụ, công cụ
 A1	turkey	ˈtɜrki	n	gà tây
 A1	circle	ˈsɜrkəl	n	hình tròn
@@ -669,7 +669,7 @@ A1	dirty	ˈdɜrti	a	bẩn
 A1	factory	ˈfæktəri	n	nhà máy
 A1	noise	nɔɪz	n	tiếng ồn
 A1	rice	raɪs	n	gạo, cơm
-A1	baseball	ˈbeɪsˈbɔl	n	bóng chày
+A1	baseball	ˈbeɪsbɔl	n	bóng chày
 A1	bathroom	ˈbæθrum	n	phòng tắm
 A1	exciting	ɪkˈsaɪtɪŋ	a	thú vị, gây phấn khích
 A1	hide	haɪd	v	trốn; giấu
@@ -680,7 +680,7 @@ A1	cake	keɪk	n	bánh ngọt
 A1	contest	ˈkɑntest	n	cuộc thi
 A1	hat	hæt	n	cái mũ
 A1	princess	ˈprɪnses	n	công chúa
-A1	paint	peɪnt	n	sơn, màu vẽ
+A1	paint	peɪnt	v	sơn, vẽ; nước sơn, màu vẽ
 A1	pink	pɪŋk	a	màu hồng
 A1	singer	ˈsɪŋər	n	ca sĩ
 A1	smoking	ˈsmoʊkɪŋ	n	việc hút thuốc
@@ -689,15 +689,15 @@ A1	cap	kæp	n	mũ lưỡi trai
 A1	nose	noʊz	n	mũi
 A1	bread	bred	n	bánh mì
 A1	dancing	ˈdænsɪŋ	n	việc nhảy múa
-A1	engineer	ˈendʒəˈnɪr	n	kỹ sư
+A1	engineer	ˌendʒəˈnɪr	n	kỹ sư
 A1	shoulder	ˈʃoʊldər	n	vai
-A1	shower	ʃaʊər	n	vòi sen, việc tắm vòi sen; mưa rào
-A1	tower	taʊər	n	tòa tháp
+A1	shower	ˈʃaʊər	n	vòi sen, việc tắm vòi sen; mưa rào
+A1	tower	ˈtaʊər	n	tòa tháp
 A1	wheel	wil	n	bánh xe
 A1	celebrate	ˈseləbreɪt	v	ăn mừng, tổ chức
 A1	chocolate	ˈtʃɔklət	n	sô cô la
 A1	repeat	rɪˈpit	v	lặp lại, nhắc lại
-A1	smell	smel	n	mùi
+A1	smell	smel	n	mùi; có mùi; ngửi
 A1	topic	ˈtɑpɪk	n	chủ đề
 A1	guitar	gɪˈtɑr	n	đàn ghi ta
 A1	meal	mil	n	bữa ăn
@@ -705,9 +705,9 @@ A1	pants	pænts	n	quần dài
 A1	pocket	ˈpɑkət	n	túi (quần, áo)
 A1	soccer	ˈsɑkər	n	bóng đá
 A1	bone	boʊn	n	xương
-A1	everyday	ˈevriˈdeɪ	a	hằng ngày, thường ngày
+A1	everyday	ˈevrideɪ	a	hằng ngày, thường ngày
 A1	fishing	ˈfɪʃɪŋ	n	việc câu cá
-A1	ice cream	aɪs krim	n	kem
+A1	ice cream	ˈaɪs krim	n	kem
 A1	lesson	ˈlesən	n	bài học
 A1	thin	θɪn	a	mỏng; gầy
 A1	bedroom	ˈbedrum	n	phòng ngủ
@@ -718,14 +718,14 @@ A1	thick	θɪk	a	dày
 A1	gray	greɪ	a	màu xám
 A1	hungry	ˈhʌŋgri	a	đói
 A1	math	mæθ	n	môn toán
-A1	Olympics		n	Thế vận hội
+A1	Olympics	əˈlɪmpɪks	n	Thế vận hội
 A1	palace	ˈpæləs	n	cung điện
 A1	pet	pet	n	thú cưng
 A1	temple	ˈtempəl	n	ngôi đền, chùa
 A1	uncle	ˈʌŋkəl	n	chú, bác, cậu
 A1	bath	bæθ	n	bồn tắm; việc tắm
 A1	ideal	aɪˈdil	a	lý tưởng
-A1	p.m.		r	buổi chiều, tối (giờ)
+A1	p.m.	ˌpi ˈem	r	buổi chiều, tối (giờ)
 A1	boring	ˈbɔrɪŋ	a	nhàm chán, tẻ nhạt
 A1	clock	klɑk	n	đồng hồ treo tường
 A1	desk	desk	n	bàn làm việc, bàn học
@@ -733,7 +733,7 @@ A1	ear	ɪr	n	tai
 A1	pizza	ˈpitsə	n	bánh pizza
 A1	swimming	ˈswɪmɪŋ	n	môn bơi
 A1	worker	ˈwɜrkər	n	người lao động, công nhân
-A1	flower	flaʊər	n	bông hoa
+A1	flower	ˈflaʊər	n	bông hoa
 A1	ghost	goʊst	n	con ma
 A1	skill	skɪl	n	kỹ năng
 A1	solve	sɑlv	v	giải quyết
@@ -746,7 +746,7 @@ A1	butter	ˈbʌtər	n	bơ
 A1	nurse	nɜrs	n	y tá
 A1	pray	preɪ	v	cầu nguyện
 A1	vacation	veɪˈkeɪʃən	n	kỳ nghỉ
-A1	arrive	ərˈaɪv	v	đến nơi
+A1	arrive	əˈraɪv	v	đến nơi
 A1	grass	græs	n	cỏ
 A1	pen	pen	n	bút mực, bút bi
 A1	thirty	ˈθɜrti	m	ba mươi
@@ -755,14 +755,14 @@ A1	introduce	ɪntrəˈdus	v	giới thiệu
 A1	spell	spel	n	đánh vần
 A1	coat	koʊt	n	áo khoác dài
 A1	juice	dʒus	n	nước ép
-A1	tube	tjub	n	ống; tàu điện ngầm London
-A1	a.m.		r	buổi sáng (giờ)
+A1	tube	tub	n	ống; tàu điện ngầm London
+A1	a.m.	ˌeɪ ˈem	r	buổi sáng (giờ)
 A1	reporter	rɪˈpɔrtər	n	phóng viên
 A1	tennis	ˈtenɪs	n	quần vợt
 A1	theater	ˈθiətər	n	nhà hát; rạp phim
 A1	twelve	twelv	m	mười hai
 A1	delicious	dɪˈlɪʃəs	a	ngon
-A1	glasses		n	kính mắt
+A1	glasses	ˈglæsɪz	n	kính mắt
 A1	reader	ˈridər	n	người đọc
 A1	sum	sʌm	n	tổng số; khoản tiền
 A1	elementary	eləˈmentri	a	sơ cấp, cơ bản
@@ -782,16 +782,16 @@ A1	jet	dʒet	n	máy bay phản lực
 A1	opera	ˈɑprə	n	nhạc kịch opera
 A1	autumn	ˈɔtəm	n	mùa thu
 A1	breathe	brið	v	thở
-A1	lion	laɪən	n	sư tử
+A1	lion	ˈlaɪən	n	sư tử
 A1	lonely	ˈloʊnli	a	cô đơn
-A1	poem	poʊəm	n	bài thơ
+A1	poem	ˈpoʊəm	n	bài thơ
 A1	rude	rud	a	thô lỗ
 A1	grandfather	ˈgrænfɑðər	n	ông
 A1	habit	ˈhæbət	n	thói quen
 A1	lazy	ˈleɪzi	a	lười biếng
 A1	shoe	ʃu	n	chiếc giày
 A1	spy	spaɪ	n	điệp viên
-A1	brush	brʌʃ	n	bàn chải
+A1	brush	brʌʃ	n	bàn chải; chải, đánh (răng)
 A1	snake	sneɪk	n	con rắn
 A1	strict	strɪkt	a	nghiêm khắc
 A1	suggestion	səˈdʒestʃən	n	lời gợi ý, đề xuất
@@ -815,7 +815,7 @@ A1	couch	kaʊtʃ	n	ghế sofa
 A1	grammar	ˈgræmər	n	ngữ pháp
 A1	rat	ræt	n	chuột lớn
 A1	aunt	ænt	n	cô, dì, bác gái
-A1	ours		o	cái của chúng tôi
+A1	ours	ɑrz	o	cái của chúng tôi
 A1	shy	ʃaɪ	a	nhút nhát, ngại
 A1	sunshine	ˈsʌnʃaɪn	n	ánh nắng
 A1	classroom	ˈklæsrum	n	lớp học
@@ -827,12 +827,12 @@ A1	blank	blæŋk	a	trống, chưa điền
 A1	cow	kaʊ	n	con bò
 A1	fifteen	fɪfˈtin	m	mười lăm
 A1	grandmother	ˈgrændməðər	n	bà
-A1	hurry	ˈhɜri	n	sự vội vàng
+A1	hurry	ˈhɜri	v	vội, nhanh lên; sự vội vàng
 A1	pig	pɪg	n	con lợn
 A1	zoo	zu	n	sở thú
-A1	homework	ˈhoʊmwərk	n	bài tập về nhà
+A1	homework	ˈhoʊmwɜrk	n	bài tập về nhà
 A1	sandwich	ˈsænwɪtʃ	n	bánh mì kẹp
-A1	dining room		n	phòng ăn
+A1	dining room	ˈdaɪnɪŋ rum	n	phòng ăn
 A1	eleven	ɪˈlevən	m	mười một
 A1	jewelry	ˈdʒuəlri	n	trang sức
 A1	drum	drʌm	n	cái trống
@@ -846,7 +846,7 @@ A1	cartoon	kɑrˈtun	n	phim hoạt hình
 A1	fairy	ˈferi	n	nàng tiên
 A1	tooth	tuθ	n	răng
 A1	bucket	ˈbʌkɪt	n	cái xô
-A1	burger		n	bánh burger
+A1	burger	ˈbɜrgər	n	bánh burger
 A1	cookie	ˈkʊki	n	bánh quy
 A1	monkey	ˈmʌŋki	n	con khỉ
 A1	sunny	ˈsʌni	a	có nắng
@@ -864,23 +864,23 @@ A1	borrow	ˈbɑroʊ	v	mượn
 A1	bean	bin	n	hạt đậu
 A1	bicycle	ˈbaɪsɪkəl	n	xe đạp
 A1	headache	ˈhedeɪk	n	cơn đau đầu
-A1	hers		o	của cô ấy (cái của cô ấy)
+A1	hers	hɜrz	o	cái của cô ấy
 A1	skirt	skɜrt	n	chân váy
 A1	lily	ˈlɪli	n	hoa loa kèn
 A1	pencil	ˈpensəl	n	bút chì
 A1	sixteen	sɪkˈstin	m	mười sáu
 A1	hobby	ˈhɑbi	n	sở thích
-A1	towel	taʊəl	n	khăn tắm
+A1	towel	ˈtaʊəl	n	khăn tắm
 A1	vegetable	ˈvedʒtəbəl	n	rau củ
 A1	butterfly	ˈbʌtərflaɪ	n	con bướm
 A1	sixty	ˈsɪksti	m	sáu mươi
 A1	airplane	ˈerpleɪn	n	máy bay
-A1	hometown		n	quê, thành phố quê nhà
+A1	hometown	ˌhoʊmˈtaʊn	n	quê, thành phố quê nhà
 A1	frog	frɑg	n	con ếch
-A1	thirteen	ˈθɜrˈtin	m	mười ba
-A1	umbrella	ˈʌmbrelə	n	cái ô, cái dù
+A1	thirteen	ˌθɜrˈtin	m	mười ba
+A1	umbrella	ʌmˈbrelə	n	cái ô, cái dù
 A1	fourteen	fɔrˈtin	m	mười bốn
-A1	seventeen	ˈsevənˈtin	m	mười bảy
+A1	seventeen	ˌsevənˈtin	m	mười bảy
 A1	tomato	təˈmɑtoʊ	n	cà chua
 A1	volleyball	ˈvɑlibɔl	n	bóng chuyền
 A1	ruler	ˈrulər	n	thước kẻ
@@ -900,25 +900,25 @@ A1	greet	grit	v	chào hỏi
 A1	nationality	næʃəˈnæləti	n	quốc tịch
 A1	ninety	ˈnaɪnti	m	chín mươi
 A1	grape	greɪp	n	quả nho
-A1	haircut		n	việc cắt tóc; kiểu tóc
+A1	haircut	ˈherkʌt	n	việc cắt tóc; kiểu tóc
 A1	trousers	ˈtraʊzərz	n	quần dài
 A1	yogurt	ˈjoʊgərt	n	sữa chua
 A1	waiter	ˈweɪtər	n	bồi bàn nam
-A1	nineteen	ˈnaɪnˈtin	m	mười chín
+A1	nineteen	ˌnaɪnˈtin	m	mười chín
 A1	waitress	ˈweɪtrəs	n	bồi bàn nữ
 A1	cloudy	ˈklaʊdi	a	nhiều mây
 A1	kite	kaɪt	n	con diều
-A1	vase	vɑz	n	lọ hoa
+A1	vase	veɪs	n	lọ hoa
 A1	interviewer	ˈɪntərvjuər	n	người phỏng vấn
 A1	foreigner	ˈfɑrənər	n	người nước ngoài
-A1	snowy	snoʊi	a	có tuyết
+A1	snowy	ˈsnoʊi	a	có tuyết
 A1	biscuit	ˈbɪskət	n	bánh quy
 A1	hamburger	ˈhæmbərgər	n	bánh hamburger
 A1	bookstore	ˈbʊkstɔr	n	hiệu sách
 A1	apron	ˈeɪprən	n	tạp dề
 A1	classmate	ˈklæsmeɪt	n	bạn cùng lớp
 A1	foggy	ˈfɑgi	a	có sương mù
-A1	grandparent		n	ông hoặc bà
+A1	grandparent	ˈgrænperənt	n	ông hoặc bà
 A2	as	æz	c	khi; vì
 A2	so	soʊ	r	rất, đến mức
 A2	up	ʌp	r	lên, ở trên

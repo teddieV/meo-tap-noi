@@ -1,0 +1,145 @@
+# Sửa tay: từ (viết đúng chữ hiện trên thẻ) | loại từ của nghĩa đầu | phiên âm. Bỏ trống thì giữ như dữ liệu gốc.
+a.m.||ˌeɪ ˈem
+all right||ˌɔl ˈraɪt
+answer|v|
+arrive||əˈraɪv
+baseball||ˈbeɪsbɔl
+between||bɪˈtwin
+block|n|
+book|n|
+brush|n|
+burger||ˈbɜrgər
+call|v|
+camp|n|
+care|n|
+change|v|
+clean|a|
+close|a|kloʊs
+cold|a|
+cook|v|
+copy|v|
+correct||kəˈrekt
+course|n|
+cover|v|
+describe||dɪˈskraɪb
+dining room||ˈdaɪnɪŋ rum
+dream|n|
+dress|n|
+drink|v|
+due|a|
+either|o|
+engineer||ˌendʒəˈnɪr
+everyday||ˈevrideɪ
+excuse|v|ɪkˈskjuz
+face|n|
+fan|n|
+fight|v|
+flower||ˈflaʊər
+fly|v|
+football|n|
+girl|n|
+glasses||ˈglæsɪz
+gold|n|
+good afternoon||ˌgʊd æftərˈnun
+good morning||ˌgʊd ˈmɔrnɪŋ
+good night||ˌgʊd ˈnaɪt
+grandparent||ˈgrænperənt
+haircut||ˈherkʌt
+hard|a|
+have to||ˈhæf tə
+hers|o|hɜrz
+his||hɪz
+hometown||ˌhoʊmˈtaʊn
+homework||ˈhoʊmwɜrk
+hope|v|
+hurry|v|
+ice cream||ˈaɪs krim
+interview|n|
+into||ˈɪntu
+job||dʒɑb
+key|n|
+kiss|v|
+last name||ˈlæst neɪm
+light|n|
+lion||ˈlaɪən
+living room||ˈlɪvɪŋ rum
+look|v|
+love|v|
+match|n|
+matter|n|
+may|v|
+mind|n|
+miss|v|
+mobile phone||ˌmoʊbəl ˈfoʊn
+Mr.||ˈmɪstər
+Mrs.||ˈmɪsɪz
+much|r|
+nineteen||ˌnaɪnˈtin
+Olympics||əˈlɪmpɪks
+once|r|
+only|r|
+open|v|
+orange|n|
+order|v|
+ours||ɑrz
+own|a|
+p.m.||ˌpi ˈem
+paint|v|
+park|n|
+pay|v|
+personal||ˈpɜrsənəl
+plan|n|
+play|v|
+player||ˈpleɪər
+poem||ˈpoʊəm
+point|n|
+poor||pʊr
+post|v|
+practice|n|
+pretty|r|
+quiet||ˈkwaɪət
+review|v|rɪˈvju
+ride|v|
+right|a|
+rose||roʊz
+Saturday||ˈsætərdeɪ
+science||ˈsaɪəns
+second|a|
+seventeen||ˌsevənˈtin
+shop|n|
+shower||ˈʃaʊər
+sign|n|
+smell|n|
+smile|v|
+smoke|n|
+snow|n|
+snowy||ˈsnoʊi
+still|r|
+surprise|n|
+T-shirt||ˈti ʃɜrt
+thanks|i|
+there|r|
+thirteen||ˌθɜrˈtin
+time|n|
+touch|v|
+towel||ˈtaʊəl
+tower||ˈtaʊər
+train|n|
+tube||tub
+Tuesday||ˈtuzdeɪ
+turn|v|
+TV||ˌtiˈvi
+type|n|
+umbrella||ʌmˈbrelə
+vase||veɪs
+visit|v|
+vote|v|
+walk|v|
+watch|v|
+well|r|
+when|r|
+wind||wɪnd
+wish|v|
+work|v|
+worry|v|
+yourself||jɔrˈself
