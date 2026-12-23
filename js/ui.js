@@ -55,6 +55,10 @@ export const top = (text, back = '#/', count) => h('header.bar', {}, h('div.bar-
 export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 /** Mèo ngó qua mép thẻ. Thiếu ảnh thì ẩn đi. */
 export const peek = () => h('img.meo', { src: 'hinh/meo.webp', alt: '', width: 390, height: 334, onerror: e => { e.target.hidden = true; } });
+/** Màn chọn: cảnh làng và một thẻ mời ở trên (bên trái khi màn rộng), danh sách ở dưới. */
+export const scenePage = (heading, back, card, ...below) => show(h('div.chon', {},
+  h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(), h('div.chop', {}, card))),
+  h('div.duoi', {}, below)));
 /**
  * Màn tập trung: cảnh làng giấy phía sau, một thẻ giấy ở giữa, nút nằm ở đáy.
  * count như “3/5”; chuỗi rỗng thì giữ vạch cũ. tag: nhãn dán ở mép thẻ. bar: hàng nút, bỏ trống nếu nút nằm trong thẻ.

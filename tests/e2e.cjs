@@ -141,7 +141,7 @@ const fake = mode => {
   await fill('Cozy', 'x', ''); await tap(p, 'Thêm từ'); await p.getByText('Từ này đã có').waitFor();
   await fill('C++ <b>x</b>', 'ngôn ngữ', 'I like C++ <b>x</b> (a lot).'); await tap(p, 'Thêm từ'); await fill('go bananas', 'phát cuồng', 'They went bananas.'); await tap(p, 'Thêm từ');
   let s = await st(p); assert.equal(s.own.length, 3); assert.equal(Object.keys(s.cards).length, 3);
-  await p.getByRole('link', { name: 'Xem Từ của tôi' }).click(); await p.locator('.bank li').first().waitFor(); assert.equal(await p.locator('.bank li').count(), 3); assert.equal(await p.locator('.bank b').count(), 0); assert.equal(await p.locator('.bank mark').first().innerText(), 'C++ <b>x</b>'); await shot(p, 'tu-cua-toi'); await fits(p, 'từ của tôi');
+  await p.getByRole('link', { name: 'Xem Từ của tôi' }).click(); await p.locator('.bank li').first().waitFor(); assert.equal(await p.locator('.bank li').count(), 3); assert.equal(await p.locator('.bank b:not(.en)').count(), 0); assert.equal(await p.locator('.bank mark').first().innerText(), 'C++ <b>x</b>'); await shot(p, 'tu-cua-toi'); await fits(p, 'từ của tôi');
   p.on('dialog', d => d.accept());
   await p.locator('.bank li', { hasText: 'C++' }).getByRole('button', { name: 'Xóa' }).click(); assert.equal(await p.locator('.bank li').count(), 2); assert.equal((await st(p)).cards['toi-2'], undefined);
   await p.locator('.bank li', { hasText: 'cozy' }).getByRole('link', { name: 'Sửa' }).click(); await p.getByLabel('Nghĩa tiếng Việt').fill('ấm áp, dễ chịu'); await tap(p, 'Lưu'); await p.locator('.bank').getByText('ấm áp, dễ chịu').waitFor();

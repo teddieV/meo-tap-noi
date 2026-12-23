@@ -1,6 +1,5 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { ICON } from './art.js';
-import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, peek, setCount } from './ui.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, setCount, scenePage } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
@@ -68,9 +67,6 @@ export async function withLevels(draw, back = '#/') {
   if (still()) draw();
 }
 const known = list => list.filter(w => has(w.id)).length;
-const levelPage = (heading, back, card, ...below) => show(h('div.chon', {},
-  h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(), h('div.chop', {}, card))),
-  h('div.duoi', {}, below)));
 const isPart = x => x.n > 0 && x.n < x.p.length;
 /** Thẻ giấy mời lọc bộ kế tiếp. */
 const packCard = (next, note, heading, text) => h('article.the', {}, h('b.code', { 'aria-hidden': 'true' }, next.level), h('div', {}, h('p', {}, note), h('h2', {}, heading), h('p', {}, text)),
@@ -79,7 +75,7 @@ const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div'
 export function levelsScreen(level) {
   if (!level) return withLevels(() => {
     const next = nextPack(app.state.cards);
-    levelPage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
+    scenePage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
       : next.first ? packCard(next, 'Chưa rõ mình ở bậc nào?', `Thử ${next.level}`, 'Biết gần hết thì lên bậc trên.')
       : packCard(next, next.known ? 'Đang học dở' : 'Bộ tiếp theo', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : LEVELS.find(l => l[0] === next.level)[1]),
     h('section', {}, h('h2', {}, 'Chọn bậc'),
@@ -90,7 +86,7 @@ export function levelsScreen(level) {
   if (at < 0) return go('#/bac');
   withLevels(() => {
     const next = nextPack(app.state.cards, level);
-    levelPage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : 'Từ hay gặp nằm ở các bộ đầu.')
+    scenePage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', `Bộ ${next.n}`, next.known ? `Đã qua ${next.known}/${next.words.length} từ` : 'Từ hay gặp nằm ở các bộ đầu.')
       : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
     h('section', {}, h('h2', {}, 'Chọn bộ từ'),
       h('ul.packs', {}, packsOf(level).map((p, i) => ({ p, i, n: known(p) })).sort((a, b) => isPart(b) - isPart(a)).map(({ p, i, n }) => h('li' + (n === p.length ? '.full' : n ? '.dang' : ''), {}, h('a', { href: `#/tuvung/${level}-${i + 1}` }, h('b', {}, `Bộ ${i + 1}`), h('span', { lang: 'en' }, p.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, n === p.length ? 'Xong' : n ? `Đang dở, ${n}/${p.length} từ` : `${p.length} từ`)))))));
