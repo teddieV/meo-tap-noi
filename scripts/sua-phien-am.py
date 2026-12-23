@@ -78,7 +78,7 @@ for r in rows:
     r[2] = taught(r[1], fix(r[1], r[2] or sound.get(r[1].lower(), '') or table.get(r[1], '') or compose(r[1])))
 path.write_text('\n'.join('\t'.join(r) for r in rows) + '\n', 'utf8')
 path = ROOT / 'js/nen-tang.js'
-BASIC = {'live': 1, 'use': 1}                                        # dạy “sống” và “dùng”, khác thẻ bậc cao
+BASIC = {'live': 1, 'use': 1, 'record': 2, 'content': 1, 'graduate': 2, 'estimate': 2, 'increase': 1}    # dạy nghĩa khác thẻ bậc cao
 rows = [r.split('|') for r in path.read_text('utf8').split('\n')]
 for r in rows:
     if len(r) == 6 and not r[0].startswith('//'):

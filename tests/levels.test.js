@@ -31,16 +31,16 @@ test('chọn bộ từ học tiếp', async () => {
   const { useLevels, byLevel, nextPack } = await import('../js/bac.js');
   const rows = (level, n) => Array.from({ length: n }, (_, i) => `${level}\t${level}x${i}\t\t\tnghĩa`);
   useLevels([...rows('A1', 20), ...rows('B1', 45), ...rows('B2', 25)].join('\n'));
-  const { BASE, SHARED } = await import('../js/nen-tang.js'), base = Object.fromEntries([...BASE.keys(), ...SHARED.keys()].map(id => [id, {}]));
+  const { BASE, SHARED, GROUPS } = await import('../js/nen-tang.js'), more = Object.fromEntries(GROUPS.filter(g => g.level === 'B1').flatMap(g => g.packs.flat()).map(w => [w.id ?? w.shared, {}])), base = Object.fromEntries([...BASE.keys(), ...SHARED.keys()].map(id => [id, {}]));
   assert.equal(nextPack({ 'cd-suc-khoe-7': {}, 'tu-dem-mat-dien-6': {} }).level, 'B1'); // thẻ dùng chung học ở chủ đề không kéo về A1
   const cards = (...picks) => Object.fromEntries(picks.flatMap(([l, n]) => byLevel[l].slice(0, n).map(w => [w.id, {}])));
   const at = (c, level) => { const p = nextPack(c, level); return p && [p.level, p.n, p.known]; };
   assert.deepEqual(at({}), ['B1', 1, 0]); assert.equal(nextPack({}).first, true);
   assert.deepEqual(at(cards(['B1', 25])), ['B1', 2, 5]); assert.equal(nextPack(cards(['B1', 25])).first, false);
-  assert.deepEqual(at(cards(['B1', 20], ['B2', 3])), ['B1', 2, 0]); // theo bậc học nhiều nhất
-  assert.deepEqual(at(cards(['B1', 45])), ['B2', 1, 0]); // xong bậc thì lên bậc trên
-  assert.deepEqual(at(cards(['B1', 45], ['B2', 25])), ['A1', 1, 0]);
-  assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at(cards(['B1', 45]), 'B1'), null);
+  assert.equal(nextPack(cards(['B1', 20], ['B2', 3])).key, 'them-B1-1'); assert.deepEqual(at({ ...more, ...cards(['B1', 20], ['B2', 3]) }), ['B1', 2, 0]); // theo bậc học nhiều nhất
+  assert.deepEqual(at({ ...more, ...cards(['B1', 45]) }), ['B2', 1, 0]); // xong bậc thì lên bậc trên
+  assert.deepEqual(at({ ...more, ...cards(['B1', 45], ['B2', 25]) }), ['A1', 1, 0]);
+  assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at({ ...more, ...cards(['B1', 45]) }, 'B1'), null);
   assert.deepEqual(at({ ...base, ...cards(['A1', 5]) }, 'A1'), ['A1', 1, 5]); assert.equal(nextPack({ ...base }, 'A1').key, 'A1-1'); assert.equal(nextPack({}, 'A1').key, 'nen-1');
   assert.equal(at({ ...base, ...cards(['A1', 20], ['B1', 45], ['B2', 25]) }), null);
   assert.deepEqual(at({ [byLevel.B1[41].id]: {} }, 'B1'), ['B1', 3, 1]); // bộ đang dở đứng trước bộ chưa học

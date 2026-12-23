@@ -5,7 +5,7 @@ const LIST = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), '
 const get = w => BASE.get('nen-' + w);
 const ONE = GROUPS[0].packs.flat(), TWO = GROUPS[1].packs.flat();
 test('hai nhóm nền tảng: 77 và 57 từ, bộ 10 tới 13 từ, từ nào cũng đủ nghĩa, phiên âm, câu và bản dịch', () => {
-  assert.equal(ONE.length, 77); assert.equal(TWO.length, 57); assert.equal(BASE.size, 77 + 19); assert.equal(SHARED.size, 38); assert.equal(ALL, TOTAL + BASE.size);
+  assert.equal(ONE.length, 77); assert.equal(TWO.length, 57); assert.deepEqual(GROUPS.slice(2).map(g => g.packs.flat().length), [45, 26]); assert.equal(BASE.size, 77 + 19 + 11 + 8); assert.equal(SHARED.size, 38 + 34 + 18); assert.equal(ALL, TOTAL + BASE.size);
   for (const p of GROUPS.flatMap(g => g.packs)) assert.ok(p.length >= 10 && p.length <= 13, String(p.length));
   for (const w of [...BASE.values(), ...[...SHARED.keys()].map(id => levelWord(id) ?? WORDS[id] ?? TOPIC_WORDS[id])]) { assert.ok((w.ipa || !w.id.startsWith('nen')) && w.vi && w.exVi, w.word); assert.equal(w.en.match(/\{([^}]+)\}/g)?.length, 1, w.word); assert.deepEqual(tokens(/\{([^}]+)\}/.exec(w.en)[1]), tokens(w.word), w.word); assert.ok(w.vi.split(';').length <= 3); }
 });
@@ -24,12 +24,12 @@ test('nghĩa và phiên âm đã chốt', () => {
 });
 test('nhóm nền tảng đứng đầu A1, bộ cũ giữ nguyên số và thứ tự', () => {
   const sets = setsOf('A1'); assert.deepEqual(sets.slice(0, 8).map(s => s.key), ['nen-1', 'nen-2', 'nen-3', 'nen-4', 'nen-5', 'nen-6', 'nen-7', 'nen2-1']);
-  assert.deepEqual(sets.slice(11, 13).map(s => s.key), ['nen2-5', 'A1-1']); assert.equal(setsOf('A2')[0].key, 'A2-1'); assert.equal(wordsOf('A1').length, 921 + 77 + 57);
+  assert.deepEqual(sets.slice(11, 13).map(s => s.key), ['nen2-5', 'A1-1']); assert.deepEqual(setsOf('A2').slice(0, 5).map(s => s.key), ['them-A2-1', 'them-A2-2', 'them-A2-3', 'them-A2-4', 'A2-1']); assert.deepEqual(setsOf('B1').slice(0, 3).map(s => s.key), ['them-B1-1', 'them-B1-2', 'B1-1']); assert.equal(setsOf('B2')[0].key, 'B2-1'); assert.equal(wordsOf('A2').length, 1149 + 45); assert.equal(wordsOf('A1').length, 921 + 77 + 57);
   const order = LIST.trim().split('\n').map(r => r.split('\t').slice(0, 2).join(' ')).join('\n'); assert.equal(createHash('sha256').update(order).digest('hex'), '8ba607ff9ac6a1fecddf3a4750abba5caace51ad4e49c842bd4faff6b397cfa8');
 });
 test('tiến độ nhóm nền tảng còn nguyên khi tải lại, và có trong lượt ôn', () => {
   const card = { step: 1, due: '2020-01-01', lapses: 2 }, raw = { cards: Object.fromEntries([...BASE.keys(), 'bac-close'].map(id => [id, card])) }, kept = clean(raw).cards;
-  assert.equal(Object.keys(kept).length, 97); assert.deepEqual(kept['nen-ok'], card); assert.equal(Object.keys(reviewable(kept)).length, 97); assert.equal(dueNow(kept).words, 97); assert.ok(isPackId('nen-a')); assert.ok(!isPackId('nen-khongco')); assert.equal(levelWord('nen-i').word, 'I');
+  assert.equal(Object.keys(kept).length, BASE.size + 1); assert.deepEqual(kept['nen-ok'], card); assert.equal(Object.keys(reviewable(kept)).length, BASE.size + 1); assert.equal(dueNow(kept).words, BASE.size + 1); assert.ok(isPackId('nen-a')); assert.ok(!isPackId('nen-khongco')); assert.equal(levelWord('nen-i').word, 'I');
 });
 test('từ đồng nghĩa được gõ lại, từ khác nghĩa thì không', () => {
   assert.equal(synonymHint('close', 'shut', get('shut')), 'Đúng nghĩa, nhưng từ cần tìm bắt đầu bằng s');
@@ -51,6 +51,10 @@ test('thẻ dùng chung: một khóa cho cả hai nơi, có câu ví dụ, nghĩ
   for (const [w, now, old] of [['leave', /rời đi/, 'kỳ nghỉ phép'], ['live', /sống/, 'trực tiếp (phát sóng)'], ['mine', /^cái của tôi$/, 'mỏ'], ['use', /dùng/, 'cách dùng, công dụng']]) { assert.match(get(w).vi, now); assert.equal(levelWord('bac-' + w).vi, old); }
   assert.equal(get('live').ipa, 'lɪv~sống'); assert.equal(get('use').ipa, 'juz~dùng'); assert.ok(![...BASE.keys(), ...SHARED.keys()].some(k => k.endsWith('-judge')));
   assert.equal(levelWord('bac-around').ipa, 'əˈraʊnd'); assert.equal(levelWord('bac-outside').ipa, 'ˌaʊtˈsaɪd'); assert.equal(TOPIC_WORDS['cd-suc-khoe-7'].en, 'My feet {hurt}.');
+});
+test('từ bổ sung: khác nghĩa thì thẻ riêng đúng cách đọc, cùng nghĩa thì dùng chung', () => {
+  for (const [w, ipa] of [['record', 'rɪˈkɔrd'], ['content', 'ˈkɑntent'], ['graduate', 'ˈgrædʒueɪt'], ['estimate', 'ˈestəmeɪt'], ['increase', 'ɪnˈkris']]) { assert.equal(get(w).ipa.split('~')[0], ipa); assert.notEqual(levelWord('bac-' + w).ipa.split('~')[0], ipa); }
+  assert.equal(levelWord('bac-patient').vi, 'kiên nhẫn'); assert.equal(get('patient').vi, 'bệnh nhân'); assert.ok(setsOf('A2')[0].words.includes(levelWord('bac-hate')));
 });
 const A1 = new Set(wordsOf('A1').map(w => w.word.toLowerCase()));
 test('các từ căn bản gặp được ở A1', () => { for (const w of 'get come see know think give eat sleep need live leave talk more yes no not who how go have do is the a I it'.split(' ')) assert.ok(A1.has(w.toLowerCase()), w); });

@@ -150,13 +150,94 @@ past|pæst|qua, ngang qua; quá (giờ)|It is ten {past} six.|Bây giờ là sá
 =bac-purple|She has a {purple} dress.|Cô ấy có một chiếc váy tím.|
 mine|maɪn|cái của tôi|This bag is {mine}.|Cái túi này là của mình.|
 `;
+// Từ mà nguồn xếp bậc theo nghĩa hiếm, trong khi nghĩa hay gặp thuộc bậc thấp hơn. Cùng nghĩa thì dùng chung thẻ, khác nghĩa thì có thẻ riêng.
+const MORE_A2 = `
+even|ˈivɪn|thậm chí, ngay cả|{Even} my dad likes this song.|Ngay cả bố mình cũng thích bài này.|c
+=bac-last|I saw her {last} week.|Tuần trước mình gặp cô ấy.|
+=bac-public|This is a {public} park.|Đây là công viên công cộng.|
+=bac-least|He drinks the {least} coffee in our office.|Anh ấy uống ít cà phê nhất văn phòng.|c
+level|ˈlevəl|mức, trình độ|My English {level} is A2.|Trình độ tiếng Anh của mình là A2.|
+hit|hɪt|đánh, đập; đâm vào|Don't {hit} the dog!|Đừng đánh con chó!|
+land|lænd|hạ cánh|The plane will {land} at noon.|Máy bay sẽ hạ cánh lúc 12 giờ trưa.|
+record|rɪˈkɔrd~ghi lại|ghi âm, ghi hình; ghi lại|I {record} my voice to practice speaking.|Mình ghi âm giọng mình để luyện nói.|
+=bac-round|We sat at a {round} table.|Bọn mình ngồi ở một cái bàn tròn.|
+fall|fɔl|ngã, rơi; giảm|Be careful, don't {fall}!|Cẩn thận kẻo ngã!|
+=bac-model|This phone is a new {model}.|Điện thoại này là mẫu mới.|
+=bac-hate|I {hate} cold weather.|Mình ghét trời lạnh.|
+
+=bac-quality|The {quality} of this bag is very good.|Chất lượng cái túi này rất tốt.|
+increase|ɪnˈkris~tăng lên|tăng lên, làm tăng|Prices will {increase} next month.|Tháng sau giá sẽ tăng.|
+=bac-claim|They {claim} that this tea is good for you.|Họ khẳng định trà này tốt cho sức khỏe.|
+=bac-plus|Two {plus} three is five.|Hai cộng ba bằng năm.|
+=bac-reach|We will {reach} the city by six.|Bọn mình sẽ tới thành phố trước sáu giờ.|
+wonder|ˈwʌndər|tự hỏi, thắc mắc|I {wonder} where he lives.|Mình tự hỏi anh ấy sống ở đâu.|
+=bac-secret|Can you keep a {secret}?|Bạn giữ bí mật được không?|
+=bac-male|Is your cat {male} or female?|Mèo của bạn là đực hay cái?|
+=bac-lie|Please don't {lie} to me.|Đừng nói dối mình nhé.|
+=bac-count|My son can {count} to ten.|Con trai mình đếm được tới mười.|
+=bac-click|{Click} the blue button.|Nhấp vào nút màu xanh.|
+
+=bac-function|This button has only one {function}.|Nút này chỉ có một chức năng.|
+patient|ˈpeɪʃənt|bệnh nhân|The doctor is with a {patient} now.|Bác sĩ đang khám cho một bệnh nhân.|
+=bac-blame|Don't {blame} me for this.|Đừng đổ lỗi cho mình chuyện này.|
+=bac-chat|I often {chat} with my friends online.|Mình hay trò chuyện với bạn bè trên mạng.|
+=bac-print|Can you {print} this page for me?|Bạn in trang này giúp mình được không?|
+graduate|ˈgrædʒueɪt~tốt nghiệp|tốt nghiệp|I will {graduate} from university next year.|Năm sau mình tốt nghiệp đại học.|
+=bac-ruin|The rain will {ruin} our picnic.|Cơn mưa sẽ phá hỏng buổi dã ngoại của bọn mình.|
+=bac-cause|Smoking can {cause} many health problems.|Hút thuốc có thể gây ra nhiều vấn đề sức khỏe.|
+sound|saʊnd|âm thanh; nghe có vẻ|I heard a strange {sound} last night.|Tối qua mình nghe thấy một âm thanh lạ.|
+=bac-trust|You can {trust} me.|Bạn có thể tin mình.|
+=bac-deep|The lake is very {deep}.|Cái hồ này rất sâu.|
+
+=bac-budget|Our {budget} for this trip is small.|Ngân sách của bọn mình cho chuyến này khá ít.|
+=bac-mix|{Mix} the eggs with some milk.|Trộn trứng với một ít sữa.|
+=bac-download|You can {download} this app for free.|Bạn có thể tải ứng dụng này miễn phí.|
+=bac-expert|She is an {expert} in Vietnamese food.|Cô ấy là chuyên gia về món Việt.|
+=bac-latter|I have tea and coffee. I prefer the {latter}.|Mình có trà và cà phê. Mình thích cái sau hơn.|
+=bac-worldwide|This singer is famous {worldwide}.|Ca sĩ này nổi tiếng trên toàn thế giới.|
+=bac-harm|Too much sun can {harm} your skin.|Nắng nhiều quá có thể làm hại da.|
+=bac-regret|I {regret} buying these shoes.|Mình hối tiếc vì đã mua đôi giày này.|
+=bac-overseas|My brother works {overseas}.|Anh trai mình làm việc ở nước ngoài.|
+=bac-bend|{Bend} your knees slowly.|Từ từ gập đầu gối lại.|
+=bac-hug|She gave me a big {hug}.|Cô ấy ôm mình thật chặt.|
+`;
+const MORE_B1 = `
+=bac-standard|This is the {standard} size.|Đây là cỡ tiêu chuẩn.|
+=bac-beat|I can never {beat} my sister at chess.|Mình chưa bao giờ đánh bại được chị mình ở môn cờ vua.|
+=bac-potential|This young singer has great {potential}.|Ca sĩ trẻ này có tiềm năng lớn.|
+content|ˈkɑntent~nội dung|nội dung|I like the {content} of this website.|Mình thích nội dung của trang web này.|
+=bac-fellow|He is friendly with his {fellow} students.|Cậu ấy thân thiện với các bạn cùng lớp.|
+stick|stɪk|dán, dính|{Stick} this note on the door.|Dán tờ ghi chú này lên cửa.|
+initial|ɪˈnɪʃəl|chữ cái đầu của tên|What does the {initial} J stand for?|Chữ cái đầu J là viết tắt của tên gì?|
+=bac-transfer|I need to {transfer} some money to my mom.|Mình cần chuyển ít tiền cho mẹ.|
+=bac-update|Please {update} the app on your phone.|Bạn cập nhật ứng dụng trên điện thoại nhé.|
+=bac-advance|Technology will {advance} quickly in the next ten years.|Công nghệ sẽ tiến bộ nhanh trong mười năm tới.|
+=bac-finance|She studies {finance} at university.|Cô ấy học tài chính ở đại học.|
+shift|ʃɪft|chuyển, dịch chuyển|Can we {shift} the meeting to Friday?|Mình chuyển cuộc họp sang thứ Sáu được không?|
+=bac-witness|He was the only {witness} of the accident.|Anh ấy là nhân chứng duy nhất của vụ tai nạn.|
+
+=bac-defeat|Our team will {defeat} them next time.|Lần sau đội mình sẽ đánh bại họ.|
+moral|ˈmɔrəl|bài học rút ra (từ câu chuyện)|What is the {moral} of this story?|Bài học rút ra từ câu chuyện này là gì?|
+=bac-designer|She works as a fashion {designer}.|Cô ấy là nhà thiết kế thời trang.|
+objective|əbˈdʒektɪv|mục tiêu|Our main {objective} is to save money.|Mục tiêu chính của chúng tôi là tiết kiệm tiền.|
+regard|rɪˈgɑrd|coi là, xem như (regard … as)|I {regard} her as my best friend.|Mình coi cô ấy là bạn thân nhất.|
+=bac-luxury|A holiday is a {luxury} for me now.|Lúc này đi nghỉ là điều xa xỉ với mình.|
+estimate|ˈestəmeɪt~ước tính|ước tính|I {estimate} that it will take two hours.|Mình ước tính việc này mất hai tiếng.|
+=bac-pin|She used a {pin} to fix her dress.|Cô ấy dùng cái ghim để cài lại váy.|
+=bac-volunteer|He is a {volunteer} at the animal shelter.|Anh ấy là tình nguyện viên ở trại cứu hộ động vật.|
+=bac-highlight|{Highlight} the new words in yellow.|Tô vàng làm nổi bật các từ mới.|
+=bac-breed|What {breed} is your dog?|Chó của bạn thuộc giống nào?|
+=bac-underneath|The cat is sleeping {underneath} the bed.|Con mèo đang ngủ bên dưới gầm giường.|
+=bac-bounce|This ball doesn't {bounce}.|Quả bóng này không nảy lên.|
+`;
 const packs = list => list.trim().split('\n\n').map(pack => pack.split('\n').map(row => {
   if (row[0] === '=') { const [id, en, exVi, only] = row.slice(1).split('|'); return { shared: id, en, exVi, cloze: only === 'c' }; }
   const [word, ipa, vi, en, exVi, only] = row.split('|');
   return { id: `nen-${word.toLowerCase()}`, word, ipa, vi, en, exVi, cloze: only === 'c' };
 }));
-/** Hai nhóm, mỗi nhóm nhiều bộ. */
-export const GROUPS = [{ key: 'nen', name: 'Từ nền tảng', packs: packs(LIST) }, { key: 'nen2', name: 'Từ nền tảng 2', packs: packs(LIST_2) }];
+/** Các nhóm đứng trước bộ thường của một bậc, mỗi nhóm nhiều bộ. */
+export const GROUPS = [{ key: 'nen', level: 'A1', name: 'Từ nền tảng', packs: packs(LIST) }, { key: 'nen2', level: 'A1', name: 'Từ nền tảng 2', packs: packs(LIST_2) },
+  { key: 'them-A2', level: 'A2', name: 'Từ bổ sung A2', packs: packs(MORE_A2) }, { key: 'them-B1', level: 'B1', name: 'Từ bổ sung B1', packs: packs(MORE_B1) }];
 const all = GROUPS.flatMap(g => g.packs.flat());
 /** Các thẻ có khóa riêng của nhóm nền tảng. */
 export const BASE = new Map(all.filter(w => w.id).map(w => [w.id, w]));

@@ -18,7 +18,7 @@ const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ
 const learned = id => Object.hasOwn(app.state.cards, id);
 /** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
 function setOf(key) {
-  const level = /^nen2?-\d+$/.test(key) ? 'A1' : /^([ABC][12])-\d+$/.exec(key)?.[1];
+  const level = /^nen2?-\d+$/.test(key) ? 'A1' : /^(?:them-)?([ABC][12])-\d+$/.exec(key)?.[1];
   if (level) { const list = setsOf(level), at = list.findIndex(s => s.key === key); return list[at] && { name: list[at].name, ids: list[at].words.map(w => w.id), topic: true, level, next: list[at + 1] && `${HOME}/${list[at + 1].key}` }; }
   const own = app.state.own.map(w => w.id), topic = TOPICS.find(t => t.id === key);
   if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
@@ -27,12 +27,12 @@ function setOf(key) {
   if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isPackId)] };
 }
 export function vocabScreen(key, mode) {
-  if (/^([ABC][12]|nen2?)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
+  if (/^((them-)?[ABC][12]|nen2?)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
   if (key === 'tat-ca' && !byLevel.A1 && Object.keys(app.state.cards).some(isLevelId)) return withLevels(() => vocabScreen(key, mode), HOME);
   if (!key) return homeScreen();
   if (key === 'them') return editScreen(mode);
   const set = setOf(key);
-  if (!set) return go(/^([ABC][12]|nen2?)-/.test(key) ? '#/bac' : HOME);
+  if (!set) return go(/^((them-)?[ABC][12]|nen2?)-/.test(key) ? '#/bac' : HOME);
   if (mode === 'hoc' && set.level) return siftScreen(set, `${HOME}/${key}`);
   if (mode === 'hoc' && set.topic) return learnScreen(key, set);
   if (Object.hasOwn(MODES, mode ?? '')) return practiceScreen(key, set, mode);

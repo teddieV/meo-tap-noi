@@ -14,3 +14,8 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 ## Bước 4: bậc B1 và B2
 - Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/B1.md` và `B2.md`: charge, firm, monitor (B1); found, fellow (B2). Đã chọn sẵn một cách, đang dùng trong app.
 - judge giữ nguyên như bạn đã dặn.
+
+## Bước 5: từ bị xếp cao hơn bậc thật
+- 71 từ đã xuất hiện thêm ở đúng bậc: 45 từ ở nhóm "Từ bổ sung A2", 26 từ ở nhóm "Từ bổ sung B1". 52 từ dùng chung thẻ cũ, 19 từ có thẻ riêng vì khác nghĩa hoặc khác cách đọc.
+- Bốn từ bỏ lại vì nghĩa ở bậc thấp rất hiếm gặp: counter (phản bác), soil (làm bẩn), oral (kỳ thi nói), slight (sự coi thường). Đề xuất: bỏ luôn.
+- Nhóm bổ sung đứng đầu bậc, nên học xong bộ đang dở thì app mời nhóm này trước. Đề xuất: giữ, vì toàn từ hay gặp.

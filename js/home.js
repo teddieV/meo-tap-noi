@@ -71,7 +71,7 @@ const known = list => list.filter(w => has(w.id)).length;
 /** Danh sách bộ theo số thứ tự. Bộ đang dở có viền xanh. */
 const packList = sets => h('ul.packs', {}, sets.map(s => ({ ...s, known: known(s.words) })).map(s => h('li' + (s.known === s.words.length ? '.full' : s.known ? '.dang' : ''), {}, h('a', { href: `#/tuvung/${s.key}` }, h('b', {}, `Bộ ${s.n}`), h('span', { lang: 'en' }, s.words.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, progress(s.known, s.words.length))))));
 /** Thẻ giấy mời lọc bộ kế tiếp. */
-const packName = p => p.group ? `${p.group.slice(3).replace('nền', 'Nền')}, bộ ${p.n}` : `Bộ ${p.n}`;
+const packName = p => p.group ? `${p.group.slice(3).replace(/^./u, c => c.toUpperCase()).replace(/ [A-C][12]$/, '')}, bộ ${p.n}` : `Bộ ${p.n}`;
 const packCard = (next, note, heading, text) => h('article.the', {}, h('b.code', { 'aria-hidden': 'true' }, next.level), h('div', {}, h('p', {}, note), h('h2', {}, heading), h('p', {}, text)),
   link(next.known ? `Lọc tiếp ${next.words.length - next.known} từ` : `Lọc ${next.words.length} từ`, `#/tuvung/${next.key}/hoc`, '.btn.main'));
 const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), link(label, href, '.btn.main'));
@@ -83,15 +83,15 @@ export function levelsScreen(level) {
       : packCard(next, next.known ? 'Đang học dở' : 'Bộ tiếp theo', packName(next), next.known ? progress(next.known, next.words.length) : LEVELS.find(l => l[0] === next.level)[1]),
     h('section', {}, h('h2', {}, 'Chọn bậc'),
       h('ul.ladder', {}, LEVELS.map(([id, name, text]) => { const all = wordsOf(id), n = known(all); return h('li', {}, h('a', { href: `#/bac/${id}` }, h('b.code', {}, id), h('div', {}, h('h3', {}, name), h('p', {}, text), h('div.meter', {}, h('i', { style: `width:${n / all.length * 100}%` })), h('span', {}, progress(n, all.length))))); }))),
-    h('p.small', {}, 'Bậc của từ lấy từ CEFR-J và Octanove. Nghĩa do app tự soạn, mỗi từ chỉ ghi nghĩa hay gặp nhất. Mới có hai nhóm Từ nền tảng là có câu ví dụ.'));
+    h('p.small', {}, 'Bậc của từ lấy từ CEFR-J và Octanove. Nghĩa do app tự soạn, mỗi từ chỉ ghi nghĩa hay gặp nhất. Mới có các nhóm Từ nền tảng và Từ bổ sung là có câu ví dụ.'));
   });
   const at = LEVELS.findIndex(l => l[0] === level), up = LEVELS[at + 1];
   if (at < 0) return go('#/bac');
   withLevels(() => {
     const next = nextPack(app.state.cards, level);
-    scenePage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group && level === 'A1' ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
+    scenePage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? level === 'A1' ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Những từ hay gặp, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
       : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
-    ...(level === 'A1' ? GROUPS : []).map(g => h('section', {}, h('h2', {}, g.name), packList(setsOf(level).filter(s => s.group === g.name)))),
+    ...GROUPS.filter(g => g.level === level).map(g => h('section', {}, h('h2', {}, g.name), packList(setsOf(level).filter(s => s.group === g.name)))),
     h('section', {}, h('h2', {}, 'Chọn bộ từ'),
       packList(setsOf(level).filter(s => !s.group))));
   }, '#/bac');
