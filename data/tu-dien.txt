@@ -1,4 +1,4 @@
-a	eɪ;ə~lướt	~một|~một; một (như kiểu); một (nào đó)|~cái, con, chiếc, cuốn, người, đứa|~đã được thừa nhận, đã được công nhận, đã được chấp nhận (trên hóa đơn...) (accepted)|~trước (chỉ thời gian) (tiếng Latinh ante)
+a	ə;eɪ~nhấn mạnh	~một|~một; một (như kiểu); một (nào đó)|~cái, con, chiếc, cuốn, người, đứa|~đã được thừa nhận, đã được công nhận, đã được chấp nhận (trên hóa đơn...) (accepted)|~trước (chỉ thời gian) (tiếng Latinh ante)
 A bad apple	ə bæd ˈæpəl	d~kẻ xấu trong nhóm; con sâu làm rầu nồi canh
 a bit	ə bɪt	r~ở một mức độ nhỏ; phần nào
 A bone to pick	ə boʊn tə pɪk	d~chuyện cần phải làm rõ; vấn đề cần giải quyết (thường mang tính chất phàn nàn, cãi vã)
@@ -34,7 +34,7 @@ A walk in the park	ə wɔk ɪn ðə pɑrk	d~dễ như ăn bánh, chuyện nhỏ
 a-	eɪ-	~hình thành các động từ có ý nghĩa đi, lên, vào, ra|~hình thành các động từ có ý nghĩa chỉ hành động làm tăng cường|~vào, vào trong. Cũng chuyển sang nghĩa 7. [chứng thực lần đầu trước năm 1150]|~về hướng, về phía. [chứng thực lần đầu trước năm 1150]|~lúc bấy giờ. [chứng thực lần đầu trước năm 1150]|~hình thành các từ có ý nghĩa toàn bộ, hoàn toàn. [chứng thực lần đầu từ khoảng năm 1150 đến 1350]
 a-bomb	ə bɑm	n~bom nguyên tử
 a-going	ə goʊɪŋ	a~đang chạy, đang chuyển động; đang hoạt động, đang tiến hành
-a-ok	ə ˈoʊˈkeɪ	a~giống như OK nhấn mạnh
+a-ok	ə ˌoʊˈkeɪ	a~giống như OK nhấn mạnh
 a-plenty	ə ˈplenti	r~dạng thay thế của aplenty
 a-point	ə pɔɪnt	r~A- điểm
 a-road	ə roʊd	n~đường lớn, không quan trọng bằng xa lộ, nhưng rộng và thẳng hơn đường loại B
@@ -943,7 +943,7 @@ amuse	əmˈjuz	v~làm vui, làm thích thú, làm buồn cười; giải trí, t
 amusement	əmˈjuzmənt	n~sự vui chơi; trò vui, trò giải trí, trò tiêu khiển|n~sự làm cho thích thú, sự làm buồn cười; sự thích thú, sự buồn cười
 amusing	əmˈjuzɪŋ	a~vui, làm cho buồn cười; giải trí, tiêu khiển
 amyloid	ˈæmɪlɔɪd	a~dạng tinh bột|n~thức ăn dạng tinh bột; chất tựa tinh bột
-an	æn;ən~lướt	~một (đứng trước âm nguyên âm)|~xem a|c~nếu
+an	ən;æn~nhấn mạnh	~một (đứng trước âm nguyên âm)|~xem a|c~nếu
 An about-face	ən əˈbaʊt feɪs	d~sự thay đổi 180 độ (ý kiến, kế hoạch)
 An apple a day keeps the doctor away	ən ˈæpəl ə deɪ kips ðə ˈdɑktər əˈweɪ	d~mỗi ngày một quả táo, cả đời không phải gặp bác sĩ (ăn uống lành mạnh giúp khỏe mạnh)
 An old head on young shoulders	ən oʊld hed ɑn jʌŋ ˈʃoʊldərz	d~trẻ người non dạ nhưng suy nghĩ thấu đáo; già dặn trước tuổi
@@ -8534,7 +8534,7 @@ download	ˈdaʊnloʊd	n~nạp xuống; viễn nạp
 downpour	ˈdaʊnpɔr	n~trận mưa như trút nước xuống
 downright	ˈdaʊnraɪt	a~thẳng thắn, thẳng thừng, toạc móng heo, không úp mở|a~đích thực, rành rành, hoàn toàn hết sức, đại|a~thẳng đứng
 downs	daʊnz	n~the down đồi cỏ thấp
-downstairs	ˈdaʊnˈsterz	r~xuống cầu thang, xuống gác|r~ở dưới nhà, ở tầng dưới|a~ở dưới nhàn, ở tầng dưới|n~tầng dưới (của một toà nhà)
+downstairs	ˌdaʊnˈsterz	r~xuống cầu thang, xuống gác|r~ở dưới nhà, ở tầng dưới|a~ở dưới nhàn, ở tầng dưới|n~tầng dưới (của một toà nhà)
 downstream	ˈdaʊnˈstrim	r~xuôi dòng
 downtime	ˈdaʊntaɪm	n~thời gian chết (của máy móc... trong giờ làm việc bình thường)
 downtown	ˈdaʊnˈtaʊn	r~khu buôn bán kinh doanh, về phía khu buôn bán kinh doanh|r~đi vào thành phố (từ ngoài hay từ phía trên)|n~khu buôn bán kinh doanh (của một thành phố)|a~khu buôn bán kinh doanh, ở khu buôn bán kinh doanh (của một thành phố)
@@ -20090,8 +20090,8 @@ oil-well	ɔɪl wel	n~giếng dầu
 oiled	ɔɪld	a~có tra dầu|a~ngà ngà say, chếnh choáng say
 oily	ˈɔɪli	a~như dầu, nhờn như dầu, trơn như dầu|a~có dầu, đầy dầu, giấy dầu, lem luốc dầu|a~trơn tru, trôi chảy|a~nịnh hót, bợ đỡ; ngọt xớt (thái độ, lời nói...)
 ointment	ˈɔɪntmənt	n~thuốc mỡ
-ok	ˈoʊˈkeɪ	i~được, ổn
-okay	oʊˈkeɪ	i~được, ổn|i~OK!|i~rồi!|i~có được không?|i~nghe chưa?
+ok	ˌoʊˈkeɪ	i~được, ổn
+okay	ˌoʊˈkeɪ	i~được, ổn|i~OK!|i~rồi!|i~có được không?|i~nghe chưa?
 oklahoma city	oʊkləˈhoʊmə ˈsɪti	n~thành phố Oklahoma
 old	oʊld	a~già, cũ|a~già|a~già giặn, có kinh nghiệm, lão luyện|a~lên... tuổi, thọ|a~cũ, nát, rách, cổ
 old school	oʊld skul	a~trường truyền thống|a~cũ; không hợp thời trang
@@ -29999,7 +29999,7 @@ that's all she wrote	ðæts ɔl ʃi roʊt	d~thế là hết, chấm hết
 thatched	θætʃt	a~có mái rạ, có mái tranh, có mái lá; lợp tranh, lợp rạ, lợp lá
 thatcher	ˈθætʃər	n~thợ lợp rạ, thợ lợp tranh, thợ lợp lá
 thaw	θɔ	v~làm tan|v~làm cho mạnh dạn lên, làm cho hết e lệ dè dặt, làm cho hết thái độ lạnh lùng|v~tan|v~ấm hơn, đỡ giá rét (có thể làm cho tuyết tan)|v~vui vẻ lên, cở mở hơn, hết dè dặt lạnh lùng (người)|n~sự tan (của tuyết)|n~trạng thái tan băng, trạng thái tan giá (thời tiết)|n~sự mạnh dạn lên; sự hết dè dặt lạnh lùng (trong thái độ)
-the	ði;ðə~lướt	~mạo từ chỉ thứ đã biết (cái đó, người đó)|~cái, con, người, đứa|~ấy, này (người, cái, con...)|~duy nhất (người, vật...)|~của nó, của hắn, của ông ấy, của anh ấy; của cô ấy, của bà ấy, của chị ấy...; của con vật đó
+the	ðə;ði~trước nguyên âm	~mạo từ chỉ thứ đã biết (cái đó, người đó)|~cái, con, người, đứa|~ấy, này (người, cái, con...)|~duy nhất (người, vật...)|~của nó, của hắn, của ông ấy, của anh ấy; của cô ấy, của bà ấy, của chị ấy...; của con vật đó
 the apple of someone's eye	ðə ˈæpəl əv ˈsʌmwənz aɪ	d~người được yêu thương, trân trọng nhất
 the ball is in your court	ðə bɔl ɪz ɪn jɔr kɔrt	d~quyết định giờ nằm ở bạn, đến lượt bạn
 the best of both worlds	ðə best əv boʊθ wɜrldz	d~vẹn cả đôi đường, được cả chì lẫn chài
@@ -31772,7 +31772,7 @@ uprising	ˈʌpraɪzɪŋ	n~sự thức dậy; sự đứng dậy|n~sự lên cao;
 uproar	ˈʌprɔr	n~tiếng ồn ào, tiếng om sòm|n~sự náo động
 upset	ʌpˈset~buồn bực;ˈʌpset~sự đảo lộn	a~buồn bực|n~sự đổ, sự lật đổ, sự lật úp; sự đánh ngã|n~tình trạng lộn xộn, tình trạng rối loạn|n~sự bối rối, sự lúng túng|n~sự cãi lộn, sự bất hoà
 upside	ˈʌpˈsaɪd	n~mặt trên; phần trên
-upstairs	əpˈsterz	r~ở trên gác, ở tầng trên|r~lên gác, lên tầng trên|a~tầng trên; ở trên gác, ở tầng trên
+upstairs	ˌʌpˈsterz	r~ở trên gác, ở tầng trên|r~lên gác, lên tầng trên|a~tầng trên; ở trên gác, ở tầng trên
 upstart	ˈʌpstɑrt	n~người mới phất
 upstate	ˈʌpˈsteɪt	n~phần của một bang (thường) nằm về hướng Bắc) không thuộc các thành phố lớn|a~thuộc vùng đất xa các đô thị|r~ở vùng nông thôn, thuộc vùng nông thôn
 upstream	ˈʌpˈstrim	r~ngược dòng|r~hướng lên trên|r~hướng tới đầu 5’ của phân tử DNA

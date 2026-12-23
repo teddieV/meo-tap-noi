@@ -1,4 +1,4 @@
-"""Áp phiên âm sửa tay (scripts/phien-am.txt) vào cả ba nơi: data/tu-dien.txt, data/tu-theo-bac.txt, js/ipa.js.
+"""Áp phiên âm sửa tay (scripts/phien-am.txt) vào cả bốn nơi: data/tu-dien.txt, data/tu-theo-bac.txt, js/ipa.js, js/nen-tang.js.
 
 Chạy: python3 scripts/sua-phien-am.py [thư mục gốc]. Chạy lại nhiều lần vẫn ra một kết quả. build-dict.py và build-levels.py tự gọi file này ở cuối.
 Một từ nhiều cách đọc được ghi: cách đọc~nghĩa;cách đọc~nghĩa
@@ -22,7 +22,7 @@ for line in (ROOT / 'scripts/phien-am.txt').read_text('utf8').splitlines():
     words[w.lower()] = i.split(';')
     if n:
         card[w.lower()] = int(n[0])
-weak = {w for w, x in words.items() if any(r.endswith('~lướt') for r in x)}
+weak = {w for w, x in words.items() if any(r.endswith(('~lướt', '~nhấn mạnh', '~trước nguyên âm')) for r in x)}
 bare = lambda x: x.split('~')[0]
 
 
@@ -69,4 +69,10 @@ rows = [r.split('\t') for r in path.read_text('utf8').splitlines()]
 for r in rows:
     r[2] = taught(r[1], fix(r[1], r[2] or sound.get(r[1].lower(), '') or table.get(r[1], '')))
 path.write_text('\n'.join('\t'.join(r) for r in rows) + '\n', 'utf8')
+path = ROOT / 'js/nen-tang.js'
+rows = [r.split('|') for r in path.read_text('utf8').split('\n')]
+for r in rows:
+    if len(r) == 6 and not r[0].startswith('//'):
+        r[1] = taught(r[0], fix(r[0], sound.get(r[0].lower(), '')))
+path.write_text('\n'.join('|'.join(r) for r in rows), 'utf8')
 print('đã áp', len(words), 'từ và', len(phrase), 'cụm')

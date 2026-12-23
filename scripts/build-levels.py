@@ -14,13 +14,10 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from wordfreq import zipf_frequency
-
 ROOT = Path(__file__).resolve().parent.parent
 POS = {'noun': 'n', 'verb': 'v', 'adjective': 'a', 'adverb': 'r', 'preposition': 'p',
        'conjunction': 'c', 'pronoun': 'o', 'determiner': 'o', 'interjection': 'i',
        'number': 'm', 'modal auxiliary': 'v', 'infinitive-to': 'p'}
-SKIP = {'been', 'done', 'did', 'does', 'had', 'has', 'am', 'are', 'is', 'was', 'were', "'m", "'re", "'s"}
 
 src = Path(sys.argv[1])
 rows = []
@@ -51,30 +48,42 @@ for line in (ROOT / 'scripts/bac/sua.txt').read_text('utf8').splitlines():
         w, p = line.split('|')
         fix[w.lower()] = (w, p)
 
-out, seen, used = defaultdict(list), set(), set()
+# Các bộ đang dùng được giữ nguyên bậc và thứ tự: file hiện có là bản gốc, script chỉ cập nhật nghĩa.
+path = ROOT / 'data/tu-theo-bac.txt'
+kept = [l.split('\t')[:2] for l in path.read_text('utf8').splitlines()]
+entries = defaultdict(list)                       # mọi dòng của một từ, không chỉ dòng đầu
 for r in rows:
-    word = r['headword'].split('/')[0].strip()
-    key, lv, pos = word.lower(), r['CEFR'], POS.get(r['pos'], '-')
-    if key in seen or key in SKIP:
-        continue  # mỗi từ chỉ nằm ở bậc thấp nhất của nó
-    seen.add(key)
-    vi = own.get((lv, key))
-    if vi:
-        used.add((lv, key))
-    else:
-        vi = common.get(key, {}).get(pos)
-    if vi:
-        name, p = fix.get(key, (word, pos))
-        out[lv].append((name, ipa.get(key, ''), p, vi))
+    word, pos = r['headword'].split('/')[0].strip(), POS.get(r['pos'], '-')
+    pos = {'be-verb': 'v', 'have-verb': 'v', 'do-verb': 'v'}.get(r['pos'], pos)
+    entries[word.lower()].append((r['CEFR'], pos, word))
 
-lines = []
-for lv in sorted(out):
-    # từ hay gặp học trước
-    for w, i, p, vi in sorted(out[lv], key=lambda x: (-zipf_frequency(x[0], 'en'), x[0].lower())):
-        lines.append('\t'.join((lv, w, i, p, vi)))
-(ROOT / 'data/tu-theo-bac.txt').write_text('\n'.join(lines) + '\n', 'utf8')
-print({k: len(v) for k, v in sorted(out.items())}, 'tổng', len(lines))
+
+def meaning(key, level):
+    """Nghĩa của từ ở một bậc: bản soạn cho bậc đó, rồi tới nghĩa chung của từng loại từ có ở bậc đó."""
+    here = [(p, w) for lv, p, w in entries[key] if lv == level]
+    if (level, key) in own:
+        return own[level, key], here[0][0], here[0][1]
+    return next(((common[key][p], p, w) for p, w in here if p in common.get(key, {})), None)
+
+
+lines, used, count = [], set(), defaultdict(int)
+for lv, w in kept:
+    key = w.lower()
+    vi, pos, word = meaning(key, lv)
+    used.add((lv, key))
+    count[lv] += 1
+    name, p = fix.get(key, (word, pos))
+    lines.append('\t'.join((lv, name, ipa.get(key, ''), p, vi)))
+path.write_text('\n'.join(lines) + '\n', 'utf8')
+print(dict(count), 'tổng', len(lines))
 print('không có phiên âm:', sum(1 for l in lines if not l.split('\t')[2]))
+
+# Từ có dòng A1 trong nguồn mà app chưa dạy ở A1. Từ mới thì thêm vào js/nen-tang.js, không chen vào bộ cũ.
+base = {l.split('|')[0].lower() for l in (ROOT / 'js/nen-tang.js').read_text('utf8').splitlines() if l.count('|') == 5 and l[:2] != '//'}
+level = {w.lower(): lv for lv, w in kept}
+a1 = [k for k, e in entries.items() if any(lv == 'A1' for lv, _, _ in e) and k not in base and level.get(k) != 'A1']
+print('có dòng A1 nhưng đang ở bậc cao hơn:', sum(k in level for k in a1), '|', ', '.join(f'{k} {level[k]}' for k in sorted(a1) if k in level))
+print('có dòng A1 nhưng chưa có thẻ:', ', '.join(sorted(k for k in a1 if k not in level)))
 left = [k for k in own if k not in used]
 if left:
     print('nghĩa soạn mà không khớp:', left)

@@ -7,7 +7,7 @@ export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
 const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS, GRAMMAR_TASKS].flatMap(Object.keys));
 export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false } });
-const LEVEL_WORD = /^bac-[\p{L}' .-]{1,40}$/u;
+const LEVEL_WORD = /^(?:bac|nen)-[\p{L}' .-]{1,40}$/u;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 

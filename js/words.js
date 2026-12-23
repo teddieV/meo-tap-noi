@@ -9,7 +9,7 @@ import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.j
 import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
 
-import { byLevel, packsOf, isLevelId, KNOWN } from './bac.js';
+import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
 
 const HOME = '#/tuvung', NEW = 5, ROUND = 10;
@@ -17,21 +17,21 @@ const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ
 const learned = id => Object.hasOwn(app.state.cards, id);
 /** Một bộ từ: của tôi, trong bài học, theo chủ đề, hoặc tất cả. */
 function setOf(key) {
-  const pack = /^([ABC][12])-(\d+)$/.exec(key), list = pack && packsOf(pack[1]), n = pack && +pack[2];
-  if (pack) return list[n - 1] && { name: `${pack[1]}, bộ ${n}`, ids: list[n - 1].map(w => w.id), topic: true, level: pack[1], next: list[n] && `${HOME}/${pack[1]}-${n + 1}` };
+  const level = /^nen-\d+$/.test(key) ? 'A1' : /^([ABC][12])-\d+$/.exec(key)?.[1];
+  if (level) { const list = setsOf(level), at = list.findIndex(s => s.key === key); return list[at] && { name: list[at].name, ids: list[at].words.map(w => w.id), topic: true, level, next: list[at + 1] && `${HOME}/${list[at + 1].key}` }; }
   const own = app.state.own.map(w => w.id), topic = TOPICS.find(t => t.id === key);
   if (topic) return { name: topic.name, ids: topic.words.map(w => w.id), topic: true };
   if (key === 'toi') return { name: 'Từ của tôi', ids: own };
   if (key === 'bai-hoc') return { name: 'Từ trong bài học', ids: Object.keys(WORDS) };
-  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isLevelId)] };
+  if (key === 'tat-ca') return { name: 'Luyện từ', ids: [...own, ...Object.keys(WORDS), ...Object.keys(TOPIC_WORDS), ...Object.keys(app.state.cards).filter(isPackId)] };
 }
 export function vocabScreen(key, mode) {
-  if (/^[ABC][12]-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
+  if (/^([ABC][12]|nen)-\d+$/.test(key) && !byLevel.A1) return withLevels(() => vocabScreen(key, mode), '#/bac');
   if (key === 'tat-ca' && !byLevel.A1 && Object.keys(app.state.cards).some(isLevelId)) return withLevels(() => vocabScreen(key, mode), HOME);
   if (!key) return homeScreen();
   if (key === 'them') return editScreen(mode);
   const set = setOf(key);
-  if (!set) return go(/^[ABC][12]-/.test(key) ? '#/bac' : HOME);
+  if (!set) return go(/^([ABC][12]|nen)-/.test(key) ? '#/bac' : HOME);
   if (mode === 'hoc' && set.level) return siftScreen(set, `${HOME}/${key}`);
   if (mode === 'hoc' && set.topic) return learnScreen(key, set);
   if (Object.hasOwn(MODES, mode ?? '')) return practiceScreen(key, set, mode);
@@ -144,8 +144,8 @@ function practiceScreen(key, set, mode) {
     const [id, first] = queue.shift(), w = wordOf(id);
     if (first) seen++;
     const done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok) queue.splice(Math.min(2, queue.length), 0, [id, false]); step(); };
-    stage({ u: back, name: set.name, guide: { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: 'Nghe rồi gõ lại từ.' }[mode], count: first ? `${seen}/${total}` : '', tag: !first && 'Thử lại từ vừa quên' },
-      ...(mode === 'the' ? flashCard(w, done) : recallCard(w, done, { listen: mode === 'nghe', next: ok => ok && !queue.length ? 'Xem kết quả' : 'Từ tiếp theo' })));
+    stage({ u: back, name: set.name, guide: { the: 'Nhớ nghĩa của từ, rồi lật thẻ.', go: 'Nhìn nghĩa, tự nhớ lại từ.', nghe: w.cloze ? 'Đọc câu rồi điền từ còn thiếu.' : 'Nghe rồi gõ lại từ.' }[mode], count: first ? `${seen}/${total}` : '', tag: !first && 'Thử lại từ vừa quên' },
+      ...(mode === 'the' && !w.cloze ? flashCard(w, done) : recallCard(w, done, { listen: mode === 'nghe', next: ok => ok && !queue.length ? 'Xem kết quả' : 'Từ tiếp theo' })));
   };
   step();
 }

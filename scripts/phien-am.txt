@@ -17,9 +17,9 @@ from|frʌm;frəm~lướt
 as|æz;əz~lướt
 was|wʌz;wəz~lướt
 were|wɜr;wər~lướt
-the|ði;ðə~lướt
-a|eɪ;ə~lướt
-an|æn;ən~lướt
+the|ðə;ði~trước nguyên âm
+a|ə;eɪ~nhấn mạnh
+an|ən;æn~nhấn mạnh
 am|æm;əm~lướt
 are|ɑr;ər~lướt
 do|du;də~lướt
@@ -132,7 +132,12 @@ intern|ˈɪntɜrn~thực tập sinh;ɪnˈtɜrn~giam giữ
 intimate|ˈɪntəmət~thân mật;ˈɪntəmeɪt~ngụ ý|1
 invalid|ɪnˈvæləd~không hợp lệ;ˈɪnvələd~người tàn tật
 laminate|ˈlæməneɪt~ép lớp;ˈlæmənət~tấm ép
-lead|lid~dẫn dắt;led~chì
+lead|lid~dẫn dắt;led~chì|1
+did|dɪd
+upstairs|ˌʌpˈsterz
+downstairs|ˌdaʊnˈsterz
+ok|ˌoʊˈkeɪ
+okay|ˌoʊˈkeɪ
 learned|ˈlɜrnɪd~uyên bác;lɜrnd~đã học
 legitimate|ləˈdʒɪtəmət~hợp pháp;ləˈdʒɪtəmeɪt~hợp pháp hóa|1
 lied|laɪd~đã nói dối;lid~bài ca Đức

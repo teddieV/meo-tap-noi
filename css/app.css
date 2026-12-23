@@ -238,6 +238,7 @@ section.gap{display:grid;gap:12px}
 .nghe{flex:none;display:grid;place-items:center;width:48px;height:48px;border:0;border-radius:50%;background:var(--leaf);color:#fff;cursor:pointer}.nghe svg{width:25px}.nghe:hover{background:#1B4741}
 .the .row .btn{flex:1}.ba{width:100%;flex-wrap:nowrap}
 .the .dong+.vi.big,.the .heard+.vi.big,.the .dong+p+.vi.big{width:100%;padding-top:14px;border-top:2px dashed #D9C7A0;font-size:22px;line-height:1.25}
+.the .gan-dung{margin-top:10px;font-size:17px;font-weight:700;color:var(--deep)}
 .the .heard{font-size:17px;color:var(--soft)}.the .heard b{color:var(--ink)}
 .the.sau{gap:16px}.the.sau .dong+.vi.big{padding-top:16px;font-size:28px}.sau .tu{font-size:clamp(28px,7.6vw,36px)}.sau .tu.dai{font-size:clamp(26px,7vw,36px)}.sau .ipa{margin-top:2px;font-size:16px}.sau .dich{margin-top:4px}
 /* mặt trước: chỉ có từ, nằm giữa thẻ */

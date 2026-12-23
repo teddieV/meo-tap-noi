@@ -10,6 +10,8 @@ import { dayKey } from './srs.js';
 import { stopAll } from './speech.js';
 import { app, h, button, link, iconButton, toast, persist, say, show, title, top, peek } from './ui.js';
 
+/** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
+const FORMS = new Set(['lướt', 'nhấn mạnh', 'trước nguyên âm']);
 const keyOf = w => tokens(w).join(' ');
 const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
 const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';
@@ -18,7 +20,7 @@ export const ipaOf = w => (w.id?.startsWith('toi-') && own(FIXED, w.word.toLower
 /** Phiên âm. Nhiều cách đọc thì ghi kèm nghĩa: /kloʊs/ gần, /kloʊz/ đóng. front: mặt trước thẻ, giấu nghĩa để không lộ đáp án. */
 export function ipaText(w, front = false) {
   const all = ipaOf(w).split(';').filter(Boolean).map(x => x.split('~'));
-  return all.map(([sound, note], i) => h('span', {}, `/${sound}/${all.length > 1 && note && (!front || note === 'lướt') ? ` ${note}` : ''}${i < all.length - 1 ? ',' : ''}`));
+  return all.map(([sound, note], i) => h('span', {}, `/${sound}/${all.length > 1 && note && (!front || FORMS.has(note)) ? ` ${note}` : ''}${i < all.length - 1 ? ',' : ''}`));
 }
 export const ipaLine = (w, front) => ipaOf(w) && h('p.ipa', {}, ipaText(w, front));
 

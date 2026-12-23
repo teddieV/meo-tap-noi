@@ -2,8 +2,8 @@
 import { UNITS, PARTS, WORDS, TASKS, SOURCES } from './course.js';
 import { PHRASES } from './lessons.js';
 import { TOPIC_WORDS } from './vocab.js';
-import { loadLevels, levelWord, isLevelId, KNOWN } from './bac.js';
-import { compare, plain, tokens, fold } from './text.js';
+import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
+import { compare, plain, tokens, fold, synonymHint } from './text.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
@@ -25,7 +25,7 @@ export function ownWord(w) {
 export function wordOf(id) {
   if (Object.hasOwn(WORDS, id)) return WORDS[id];
   if (Object.hasOwn(TOPIC_WORDS, id)) return TOPIC_WORDS[id];
-  if (isLevelId(id)) return levelWord(id);
+  if (isPackId(id)) return levelWord(id);
   const own = app.state.own.find(w => w.id === id);
   return own && ownWord(own);
 }
@@ -106,25 +106,30 @@ export function choices(options, done) {
 /* ---------- Từ mới ---------- */
 const form = w => (w.en.match(/\{[^}]+\}/g) ?? []).map(x => x.slice(1, -1)).join(' ') || w.word;
 const cap = s => s.toLowerCase();
-/** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất. next(ok): chữ trên nút đi tiếp. */
+/** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất, gõ trúng từ đồng nghĩa thì được gõ lại. next(ok): chữ trên nút đi tiếp.
+    Từ chỉ học bằng câu (a, the, is, in…) thì luôn là điền chỗ trống theo bản dịch, không gợi chữ đầu. */
 export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp theo' } = {}) {
-  const gap = w.en.includes('{');
-  const want = form(w), first = want.split(' ').map(x => x[0] + '…').join(' ');
+  const gap = w.en.includes('{'), cloze = w.cloze; if (cloze) listen = false;
+  const want = form(w), first = want.split(' ').map(x => x.length > 1 ? x[0] + '…' : '…').join(' ');
   const clue = listen ? [h('p.hoi', {}, 'Bạn nghe được từ gì?'), h('div.row.ba', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))]
+    : cloze ? [h('p.vi.big.mean', {}, w.exVi), h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/))]
     : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)];
   if (listen) say(want);
-  const label = listen ? 'Bạn nghe được từ gì?' : `Gõ tiếng Anh: ${first}${gap || want.includes(' ') ? '' : `, ${want.length} chữ cái`}`;
+  const label = listen ? 'Bạn nghe được từ gì?' : cloze ? 'Điền từ còn thiếu' : `Gõ tiếng Anh: ${first}${gap || want.includes(' ') ? '' : `, ${want.length} chữ cái`}`;
   const input = h('input.field', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: false, autocorrect: 'off', enterKeyHint: 'done', lang: 'en', maxLength: 200, 'aria-label': label, placeholder: listen ? 'Gõ từ bạn nghe được' : label });
-  const card = h('article.card', { 'aria-live': 'polite' }, clue, h('div.answer', {}, input)), bar = h('div.nut');
+  const note = h('p.gan-dung', { hidden: true });
+  const card = h('article.card', { 'aria-live': 'polite' }, clue, h('div.answer', {}, input, note)), bar = h('div.nut');
   let locked = false;
   const send = skip => {
     const text = skip ? '' : input.value.trim();
     if (locked || (!skip && !text)) return input.focus();
+    const near = !listen && !cloze && synonymHint(text, want, w);
+    if (near) { note.textContent = near; note.hidden = false; input.select(); return input.focus(); }
     locked = true;
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
-      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en))].filter(Boolean));
+      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), cloze && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
     card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
