@@ -107,7 +107,7 @@ export function storyScreen(id) {
     const left = PARTS.find(([p]) => !list.includes(p));
     if (!left) return finished('Hết truyện', `Đúng ${right}/${asks} lần chọn.`, `#/hoc/${id}`, 'Về bài học');
     put(h('p.ask.big', {}, `Hết truyện. Đúng ${right}/${asks} lần chọn.`), h('p', {}, 'Bạn vừa gặp 8 từ mới và ba quy tắc này:'),
-      h('ul.found', {}, u.grammar.points.map(([vi]) => h('li', {}, vi))), h('p.why', {}, 'Từ và câu sai sẽ quay lại trong “Chỉ 5 phút”.'),
+      h('ul.found', {}, u.grammar.points.map(([vi]) => h('li', {}, vi))), h('p.why', {}, 'Từ và câu sai sẽ quay lại trong lượt ôn.'),
       h('div.row', {}, link(`Học tiếp: ${left[1]}`, `#/hoc/${id}/${left[0]}`, '.btn.main'), link('Về bản đồ', '#/bando', '.btn')));
   };
   step();

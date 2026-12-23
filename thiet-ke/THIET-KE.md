@@ -88,9 +88,9 @@ Làm trên nhánh `lang-giay`, mỗi bước một commit, push nhánh rồi d�
 
 1. Sửa 3 lỗi ở mục 1. **Đã xong.**
 2. Màu, chữ, nút, thẻ dùng chung. **Đã xong.** Thẻ giấy là lớp `.flash`, nút giấy là `.btn.main` trong `css/app.css`.
-3. Trang chính.
-4. Lượt ôn và màn hình hoàn thành.
-5. Chủ đề, bậc, tra từ.
+3. Trang chính. **Đã xong.** Cảnh lấy `hinh/tall.webp` hoặc `hinh/wide.webp`; mèo trong ảnh ngồi trên mép thẻ mời.
+4. Lượt ôn: **thẻ ôn và gõ đáp án đã xong.** Màn hình hoàn thành và nút “Ôn tiếp, còn N mục” chưa làm.
+5. Chủ đề: **đã xong.** Bậc và tra từ chưa làm.
 6. Các trang còn lại.
 
 Màn chọn chủ đề đã vào app theo `mau/chu-de.html?v=a`. 20 hình đã duyệt: bản nét ở `mau/hinh-net/`, bản dùng trong app là `hinh/chu-de/<mã chủ đề>.webp`, 320px, có trong `FILES` để xem khi mất mạng.

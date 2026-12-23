@@ -8,7 +8,7 @@ import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, so
 import { storyScreen } from './story.js';
 import { vocabScreen } from './words.js';
 import { lookupScreen, pasteScreen } from './look.js';
-import { homeScreen, moreScreen, levelsScreen } from './home.js';
+import { homeScreen, moreScreen, levelsScreen, keepVillage } from './home.js';
 import { grammarScreen } from './grammar-screens.js';
 import { ipaScreen, formulaScreen } from './reference.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
@@ -126,7 +126,7 @@ app.route = () => {
     case 'bac': return levelsScreen(id);
     case 'ipa': return ipaScreen(id);
     case 'congthuc': return formulaScreen(id);
-    default: homeScreen();
+    default: homeScreen(); keepVillage();
   }
 };
 addEventListener('hashchange', app.route);
@@ -141,7 +141,7 @@ let stale = false;
 const onHome = () => ['', '#', '#/'].includes(location.hash);
 if ('serviceWorker' in navigator) {
   const had = Boolean(navigator.serviceWorker.controller);
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return; stale = true; if (onHome()) location.reload(); });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had) return keepVillage(); stale = true; if (onHome()) location.reload(); });
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
   }).catch(() => {});

@@ -1,13 +1,13 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
 import { app, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen } from './ui.js';
-import { cat, HOME_ART } from './art.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
-import { TOPIC_WORDS, TOPICS } from './vocab.js';
+import { TOPICS, nextTopic } from './vocab.js';
 import { TOTAL, KNOWN, isLevelId, loadLevels, byLevel, packsOf, levelWord } from './bac.js';
 import { learnWords } from './study.js';
 import { ipaLine } from './look.js';
-import { dueNow, reviewable } from './on-tap.js';
+import { dueNow, homeState } from './on-tap.js';
+import { topicGrid } from './words.js';
 import { stopAll } from './speech.js';
 
 const vn = n => n.toLocaleString('vi-VN');
@@ -23,23 +23,40 @@ function nameCard() {
   return card;
 }
 
+/** Cảnh làng: điện thoại tải ảnh đứng, máy rộng tải ảnh ngang. Mất ảnh thì còn nền mờ phía sau. */
+const village = () => h('picture', {}, h('source', { media: '(max-width:560px)', srcset: 'hinh/tall.webp', width: 800, height: 880 }), h('img', { src: 'hinh/wide.webp', alt: '', width: 1600, height: 860, onerror: e => { e.target.style.visibility = 'hidden'; } }));
+/** Lưu đúng tấm ảnh máy này dùng, để lần sau mất mạng vẫn có cảnh. */
+export function keepVillage() {
+  const img = document.querySelector('.lang img');
+  if (navigator.serviceWorker?.controller && navigator.onLine && img?.currentSrc) fetch(img.currentSrc).catch(() => {});
+}
+/** Thẻ trên cảnh: mỗi lúc chỉ mời một việc. */
+function inviteCard() {
+  const cards = app.state.cards, state = homeState(cards), next = nextTopic(cards), due = dueNow(cards);
+  const learn = label => next ? link(label ?? `Học ${Math.min(5, next.left)} từ mới`, `#/tuvung/${next.topic.id}/hoc`, '.btn.main') : link('Học từ theo bậc', '#/bac', '.btn.main');
+  const none = `Bạn đã học hết ${TOPICS.length} chủ đề.`;
+  if (state === 'on') return h('article.the.moi-on', {}, h('h2', {}, [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ') + ' cần ôn'), h('p', {}, due.total > 5 ? 'Mỗi lượt 5 mục, chừng 5 phút.' : 'Chỉ mất vài phút.'), link('Ôn ngay', '#/5phut', '.btn.main'));
+  if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut', '.text'));
+  return h('article.the.moi-on', {}, h('h2', {}, 'Bắt đầu với 5 từ'), h('p', {}, next ? `Chủ đề ${next.topic.name}, toàn từ hay gặp.` : none), learn('Học thử'));
+}
 export function homeScreen() {
-  const ids = Object.keys(app.state.cards), due = dueNow(app.state.cards);
-  const waiting = [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ');
-  const tests = GRAMMAR.reduce((n, l) => n + passed(l.id), 0), topic = Object.keys(TOPIC_WORDS).filter(has).length, level = ids.filter(isLevelId).length;
-  const card = (kind, href, name, text, note) => h('li.' + kind, {}, h('a', { href }, h('div.field-art', { html: HOME_ART[kind] }), h('div.about', {}, h('h2', {}, name), h('p', {}, text), h('span', {}, note))));
+  const cards = app.state.cards, ids = Object.keys(cards), level = ids.filter(isLevelId).length, own = app.state.own.length, next = nextTopic(cards)?.topic;
+  const tests = GRAMMAR.reduce((n, l) => n + passed(l.id), 0);
+  const section = (name, more, href, ...body) => h('section', {}, h('div.muc', {}, h('h2', {}, name), link(more, href)), body);
+  const row = (href, name, note) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note)));
   const input = h('input.field', { type: 'search', placeholder: 'Ví dụ: afford', autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60, 'aria-label': 'Từ tiếng Anh cần tra' });
-  show(h('div.front', {},
-    h('header.brand', {}, h('div.logo', { html: cat() }), title(['Từ điển ', nameCard()]), h('nav', { 'aria-label': 'Mục khác' }, link('Từ của tôi', '#/tuvung/toi'), link('Luyện thêm', '#/luyenthem'), link('Cài đặt', '#/caidat'))),
-    Object.keys(reviewable(app.state.cards)).length > 0 && h('a.review', { href: '#/5phut' }, h('b', {}, 'Chỉ 5 phút'), h('span', {}, due.total ? `${waiting} đến hạn, mỗi lượt 5 mục` : 'Hôm nay chưa có mục nào đến hạn, ôn thêm nếu thích')),
-    h('ul.subjects', {},
-      card('grammar', '#/nguphap', 'Ngữ pháp theo bậc', `${GRAMMAR.length} bài từ A1 tới C2. Đọc công thức và ví dụ, rồi làm bài kiểm tra Dễ, Vừa, Khó.`, tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : 'Chưa học bài nào'),
-      card('topics', '#/tuvung', 'Từ vựng theo chủ đề', `${TOPICS.length} chủ đề hay gặp khi đi làm và thi IELTS. Từ nào cũng có câu ví dụ và cách đọc.`, `Đã học ${topic}/${Object.keys(TOPIC_WORDS).length} từ`),
-      card('levels', '#/bac', 'Từ vựng theo bậc', `${vn(TOTAL)} từ xếp từ A1 tới C2. Lọc nhanh từ đã biết, chỉ học từ còn thiếu.`, level ? `Đã qua ${vn(level)} từ` : 'Chưa lọc từ nào')),
-    h('section.lookup', { 'aria-labelledby': 'tra-cuu' }, h('h2', { id: 'tra-cuu' }, 'Tra cứu'),
-      h('form', { onsubmit: e => { e.preventDefault(); const q = input.value.trim(); go(q ? `#/tra/${encodeURIComponent(q)}` : '#/tra'); } }, input, h('button.btn.main', { type: 'submit' }, 'Tra từ')),
-      h('a.sheet-link', { href: '#/ipa' }, h('span.glyphs', { 'aria-hidden': 'true' }, 'æ ʃ θ'), h('b', {}, 'Bảng IPA'), h('span', {}, '44 âm, có mẹo đọc cho người Việt')),
-      h('a.sheet-link', { href: '#/congthuc' }, h('span.glyphs', { 'aria-hidden': 'true' }, 'S + V + O'), h('b', {}, 'Bảng công thức'), h('span', {}, 'Các thì, cấu trúc, động từ bất quy tắc')))));
+  show(h('div.nha', {},
+    h('div.lang', {}, h('div.khung', {}, village()), h('header.ten', {}, title(['Từ điển ', nameCard()]), link('Cài đặt', '#/caidat')), h('div.chop', {}, inviteCard())),
+    h('div.duoi', {},
+      h('form', { role: 'search', onsubmit: e => { e.preventDefault(); const q = input.value.trim(); go(q ? `#/tra/${encodeURIComponent(q)}` : '#/tra'); } }, input, h('button.btn', { type: 'submit' }, 'Tra từ')),
+      section('Từ theo chủ đề', `Xem cả ${TOPICS.length} chủ đề`, '#/tuvung', topicGrid([...TOPICS].sort((a, b) => (b === next) - (a === next)), 4)),
+      section('Từ theo bậc', level ? `Đã qua ${vn(level)}/${vn(TOTAL)} từ` : `Xem cả ${vn(TOTAL)} từ`, '#/bac', h('ul.sau-bac', {}, LEVELS.map(([id, name]) => h('li', {}, h('a', { href: `#/bac/${id}` }, h('b', {}, id), h('span', {}, name)))))),
+      h('section', {}, h('h2', {}, 'Xem thêm'), h('ul.list', {},
+        row('#/tuvung/toi', 'Từ của tôi', own ? `${vn(own)} từ bạn tự lưu` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
+        row('#/nguphap', 'Ngữ pháp theo bậc', tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : `${GRAMMAR.length} bài từ A1 tới C2`),
+        row('#/ipa', 'Bảng IPA', '44 âm, có mẹo đọc cho người Việt'),
+        row('#/congthuc', 'Bảng công thức', 'Các thì, cấu trúc, động từ bất quy tắc'),
+        row('#/luyenthem', 'Luyện thêm', 'Khóa 10 bài, truyện, luyện nói'))))));
 }
 
 export const moreScreen = () => {

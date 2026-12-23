@@ -1,8 +1,8 @@
-// Những gì “Chỉ 5 phút” ôn được. Trang chính đếm bằng chính hàm này để con số khớp với lượt ôn.
+// Những gì lượt ôn trên trang chính ôn được. Trang chính đếm bằng chính hàm này để con số khớp với lượt ôn.
 import { WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_TASKS } from './ngu-phap.js';
-import { isLevelId } from './bac.js';
+import { isLevelId, KNOWN } from './bac.js';
 import { dayKey } from './srs.js';
 
 /** Câu hỏi ngữ pháp theo id, của cả khóa 10 bài lẫn ngữ pháp theo bậc. */
@@ -15,3 +15,5 @@ export function dueNow(cards, today = dayKey()) {
   const ids = Object.entries(reviewable(cards)).filter(([, c]) => c.due <= today).map(([id]) => id), questions = ids.filter(isQuestion).length;
   return { words: ids.length - questions, questions, total: ids.length };
 }
+/** Trang chính nên mời gì: có mục đến hạn thì 'on', đã ôn hết thì 'xong', chưa học gì thì 'moi'. Từ chỉ bấm “Biết rồi” không tính là đã học. */
+export const homeState = (cards, today = dayKey()) => dueNow(cards, today).total ? 'on' : Object.values(reviewable(cards)).some(c => c.due !== KNOWN) ? 'xong' : 'moi';

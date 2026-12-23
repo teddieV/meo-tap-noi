@@ -40,7 +40,7 @@ function quiz(l, tier) {
       const best = app.state.quiz[l.id] ??= {}; best[tier] = Math.max(best[tier] ?? 0, right); persist();
       const up = TIERS[at + 1], ok = right >= PASS, after = GRAMMAR[GRAMMAR.indexOf(l) + 1];
       const [href, label] = !ok ? [back, 'Đọc lại lý thuyết'] : up ? [`${back}/${up[0]}`, `Làm mức ${up[1]}`] : after ? [`${HOME}/${after.id}`, `Bài sau: ${after.title}`] : [HOME, 'Về danh sách'];
-      return finished(`Đúng ${right}/${tasks.length} câu`, ok ? right === tasks.length ? `Mức ${name} không sai câu nào.` : `Bạn đã qua mức ${name}. Câu sai sẽ quay lại trong “Chỉ 5 phút”.` : `Đúng ${PASS} câu là qua. Xem lại lý thuyết rồi làm lại nhé.`, href, label, ok ? link('Về bài học', back, '.btn') : button('Làm lại', () => quiz(l, tier), '.btn'));
+      return finished(`Đúng ${right}/${tasks.length} câu`, ok ? right === tasks.length ? `Mức ${name} không sai câu nào.` : `Bạn đã qua mức ${name}. Câu sai sẽ quay lại trong lượt ôn.` : `Đúng ${PASS} câu là qua. Xem lại lý thuyết rồi làm lại nhé.`, href, label, ok ? link('Về bài học', back, '.btn') : button('Làm lại', () => quiz(l, tier), '.btn'));
     }
     const t = tasks[i];
     frame(back, l.title, `Mức ${name}.`, `Câu ${i + 1}/${tasks.length}`,

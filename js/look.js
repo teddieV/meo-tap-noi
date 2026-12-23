@@ -31,7 +31,7 @@ function entry(hit, context = '') {
     const mine = app.state.own.find(w => keyOf(w.word) === keyOf(hit.word));
     const save = s => {
       const r = addOwn({ word: hit.word, vi: s.vi, en: context.length <= 200 ? context : '', ipa: ipaOf(hit) });
-      if (r === 'co-roi') toast('Từ này đã có trong Từ của tôi.'); else if (r) toast(`Đã lưu “${r.word}”. Từ này sẽ có trong “Chỉ 5 phút”.`); else toast('Chưa lưu được từ này.');
+      if (r === 'co-roi') toast('Từ này đã có trong Từ của tôi.'); else if (r) toast(`Đã lưu “${r.word}”. Từ này sẽ có trong lượt ôn.`); else toast('Chưa lưu được từ này.');
       draw(all);
     };
     box.replaceChildren(

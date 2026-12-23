@@ -46,7 +46,7 @@ export const topicImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, a
 /** Ô chủ đề trong lưới. */
 const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, n === all ? 'Đã học hết' : n ? `Đã học ${n}/${all} từ` : `${all} từ`), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
 /** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
-export const topicGrid = topics => { const rank = t => { const n = knownIn(t); return n === t.words.length ? 2 : n ? 0 : 1; }; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).map(topicTile)); };
+export const topicGrid = (topics, most = topics.length) => { const rank = t => { const n = knownIn(t); return n === t.words.length ? 2 : n ? 0 : 1; }; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).slice(0, most).map(topicTile)); };
 
 function homeScreen() {
   const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length, next = nextTopic(app.state.cards), t = next?.topic;
@@ -103,7 +103,7 @@ function editScreen(id) {
     const w = old ? cleanWord({ id, ...next }) : addOwn(next);
     if (!w) return fail('Chưa lưu được từ này. Thử gõ lại.', word);
     if (old) { app.state.own = app.state.own.map(x => x.id === id ? w : x); if (persist()) toast('Đã lưu.'); return go(`${HOME}/toi`); }
-    toast(`Đã thêm “${w.word}”. Từ này sẽ có trong “Chỉ 5 phút”.`);
+    toast(`Đã thêm “${w.word}”. Từ này sẽ có trong lượt ôn.`);
     word.value = vi.value = en.value = ''; word.dispatchEvent(new Event('input')); word.focus();
   };
   show(top(old ? 'Sửa từ' : 'Thêm từ của tôi', old ? `${HOME}/toi` : HOME), h('form.lesson.form', { onsubmit: submit, noValidate: true }, l1, meaningHints(word, vi, en), l2, l3,

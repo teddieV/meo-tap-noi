@@ -72,7 +72,7 @@ const fake = mode => {
   assert.equal(await p2.locator('.own input').inputValue(), x); assert.equal(await p2.evaluate(() => window.__hacked), undefined); assert.deepEqual((await st(p2)).done, ['gioi-thieu']);
   await p2.goto(url + '#/');
   // Mất mạng vẫn mở được
-  await p2.evaluate(() => navigator.serviceWorker.ready); await p2.waitForTimeout(500); await p2.context().setOffline(true); await p2.reload(); await p2.locator('.subjects').waitFor(); await p2.context().setOffline(false);
+  await p2.evaluate(() => navigator.serviceWorker.ready); await p2.waitForTimeout(500); await p2.context().setOffline(true); await p2.reload(); await p2.locator('.lang .the').waitFor(); assert.ok(await p2.evaluate(() => fetch(document.querySelector('.lang img').currentSrc).then(r => r.ok)), 'mất mạng vẫn có cảnh làng'); await p2.context().setOffline(false);
   };
   // 2. Không có micro: trọn bài bằng tự chấm
   const noMic = async () => {
@@ -128,14 +128,14 @@ const fake = mode => {
   await tap(p, 'Soát bài'); await p.getByText('Viết thử một câu').waitFor(); await p.locator('textarea').fill(u.writing.sample); await tap(p, 'Soát bài'); await p.getByText('Từ của bài bạn đã dùng').waitFor(); await shot(p, 'viet');
   await p.reload(); assert.equal(await p.locator('textarea').inputValue(), u.writing.sample); await tap(p, 'Soát bài'); await tap(p, 'Xong phần này');
   await p.getByRole('heading', { name: /Xong bài/ }).waitFor(); await p.getByRole('link', { name: 'Về bản đồ' }).click(); await p.waitForTimeout(2100); assert.equal(await p.locator('.stop.done').count(), 1); await shot(p, 'meo-di');
-  await p.goto(url + '#/'); await p.getByRole('link', { name: 'Chỉ 5 phút' }).click(); await p.getByText('1/5').waitFor(); for (let i = 0; i < 5; i++) { if (await p.locator('.option').count()) await p.locator('.option').first().click(); else await tap(p, 'Không biết'); await tap(p, 'Tiếp'); } await p.getByRole('heading', { name: 'Xong rồi!' }).waitFor();
+  await p.goto(url + '#/'); await p.getByRole('link', { name: 'Ôn thêm' }).click(); await p.getByText('1/5').waitFor(); for (let i = 0; i < 5; i++) { if (await p.locator('.option').count()) await p.locator('.option').first().click(); else await tap(p, 'Không biết'); await tap(p, 'Tiếp'); } await p.getByRole('heading', { name: 'Xong rồi!' }).waitFor();
   await p.goto(url + '#/them'); await shot(p, 'them'); await p.goto(url + '#/kho'); await p.getByRole('searchbox').fill('kiet suc'); assert.equal(await p.locator('.bank li').count(), 1);
   const d = await open('ok', desk, '#/'); await d.waitForTimeout(300); await shot(d, 'ban-do-mt'); await d.goto(url + '#/hoc/mot-ngay/doc'); await d.waitForTimeout(100); await shot(d, 'doc-mt');
   };
   // 6. Từ vựng: thêm, sửa, xóa, học chủ đề, ba kiểu luyện
   const vocab = async () => {
   const p = await open('ok', phone), fill = async (w, v, e) => { await p.getByLabel('Từ hoặc cụm từ').fill(w); await p.getByLabel('Nghĩa tiếng Việt').fill(v); await p.getByLabel('Câu ví dụ').fill(e); };
-  await p.getByRole('link', { name: 'Từ vựng theo chủ đề' }).click(); await p.getByRole('link', { name: 'Thêm từ của tôi' }).click(); await shot(p, 'them-tu');
+  await p.getByRole('link', { name: 'Xem cả 20 chủ đề' }).click(); await p.getByRole('link', { name: 'Thêm từ của tôi' }).click(); await shot(p, 'them-tu');
   await tap(p, 'Thêm từ'); await p.getByText('Bạn chưa gõ từ tiếng Anh').waitFor();
   await fill('cozy', 'ấm cúng', 'What a Cozy little room!'); await p.keyboard.press('Enter'); await p.getByText('Đã thêm “cozy”').waitFor();
   await fill('Cozy', 'x', ''); await tap(p, 'Thêm từ'); await p.getByText('Từ này đã có').waitFor();
@@ -211,7 +211,7 @@ const fake = mode => {
   // 11. Từ theo bậc: lọc, học từ chưa biết, từ đã biết không vào ôn, dùng được khi mất mạng
   const levels = async () => {
   const bac = await import('../js/bac.js'); bac.useLevels(fs.readFileSync(path.join(root, 'data/tu-theo-bac.txt'), 'utf8')); const pack = bac.packsOf('B1')[1], p = await open('ok', phone);
-  await p.getByRole('link', { name: 'Từ vựng theo bậc' }).click(); await p.getByRole('link', { name: /^B1/ }).click(); await p.getByRole('link', { name: /^Bộ 2 / }).click(); await p.getByRole('link', { name: 'Bắt đầu lọc' }).click();
+  await p.getByRole('link', { name: 'Xem cả 4.225 từ' }).click(); await p.getByRole('link', { name: /^B1/ }).click(); await p.getByRole('link', { name: /^Bộ 2 / }).click(); await p.getByRole('link', { name: 'Bắt đầu lọc' }).click();
   for (const [i, w] of pack.entries()) { await p.locator('.card p.en', { hasText: new RegExp(`^${w.word}$`) }).waitFor(); await p.getByText(`${i + 1}/20`).waitFor(); await tap(p, i < 2 ? 'Chưa biết' : 'Biết rồi'); }
   await tap(p, 'Học 2 từ'); let n = 0;
   while (!(await p.getByRole('heading', { name: 'Xong B1, bộ 2' }).count())) { assert.ok(++n <= 6); if (await p.locator('.answer input').count()) { const vi = await p.locator('.card > .vi.big').innerText(); await p.locator('.answer input').fill(pack.slice(0, 2).find(w => w.vi === vi).word); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); } await tap(p, 'Tiếp'); }
@@ -237,12 +237,12 @@ const fake = mode => {
   const one = await round(); await tap(p, 'Ôn thêm'); const two = await round(); assert.deepEqual(two.filter(w => one.includes(w)), [], 'Ôn thêm phải ra từ khác');
   };
   const dueCount = async () => {
-  const card = { step: 0, due: '2020-01-01', lapses: 0 }, p = await open('ok', phone), box = p.locator('.review');
-  await seed(p, { cards: { 'gioi-thieu-1': card, 'gioi-thieu-2': card, 'tu-mot-ngay-1': card, 'np-mot-ngay-1': card } }); await box.waitFor(); const before = await box.innerText();
+  const card = { step: 0, due: '2020-01-01', lapses: 0 }, p = await open('ok', phone), box = p.locator('.lang .the');
+  await seed(p, { cards: { 'gioi-thieu-1': card, 'gioi-thieu-2': card, 'tu-mot-ngay-1': card, 'np-mot-ngay-1': card } }); await box.waitFor(); const before = await box.innerText(); assert.equal(await box.getByRole('link', { name: 'Ôn ngay' }).getAttribute('href'), '#/5phut');
   await p.goto(url + '#/5phut'); await p.getByText('1/2').waitFor(); for (let i = 0; i < 2; i++) { if (await p.locator('.option').count()) await p.locator('.option').first().click(); else await tap(p, 'Không biết'); await tap(p, 'Tiếp'); }
-  await p.getByRole('link', { name: 'Về trang chính' }).click(); await box.waitFor(); assert.match(await box.innerText(), /chưa có mục nào đến hạn/, 'ôn hết rồi thì số phải về 0');
-  assert.match(before, /1 từ và 1 câu ngữ pháp đến hạn/);
-  await seed(p, { cards: { 'gioi-thieu-1': card } }); await p.locator('.subjects').waitFor(); assert.equal(await box.count(), 0, 'chỉ có câu nói thì không mời ôn từ');
+  await p.getByRole('link', { name: 'Về trang chính' }).click(); await box.waitFor(); assert.match(await box.innerText(), /Hôm nay đã ôn xong[^]*Học 5 từ mới\s+Ôn thêm/, 'ôn hết rồi thì số phải về 0');
+  assert.match(before, /1 từ và 1 câu ngữ pháp cần ôn[^]*Ôn ngay/);
+  await seed(p, { cards: { 'gioi-thieu-1': card } }); assert.match(await box.innerText(), /Bắt đầu với 5 từ[^]*Học thử/, 'chỉ có câu nói thì không mời ôn từ'); await p.getByRole('link', { name: 'Học thử' }).click(); await p.getByText('Mục 1/5').waitFor();
   };
   const undoSift = async () => {
   const p = await open('ok', phone, '#/tuvung/B1-1/hoc'), word = () => p.locator('.card p.en').innerText(); await p.getByText('1/20').waitFor(); assert.equal(await p.getByRole('button', { name: 'Hoàn tác' }).count(), 0);
@@ -266,6 +266,6 @@ const fake = mode => {
   await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;
   await p.evaluate(async () => { const c = new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r)); await (await navigator.serviceWorker.ready).update(); await c; });
   await p.waitForTimeout(300); assert.equal(await p.locator('textarea').inputValue(), 'Draft'); assert.equal(await p.evaluate(() => window.__release), undefined);
-  await p.goto(url + '#/'); await p.waitForFunction(() => window.__release === 1); await p.getByRole('link', { name: 'Từ vựng theo chủ đề' }).waitFor();
+  await p.goto(url + '#/'); await p.waitForFunction(() => window.__release === 1); await p.getByRole('link', { name: 'Xem cả 20 chủ đề' }).waitFor();
   assert.deepEqual(errors, []); console.log('E2E đạt'); await b.close(); server.close();
 })().catch(e => { console.error(e); process.exit(1); });

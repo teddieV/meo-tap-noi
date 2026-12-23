@@ -69,7 +69,7 @@ export function partScreen(id, part) {
     persist();
     if (!before && unitDone(id)) {
       if (was === id) app.walkFrom = id;
-      return finished(`Xong bài “${u.title}”`, 'Mèo đi tiếp một chặng rồi. Từ và câu hay sai sẽ quay lại khi bạn bấm “Chỉ 5 phút”.', '#/bando', 'Về bản đồ', link('Luyện nói (tùy chọn)', `#/bai/${u.talk}`, '.btn'));
+      return finished(`Xong bài “${u.title}”`, 'Mèo đi tiếp một chặng rồi. Từ và câu hay sai sẽ quay lại trong lượt ôn.', '#/bando', 'Về bản đồ', link('Luyện nói (tùy chọn)', `#/bai/${u.talk}`, '.btn'));
     }
     const next = nextPart(id);
     finished(`Xong phần ${info[1].toLowerCase()}`, text ?? 'Nghỉ ở đây cũng được, lần sau học tiếp.', next ? `#/hoc/${id}/${next[0]}` : `#/hoc/${id}`, next ? `Học tiếp: ${next[1]}` : 'Về bài học', link('Về bản đồ', '#/bando', '.btn'));
@@ -276,7 +276,7 @@ function writingPart(u, done) {
     h('p', {}, 'Thử dùng ít nhất 3 từ: ', h('span', { lang: 'en' }, u.words.map(x => x.word).join(', ')), '.'), area, h('div.row', {}, scan), out));
 }
 
-/* ---------- Chỉ 5 phút ---------- */
+/* ---------- Lượt ôn ---------- */
 export async function quickScreen() {
   const mine = app.view, hash = location.hash, bank = QUESTIONS;
   if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view || hash !== location.hash) return; }
@@ -288,8 +288,8 @@ export async function quickScreen() {
     stopAll(); app.view++;
     if (i === ids.length) return finished('Xong rồi!', `Nhớ ${right}/${ids.length}. Vậy là đủ cho hôm nay, muốn học thêm thì cứ học tiếp.`, '#/', 'Về trang chính', button('Ôn thêm', quickScreen, '.btn'));
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
-    if (!bank[id]) stage({ name: 'Chỉ 5 phút', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done));
-    else stage({ name: 'Chỉ 5 phút', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
+    if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done));
+    else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
   };
   step();
 }
