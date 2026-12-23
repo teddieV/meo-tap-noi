@@ -10,3 +10,7 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 ## Bước 3: bậc A2
 - Bốn từ có dấu ❓ ở đầu bảng `thiet-ke/ra-nghia/A2.md`: figure, gas, strike, jelly. Đã chọn sẵn một cách, đang dùng trong app.
 - Cụm từ (bus stop, post office…) trước đây không có phiên âm. Nay ghép từ phiên âm từng từ, chưa ghi từ nào nhấn mạnh hơn trong cụm.
+
+## Bước 4: bậc B1 và B2
+- Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/B1.md` và `B2.md`: charge, firm, monitor (B1); found, fellow (B2). Đã chọn sẵn một cách, đang dùng trong app.
+- judge giữ nguyên như bạn đã dặn.

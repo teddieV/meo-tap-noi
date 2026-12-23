@@ -383,3 +383,34 @@ driver's license|ˈdraɪvərz ˌlaɪsəns
 
 # Nguồn thiếu một âm tiết
 Korea|kəˈriə
+
+# Rà bậc B1: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+part-time|ˌpɑrt ˈtaɪm
+full-time|ˌfʊl ˈtaɪm
+written|ˈrɪtən
+via|ˈvaɪə
+brand-new|ˌbrænd ˈnu
+engineering|ˌendʒəˈnɪrɪŋ
+iron|ˈaɪərn
+prepared|prɪˈperd
+fuel|ˈfjuəl
+dating|ˈdeɪtɪŋ
+giant|ˈdʒaɪənt
+mayor|ˈmeɪər
+drunk|drʌŋk
+nearby|ˌnɪrˈbaɪ
+wire|ˈwaɪər
+middle-aged|ˌmɪdəl ˈeɪdʒd
+prayer|prer
+hire|ˈhaɪər
+layer|ˈleɪər
+damaged|ˈdæmɪdʒd
+ruin|ˈruɪn
+chaos|ˈkeɪɑs
+shocked|ʃɑkt
+worn|wɔrn
+second-hand|ˌsekənd ˈhænd
+up-to-date|ˌʌp tə ˈdeɪt
+out-of-date|ˌaʊt əv ˈdeɪt
+well-dressed|ˌwel ˈdrest
+face to face|ˌfeɪs tə ˈfeɪs

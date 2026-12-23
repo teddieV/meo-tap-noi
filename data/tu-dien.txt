@@ -395,7 +395,7 @@ adapter	əˈdæptər	n~người phỏng theo, người sửa lại cho hợp (t�
 adaptive	əˈdæptɪv	a~mang tính thích nghi|a~có khả năng tùy ứng, Có khả năng thích nghi
 add	æd	v~thêm vào, cộng|v~cộng|v~thêm vào, làm tăng thêm|v~nói thêm|v~kế vào, tính vào, gộp vào
 add carry	æd ˈkæri	n~số nhớ khi cộng
-Add fuel to the fire	æd fjuəl tə ðə faɪər	d~thêm dầu vào lửa, đổ thêm dầu vào lửa
+Add fuel to the fire	æd ˈfjuəl tə ðə faɪər	d~thêm dầu vào lửa, đổ thêm dầu vào lửa
 add on	æd ɑn	v~cộng thêm vào
 add up	æd ʌp	v~cộng lại|v~hợp lý; có ý nghĩa
 add up to	æd ʌp tə	v~dẫn đến kết quả|v~tổng cộng là
@@ -1655,7 +1655,7 @@ audible	ˈɑdəbəl	a~có thể nghe thấy, nghe rõ
 audience	ˈɔdiəns	n~khán giả|n~những người nghe, thính giả; người xem, khán giả; bạn đọc, độc giả|n~sự nghe|n~sự hội kiến, sự yết kiến; sự tiếp kiến, sự triều kiến
 audio	ˈɑdioʊ	n~thuộc âm thanh
 audio book	ˈɑdioʊ bʊk	n~sách dạng âm thanh
-audio engineering	ˈɑdioʊ ˈendʒəˈnɪrɪŋ	n~kỹ thuật âm thanh = acoustic engineering
+audio engineering	ˈɑdioʊ ˌendʒəˈnɪrɪŋ	n~kỹ thuật âm thanh = acoustic engineering
 audio frequency	ˈɑdioʊ ˈfrikwənsi	n~tần số âm thanh
 audio head	ˈɑdioʊ hed	n~đầu ghi âm
 audio operator	ˈɑdioʊ ˈɑpəreɪtər	n~nhân viên thu-phát thanh
@@ -2757,7 +2757,7 @@ blockbuster	ˈblɑkbəstər	n~bom tấn|n~phim/sách được công chúng hâm 
 blocker	ˈblɑkər	n~xem block
 blocking	ˈblɑkɪŋ	a~khóa; chặn; kết khối
 blocking factor	ˈblɑkɪŋ ˈfæktər	n~hệ số kết khối
-blocking layer	ˈblɑkɪŋ leɪər	n~lớp chặn
+blocking layer	ˈblɑkɪŋ ˈleɪər	n~lớp chặn
 blog	blɔg	n~nhật ký trên Internet
 bloke	bloʊk	n~gã, chàng|n~người cục mịch, người thô kệch|n~thuyền trưởng
 blond	blɑnd	a~vàng hoe
@@ -3086,7 +3086,7 @@ branch out	bræntʃ aʊt	v~mở rộng sang lĩnh vực mới
 branched	bræntʃt	a~phân cành; phân nhánh
 branching	ˈbræntʃɪŋ	n~rẽ nhánh
 brand	brænd	n~thương hiệu|n~nhãn (hàng hoá), thương hiệu|n~loại hàng|n~dấu sắt nung (đóng vào vai tội nhân); vết dấu sắt nung|n~vết nhơ, vết nhục
-brand-new	brænd nju	a~mới toanh
+brand-new	ˌbrænd ˈnu	a~mới toanh
 brandy	ˈbrændi	n~rượu branđi, rượu mạnh
 brant	brænt	n~ngỗng trời branta
 brash	bræʃ	n~đống gạch đá vụn; đống mảnh vỡ|n~đống cành cây xén (hàng rào)|a~dễ vỡ, dễ gãy, giòn|a~(thông tục) hỗn láo, hỗn xược
@@ -3436,7 +3436,7 @@ burgundy	ˈbɜrgəndi	n~rượu vang đỏ buôcgônhơ
 burial	ˈberiəl	n~việc chôn cất, việc mai táng
 buried	ˈberid	n~chôn, ngầm (dưới đất)
 buried cable	ˈberid ˈkeɪbəl	n~cáp chôn, cáp ngầm (dưới đất)
-buried layer	ˈberid leɪər	n~lớp ngầm
+buried layer	ˈberid ˈleɪər	n~lớp ngầm
 burke	bɜrk	v~bịt đi, ỉm đi, che giấu đi (một việc xấu...)|v~thu hồi (một cuốn sách) trước khi phát hành
 burlesque	bərˈlesk	n~trò khôi hài, trò hài hước|n~sự chế giễu; sự nhại chơi|n~bài thơ nhại|n~cuộc biểu diễn có nhiều tiết mục vui nhộn|a~khôi hài, hài hước|v~chế giễu; nhại chơi
 burly	ˈbɜrli	a~lực lưỡng, vạm vỡ
@@ -4005,8 +4005,8 @@ cast out	kæst aʊt	v~đuổi đi, tống cổ
 cast round for	kæst raʊnd fər	v~cố gắng tìm kiếm
 cast up	kæst ʌp	v~bị sóng đánh dạt vào bờ
 cast-house	kæst haʊs	n~xưởng đúc
-cast-iron	kæst aɪərn	a~bằng gang|a~cứng cỏi, gang thép, không mệt mỏi
-Cast-iron stomach	kæst aɪərn ˈstʌmək	d~dạ dày tốt, ăn gì cũng không bị đau bụng
+cast-iron	kæst ˈaɪərn	a~bằng gang|a~cứng cỏi, gang thép, không mệt mỏi
+Cast-iron stomach	kæst ˈaɪərn ˈstʌmək	d~dạ dày tốt, ăn gì cũng không bị đau bụng
 cast-off	kæst ɔf	a~không dùng được nữa, bỏ đi, bị hỏng vứt đi|n~người vô dụng, người bỏ đi; vật vô dụng, vật bỏ đi
 caste	kæst	n~đẳng cấp|n~chế độ đẳng cấp; địa vị đẳng cấp|n~tầng lớp được đặc quyền (trong xã hội)
 caster	ˈkæstər	n~thợ đúc|n~bình đựng muối tiêu, giấm ớt (ở bàn ăn) ((cũng) castor)|n~bánh xe nhỏ (ở chân bàn ghế...)
@@ -4478,7 +4478,7 @@ chicken-prairie	ˈtʃɪkən ˈpreri	n~gà gô đồng
 chicken-run	ˈtʃɪkən rʌn	n~sân nuôi gà vịt
 chicken-shit	ˈtʃɪkən ʃɪt	n~chuyện vụn vặt|n~chuyện linh tinh
 chicken-snake	ˈtʃɪkən sneɪk	n~rắn bắt gà con; rắn ăn trứng
-chicken-wire	ˈtʃɪkən waɪər	n~lưới thép mỏng
+chicken-wire	ˈtʃɪkən ˈwaɪər	n~lưới thép mỏng
 chief	tʃif	n~người đứng đầu|n~thủ lĩnh, lãnh tụ|n~người đứng đầu; trưởng|n~ông sếp, ông chủ|a~đứng đầu, trưởng
 chief operator	tʃif ˈɑpəreɪtər	n~điều hành trưởng
 chiefly	ˈtʃifli	r~chủ yếu; phần lớn|r~trước nhất, nhất là|r~chủ yếu là|a~người đứng đầu|a~hợp với thủ lĩnh
@@ -5391,7 +5391,7 @@ communication bus	kəmjunəˈkeɪʃən bʌs	n~buýt truyền thông
 communication channel	kəmjunəˈkeɪʃən ˈtʃænəl	n~kênh truyền thông
 communication controller	kəmjunəˈkeɪʃən kənˈtroʊlər	n~bộ điều khiển truyền thông
 communication device	kəmjunəˈkeɪʃən dɪˈvaɪs	n~thiết bị truyền thông
-communication engineering	kəmjunəˈkeɪʃən ˈendʒəˈnɪrɪŋ	n~kỹ thuật truyền thông
+communication engineering	kəmjunəˈkeɪʃən ˌendʒəˈnɪrɪŋ	n~kỹ thuật truyền thông
 communication equipment	kəmjunəˈkeɪʃən ɪˈkwɪpmənt	n~trang thiết bị truyền thông
 communication facility	kəmjunəˈkeɪʃən fəˈsɪlɪti	n~phương tiện truyền thông
 communication interface	kəmjunəˈkeɪʃən ˈɪntərfeɪs	n~giao diện truyền thông
@@ -5781,7 +5781,7 @@ connected	kəˈnektɪd	a~được kết nối|a~mạch lạc (bài nói, lý lu�
 connected bodies	kəˈnektɪd ˈbɑdiz	n~các vật liên kết
 connecting	kəˈnektɪŋ	v~nối
 connecting device	kəˈnektɪŋ dɪˈvaɪs	n~thiết bị nối
-connecting wire	kəˈnektɪŋ waɪər	n~dây nối
+connecting wire	kəˈnektɪŋ ˈwaɪər	n~dây nối
 connection	kəˈnekʃən	n~sự kết nối, mối liên hệ|n~sự liên quan, sự liên lạc, mối quan hệ; sự chấp nối, sự kết nối|n~sự mạch lạc|n~sự giao thiệp, sự kết giao|n~bà con, họ hàng, thân thuộc
 connection terminal	kəˈnekʃən ˈtɜrmənəl	n~thiết bị đầu nối
 connection time	kəˈnekʃən taɪm	n~thời gian nối
@@ -5903,7 +5903,7 @@ contact angle	ˈkɑntækt ˈæŋgəl	n~góc tiếp xúc
 contact base	ˈkɑntækt beɪs	n~đui/chân tiếp xúc
 contact force	ˈkɑntækt fɔrs	n~lực tiếp xúc
 contact time	ˈkɑntækt taɪm	n~thời gian tiếp xúc
-contact wire	ˈkɑntækt waɪər	n~chổi tiếp xúc, chổi quét (điện)
+contact wire	ˈkɑntækt ˈwaɪər	n~chổi tiếp xúc, chổi quét (điện)
 contagion	kənˈteɪdʒən	n~sự lây ((nghĩa đen) & (nghĩa bóng))|n~bệnh lây|n~ảnh hưởng dễ tiêm nhiễm, ảnh hưởng xấu
 contagious	kənˈteɪdʒəs	a~lây ((nghĩa đen) & (nghĩa bóng))
 contain	kənˈteɪn	v~chứa đựng, bao hàm, gồm có, bao gồm|v~nén lại, dằn lại, kìm lại, kiềm chế|v~chận lại, ngăn lại, cản lại, kìm lại|v~có thể chia hết cho (một số)
@@ -6480,7 +6480,7 @@ cram	kræm	v~nhồi, nhét, tống vào|v~nhồi sọ; luyện thi (cho một h�
 cram-full	kræm fʊl	a~chan chứa, đầy tràn, đầy không nhồi vào đâu được nữa
 cramp	kræmp	n~chứng chuột rút|n~sự bó buộc, sự câu thúc, sự tù túng, sự gò bó|n~thanh kẹp, má kẹp ((cũng) cramp-iron)|n~bàn kẹp mộng (của thợ mộc)|v~làm cho co gân, làm cho bị chuột rút|v~cản trở; câu thúc, làm khó (cử động)|v~kẹp bằng thanh kẹp, kẹp bằng bàn kẹp|a~bị chuột rút|a~khó đọc (chữ)
 cramp-fish	kræmp fɪʃ	n~cá điện
-cramp-iron	kræmp aɪərn	n~thanh kẹp, má kẹp ((cũng) cramp)
+cramp-iron	kræmp ˈaɪərn	n~thanh kẹp, má kẹp ((cũng) cramp)
 cramped	kræmpt	a~khó đọc (chữ)|a~chật hẹp, tù túng, không được tự do|a~gò bó không thanh thoát, không phóng túng (văn)
 cranberry	ˈkrænberi	n~cây nam việt quất
 crane	kreɪn	n~con sếu|n~cần trục|n~xiphông|n~vòi lấy nước ((cũng) water crane)|v~nâng (trục, bốc, cất) (hàng) bằng cần trục|v~vươn, nghển|v~vươn cổ, nghển cổ|v~chùn lại, chùn bước, dừng lại
@@ -6635,7 +6635,7 @@ cross section	krɔs ˈsekʃən	n~mặt cắt, tiết diện|n~tiết diện hi�
 cross talk	krɔs tɔk	n~nói chen, nói len, xuyên thoại, xuyên âm
 Cross that bridge when one comes to it	krɔs ðæt brɪdʒ wen wʌn kʌmz tə ɪt	d~tới đâu hay tới đó, khi nào gặp thì giải quyết|d~tới đâu hay tới đó, khi nào có chuyện mới giải quyết
 cross up	krɔs ʌp	v~gây nhầm lẫn, lừa gạt
-cross wire	krɔs waɪər	n~dây chéo, chỗ ngắm (hai dây chéo)
+cross wire	krɔs ˈwaɪər	n~dây chéo, chỗ ngắm (hai dây chéo)
 cross your fingers	krɔs jɔr ˈfɪŋgərz	d~cầu chúc may mắn, hy vọng mọi chuyện suôn sẻ
 cross-action	krɔs ˈækʃən	n~sự kiện ngược lại, sự phản tố
 cross-arm	krɔs ɑrm	n~đòn ngang; thanh ngang
@@ -6965,7 +6965,7 @@ czar	zɑr	n~vua Nga, Nga hoàng|n~quan chức cấp cao
 czech	tʃek	n~người Séc|n~tiếng Séc|a~séc
 d	di	n~500 (chữ số La-mã)|n~rê|n~vật hình D (bu-lông, van…)
 d bus	di bʌs	n~mẫu tuyến D, buýt D
-d layer	di leɪər	n~lớp D
+d layer	di ˈleɪər	n~lớp D
 d-day	di deɪ	n~ngày đổ bộ (ngày quân Anh, Mỹ đổ bộ lên miền bắc nước Pháp (ngày 6 tháng 6 năm 1944) trong đại chiến II)|n~ngày nổ súng, ngày khởi hấn; ngày N
 d-ration	di ˈræʃən	n~khẩu phần dự phòng
 d-region	di ˈridʒən	n~vùng (trường) D
@@ -7084,7 +7084,7 @@ data input	ˈdeɪtə ˈɪnpʊt	n~đầu vào dữ liệu
 data integrity	ˈdeɪtə ɪnˈtegrəti	n~tính toàn vẹn của dữ liệu
 data item	ˈdeɪtə ˈaɪtəm	n~mục dữ liệu
 data label	ˈdeɪtə ˈleɪbəl	n~nhãn dữ liệu
-data layer	ˈdeɪtə leɪər	n~lớp dữ liệu
+data layer	ˈdeɪtə ˈleɪər	n~lớp dữ liệu
 data level	ˈdeɪtə ˈlevəl	n~cấp dữ liệu
 data line	ˈdeɪtə laɪn	n~đường truyền dữ liệu
 data link	ˈdeɪtə lɪŋk	n~bộ truyền dữ liệu; liên kết dữ liệu
@@ -8517,7 +8517,7 @@ down link	daʊn lɪŋk	n~dây nối dưới
 Down the tube	daʊn ðə tub	d~đổ sông đổ biển, thất bại hoàn toàn
 down time	daʊn taɪm	n~thời gian máy hư
 down to earth	daʊn tə ɜrθ	d~thực tế, bình dị, gần gũi, không kiểu cách
-down to the wire	daʊn tə ðə waɪər	d~tới phút chót, đến phút cuối cùng mới ngã ngũ
+down to the wire	daʊn tə ðə ˈwaɪər	d~tới phút chót, đến phút cuối cùng mới ngã ngũ
 down-and-out	daʊn ənd aʊt	n~người thất cơ lỡ vận, người sa cơ thất thế
 down-bow	daʊn boʊ	n~việc kéo vĩ cầm xuống
 down-draught	daʊn dræft	n~gió lò hút xuống
@@ -8954,7 +8954,7 @@ dysfunction	dɪsˈfʌŋkʃən	n~cũng disfunction|n~sự hoạt động khác th
 dyslexia	dɪˈsleksiə	n~sự đọc khó, chứng khó đọc
 e	i	n~thuốc nhỏ tai
 e core	i kɔr	n~lõi E
-e layer	i leɪər	n~lớp E
+e layer	i ˈleɪər	n~lớp E
 e wave	i weɪv	n~sóng loại E
 e'en	iːn	r~even
 e'er	eə(r)	r~ever
@@ -9007,7 +9007,7 @@ earring	ˈɪrɪŋ	n~khuyên tai
 earth	ɜrθ	n~trái đất; đất|n~đất, đất liền, mặt đất|n~quả Đất, Trái Đất|n~đất|n~hang (cáo, chồn...)
 earth current	ɜrθ ˈkɑrənt	n~dòng tiếp đất; dòng trong đất
 earth return circuit	ɜrθ rɪˈtɜrn ˈsɜrkət	n~mạch trở về đất
-earth wire	ɜrθ waɪər	n~dây nối đất
+earth wire	ɜrθ ˈwaɪər	n~dây nối đất
 earth-bank	ɜrθ bæŋk	n~bờ đất
 earth-bath	ɜrθ bæθ	n~luống đất (để trồng)|n~mồ mả
 earth-bed	ɜrθ bed	n~luống đất (để gieo trồng)|n~mộ, mồ, mả
@@ -9305,7 +9305,7 @@ electronic counter	ɪlekˈtrɑnɪk ˈkaʊntər	n~máy đếm điện tử
 electronic energy level	ɪlekˈtrɑnɪk ˈenərdʒi ˈlevəl	n~mức năng lượng điện tử
 electronic energy-band spectrum	ɪlekˈtrɑnɪk ˈenərdʒi bænd ˈspektrəm	n~phổ dải năng lượng điện tử
 electronic engineer	ɪlekˈtrɑnɪk ˌendʒəˈnɪr	n~kỹ sư điện tử
-electronic engineering	ɪlekˈtrɑnɪk ˈendʒəˈnɪrɪŋ	n~kỹ thuật điện tử
+electronic engineering	ɪlekˈtrɑnɪk ˌendʒəˈnɪrɪŋ	n~kỹ thuật điện tử
 electronic eye	ɪlekˈtrɑnɪk aɪ	n~mắt điện tử
 electronic file	ɪlekˈtrɑnɪk faɪl	n~tập tin điện tử
 electronic form	ɪlekˈtrɑnɪk fɔrm	n~dạng điện tử
@@ -9557,10 +9557,10 @@ engine-shed	ˈendʒən ʃed	n~nhà để đầu máy xe lửa
 engine-trouble	ˈendʒən ˈtrʌbəl	n~sự hỏng máy, sự liệt máy (ô tô)
 engine-turn	ˈendʒən tɜrn	v~chạm đường lộng chéo
 engineer	ˌendʒəˈnɪr	n~kỹ sư, công trình sư|n~kỹ sư xây dựng ((cũng) civil engineer)|n~công binh; người thiết kế và xây dựng công sự|n~người phụ trách máy; (từ Mỹ, nghĩa Mỹ) người lái đầu máy xe lửa|n~người nghĩ ra, người bày ra, người vạch ra, người bố trí (mưu kế...)|v~nghĩ ra, bày ra, vạch ra, bố trí, sắp đặt (mưu kế...)|v~làm kỹ sư, làm công trình sư
-engineering	ˈendʒəˈnɪrɪŋ	n~ngành kỹ thuật|n~kỹ thuật kỹ sư, kỹ thuật công trình sư; nghề kỹ sư, nghề công trình sư|n~kỹ thuật xây dựng ((cũng) civil engineerings)|n~ruốm khứ mánh khoé
-engineering board	ˈendʒəˈnɪrɪŋ bɔrd	n~bảng công trình, ủy ban quản lí công trình
-engineering method	ˈendʒəˈnɪrɪŋ ˈmeθəd	n~phương pháp kỹ thuật
-engineering unit	ˈendʒəˈnɪrɪŋ ˈjunɪt	n~đơn vị kỹ thuật
+engineering	ˌendʒəˈnɪrɪŋ	n~ngành kỹ thuật|n~kỹ thuật kỹ sư, kỹ thuật công trình sư; nghề kỹ sư, nghề công trình sư|n~kỹ thuật xây dựng ((cũng) civil engineerings)|n~ruốm khứ mánh khoé
+engineering board	ˌendʒəˈnɪrɪŋ bɔrd	n~bảng công trình, ủy ban quản lí công trình
+engineering method	ˌendʒəˈnɪrɪŋ ˈmeθəd	n~phương pháp kỹ thuật
+engineering unit	ˌendʒəˈnɪrɪŋ ˈjunɪt	n~đơn vị kỹ thuật
 england	ˈɪŋglənd	n~nước Anh, Anh quốc|n~vương quốc Anh
 English	ˈɪŋlɪʃ	n~tiếng Anh|a~thuộc nước Anh|n~người Anh|n~cỡ 14|n~chuyển động quay của quả bóng theo trục thẳng đứng, chẳng hạn trong bi-a hay bowling|v~dịch ra tiếng Anh
 english mode	ˈɪŋlɪʃ moʊd	n~kiểu tiếng Anh
@@ -11275,7 +11275,7 @@ flat-fish	flæt fɪʃ	n~loại cá bẹt (như cá bơn...)
 flat-foot	flæt fʊt	n~bàn chân bẹt (tật)|n~thằng thộn|n~cảnh sát|n~người đi biển, thuỷ thủ
 flat-footed	flæt ˈfʊtɪd	a~có bàn chân bẹt|a~(thông tục) nhất quyết, cứng rắn
 flat-hat	flæt hæt	n~mũ dẹt
-flat-iron	flæt aɪərn	n~bàn là
+flat-iron	flæt ˈaɪərn	n~bàn là
 flat-out	flæt aʊt	a~hết sức, hết tốc độ
 flat-plate	flæt pleɪt	n~bàn phẳng; tấm phẳng
 flat-race	flæt reɪs	n~cuộc chạy đua trên đất bằng phẳng
@@ -11615,7 +11615,7 @@ foot-dragging	fʊt ˈdrægɪŋ	n~sự trì hoãn có chủ ý của, hoặc mi�
 foot-fault	fʊt fɔlt	n~lỗi chân (giẫm lên vạch biên ngang khi giao đấu quần vợt)
 foot-gear	fʊt gɪr	n~đồ đi ở chân (giày, dép, tất...)
 foot-hill	fʊt hɪl	n~đồi thấp dưới chân núi
-foot-iron	fʊt aɪərn	n~chỗ đặt chân để bước lên xe ngựa
+foot-iron	fʊt ˈaɪərn	n~chỗ đặt chân để bước lên xe ngựa
 foot-loose	fʊt lus	a~rộng cẳng (tha hồ muốn đi đâu thì đi, muốn làm gì thì làm)
 foot-pace	fʊt peɪs	n~bước đi|n~thềm, bậc
 foot-page	fʊt peɪdʒ	n~chú bé hầu, chú tiểu đồng
@@ -12135,9 +12135,9 @@ fucker	ˈfʌkər	i~đồ ngốc! Đồ ngu!
 fucking	ˈfʌkɪŋ	r~rất, vô cùng
 fudge	fʌdʒ	n~kẹo mềm|n~chuyện vớ vẩn, chuyện tầm phào, chuyện láo, chuyện ba láp|n~bản tin giờ chót|n~chuyện làm vội vàng; việc làm chấp vá vụng về|n~việc làm giả dối|v~làm vội, làm quấy quá|v~làm giả dối|v~tránh né, nói phớt|v~gian lận
 fuel	ˈfjuəl	n~chất đốt, nhiên liệu|n~cái khích động|v~cung cấp chất đốt|v~lấy chất đốt (tàu...)
-fuel rod	fjuəl rɑd	n~thanh nhiên liệu
-fuel up	fjuəl ʌp	v~đổ nhiên liệu
-fuel-tight	fjuəl taɪt	a~không rò nhiên liệu
+fuel rod	ˈfjuəl rɑd	n~thanh nhiên liệu
+fuel up	ˈfjuəl ʌp	v~đổ nhiên liệu
+fuel-tight	ˈfjuəl taɪt	a~không rò nhiên liệu
 fugitive	ˈfjudʒətɪv	a~trốn tránh, chạy trốn, bỏ trốn, lánh nạn|a~nhất thời, chỉ có giá trị nhất thời (văn)|a~thoáng qua; chóng tàn, phù du, không bền|n~kẻ đang bị truy nã|n~kẻ trốn tránh, người lánh nạn|n~vật chóng tàn, vật phù du
 fukushima	fukuˈʃimə	n~một thủ phủ tỉnh Fukushima Nhật Bản|n~một tỉnh của Nhật Bản|n~tên một họ từ tiếng Nhật
 fulfil	fʊlˈfɪl	v~thực hiện, hoàn thành, làm trọn (nhiệm vụ...)|v~thi hành|v~đáp ứng (lòng mong muốn, mục đích)|v~đủ (điều kiện...)
@@ -12181,7 +12181,7 @@ full-size	fʊl saɪz	v~cỡ toàn phần
 full-stop	fʊl stɑp	n~dấu chấm
 full-term	fʊl tɜrm	a~đủ tháng (thai)
 full-text searching	fʊl tekst ˈsɜrtʃɪŋ	n~tìm trên trọn bản văn
-full-time	fʊl taɪm	a~về hoặc trong toàn bộ ngày làm việc hoặc tuần làm việc; trên cơ sở làm việc trọn ngày hoặc trọn tuần
+full-time	ˌfʊl ˈtaɪm	a~về hoặc trong toàn bộ ngày làm việc hoặc tuần làm việc; trên cơ sở làm việc trọn ngày hoặc trọn tuần
 full-timer	fʊl ˈtaɪmər	n~học sinh đi học cả hai buổi
 fuller	ˈfʊlər	n~thợ chuội và hồ vải
 fullness	ˈfʊlnəs	n~sự đầy đủ|n~sự no đủ|n~sự đầy đặn, sự nở nang|n~sự lớn (âm thanh)|n~tính đậm, tính thắm (màu sắc)
@@ -12622,7 +12622,7 @@ georgian	ˈdʒɔrdʒən	a~thuộc thời kỳ các vua George của Anh (1714 - 
 geothermal	dʒioʊˈθɜrməl	a~địa nhiệt
 geriatric	dʒeriˈætrɪk	a~khoa bệnh tuổi già
 germ	dʒɜrm	n~mộng, mầm, thai, phôi|n~mầm bệnh, vi trùng|n~mầm mống|v~nảy ra, nảy sinh ra
-germ-layer	dʒɜrm leɪər	n~lớp mầm
+germ-layer	dʒɜrm ˈleɪər	n~lớp mầm
 German	ˈdʒɜrmən	a~thuộc nước Đức|n~tiếng Đức; người Đức|a~ruột thịt|a~đức|n~người Đức|n~tiếng Đức
 german-american	ˈdʒɜrmən əˈmerəkən	n~người Mỹ gốc Đức|a~thuộc người Mỹ gốc Đức
 german-fish	ˈdʒɜrmən fɪʃ	n~cá chim đen
@@ -12765,9 +12765,9 @@ ghoul	gul	n~ma cà rồng|n~người đào mả lấy trộm xác chết|n~ngư�
 gi	ˌdʒiː ˈaɪ	a~do bộ phận hậu cần quân đội Mỹ cung cấp|a~GI shoes|a~giày cấp phát|a~tiêu biểu cho lính Mỹ|n~lính Mỹ (Government issue)|n~GI bride|n~vợ lính Mỹ
 gia	ˈdʒiːə	n~một tên cho nữ
 giant	ˈdʒaɪənt	n~người khổng lồ; cây khổng lồ; thú vật khổng lồ|n~người phi thường|a~khổng lồ|a~phi thường
-giant-killer	dʒaɪənt ˈkɪlər	n~người hay đội (đội bóng đá) thắng một đối thủ có vẻ hơn hẳn mình
-giant-powder	dʒaɪənt ˈpaʊdər	n~thuốc nổ có sức công phá mạnh
-giant-size	dʒaɪənt saɪz	a~to đùng, to kềnh
+giant-killer	ˈdʒaɪənt ˈkɪlər	n~người hay đội (đội bóng đá) thắng một đối thủ có vẻ hơn hẳn mình
+giant-powder	ˈdʒaɪənt ˈpaʊdər	n~thuốc nổ có sức công phá mạnh
+giant-size	ˈdʒaɪənt saɪz	a~to đùng, to kềnh
 gibberish	ˈgɪbərɪʃ	n~lời nói lắp bắp|n~câu nói sai ngữ pháp
 gibbon	ˈgɪbən	n~con vượn
 giddy	ˈgɪdi	a~chóng mặt, choáng váng, lảo đảo|a~làm chóng mặt, làm choáng váng|a~nhẹ dạ, phù phiếm|v~chóng mặt, choáng váng
@@ -13276,7 +13276,7 @@ graphics	ˈgræfɪks	n~môn đồ họa, môn đồ hình; thiết bị đồ h�
 graphite	ˈgræfaɪt	n~grafit|n~than chì
 grapple	ˈgræpəl	v~móc bằng móc sắt|v~túm lấy, níu lấy|v~vật, vật lộn|n~grapnel|n~sự túm lấy, sự níu lấy
 grappling	ˈgræpəlɪŋ	n~sự móc hàm|n~sự giữ néo bằng móc
-grappling-iron	ˈgræpəlɪŋ aɪərn	n~neo móc (có nhiều móc)|n~móc sắt (để móc thuyền địch)|n~neo khí cầu
+grappling-iron	ˈgræpəlɪŋ ˈaɪərn	n~neo móc (có nhiều móc)|n~móc sắt (để móc thuyền địch)|n~neo khí cầu
 grasp	græsp	n~sự túm lấy, sự níu lấy, sự ôm ghì|n~quyền lực|n~sự nắm được, sự hiểu thấu|n~cán, tay cầm|v~nắm chắc, túm chặt, ôm chặt|v~nắm bắt, hiểu thấu (vấn đề...)|v~chộp lấy, giật lấy, cố nắm lấy
 grasping	ˈgræspɪŋ	a~nắm chặt, giữ chặt|a~tham lam, keo cú
 grass	græs	n~cỏ|n~bãi cỏ, đồng cỏ|n~bãi cỏ, thảm cỏ (ở công viên)|n~cây thân cỏ|n~mặt đất|n~măng tây|v~để cỏ mọc; trồng cỏ|v~đánh ngã sóng soài|v~bắn rơi (chim); kéo (cá) về đất liền; đưa (quặng) lên mặt đất
@@ -13506,7 +13506,7 @@ guard tone	gɑrd toʊn	n~âm hiệu bảo vệ
 guard-boat	gɑrd boʊt	n~tàu tuần tiểu, tàu kiểm tra
 guard-chain	gɑrd tʃeɪn	n~cái móc, cái khoá (dây chuyền...)
 guard-duty	gɑrd ˈdjuti	n~chức vụ bảo vệ
-guard-iron	gɑrd aɪərn	n~cái gạt đá (ở đầu xe lửa)
+guard-iron	gɑrd ˈaɪərn	n~cái gạt đá (ở đầu xe lửa)
 guard-net	gɑrd net	n~lưới bảo vệ
 guard-rail	gɑrd reɪl	n~thành lan can (ở cầu thang)
 guard-ship	gɑrd ʃɪp	n~tàu bảo vệ cảng
@@ -14424,7 +14424,7 @@ hippocampus	hɪpoʊˈkæmpəs	n~cá ngựa
 hippy	hˈɪpi	n~thanh niên lập dị chống lại những qui ước xã hội, híp-pi
 hipster	ˈhɪpstər	n~người mê nhạc ja|n~hippie
 hire	ˈhaɪər	n~sự thuê; sự cho thuê|n~sự mướn (nhân công)|n~tiền thuê; tiền trả công; tiền thưởng|v~thuê; cho thuê (nhà...)|v~mướn, thuê (nhân công)|v~trả công; thưởng
-hire-purchase	haɪər ˈpɜrtʃəs	n~hình thức thuê mua (sau khi đã trả tiền thuê một số lần nhất định thì vật cho thuê sẽ thuộc sở hữu người thuê)
+hire-purchase	ˈhaɪər ˈpɜrtʃəs	n~hình thức thuê mua (sau khi đã trả tiền thuê một số lần nhất định thì vật cho thuê sẽ thuộc sở hữu người thuê)
 hired	ˈhaɪərd	a~thuê; để cho thuê|a~đánh thuê
 hiring rate	ˈhaɪrɪŋ reɪt	n~tỷ lệ thuê
 hiroshi	hɪˈroʊʃi	n~một tên dành cho nam từ tiếng Nhật
@@ -14603,7 +14603,7 @@ hookah	ˈhʊkə	n~điếu ống
 hooked	hʊkt	a~có hình móc câu|a~có móc|a~hook up: yêu thích
 hooker	ˈhʊkər	n~người móc|n~đấu thủ giành hất móc (bóng bầu dục)|n~thuyền đánh cá một buồm; thuyền đánh cá buồm nhỏ (Hà-lan, Ai-len)
 hoop	hup	n~cái vòng (của trẻ con dùng để chạy chơi)|n~cái vành, cái đai (bằng thép, gỗ... ở các thùng ống...)|n~vòng váy (phụ nữ để làm cho váy phồng và không bị nhăn)|n~vòng cung (chơi crôkê)|n~vòng dán giấy (để cho người phi ngựa nhảy qua ở rạp xiếc)|n~nhẫn (đeo tay)|v~đóng đai (thùng...)|v~bao quanh như một vành đai|v~kêu "húp"
-hoop-iron	hup aɪərn	n~dải sắt để làm đai
+hoop-iron	hup ˈaɪərn	n~dải sắt để làm đai
 hoop-la	hup lɑ	n~trò chơi ném vòng (ở chợ phiên)
 hoop-skirt	hup skɜrt	n~váy phồng
 hooper	ˈhupər	n~người đóng đai (thùng...)
@@ -15932,11 +15932,11 @@ iris-out	ˈaɪrɪs aʊt	n~cảnh gạt tròn mờ
 irish	ˈaɪrɪʃ	a~ai-len|a~tiếng Xen-tơ Ai-len|n~người Ai-len
 irishman	ˈaɪrɪʃmən	n~người Ai-len
 iron	ˈaɪərn	n~sắt|n~chất sắt (thuốc bổ)|n~đồ sắt, đồ dùng bằng sắt|n~bàn là|n~xiềng, bàn đạp (ngựa); cái giá (để nắn chân vẹo...)|n~súng lục|v~tra sắt vào; bọc sắt|v~xiềng xích|v~là (quần áo...)
-iron core	aɪərn kɔr	n~lõi sắt
-iron out	aɪərn aʊt	v~loại bỏ các vấn đề nhỏ hoặc bất thường
-iron-handed	aɪərn ˈhændəd	a~kiểm soát chặt chẽ; cai trị hà khắc, có bàn tay sắt ((nghĩa bóng))
-iron-hearted	aɪərn ˈhɑrtəd	a~nhẫn tâm, lòng sắt đá
-iron-stone	aɪərn stoʊn	n~quặng sắt
+iron core	ˈaɪərn kɔr	n~lõi sắt
+iron out	ˈaɪərn aʊt	v~loại bỏ các vấn đề nhỏ hoặc bất thường
+iron-handed	ˈaɪərn ˈhændəd	a~kiểm soát chặt chẽ; cai trị hà khắc, có bàn tay sắt ((nghĩa bóng))
+iron-hearted	ˈaɪərn ˈhɑrtəd	a~nhẫn tâm, lòng sắt đá
+iron-stone	ˈaɪərn stoʊn	n~quặng sắt
 ironic	aɪˈrɑnɪk	a~trớ trêu
 ironically	aɪˈrɑnɪkli	r~mỉa mai, trớ trêu
 ironing	ˈaɪərnɪŋ	n~sự là|n~quần áo là
@@ -16909,7 +16909,7 @@ leftover	ˈleftoʊvər	n~phần thừa lại; phần còn lại; phần chưa d�
 lefty	ˈlefti	n~(thông tục) người thuận tay trái
 leg	leg	n~chân, cẳng (người, thú...)|n~chân (bàn ghế...)|n~ống (quần, giày...)|n~nhánh com-pa|n~cạnh bên (của tam giác)|n~đoạn (đường đi); chặng; giai đoạn|v~đẩy (thuyền) bằng chân (qua sông đào trong đường hầm)|v~to leg it đi mau, chạy mau
 leg-bail	leg beɪl	n~sự bỏ trốn, sự chạy trốn, sự tẩu thoát
-leg-iron	leg aɪərn	n~xích (để xích chân)
+leg-iron	leg ˈaɪərn	n~xích (để xích chân)
 leg-man	leg mæn	n~phóng viên|n~người đi nhặt tin, người sưu tầm tài liệu; chân chạy
 leg-pull	leg pʊl	n~mẹo lừa
 leg-rest	leg rest	n~cái để chân (cho người què)
@@ -17159,7 +17159,7 @@ likewise	ˈlaɪkwaɪz	r~cũng thế, giống như vậy|r~cũng, còn là|c~cũn
 liking	ˈlaɪkɪŋ	n~sự ưa thích, sự mến
 lilac	ˈlaɪlæk	n~cây tử đinh hương|a~có màu hoa tử đinh hương, có màu hoa cà
 lily	ˈlɪli	n~hoa huệ tây; hoa loa kèn|n~sắc trắng ngần, nước da trắng ngần
-lily-iron	ˈlɪli aɪərn	n~cái xiên đánh cá (đầu tháo rời ra được)
+lily-iron	ˈlɪli ˈaɪərn	n~cái xiên đánh cá (đầu tháo rời ra được)
 lily-like	ˈlɪli laɪk	a~giống hoa huệ tây, như hoa huệ tây
 lily-pad	ˈlɪli pæd	n~lá súng
 lily-white	ˈlɪli waɪt	a~trắng như hoa huệ tây, trắng ngần|a~thuộc phái loại người da đen ra ngoài đời sống chính trị|n~người thuộc phái loại người da đen ra ngoài đời sống chính trị
@@ -17311,7 +17311,7 @@ live out	lɪv aʊt	v~sống phần đời còn lại|v~thực hiện hoài bão 
 live through	lɪv θru	v~trải qua
 live together	lɪv təˈgeðər	v~sống thử, chung sống
 live up to	lɪv ʌp tə	v~đáp ứng kỳ vọng
-live wire	laɪv waɪər	n~dây pha
+live wire	laɪv ˈwaɪər	n~dây pha
 live with	lɪv wɪð	v~chấp nhận sống chung với điều gì đó khó chịu|v~sống chung với ai đó như vợ chồng
 livelihood	ˈlaɪvlihʊd	n~cách sinh nhai, sinh kế
 lively	ˈlaɪvli	a~sống, sinh động, giống như thật|a~vui vẻ; hoạt bát hăng hái, năng nổ, sôi nổi|a~khó khăn, nguy hiểm, thất điên bát đảo|a~sắc sảo; tươi
@@ -18497,7 +18497,7 @@ mid	mɪd	a~giữa|n~amid
 midday	ˈmɪddeɪ	n~trưa, buổi trưa
 middle	ˈmɪdəl	n~giữa, ở giữa|v~đá (bóng) từ cánh vào (khu trung lộ trước gôn)|v~đặt vào giữa|v~xếp đôi (lá buồm lại)|n~giữa
 Middle of the road	ˈmɪdəl əv ðə roʊd	d~ở mức trung bình; không có gì nổi trội
-middle-aged	ˈmɪdəl eɪdʒd	a~trung niên
+middle-aged	ˌmɪdəl ˈeɪdʒd	a~trung niên
 middle-brow	ˈmɪdəl braʊ	a~có trình độ hiểu biết vừa phải
 middle-sized	ˈmɪdəl saɪzd	a~tầm thước
 middleman	ˈmɪdəlmæn	n~người môi giới
@@ -19263,7 +19263,7 @@ near point	nɪr pɔɪnt	n~điểm cực cận
 near-by	nɪr baɪ	a~gần, gần bên, bên cạnh
 near-sighted	nɪr ˈsaɪtɪd	a~cận thị
 near-silk	nɪr sɪlk	n~tơ nhân tạo
-nearby	ˈnɪrˈbaɪ	a~gần, không xa
+nearby	ˌnɪrˈbaɪ	a~gần, không xa
 nearly	ˈnɪrli	r~gần, sắp, suýt|r~mặt thiết, sát
 neat	nit	a~sạch gọn, ngăn nắp|a~rõ ràng, rành mạch; ngắn gọn|a~khéo, tinh xảo (đồ vật)|a~giản dị và trang nhã (quần áo)|a~nguyên chất, không pha (ượu)|n~bò|n~trâu bò, thú nuôi
 neat-handed	nit ˈhændəd	a~khéo tay, khéo léo
@@ -19372,7 +19372,7 @@ neurotic	nʊˈrɑtɪk	a~loạn thần kinh chức năng|a~dễ bị kích thích
 neuter	ˈnutər	n~từ trung tính (danh từ, đại từ...)|n~nội động từ|n~hoạ vô tính|n~sâu bọ vô tính; ong thợ, kiến thợ|n~súc vật bị thiến, súc vật bị hoạn|n~người trung lập; nước trung lập|a~trung, (thuộc) giống trung|a~nội động (động từ)|a~vô tính
 neutral	ˈnutrəl	a~trung lập|a~trung tính|a~(động vật học) vô tính|a~không có tính chất rõ rệt|a~ở vị trí số không|n~nước trung lập; người trung lập|n~số không (máy)
 neutral point	ˈnutrəl pɔɪnt	n~điểm có từ trường tổng hợp bằng không
-neutral wire	ˈnutrəl waɪər	n~dây trung tính
+neutral wire	ˈnutrəl ˈwaɪər	n~dây trung tính
 neutrality	nuˈtræləti	n~tính trung lập|n~tính chất trung lập; thái độ trung lập|n~trung tính
 neutralize	ˈnutrəlaɪz	v~trung lập hoá|v~trung hoà|v~làm mất tác dụng, làm thành vô hiệu|v~trung hòa điện
 neutrino	nuˈtrinoʊ	n~nơtrinô
@@ -19600,7 +19600,7 @@ non-fiction	nɑn ˈfɪkʃən	n~chuyện về người thật việc thật
 non-flammable	nɑn ˈflæməbəl	a~không cháy, không bắt lửa
 non-fulfilment	ˈnɒnfʊlˈfɪlmənt	n~sự không thực hiện, sự không hoàn thành
 non-intervention	nɑn ɪntərˈvenʃən	n~sự không can thiệp
-non-iron	nɑn aɪərn	a~không nhăn, khỏi cần là phẳng
+non-iron	nɑn ˈaɪərn	a~không nhăn, khỏi cần là phẳng
 non-linear	nɑn ˈlɪniər	a~phi tuyến
 non-logical	nɑn ˈlɑdʒɪkəl	a~phi lô gích|a~không lô gích
 non-luminous	nɑn ˈlumənəs	a~không tự phát sáng
@@ -19771,7 +19771,7 @@ nuclear density	ˈnukliər ˈdensəti	n~mật độ hạt nhân
 nuclear energy	ˈnukliər ˈenərdʒi	n~năng lượng hạt nhân
 nuclear family	ˈnukliər ˈfæməli	d~gia đình hạt nhân (gia đình chỉ gồm cha mẹ và con cái)
 nuclear force	ˈnukliər fɔrs	n~lực hạt nhân
-nuclear fuel	ˈnukliər fjuəl	n~nhiên liệu hạt nhân
+nuclear fuel	ˈnukliər ˈfjuəl	n~nhiên liệu hạt nhân
 nuclear model	ˈnukliər ˈmɑdəl	n~mô hình nguyên tử có hạt nhân
 nuclear physics	ˈnukliər ˈfɪzɪks	n~vật lý hạt nhân
 nuclear power station	ˈnukliər ˈpaʊər ˈsteɪʃən	n~nhà máy điện hạt nhân
@@ -20448,7 +20448,7 @@ out-group	aʊt grup	n~những người ngoài nhóm
 out-herod	aʊt ˈherəd	v~hống hách hơn cả Hê-rốt, hơn (ai) về (một cái gì quá quắt)
 out-jockey	aʊt ˈdʒɑki	v~mưu mẹo hơn (ai), láu cá hơn (ai)
 out-of-bounds	aʊt əv baʊndz	a~ở ngoài biên|a~vượt quá giới hạn, quá mức
-out-of-date	aʊt əv deɪt	a~không còn đúng mốt nữa, lỗi thời
+out-of-date	ˌaʊt əv ˈdeɪt	a~không còn đúng mốt nữa, lỗi thời
 out-of-door	aʊt əv dɔr	a~ngoài trời
 out-of-pocket	aʊt əv ˈpɑkət	a~trả bằng tiền mặt, nợ tiền mặt|a~không có vốn, không có của
 out-of-the-way	aʊt əv ðə weɪ	a~xa xôi, hẻo lánh|a~lạ, khác thường|a~không chỉnh, không phải lối, không đúng lề lối; làm mếch lòng
@@ -20967,7 +20967,7 @@ part-owner	pɑrt ˈoʊnər	n~người cùng chung phần, người cùng cổ ph
 part-ownership	pɑrt ˈoʊnərʃɪp	n~người đồng sở hữu; sở hữu tập thể
 part-singing	pɑrt ˈsɪŋɪŋ	n~hát bài hát theo bè
 part-song	pɑrt sɔŋ	n~bài hát ba bè; bài hát nhiều bè
-part-time	pɑrt taɪm	a~không trọn ngày công
+part-time	ˌpɑrt ˈtaɪm	a~không trọn ngày công
 part-timer	pɑrt ˈtaɪmər	n~người chỉ có công ăn việc làm không trọn ngày công, người nửa thất nghiệp
 partake	pɑrˈteɪk	v~cùng tham dự, cùng có phần, cùng hưởng, cùng chia sẻ|v~cùng tham dự, cùng thực hiện, cùng có phần, cùng hưởng, cùng chia sẻ (một hoạt động, một sự kiện)|v~ăn uống (một phần cái gì); (thông tục) hết cả cái gì|v~có phần nào, có hơi hơi, có vẻ (một đâc tính cụ thể nào đó)
 parted	ˈpɑrtɪd	v~tính từ|v~bị chia thành từng phần|v~chẻ, xẻ sâu|v~hé mở
@@ -21609,7 +21609,7 @@ pig off	pɪg ɔf	v~được sử dụng để bảo ai đó cút đi hoặc đ�
 pig out	pɪg aʊt	v~ăn rất nhiều
 Pig out	pɪg aʊt	d~ăn thùng uống vại, ăn thỏa thích
 pig-farming	pɪg ˈfɑrmɪŋ	n~nghề nuôi lợn
-pig-iron	pɪg aɪərn	n~gang
+pig-iron	pɪg ˈaɪərn	n~gang
 pigeon	ˈpɪdʒɪn	n~chim bồ câu|n~người ngốc nghếch, người dễ bị lừa|v~lừa, lừa gạt
 pigeon-breast	ˈpɪdʒɪn brest	n~ngực nhô ra (như ức bồ câu)
 pigeon-breasted	ˈpɪdʒɪn ˈbrestɪd	a~có ngực nhô ra (như ức bồ câu)
@@ -21800,7 +21800,7 @@ planar	ˈpleɪnər	a~có mặt phẳng|a~hai chiều
 plane	pleɪn	n~máy bay|n~cây tiêu huyền ((cũng) plane-tree, platan)|n~cái bào|n~mặt, mặt bằng, mặt phẳng|n~cánh máy bay; máy bay
 plane mirror	pleɪn ˈmɪrər	n~gương phẳng
 plane wave	pleɪn weɪv	n~sóng phẳng
-plane-iron	pleɪn aɪərn	n~lưỡi bào
+plane-iron	pleɪn ˈaɪərn	n~lưỡi bào
 plane-parallel	pleɪn ˈperəlel	a~song phẳng
 plane-polarized	pleɪn ˈpoʊləraɪzd	a~phân cực thẳng
 plane-sailing	pleɪn ˈseɪlɪŋ	n~phương pháp xác định vị trí con tàu (con tàu như đang trên một mặt phẳng chứ không phải mặt cong của quả đất)
@@ -22388,10 +22388,10 @@ prank	præŋk	n~trò chơi ác, trò chơi khăm, trò đùa nhả|n~sự trục
 prawn	prɔn	n~tôm panđan|n~tôm thương phẩm, tôm cỡ lớn (được dùng ở các quốc gia Vương quốc Anh, Ireland và Khối thịnh vượng chung)|v~câu tôm
 praxis	ˈpræksɪs	n~thói quen, tập quán, tục lệ|n~loạt thí dụ (để làm bài tập)|n~thực hành, dùng để phân biệt với lý thuyết
 pray	preɪ	v~cầu, cầu nguyện|v~khẩn cầu, cầu xin|v~xin, xin mời (ngụ ý lễ phép)
-prayer	ˈpreɪər	n~kinh cầu nguyện, sự cầu kinh, sự cầu nguyện|n~lễ cầu kinh, lễ cầu nguyện|n~lời khẩn cầu, lời cầu xin; điều khẩn cầu, điều cầu xin|n~người cầu kinh, người cầu nguyện; người khẩn cầu, người cầu xin
-prayer-book	preɪər bʊk	n~sách kinh, quyển kinh
-prayer-mat	preɪər mæt	n~tấm thảm nhỏ những người Hồi giáo quỳ lên trên khi cầu kinh
-prayer-meeting	preɪər ˈmitɪŋ	n~buổi lễ cầu nguyện
+prayer	prer	n~kinh cầu nguyện, sự cầu kinh, sự cầu nguyện|n~lễ cầu kinh, lễ cầu nguyện|n~lời khẩn cầu, lời cầu xin; điều khẩn cầu, điều cầu xin|n~người cầu kinh, người cầu nguyện; người khẩn cầu, người cầu xin
+prayer-book	prer bʊk	n~sách kinh, quyển kinh
+prayer-mat	prer mæt	n~tấm thảm nhỏ những người Hồi giáo quỳ lên trên khi cầu kinh
+prayer-meeting	prer ˈmitɪŋ	n~buổi lễ cầu nguyện
 pre-	priː	~trước về thời gian|~trước về vị trí|~cao hơn
 pre-arrange	pri ərˈeɪndʒ	v~sắp đặt trước, sắp xếp trước, thu xếp trước, bố trí trước
 pre-columbian	pri koʊˈlʌmbiən	a~trước Côlôm (tìm ra châu Mỹ)
@@ -22534,7 +22534,7 @@ press-law	pres lɔ	n~luật báo chí
 press-stud	pres stʌd	n~khuy bấm (khuy nhỏ cho quần áo có hai mảnh ấn vào nhau)
 press-up	pres ʌp	n~[[Mỹlóng]] sự nạp đạn|n~thể môn thể dục hít đất
 pressing	ˈpresɪŋ	a~thúc bách, cấp bách, cấp thiết gấp|a~nài nỉ, nài ép
-pressing-iron	ˈpresɪŋ aɪərn	n~bàn là
+pressing-iron	ˈpresɪŋ ˈaɪərn	n~bàn là
 pressure	ˈpreʃər	n~áp lực|n~sức ép, áp lực ((nghĩa đen) & (nghĩa bóng)), áp suất|n~sự đè nặng, sự ép buộc, sự thúc bách; cảnh quẩn bách|n~sự vội vã, sự cấp bách, sự gấp, sự khẩn cấp|n~ứng suất
 pressure at depth	ˈpreʃər æt depθ	n~áp suất ở độ sâu cho trước
 pressure difference	ˈpreʃər ˈdɪfrəns	n~chênh lệch áp suất
@@ -23901,7 +23901,7 @@ recycling	riˈsaɪklɪŋ	n~tái chế
 red	red	n~màu đỏ|n~những người da đỏ|n~hòn bi-a đỏ|n~ô đỏ (bàn rulet đánh bạc)|n~đèn đỏ (trên đèn tín hiệu giao thông)|n~quần áo màu đỏ|a~đỏ|a~hung hung đỏ, đỏ hoe|a~đẫm máu, ác liệt
 red blood cell	red blʌd sel	n~hồng cầu, hồng huyết cầu
 red flag	red flæg	d~dấu hiệu cảnh báo, cờ đỏ
-red giant	red dʒaɪənt	n~sao khổng lồ đỏ
+red giant	red ˈdʒaɪənt	n~sao khổng lồ đỏ
 red in the face	red ɪn ðə feɪs	d~đỏ mặt (vì bối rối hoặc tức giận)
 red-blindness	red ˈblaɪndnəs	n~chứng mù màu đỏ
 red-blooded	red ˈblʌdɪd	a~mạnh khoẻ, cường tráng|a~dũng cảm, gan dạ; nhiều nghị lực|a~hấp dẫn, làm say mê (câu chuyện, tiểu thuyết...)
@@ -24307,7 +24307,7 @@ resin-passage	ˈrezɪn ˈpæsɪdʒ	n~đường mạch nhựa
 resist	rɪˈzɪst	v~kháng cự, chống lại|v~chịu đựng được, chịu được|v~cưỡng lại, không mắc phải|v~nhịn được|n~chất cản màu (phết vào vải để cho thuốc nhuộm không ăn ở những chỗ không cần nhuộm màu)
 resistance	rɪˈzɪstəns	n~sự chống cự, sự kháng cự, sự đề kháng|n~điện trở|n~tính chống, sức bền, độ chịu
 resistance box	rɪˈzɪstəns bɑks	n~hộp điện trở
-resistance wire	rɪˈzɪstəns waɪər	n~dây điện trở
+resistance wire	rɪˈzɪstəns ˈwaɪər	n~dây điện trở
 resistance-box	rɪˈzɪstəns bɑks	n~hộp điện trở
 resistance-stable	rɪˈzɪstəns ˈsteɪbəl	a~có trở kháng ổn định
 resistant	rɪˈzɪstənt	a~chống cự, kháng cự, đề kháng|a~có sức chịu đựng, có sức bền, bền
@@ -25572,7 +25572,7 @@ scrap	skræp	n~mảnh nhỏ, mảnh rời|n~đầu thừa đuôi thẹo, mấu t
 scrap-book	skræp bʊk	n~vở dán tranh ảnh (bài báo) cắt ra
 scrap-heap	skræp hip	n~đồng phế liệu
 scrap-house	skræp haʊs	n~nơi chế tạo thức ăn của cá
-scrap-iron	skræp aɪərn	n~sắt vụn
+scrap-iron	skræp ˈaɪərn	n~sắt vụn
 scrap-paper	skræp ˈpeɪpər	n~giấy nháp
 scrap-yard	skræp jɑrd	n~bãi phế liệu
 scrape	skreɪp	v~nạo, cạo, gọt, gạt, vét; làm cho nhăn, đánh bóng|v~làm kêu loẹt soẹt|v~kéo lê|v~cọ, quét, quẹt vào|v~cóp nhặt, dành dụm|n~sự nạo, sự cạo|n~tiếng nạo, tiếng cạo kèn kẹt, tiếng sột soạt|n~tình trạng khó khăn, tình trạng lúng túng|n~sự kéo lê chân ra đằng sau (trong khi cúi chào)
@@ -25753,7 +25753,7 @@ search unemployment	sɜrtʃ ənɪmˈplɔɪmənt	n~thất nghiệp do tìm kiếm
 search-party	sɜrtʃ ˈpɑrti	n~đoàn người đi tìm, đoàn người đi khám
 search-warrant	sɜrtʃ ˈwɔrənt	n~giấy phép khám nhà
 searching	ˈsɜrtʃɪŋ	a~kỹ lưỡng, thấu đáo, triệt để, sâu sắc (sự khám xét, sự quan sát...)|a~xuyên vào, thấu vào, thấm thía|n~sự tìm kiếm, sự lục soát
-searing-iron	ˈsɪrɪŋ aɪərn	n~sắt đốt (miếng sắt để đốt vết thương)
+searing-iron	ˈsɪrɪŋ ˈaɪərn	n~sắt đốt (miếng sắt để đốt vết thương)
 seashore	ˈsiʃɔr	n~bờ biển|n~khoảng đất giữa hai con nước
 seaside	ˈsisaɪd	n~bờ biển
 season	ˈsizən	n~mùa (trong năm)|n~thời cơ, lúc mùa, vụ, thời gian hoạt động mạnh|n~một thời gian|v~luyện tập cho quen (với thời tiết, nắng gió...); làm dày dạn; làm cho thích hợp để sử dụng|v~cho gia vị (vào thức ăn); thêm mắm thêm muối|v~làm dịu bớt, làm nhẹ bớt, làm đỡ gay gắt
@@ -26736,7 +26736,7 @@ shoot-out	ʃut aʊt	n~cuộc đấu súng
 shooter	ˈʃutər	n~người bắn súng|n~người đi săn|n~quả bóng (crickê) là là trên mặt đất|n~người sút (bóng đá)|n~súng, súng lục (dùng trong từ ghép)
 shooting	ˈʃutɪŋ	n~sự bắn, sự phóng đi|n~khu vực săn bắn|n~quyền săn bắn ở các khu vực quy định|n~sự sút (bóng)|n~cơn đau nhói|n~sự chụp ảnh, sự quay phim
 shooting-brake	ˈʃutɪŋ breɪk	n~xe toàn năng (vừa chở người, vừa chỏ hàng hoá)
-shooting-iron	ˈʃutɪŋ aɪərn	n~súng ống
+shooting-iron	ˈʃutɪŋ ˈaɪərn	n~súng ống
 shop	ʃɑp	n~cửa hàng|n~cửa hàng, cửa hiệu|n~phân xưởng|n~cơ sở, trường sở nghề nghiệp, công việc làm ăn|v~đi mua hàng, đi chợ; (từ Mỹ, nghĩa Mỹ) đi khảo giá
 shop around	ʃɑp əˈraʊnd	v~khảo giá để tìm giá, chất lượng tốt nhất, v.v
 shop till you drop	ʃɑp tɪl ju drɑp	d~mua sắm thả ga đến kiệt sức
@@ -27453,7 +27453,7 @@ sodomy	ˈsɑdəmi	n~sự kê gian (giao hợp giữa đàn ông với đàn ông
 sofa	ˈsoʊfə	n~ghế xôfa, ghế trường kỷ
 soft	sɑft	a~mềm|a~mềm, dẻo, dễ uốn, dễ cắt|a~nhẵn, mịn, mượt|a~dịu, ôn hoà|a~không loè loẹt, dịu
 soft currency	sɑft ˈkɜrənsi	n~đồng tiền yếu
-soft iron	sɑft aɪərn	n~sắt non
+soft iron	sɑft ˈaɪərn	n~sắt non
 soft loan	sɑft loʊn	n~vốn vay ưu đãi
 soft-boiled	sɑft bɔɪld	a~luộc lòng đào (trứng)
 soft-furnishing	sɑft ˈfɜrnɪʃɪŋ	n~vật đệm bàn ghế giường
@@ -28760,7 +28760,7 @@ strung	strʌŋ	v~buộc bằng dây, treo bằng dây|v~lên (dây đàn); căng
 strut	strʌt	n~dáng đi khệnh khạng|n~thanh chống|n~tay đòn nối bánh xe với thân xe|v~đi khệnh khạng|v~lắp thanh chống
 stub	stʌb	n~gốc (cây)|n~chân (răng)|n~mẩu (bút chì, thuốc lá, đuôi chó)|n~cuống (séc, hóa đơn...)|n~cái nhú ra, vật nhú ra|n~như stub nail|v~đánh gốc, đánh hết gốc (ở một khoảnh đất)|v~giụi tắt (mẩu thuốc lá)|v~vấp (ngón chân)
 stub-book	stʌb bʊk	n~sổ tồn căn; sổ còn giữ gốc
-stub-iron	stʌb aɪərn	n~sắt làm nòng súng
+stub-iron	stʌb ˈaɪərn	n~sắt làm nòng súng
 stub-nail	stʌb neɪl	n~đinh ngắn to|n~móng ngựa mòn
 stubble	ˈstʌbəl	n~gốc rạ|n~tóc cắt ngắn|n~râu mọc lởm chởm
 stubble-field	ˈstʌbəl fild	n~cánh đồng đầy những gốc rạ
@@ -29252,7 +29252,7 @@ sweater	ˈswetər	n~người ra nhiều mồ hôi|n~kẻ bắt công nhân làm 
 sweater-gland	ˈswetər glænd	n~tuyến mồ hôi
 sweating	ˈswetɪŋ	n~sự đổ mồ hôi|n~sự hàn thiếc|n~sự hấp hơi (làm mềm da)
 sweating-bath	ˈswetɪŋ bæθ	n~sự xông (cho ra mồ hôi)
-sweating-iron	ˈswetɪŋ aɪərn	n~que gạt mồ hôi cho ngựa
+sweating-iron	ˈswetɪŋ ˈaɪərn	n~que gạt mồ hôi cho ngựa
 sweating-room	ˈswetɪŋ rum	n~buồng tắm hơi nước (theo lối Thổ nhĩ kỳ)
 sweaty	ˈsweti	a~đầy mồ hôi, đẫm mồ hôi|a~như mồ hôi|a~làm đổ mồ hôi
 swede	swid	n~của cải Thuỵ điển|n~người Thuỵ điển
@@ -29847,7 +29847,7 @@ telegraph	ˈteləgræf	v~đánh điện, gửi điện|v~ra hiệu|n~máy điệ
 telegraph-line	ˈteləgræf laɪn	n~dây thép; đường dây điện thoại
 telegraph-pole	ˈteləgræf poʊl	n~cột dây thép, cột đỡ dây điện báo
 telegraph-post	ˈteləgræf poʊst	n~cột dây thép, cột đỡ dây điện báo
-telegraph-wire	ˈteləgræf waɪər	n~dây thép; đường dây điện thoại
+telegraph-wire	ˈteləgræf ˈwaɪər	n~dây thép; đường dây điện thoại
 telemetry	təˈlemətri	n~phép đo từ xa (quá trình tự động ghi nhận các số báo của một dụng cụ và truyền đi xa, thường bằng )
 telepathy	təˈlepəθi	n~sự cảm từ xa|n~sự thần giao cách cảm
 telephone	ˈteləfoʊn	n~dây nói, điện thoại|v~gọi điện, nói chuyện bằng điện thoại
@@ -30385,7 +30385,7 @@ tip over	tɪp ˈoʊvər	v~đổ, làm cho cái gì đó ngã sang một bên
 tip-car	tɪp kɑr	n~xe ben, xe có thùng lật (để đổ đất, rác...)
 tip-cart	tɪp kɑrt	n~xe ba gác lật ngược
 tip-cat	tɪp kæt	n~trò chơi đánh khăng
-tip-iron	tɪp aɪərn	n~cái móc lốp
+tip-iron	tɪp ˈaɪərn	n~cái móc lốp
 tip-off	tɪp ɔf	n~sự mách nước|n~lời mách nước
 tip-up	tɪp ʌp	a~lật lên được (ghế ngồi ở rạp hát)
 tipped	tɪpt	a~bịt đầu
@@ -30941,7 +30941,7 @@ trip out	trɪp aʊt	v~bị ảnh hưởng bởi các loại thuốc có tác đ�
 trip over	trɪp ˈoʊvər	v~vấp ngã|v~vấp ngã vì bạn đụng phải một chướng ngại vật
 trip up	trɪp ʌp	v~phạm sai lầm
 trip-hammer	trɪp ˈhæmər	n~búa lớn nện bằng máy
-trip-wire	trɪp waɪər	n~dây bẫy (dây chằng sát mặt đất để giật một cái bẫy hay thiết bị báo hiệu khi một người, một vật vướng phải)
+trip-wire	trɪp ˈwaɪər	n~dây bẫy (dây chằng sát mặt đất để giật một cái bẫy hay thiết bị báo hiệu khi một người, một vật vướng phải)
 triple	ˈtrɪpəl	a~có ba cái, gồm ba phần|a~ba lần, gấp ba|v~gấp ba, nhân ba, tăng lên ba lần|n~bộ ba
 triple point	ˈtrɪpəl pɔɪnt	n~điểm ba
 triple-geared	ˈtrɪpəl gɪrd	a~ba bánh răng
@@ -31228,7 +31228,7 @@ two-edged	tu edʒd	a~hai lưỡi|a~hai mặt (lý lẽ...)
 two-faced	tu feɪst	a~lá mặt lá trái, không đáng tin cậy (người)|a~hai mặt, tráo trở, giả tạo
 two-footed	tu ˈfʊtɪd	a~hai chân
 two-handed	tu ˈhændəd	a~có hai tay|a~cần phải dùng (điều khiển bằng) cả hai tay (máy...)|a~thuận cả hai tay|a~cần hai người kéo (cưa)|a~cho hai người
-two-layer	tu leɪər	a~hai cạnh; hai bờ|a~hai lớp
+two-layer	tu ˈleɪər	a~hai cạnh; hai bờ|a~hai lớp
 two-layered	tu leɪərd	a~hai lớp; hai tầng
 two-legged	tu ˈlegəd	a~có hai chân
 two-level	tu ˈlevəl	a~hai mặt, hai bậc, hai tầng (như) two-levelled
@@ -31418,7 +31418,7 @@ Under a cloud	ˈʌndər ə klaʊd	d~bị nghi ngờ, bị mang tiếng xấu
 under tension	ˈʌndər ˈtenʃən	~chịu kéo
 Under the table	ˈʌndər ðə ˈteɪbəl	d~lén lút, bất hợp pháp (đặc biệt là giao dịch)
 under the weather	ˈʌndər ðə ˈweðər	d~cảm thấy mệt mỏi, khó ở, hơi ốm
-Under the wire	ˈʌndər ðə waɪər	d~vào phút chót, sát giờ
+Under the wire	ˈʌndər ðə ˈwaɪər	d~vào phút chót, sát giờ
 under-	ˈʌndə(r)	~vị trí dưới cái gì, hành động dưới cái gì|~tính chất phụ thuộc; kém quan trọng|~tính không đầy đủ, tính không trọn vẹn
 under-age	ˈʌndər eɪdʒ	a~chưa đến tuổi trưởng thành
 under-agent	ˈʌndər ˈeɪdʒənt	n~phó đại lý
@@ -32243,7 +32243,7 @@ wadi	ˈwɑdi	n~sông ngòi chỉ có nước vào mùa mưa (ở các nước ph
 wafer	ˈweɪfər	n~bánh quế|n~dấu xi (niêm phong bì); vòng giấy niêm (để niêm các văn kiện pháp lý)|n~bánh thánh|v~gắn xi (vào chai, thư...)|v~niêm, niêm phong (bằng dấu xi, bằng vòng giấy)
 wafer-thin	ˈweɪfər θɪn	a~mỏng tanh (wafer)
 waffle	ˈwɑfəl	n~bánh tổ ong|n~chuyện gẫu; chuyện liến thoắng|v~nói chuyện gẫu; nói chuyện liến thoắng
-waffle-iron	ˈwɑfəl aɪərn	n~khuôn bánh quế
+waffle-iron	ˈwɑfəl ˈaɪərn	n~khuôn bánh quế
 wag	wæg	n~người hay nói đùa, người tinh nghịch|n~sự lắc, sự lúc lắc, sự vẫy, sự ve vẩy|v~lắc, vẫy, ve vẩy
 wage	weɪdʒ	n~tiền lương, tiền công|n~phần thưởng; hậu quả|v~tiến hành|v~đánh cuộc
 wage-claim	weɪdʒ kleɪm	n~yêu sách về lương (sự tăng tiền lương do công đoàn đòi hỏi chủ trả cho thợ)
@@ -33135,22 +33135,22 @@ winter-time	ˈwɪntər taɪm	n~mùa đông; thời kỳ mùa đông
 wipe	waɪp	n~sự lau, sự chùi|n~khăn chùi|n~cái tát, cái quật|n~khăn tay|v~lau, chùi
 wiper	ˈwaɪpər	n~người lau chùi|n~khau lau, giẻ lau; khăn lau tay
 wire	ˈwaɪər	v~bọc bằng dây sắt|v~buộc bằng dây sắt|v~chăng lưới thép (cửa sổ)|v~xỏ vào dây thép|v~bẫy (thỏ, chim...) bằng dây thép|v~đánh điện|n~dây (kim loại)|n~bức điện báo
-wire up	waɪər ʌp	v~kết nối điện
-wire-brush	waɪər brʌʃ	n~bàn chi sắt
-wire-cloth	waɪər klɔθ	n~lưới thép
-wire-cutter	waɪər ˈkʌtər	n~kìm cắt dây thép
-wire-dancer	waɪər ˈdænsər	n~người đi trên dây
-wire-dancing	waɪər ˈdænsɪŋ	n~nghệ thuật đi trên dây
-wire-glass	waɪər glæs	n~kính cốt thép
-wire-haired	waɪər herd	a~có lông cứng (chó...)
-wire-maker	waɪər ˈmeɪkər	n~người kéo (kim loại) thành sợi
-wire-mat	waɪər mæt	n~cái thm chùi chân bằng lưới sắt
-wire-netting	waɪər ˈnetɪŋ	n~lưới sắt, lưới thép
-wire-stitch	waɪər stɪtʃ	v~cột chặt bằng dây thép
-wire-tap	waɪər tæp	v~nghe trộm dây nói (bằng cách mắc ống nghe vào đường dây)
-wire-tapping	waɪər ˈtæpɪŋ	n~sự nghe trộm dây nói (bằng cách mắc ống nghe vào đường dây)
-wire-walker	waɪər ˈwɔkər	n~diễn viên (xiếc) đi trên dây
-wire-worm	waɪər wɜrm	n~sâu ăn lá
+wire up	ˈwaɪər ʌp	v~kết nối điện
+wire-brush	ˈwaɪər brʌʃ	n~bàn chi sắt
+wire-cloth	ˈwaɪər klɔθ	n~lưới thép
+wire-cutter	ˈwaɪər ˈkʌtər	n~kìm cắt dây thép
+wire-dancer	ˈwaɪər ˈdænsər	n~người đi trên dây
+wire-dancing	ˈwaɪər ˈdænsɪŋ	n~nghệ thuật đi trên dây
+wire-glass	ˈwaɪər glæs	n~kính cốt thép
+wire-haired	ˈwaɪər herd	a~có lông cứng (chó...)
+wire-maker	ˈwaɪər ˈmeɪkər	n~người kéo (kim loại) thành sợi
+wire-mat	ˈwaɪər mæt	n~cái thm chùi chân bằng lưới sắt
+wire-netting	ˈwaɪər ˈnetɪŋ	n~lưới sắt, lưới thép
+wire-stitch	ˈwaɪər stɪtʃ	v~cột chặt bằng dây thép
+wire-tap	ˈwaɪər tæp	v~nghe trộm dây nói (bằng cách mắc ống nghe vào đường dây)
+wire-tapping	ˈwaɪər ˈtæpɪŋ	n~sự nghe trộm dây nói (bằng cách mắc ống nghe vào đường dây)
+wire-walker	ˈwaɪər ˈwɔkər	n~diễn viên (xiếc) đi trên dây
+wire-worm	ˈwaɪər wɜrm	n~sâu ăn lá
 wireless	ˈwaɪrlɪs	a~không dây, rađiô|n~rađiô|v~đánh điện bằng rađiô
 wiring	ˈwaɪrɪŋ	n~sự lắp ráp|n~sự chằng lưới sắt|n~sự đặt đường dây; hệ thống dây điện
 wisdom	ˈwɪzdəm	n~tính khôn ngoan, trí tuệ|n~sự từng tri, sự lịch duyệt|n~kiến thức, học thức, sự hiểu biết, sự thông thái
