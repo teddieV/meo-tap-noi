@@ -268,6 +268,12 @@ def net_mat(net):
             moi+=[C([ell(q*.4,2.05,.18,.17,40)],-.41,'#FFDB6E'),C([ell(q*.375,2.01,.125,.145,30)],-.445,'#15141B'),C([ell(q*.375+.05,2.07,.042,.044,16)],-.47,'#FFFFFF',jit=.001)]
     if net=='gio':
         # hai chân giơ hai bên má, lòng bàn chân quay ra trước
+        # ria dài sẽ lòi ra ngoài cánh tay, nên thay bằng ria ngắn nằm gọn phía trong
+        for o in _dau:
+            if o.data.materials and o.data.materials[0].name.startswith('p#F7EEDC'):o.hide_render=True;o.name='an-'+o.name
+        for q in(-1,1):
+            for k in range(3):
+                a=math.radians([14,2,-10][k]);moi.append(C([ribbon([(q*(.5+.24*u*math.cos(a)),1.86+.03*(1-k)+.24*u*math.sin(a)) for u in [i/8 for i in range(9)]],lambda u:.011*(1-.7*u)+.002)],-.46-.02*k,'#F7EEDC',t=.008,jit=.0005))
         for q in(-1,1):
             A=[(q*.6,.95),(q*.8,1.35),(q*.88,1.85),(q*.86,2.3)]
             moi.append(C([ribbon(cr(A),lambda u:.15-.02*u)],-.50,K,t=.034))
