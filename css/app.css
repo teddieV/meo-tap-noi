@@ -505,16 +505,16 @@ table{width:100%;border-collapse:collapse;font-size:16px}
 th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cream)}td{border-top:1px solid var(--line)}td:first-child{font-weight:800}
 @media(max-width:460px){table{font-size:14.5px}th,td{padding:9px 7px;overflow-wrap:anywhere}}
 @media(min-width:760px){.fxs{grid-template-columns:1fr 1fr}}
-/* Trang chính chuyển động: khung .dong giữ cỡ gốc của cảnh, js/lang.js thu nhỏ cho trùng khít ảnh tĩnh */
-.dong{position:absolute;left:0;top:0;width:800px;height:880px;transform-origin:0 0;animation:hien .5s}.dong.wide{width:1600px;height:860px}
-.khung .dong img{position:absolute;margin:0;object-fit:fill;max-width:none;pointer-events:none;user-select:none}
-.dong .l-toi,.dong .l-nham,.dong .l-cuoi{opacity:0}.dong .hien{opacity:1}
-.dong .vuot{position:absolute;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.dong .l-den1{animation:den 7s ease-in-out infinite}.dong .l-den2{animation:den 6s ease-in-out .8s infinite}.dong .l-den3{animation:den 5s ease-in-out .3s infinite reverse}
-.dong .l-duoi{animation:duoi 5.5s ease-in-out .5s infinite}.dong .l-tai.venh{animation:tai .7s ease-in-out}
-.dong .l-co1{animation:co 6.5s ease-in-out infinite}.dong .l-co2{animation:co 5.4s ease-in-out .9s infinite reverse}.dong .l-co3{animation:co 7.3s ease-in-out .4s infinite}
-.dong .l-toi{animation:toi 8s ease-in-out 1s infinite}
-.dong.ngung *{animation-play-state:paused!important}
+/* Trang chính chuyển động: khung .canh-dong giữ cỡ gốc của cảnh, js/lang.js thu nhỏ cho trùng khít ảnh tĩnh */
+.canh-dong{position:absolute;left:0;top:0;width:800px;height:880px;transform-origin:0 0;animation:hien .5s}.canh-dong.wide{width:1600px;height:860px}
+.khung .canh-dong img{position:absolute;margin:0;object-fit:fill;max-width:none;pointer-events:none;user-select:none}
+.canh-dong .l-toi,.canh-dong .l-nham,.canh-dong .l-cuoi{opacity:0}.canh-dong .hien{opacity:1}
+.canh-dong .vuot{position:absolute;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.canh-dong .l-den1{animation:den 7s ease-in-out infinite}.canh-dong .l-den2{animation:den 6s ease-in-out .8s infinite}.canh-dong .l-den3{animation:den 5s ease-in-out .3s infinite reverse}
+.canh-dong .l-duoi{animation:duoi 5.5s ease-in-out .5s infinite}.canh-dong .l-tai.venh{animation:tai .7s ease-in-out}
+.canh-dong .l-co1{animation:co 6.5s ease-in-out infinite}.canh-dong .l-co2{animation:co 5.4s ease-in-out .9s infinite reverse}.canh-dong .l-co3{animation:co 7.3s ease-in-out .4s infinite}
+.canh-dong .l-toi{animation:toi 8s ease-in-out 1s infinite}
+.canh-dong.ngung *{animation-play-state:paused!important}
 @keyframes den{25%{rotate:1.4deg}75%{rotate:-1.4deg}}
 @keyframes duoi{30%{rotate:4deg}75%{rotate:-3deg}}
 @keyframes tai{25%{rotate:-7deg}45%{rotate:2deg}65%{rotate:-5deg}}

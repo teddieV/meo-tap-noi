@@ -47,7 +47,7 @@ export function wakeVillage() {
     if (!still.complete) await new Promise(r => { still.addEventListener('load', r, { once: true }); still.addEventListener('error', r, { once: true }); });
     if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, { once: true }));
     await wait(400); if (mine !== turn || !alive() || !still.naturalWidth) return;
-    const kept = navigator.serviceWorker?.controller, next = document.createElement('div'); next.className = `dong ${set}`; next.setAttribute('aria-hidden', 'true');
+    const kept = navigator.serviceWorker?.controller, next = document.createElement('div'); next.className = `canh-dong ${set}`; next.setAttribute('aria-hidden', 'true');
     for (const name of LOP) {
       const f = khung[name], i = part[name] = document.createElement('img');
       Object.assign(i, { src: `hinh/dong/${set}-${name}.webp`, alt: '', className: `l-${name}`, decoding: 'async', fetchPriority: 'low', draggable: false });
@@ -80,4 +80,4 @@ export function wakeVillage() {
   build();
 }
 /** Các ảnh lớp đang dùng, để lưu sẵn cho lúc mất mạng. */
-export const layerImages = () => [...document.querySelectorAll('.lang .dong img')].map(i => i.src);
+export const layerImages = () => [...document.querySelectorAll('.lang .canh-dong img')].map(i => i.src);
