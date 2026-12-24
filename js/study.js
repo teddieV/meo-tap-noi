@@ -5,10 +5,10 @@ import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { synonymHint } from './dong-nghia.js';
-import { slot } from './trung.js';
+import { slot, twin, answer } from './trung.js';
 import { react, lookDown } from './meo.js';
 import { sound } from './tieng.js';
-import { review, pick, dayKey } from './srs.js';
+import { pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { picture } from './story-art.js';
@@ -43,7 +43,7 @@ const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
 /** Thứ tự các thẻ đã trả lời từ lúc mở app, để “Ôn thêm” không lặp lại ngay. Không lưu vào máy. */
 export const seen = new Map();
 let turn = 0;
-export const record = (id, ok) => { const at = slot(app.state.cards, id); seen.set(at, ++turn); app.state.cards[at] = review(app.state.cards[at], ok); persist(); };
+export const record = (id, ok) => { const at = answer(app.state.cards, id, ok); seen.set(at, ++turn); app.state.chua = app.state.chua.filter(x => x !== at && x !== twin(at)); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 /** Dòng chấm. Màn có mèo thì mèo phản ứng theo. */
 export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); sound(ok ? 'dung' : 'sai'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
@@ -300,16 +300,19 @@ export const quickScreen = async (more = false) => {
   const ids = pick(usable(), dayKey(), seen);
   if (!ids.length) return go('#/bac');
   if (more !== true && !dueNow(usable()).total) return finished('Mèo con đang ngủ', `Hôm nay không còn mục nào đến hạn. Lần ôn gần nhất: ${nextTime(app.state.cards, Object.keys(usable()))}.`, '#/', 'Về trang chính', [link('Học từ mới', '#/tuvung', '.btn'), button('Ôn thêm', () => quickScreen(true), '.btn')], true, undefined, 'ngu');
-  let i = 0, right = 0;
+  // Từ quên được hỏi lại ở cuối lượt cho tới khi nhớ. Lịch và điểm chỉ tính lần trả lời đầu.
+  const queue = ids.map(id => ({ id, first: true })); let i = 0, right = 0;
   const step = () => {
     stopAll(); app.view++;
-    if (i === ids.length) {
-      const left = dueNow(usable()).total, text = `Bạn nhớ ${right}/${ids.length} mục. Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`;
-      return finished('Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0);
+    if (!queue.length) {
+      const left = dueNow(usable()).total, low = right * 2 < ids.length, stuck = dueNow(app.state.cards).total - left;
+      const text = `Bạn nhớ ${right}/${ids.length} mục. ${low ? 'Mục nào quên thì mai sẽ quay lại.' : `Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`}${stuck ? ` Còn ${stuck} từ chưa tải được, có mạng thì ôn tiếp.` : ''}`;
+      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0, undefined, low ? 'nghieng' : 'gio');
     }
-    const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
-    if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done, { next: () => i + 1 === ids.length ? 'Xem kết quả' : bank[ids[i + 1]] ? 'Câu tiếp theo' : 'Từ tiếp theo' }));
-    else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
+    const { id, first } = queue.shift(), done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok && !bank[id]) queue.push({ id, first: false }); step(); };
+    if (first) i++;
+    if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: first ? `${i}/${ids.length}` : '', tag: !first && 'Thử lại từ vừa quên' }, ...recallCard(wordOf(id), done, { next: ok => ok && !queue.length ? 'Xem kết quả' : bank[queue[0]?.id] ? 'Câu tiếp theo' : 'Từ tiếp theo' }));
+    else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
   };
   step();
 };

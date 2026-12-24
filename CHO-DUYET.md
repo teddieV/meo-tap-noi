@@ -99,3 +99,10 @@ Chưa sửa, cần bạn quyết:
 - 386 mục hiếm trong từ điển ghi kiểu Anh-Anh được đổi cách ghi lúc hiện, không sửa dữ liệu. Ba mục ghi hỏng (cybersecurity, ICC, Luftwaffe) thì không hiện phiên âm.
 - Bài "Ly cà phê từ đâu đến" có hình ly cà phê phin riêng.
 - Đã chốt: giữ nguyên balcony, carrot và trọng âm các cụm. Truyện của Mai để sau.
+
+## Đợt 4: phần học từ (trên lang-giay, chưa merge)
+- Lọc: từ bấm “Chưa biết” lưu ngay vào danh sách riêng `chua`, tách khỏi `cards` nên không bị tính là đã học. Vào lại thì lọc nốt, lọc hết rồi thì học tiếp. Bản cũ không biết mục này thì chỉ bỏ qua nó.
+- Ôn: từ quên hỏi lại cuối lượt tới khi nhớ, lịch tính lần trả lời đầu. Câu ngữ pháp không hỏi lại. Nhớ dưới một nửa thì ghi “Mai mình ôn lại nhé”, mèo nghiêng đầu.
+- Số cần ôn từng lệch ở ba chỗ, đều có test: từ gộp “hurt” trả lời sai thì bị đếm lại dưới khóa kia (giờ câu trả lời ghi vào cả hai thẻ, không sửa dữ liệu cũ); khóa không còn trong danh sách vẫn bị đếm; trang chính để mở qua đêm không đếm lại.
+- Tên nhóm ở A1: Nền tảng 1–7, Hay dùng 1–5, Bộ 1 trở đi. Khóa của bộ và của từ giữ nguyên.
+- Câu ví dụ nằm ở `js/cau-vi-du.js`. Mới có 50 câu A1 đầu tiên, chờ duyệt giọng văn rồi mới viết tiếp.

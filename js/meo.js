@@ -3,7 +3,7 @@ const CREW = { cam: 'hinh/meo-cam.webp', trang: 'hinh/meo-trang.webp', tamthe: '
 // Mèo đen ngó qua thẻ và phản ứng. Mỗi lúc chỉ có một con mèo và một phản ứng: phản ứng mới tới thì phản ứng cũ dừng ngay.
 const FACES = { thuong: 'hinh/meo.webp', nham: 'hinh/meo-nham.webp', xuong: 'hinh/meo-xuong.webp', cuoi: 'hinh/meo-cuoi.webp', nghieng: 'hinh/meo-nghieng.webp', gio: 'hinh/meo-gio.webp' };
 const MOTION = ['nhun', 'ngo', 'mung'], BLINK = 140, TYPING = 1500;
-let cat = null, img = null, rest = 'thuong', blinkTimer, faceTimer, next = null, kept = null;
+let cat = null, img = null, rest = 'thuong', blinkTimer, faceTimer, next = null, hold = false, kept = null;
 let set = FACES;
 const face = name => { if (img && set[name] && img.getAttribute('src') !== set[name]) img.src = set[name]; };
 /** Tải sẵn các mặt mèo để đổi hình không chớp. */
@@ -25,7 +25,7 @@ export function peek(who) {
   Object.assign(img, { alt: '', width: 390, height: who === 'con' ? 250 : 334, src: set.thuong }); rest = 'thuong';
   const mine = cat, plain = set.thuong; img.addEventListener('error', e => { if (e.target.getAttribute('src') === plain) mine.hidden = true; else e.target.src = plain; });
   cat.append(img); preload(); if (set.nham) blink();
-  if (next) { const name = next; next = null; react(name); if (name !== 'gio') faceTimer = setTimeout(() => settle('thuong'), 760); }
+  if (next) { const name = next; next = null; react(name); if (name !== 'gio' && !hold) faceTimer = setTimeout(() => settle('thuong'), 760); }
   return cat;
 }
 /** Phản ứng ngay: cuoi, nghieng hoặc gio. Chuyển động dưới 0,8 giây, nét mặt giữ tới khi sang thẻ khác. */
@@ -36,8 +36,8 @@ export function react(name) {
 }
 /** Vểnh tai nghe lúc người học đang nói vào micro, xong thì về mặt thường. */
 export const listening = on => { if (cat && set === FACES) settle(on ? 'nghieng' : 'thuong'); };
-/** Phản ứng ở màn kế tiếp, vì bấm Nhớ hay Chưa nhớ là sang thẻ mới liền. null thì bỏ. */
-export const reactNext = name => { next = name; };
+/** Phản ứng ở màn kế tiếp, vì bấm Nhớ hay Chưa nhớ là sang thẻ mới liền. null thì bỏ. stay: giữ nét mặt cả màn, dùng cho màn kết quả. */
+export const reactNext = (name, stay = false) => { next = name; hold = stay; };
 /** Đang gõ: nhìn xuống ô gõ, ngừng tay một lúc thì ngẩng lên. */
 export function lookDown() {
   if (!cat || rest !== 'thuong' && rest !== 'xuong') return;

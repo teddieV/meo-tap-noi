@@ -13,7 +13,7 @@ import { known, slot, twin } from './trung.js';
 import { reactNext } from './meo.js';
 import { sound } from './tieng.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
-import { withLevels, siftScreen } from './home.js';
+import { withLevels, siftScreen, siftLabel, toLearn } from './home.js';
 
 const HOME = '#/tuvung', NEW = 5, ROUND = 10;
 const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ' };
@@ -65,7 +65,7 @@ function homeScreen() {
 }
 
 function setScreen(key, set) {
-  const known = set.ids.filter(learned), own = key === 'toi', left = set.ids.length - known.length;
+  const known = set.ids.filter(learned), own = key === 'toi', left = set.ids.length - known.length, begun = known.length > 0 || set.level && toLearn(set.ids).length > 0;
   const shown = set.topic ? set.ids : known;
   const remove = w => {
     if (!confirm(`Xóa “${w.word}” khỏi Từ của tôi?`)) return;
@@ -76,7 +76,7 @@ function setScreen(key, set) {
   const [heading, text, act] = own ? [all ? `${all} từ` : 'Chưa có từ nào', all ? 'Từ bạn lưu sẽ có trong lượt ôn.' : 'Gặp từ hay khi đọc hoặc xem phim thì lưu vào đây.', big('Thêm từ', `${HOME}/them`)]
     : !set.topic ? known.length ? [`${known.length} từ`, 'Gồm các từ bạn đã học trong bài.', big('Lật thẻ', `${HOME}/${key}/the`)] : ['Chưa có từ nào', 'Học phần “Từ mới” của bài đầu tiên thì từ sẽ hiện ở đây.', big('Xem khóa 10 bài', '#/bando')]
     : !left ? ['Đã xong', done, set.next ? big('Bộ tiếp theo', set.next) : big('Lật thẻ', `${HOME}/${key}/the`)]
-    : [known.length ? 'Đang học dở' : done, known.length ? done : set.level ? 'Từ nào biết rồi thì bỏ qua, chỉ học từ chưa biết.' : 'Mỗi lượt học 5 từ.', big(set.level ? known.length ? `Lọc tiếp ${left} từ` : 'Bắt đầu lọc' : known.length ? `Học ${Math.min(NEW, left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, hoc)];
+    : [begun ? 'Đang học dở' : done, begun ? done : set.level ? 'Từ nào biết rồi thì bỏ qua, chỉ học từ chưa biết.' : 'Mỗi lượt học 5 từ.', big(set.level ? begun ? siftLabel(set.ids) : 'Bắt đầu lọc' : known.length ? `Học ${Math.min(NEW, left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, hoc)];
   const face = set.level ? h('b.code', { 'aria-hidden': 'true' }, set.level) : set.topic && topicImage(key);
   scenePage(set.level ? 'tamthe' : 'cam', set.name, set.level ? `#/bac/${set.level}` : HOME, h('article.the' + (face ? '' : '.het'), {}, face, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), act),
     known.length > 0 && h('section', {}, h('h2', {}, set.level ? 'Luyện các từ đã qua' : 'Luyện các từ đã học'), modeButtons(key)),
@@ -120,7 +120,10 @@ function editScreen(id) {
 function learnScreen(key, set) {
   const ids = set.ids.filter(id => !learned(id)).slice(0, NEW);
   if (!ids.length) return go(`${HOME}/${key}`);
-  learnWords(`${HOME}/${key}`, set.name, ids, text => finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', link('Về trang chính', '#/', '.btn')));
+  learnWords(`${HOME}/${key}`, set.name, ids, text => {
+    const left = Math.min(NEW, set.ids.filter(id => !learned(id)).length); // còn từ thì mời học tiếp luôn
+    finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', [left && button(`Học ${left} từ tiếp`, () => learnScreen(key, set), '.btn'), link('Về trang chính', '#/', '.btn')], left > 0);
+  });
 }
 /** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */
 function choose(ids) {

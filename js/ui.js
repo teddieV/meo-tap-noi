@@ -96,7 +96,7 @@ export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i %
 
 /** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. mood: mèo phản ứng gì, null thì chỉ chớp mắt, ngu thì mèo con nằm ngủ trên thẻ. */
 export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third, mood = 'gio') {
-  const nap = mood === 'ngu'; app.view++; reactNext(nap ? null : mood); if (mood === 'gio') sound('xong');
+  const nap = mood === 'ngu'; app.view++; reactNext(nap ? null : mood, true); if (mood === 'gio') sound('xong');
   const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
   main.className = 'btn main'; for (const x of rest) x.className = 'text';
   show(h('div.man.bao-xong', {}, h('div.giua', {}, !nap && peek(), h('div.chop', {}, nap && peek('con'), h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));

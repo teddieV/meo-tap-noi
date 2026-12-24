@@ -2,6 +2,7 @@
 // Không sửa tiến độ đã lưu: chỉ khi đọc mới coi hai khóa là một. Bỏ file này đi thì mọi thứ lại như cũ.
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
+import { review } from './srs.js';
 
 /** Cùng nghĩa: bộ → số thứ tự của từ. Đã đọc từng cặp. */
 const SAME = {
@@ -34,4 +35,10 @@ export function slot(cards, id) {
   const other = twin(id);
   if (MORE.has(id) && own(cards, id) && own(cards, other)) { const d = ahead(cards[id], cards[other]); return d > 0 || !d && other.startsWith('bac-') ? id : other; }
   return !own(cards, other) || own(cards, id) && other.startsWith('bac-') ? id : other;
+}
+/** Ghi một lần trả lời, trả về khóa đã ghi. Từ ghép sau này mà máy có cả hai thẻ thì ghi cả hai, không thì thẻ kia lại đến hạn và từ bị hỏi lần nữa. */
+export function answer(cards, id, ok, today) {
+  const at = slot(cards, id), other = twin(at); cards[at] = review(cards[at], ok, today);
+  if (MORE.has(at) && own(cards, other)) cards[other] = { ...cards[at] };
+  return at;
 }

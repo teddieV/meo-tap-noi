@@ -236,8 +236,8 @@ const packs = list => list.trim().split('\n\n').map(pack => pack.split('\n').map
   return { id: `nen-${word.toLowerCase()}`, word, ipa, vi, note, en, exVi, cloze: only === 'c' };
 }));
 /** Các nhóm đứng trước bộ thường của một bậc, mỗi nhóm nhiều bộ. */
-export const GROUPS = [{ key: 'nen', level: 'A1', name: 'Từ nền tảng', packs: packs(LIST) }, { key: 'nen2', level: 'A1', name: 'Từ nền tảng 2', packs: packs(LIST_2) },
-  { key: 'them-A2', level: 'A2', name: 'Từ bổ sung A2', packs: packs(MORE_A2) }, { key: 'them-B1', level: 'B1', name: 'Từ bổ sung B1', packs: packs(MORE_B1) }];
+export const GROUPS = [{ key: 'nen', level: 'A1', name: 'Từ nền tảng', short: 'Nền tảng', packs: packs(LIST) }, { key: 'nen2', level: 'A1', name: 'Từ hay dùng', short: 'Hay dùng', packs: packs(LIST_2) },
+  { key: 'them-A2', level: 'A2', name: 'Từ bổ sung A2', short: 'Bổ sung', packs: packs(MORE_A2) }, { key: 'them-B1', level: 'B1', name: 'Từ bổ sung B1', short: 'Bổ sung', packs: packs(MORE_B1) }];
 const all = GROUPS.flatMap(g => g.packs.flat());
 /** Các thẻ có khóa riêng của nhóm nền tảng. */
 export const BASE = new Map(all.filter(w => w.id).map(w => [w.id, w]));
