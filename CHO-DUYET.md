@@ -68,3 +68,14 @@ Chưa sửa, cần bạn quyết:
 - "Trả lời đúng B, sai C" kêu ở mọi chỗ app chấm (gõ từ, ngữ pháp, đọc hiểu, nghe chép). Nút "Nhớ" và "Chưa nhớ" khi lật thẻ chỉ có tiếng bấm, vì đó là bạn tự chấm.
 - Đang bật micro thì tiếng động cũng im, để máy khỏi nghe nhầm.
 - Đỉnh tiếng to nhất khoảng 0,17 trên thang 1. Mình đo được tiếng của app, không đo được giọng đọc của máy bạn, nên cần bạn nghe thử trên điện thoại.
+
+## Bước 4: dàn mèo
+- Mèo cam đứng ở màn chọn chủ đề và trang của từng chủ đề. Mèo tam thể đứng ở màn chọn bậc và trang của từng bộ. Vào học là mèo đen.
+- Mèo con ngủ ở màn mới "Mèo con đang ngủ": hiện khi mở lượt ôn mà không có gì đến hạn. Vì thế nút "Ôn thêm" ở trang chính nay dừng ở màn này trước, thêm một lần bấm. Đề xuất: giữ, vì chưa đến hạn thì học từ mới có ích hơn ôn lại.
+
+## Bước 5: Khóa 10 bài, trang bài học, truyện
+- Mẫu vẽ trước nằm ở `thiet-ke/mau/khoa-hoc.html`.
+- Bản đồ vẽ tay cũ thay bằng con đường giấy nối 10 ô bài. Mỗi bài mượn hình của một chủ đề gần nhất, ví dụ "Ly cà phê từ đâu đến" dùng tô phở của Ăn uống. Chưa có hình cà phê riêng.
+- Xong một bài thì nhãn đỏ trượt sang bài kế tiếp, thay cho mèo đi bộ.
+- Câu hỏi ngữ pháp, đọc hiểu, nghe chép dùng thẻ giấy như lượt ôn. Bài đọc, quy tắc và bài viết để nền kem phẳng.
+- Truyện: Mai là mèo tam thể đeo nơ đỏ, Mực vẫn là mèo đen của Mai. Lời truyện không đổi chữ nào. Tranh truyện là hình vẽ phẳng có thêm bóng và vân giấy, chưa phải giấy dựng 3D như trang chính.

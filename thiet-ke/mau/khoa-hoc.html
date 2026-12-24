@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Mẫu khóa 10 bài</title>
+<!-- Mẫu tĩnh vẽ trước khi làm app. #khoa, #bai, #doc. Kiểu mới nằm ở thẻ style bên dưới, phần còn lại dùng chung css/app.css. -->
+<link rel="stylesheet" href="../../css/app.css">
+<style>
+section[id]:not(:target){display:none}
+/* Khóa 10 bài: các bài là ô giấy nằm hai bên con đường */
+.chang{display:grid;gap:14px}.chang .muc small{font-size:15px;color:var(--soft)}
+.duong{list-style:none;padding:0;display:grid}
+.duong li{position:relative;padding:9px 0}
+.duong svg{position:absolute;z-index:0;left:0;top:50%;width:100%;height:100%;overflow:visible;pointer-events:none}
+.duong path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}.duong .le{stroke:#D9C08F;stroke-width:30}.duong .mat{stroke:#F0DFB9;stroke-width:24}.duong .vach-giua{stroke:#fff;stroke-width:3;stroke-dasharray:1 11}
+.tram{position:relative;z-index:1;display:grid;grid-template-columns:64px minmax(0,1fr);gap:2px 12px;align-items:center;width:min(86%,400px);min-height:92px;padding:12px 14px;border-radius:8px;background:url(../../hinh/van-giay.webp) 0 0/240px,#FFFCF3;box-shadow:inset 0 1px 0 #fff,0 1px 1px #0002,0 5px 9px #2C243026;text-decoration:none}
+.duong li:nth-child(even) .tram{margin-left:auto}
+.tram:hover{translate:0 -2px}
+.tram .hinh{width:64px}
+.tram span{font-size:15px;color:var(--soft)}.tram b{display:block;font:800 20px/1.12 var(--display);text-wrap:balance}.tram small{display:block;margin-top:3px;font-size:14px;line-height:1.3;color:var(--soft)}
+.duong .tick,.phan .tick{position:absolute;top:-7px;right:12px;rotate:2deg;padding:2px 10px;border-radius:4px;background:url(../../hinh/van-giay.webp) 0 0/240px,var(--leaf);box-shadow:0 2px 4px #0003}
+.duong .tick.nay,.phan .tick.nay{background-color:#B8362A}
+.duong .nay-day .tram{box-shadow:inset 0 0 0 2.5px #B8362A,0 5px 9px #2C243026}
+/* Trang của một bài: năm phần */
+.phan{list-style:none;padding:0;display:grid;gap:12px}
+.phan li{position:relative}
+.phan a{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:0 14px;align-items:center;min-height:76px;padding:12px 16px 12px 12px;border-radius:8px;background:url(../../hinh/van-giay.webp) 0 0/240px,#FFFCF3;box-shadow:inset 0 1px 0 #fff,0 1px 1px #0002,0 4px 8px #2C243020;text-decoration:none}
+.phan a:hover{translate:0 -2px}
+.phan i.so{display:grid;place-items:center;width:52px;height:52px;border-radius:5px;rotate:-3deg;font:800 26px/1 var(--display);background:url(../../hinh/van-giay.webp) 0 0/240px,#F2D9A4;box-shadow:0 2px 3px #0003;color:#5B3A12}
+.phan .past i.so{background-color:var(--leaf);color:#fff}.phan .now i.so{background-color:#B8362A;color:#fff}
+.phan b{font:800 21px/1.15 var(--display)}.phan span{font-size:15px;color:var(--soft)}
+.moi-truyen{display:grid;border-radius:8px;overflow:hidden;background:url(../../hinh/van-giay.webp) 0 0/240px,#FFFCF3;box-shadow:0 1px 1px #0002,0 6px 12px #2C243030;text-decoration:none}
+.moi-truyen .shot{height:170px}.moi-truyen>div:last-child{display:grid;gap:6px;justify-items:start;padding:16px 18px 20px}.moi-truyen b{font:800 24px/1.1 var(--display)}.moi-truyen p{color:var(--soft)}.moi-truyen .btn{margin-top:6px}
+/* Đầu trang của các màn đọc: dải cảnh làng, bên dưới là nền kem phẳng */
+.bar{position:relative;border:0;background:linear-gradient(#0D2D3399,#0D2D33B3),url(../../hinh/nen.webp) 50% 62%/cover,#0D2D33;color:var(--cream)}
+.bar .back{border-radius:50%;background:#0D2D33B3}.bar .back:hover{background:#0D2D33}
+.track{height:6px;background:#0D2D33}
+.lesson .card>.row .btn.main{min-height:56px;border-radius:5px;font-weight:800;font-size:20px;box-shadow:inset 0 1px 0 #ffffff59,0 4px 0 #741C14}
+@media(min-width:900px){.duong{max-width:760px}.tram{width:58%;min-height:104px}.phan{max-width:620px}.moi-truyen{grid-template-columns:1fr 1fr}.moi-truyen .shot{height:100%;min-height:210px}.moi-truyen>div:last-child{align-content:center;padding:24px}}
+</style>
+<body><main>
+<section id="khoa"><div class="chon"><div class="canh"><header class="dau"><a class="back" href="#"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><h1>Khóa 10 bài</h1></header>
+<div class="giua"><div class="meo"><img src="../../hinh/meo.webp" alt=""></div><div class="chop"><article class="the"><img class="hinh" src="../../hinh/chu-de/van-hoa.webp" alt=""><div><p>Bài 3, đang học dở</p><h2 class="dai">Bạn đã từng chưa?</h2><p>Đã xong 2/5 phần</p></div><a class="btn main">Học tiếp</a></article></div></div></div>
+<div class="duoi" id="duoi-khoa"></div></div></section>
+<section id="bai"><div class="chon"><div class="canh"><header class="dau"><a class="back" href="#"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><h1>Bài 3</h1></header>
+<div class="giua"><div class="meo"><img src="../../hinh/meo.webp" alt=""></div><div class="chop"><article class="the"><img class="hinh" src="../../hinh/chu-de/van-hoa.webp" alt=""><div><h2 class="dai">Bạn đã từng chưa?</h2><p>Đã xong 2/5 phần</p></div><a class="btn main">Học tiếp: Đọc hiểu</a></article></div></div></div>
+<div class="duoi"><section><h2>Năm phần của bài</h2><ol class="phan">
+<li class="past"><a><i class="so">1</i><div><b>Từ mới</b><br><span>5 phút</span></div></a><i class="tick">Xong</i></li><li class="past"><a><i class="so">2</i><div><b>Ngữ pháp</b><br><span>4 phút</span></div></a><i class="tick">Xong</i></li><li class="now"><a><i class="so">3</i><div><b>Đọc hiểu</b><br><span>4 phút</span></div></a><i class="tick nay">Học tiếp</i></li><li><a><i class="so">4</i><div><b>Nghe và gõ lại</b><br><span>3 phút</span></div></a></li><li><a><i class="so">5</i><div><b>Viết ngắn</b><br><span>5 phút</span></div></a></li></ol></section>
+<p class="small">Muốn tập nói thì có thêm <a href="#">bài luyện nói</a>. Không làm thì bài vẫn tính là xong.</p></div></div></section>
+<section id="doc"><header class="bar"><div class="bar-in"><a class="back" href="#"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><h1>Đọc hiểu</h1></div></header>
+<div class="lesson"><p class="guide"><b>Đọc một lượt lấy ý chính. Từ tô vàng là từ mới của bài.</b></p><div class="card" id="bai-doc"></div></div></section>
+</main>
+<script type="module">
+import { COURSE, UNITS } from '../../js/course.js';
+const ANH = { 'mot-ngay': 'nha-o', 'dem-mat-dien': 'gia-dinh', 'trai-nghiem': 'van-hoa', 'ke-hoach': 'the-thao', 'lua-chon': 'mua-sam', 'neu-nhu': 'cam-xuc', 'quy-tac': 'cong-viec', 'ly-ca-phe': 'an-uong', 'nguoi-va-noi': 'thanh-pho', 'noi-lai-loi': 'truyen-thong' };
+const seg = i => { const f = x => i % 2 ? 100 - x : x, d = `M${f(30)} 0C${f(76)} 0 ${f(90)} 22 ${f(90)} 100`; return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="le" d="${d}"/><path class="mat" d="${d}"/><path class="vach-giua" d="${d}"/></svg>`; };
+document.querySelector('#duoi-khoa').innerHTML = COURSE.map((l, k) => `<section class="chang"><div class="muc"><h2>${l.name}</h2><small>${k ? 'Chưa bắt đầu' : 'Đã xong 2/5 bài'}</small></div><ol class="duong">${l.lessons.map((u, i) => { const n = UNITS.indexOf(u); return `<li class="${n === 2 ? 'nay-day' : ''}">${i < 4 ? seg(i) : ''}<a class="tram"><img class="hinh" src="../../hinh/chu-de/${ANH[u.id]}.webp" alt=""><div><span>Bài ${n + 1}</span><b>${u.title}</b><small>${u.grammar.short}</small></div>${n < 2 ? '<i class="tick">Đã học</i>' : n === 2 ? '<i class="tick nay">Đang học</i>' : ''}</a></li>`; }).join('')}</ol></section>`).join('');
+const r = UNITS[2].reading; document.querySelector('#bai-doc').innerHTML = `<p class="small">Chạm vào một từ để xem nghĩa.</p><div class="passage" lang="en"><h2>${r.title}</h2>${r.text.map(p => `<p>${p.replace(/\{([^}]+)\}/g, '<mark>$1</mark>')}</p>`).join('')}</div><div class="row"><button class="btn">Nghe cả bài</button><button class="btn">Dừng</button></div><div class="row"><button class="btn main">Trả lời 3 câu hỏi</button></div>`;
+</script></body></html>

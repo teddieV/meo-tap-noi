@@ -11,11 +11,10 @@ import { sound } from './tieng.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
-import { cat } from './art.js';
 import { picture } from './story-art.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
 import { ipaLine, tappable, tapTip, aloud } from './look.js';
-import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead } from './ui.js';
+import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead, scenePage, paperImage, sheet } from './ui.js';
 import { colored, listenButtons } from './talk.js';
 
 /** Từ người học thêm: nếu câu ví dụ có chứa từ đó thì khoét chỗ trống như từ có sẵn. */
@@ -34,6 +33,10 @@ export function wordOf(id) {
   return own && ownWord(own);
 }
 export const unitDone = id => PARTS.every(([p]) => app.state.parts[id]?.includes(p));
+export const unitNo = id => UNITS.findIndex(u => u.id === id) + 1;
+const PICTURES = { 'mot-ngay': 'nha-o', 'dem-mat-dien': 'gia-dinh', 'trai-nghiem': 'van-hoa', 'ke-hoach': 'the-thao', 'lua-chon': 'mua-sam', 'neu-nhu': 'cam-xuc', 'quy-tac': 'cong-viec', 'ly-ca-phe': 'an-uong', 'nguoi-va-noi': 'thanh-pho', 'noi-lai-loi': 'truyen-thong' };
+/** Mượn hình giấy của chủ đề gần nhất với bài. */
+export const unitImage = id => paperImage(PICTURES[id]);
 export const nextUnit = () => UNITS.find(u => !unitDone(u.id));
 const nextPart = id => PARTS.find(([p]) => !app.state.parts[id]?.includes(p));
 const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
@@ -55,13 +58,13 @@ export function unitScreen(id) {
   const u = UNITS.find(x => x.id === id);
   if (!u) return go('#/bando');
   const done = app.state.parts[id] ?? [], next = nextPart(id), story = id === 'mot-ngay', fresh = story && !(done.includes('tu') && done.includes('ngu-phap'));
-  show(top(u.title, '#/bando'), h('div.lesson', {},
-    h('p', {}, done.length === 0 ? 'Mỗi phần chỉ vài phút. Dừng lúc nào cũng được.' : next ? `Đã xong ${done.length}/${PARTS.length} phần.` : 'Bài này đã xong. Học lại phần nào cũng được.'),
-    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
-    h('ol.trail', {}, PARTS.map(([p, name, time], i) => h('li' + (next?.[0] === p ? '.now' : done.includes(p) ? '.past' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('i.num', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'), next?.[0] === p && h('div.sitter', { html: cat() }))))),
-    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học từng phần' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
-    story && !fresh && h('p.small.gap', {}, h('a', { href: `#/hoc/${id}/truyen` }, 'Đọc lại truyện của bài này')),
-    h('p.small.gap', {}, 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.')));
+  const n = done.length, all = PARTS.length, go1 = (label, part) => link(label, `#/hoc/${id}/${part}`, '.btn.main');
+  const act = fresh ? go1(app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Học bằng truyện', 'truyen') : go1(!next ? 'Học lại từ đầu' : n ? `Học tiếp: ${next[1]}` : 'Bắt đầu', (next ?? PARTS[0])[0]);
+  scenePage('', `Bài ${unitNo(id)}`, '#/bando', h('article.the', {}, unitImage(id), h('div', {}, h('h2.dai', {}, u.title), h('p', {}, n === all ? 'Bài này đã xong' : n ? `Đã xong ${n}/${all} phần` : 'Mỗi phần chỉ vài phút')), act),
+    fresh && h('a.moi-truyen', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Truyện: một ngày của Mai'), h('p', {}, 'Theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'))),
+    h('section', {}, h('h2', {}, fresh ? 'Hoặc học từng phần' : 'Năm phần của bài'), h('ol.phan', {}, PARTS.map(([p, name, time], i) => { const now = next?.[0] === p, past = done.includes(p); return h('li' + (now ? '.now' : past ? '.past' : ''), {},
+      h('a', { href: `#/hoc/${id}/${p}` }, h('i.so', { 'aria-hidden': 'true' }, String(i + 1)), h('div', {}, h('b', {}, name), h('span', {}, time)), past ? h('i.tick', {}, 'Xong') : now && n > 0 && h('i.tick.nay', {}, 'Học tiếp'))); }))),
+    h('p.small', {}, story && !fresh && [h('a', { href: `#/hoc/${id}/truyen` }, 'Đọc lại truyện của bài này'), '. '], 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.'));
 }
 export function partScreen(id, part) {
   const u = UNITS.find(x => x.id === id), info = PARTS.find(p => p[0] === part);
@@ -206,8 +209,8 @@ function grammarPart(u, done) {
     if (i < 0) return frame(u, 'Ngữ pháp', g.title, '', h('div.card', {}, rules(g), nextButton(() => { i++; step(); }, 'Làm 5 câu')));
     if (i === g.tasks.length) return done(`Đúng ${right}/${g.tasks.length} câu. ${right < g.tasks.length ? 'Câu sai sẽ quay lại vào ngày mai.' : 'Không sai câu nào!'}`);
     const id = `np-${u.id}-${i + 1}`;
-    frame(u, 'Ngữ pháp', g.title, `Câu ${i + 1}/${g.tasks.length}`, taskCard(TASKS[id], ok => { record(id, ok); if (ok) right++; mark(u, 'ngu-phap', ++i, right); step(); }),
-      h('details.gap', {}, h('summary', {}, 'Xem lại quy tắc'), rules(g)));
+    stage({ u, name: 'Ngữ pháp', guide: g.title, count: `${i + 1}/${g.tasks.length}`, tag: g.short }, taskCard(TASKS[id], ok => { record(id, ok); if (ok) right++; mark(u, 'ngu-phap', ++i, right); step(); }),
+      h('div.nut', {}, button('Xem lại quy tắc', () => sheet(g.title, rules(g)), '.text')));
   };
   step();
 }
@@ -224,9 +227,9 @@ function readingPart(u, done) {
       nextButton(() => { i++; step(); }, 'Trả lời 3 câu hỏi')));
     if (i === r.questions.length) return done(`Đúng ${right}/${r.questions.length} câu hỏi.`);
     const q = r.questions[i];
-    frame(u, 'Đọc hiểu', 'Chọn câu trả lời đúng.', `Câu ${i + 1}/${r.questions.length}`, h('div.card', {}, h('p.en.small-en', { lang: 'en' }, q.q),
+    stage({ u, name: 'Đọc hiểu', guide: 'Chọn câu trả lời đúng.', count: `${i + 1}/${r.questions.length}` }, h('div.card', {}, h('p.en.small-en', { lang: 'en' }, q.q),
       choices(q.options, (ok, out) => { if (ok) right++; out.append(verdict(ok, ok ? 'Đúng rồi!' : 'Chưa đúng.'), h('p', {}, q.why), nextButton(() => { mark(u, 'doc', ++i, right); step(); })); })),
-      h('details.gap', {}, h('summary', {}, 'Xem lại bài đọc'), text()));
+      h('div.nut', {}, button('Xem lại bài đọc', () => sheet('Bài đọc', text()), '.text')));
   };
   step();
 }
@@ -240,7 +243,7 @@ function dictationPart(u, done) {
     stopAll(); app.view++;
     if (i === u.dictation.length) return done(`Nghe đúng ${right}/${u.dictation.length} câu.`);
     const [en, vi] = u.dictation[i];
-    frame(u, 'Nghe và gõ lại', 'Nghe rồi gõ lại cả câu. Nghe bao nhiêu lần cũng được.', `Câu ${i + 1}/${u.dictation.length}`, h('div.card', {}, listenButtons(en),
+    stage({ u, name: 'Nghe và gõ lại', guide: 'Nghe rồi gõ lại cả câu. Nghe bao nhiêu lần cũng được.', count: `${i + 1}/${u.dictation.length}` }, h('div.card', {}, listenButtons(en),
       typeBox({ label: 'Bạn nghe được gì?', check(text, out) {
         const r = compare(en, text), all = same(en, text);
         if (r.pass) right++;
@@ -290,25 +293,26 @@ function writingPart(u, done) {
 }
 
 /* ---------- Lượt ôn ---------- */
-export async function quickScreen() {
+export const quickScreen = async (more = false) => {
   const mine = app.view, hash = location.hash, bank = QUESTIONS;
   if (Object.keys(app.state.cards).some(isLevelId)) { try { await loadLevels(); } catch { /* mất mạng thì ôn các thẻ khác */ } if (mine !== app.view || hash !== location.hash) return; }
   const usable = () => Object.fromEntries(Object.entries(reviewable(app.state.cards)).filter(([id, c]) => c.due !== KNOWN && (bank[id] || wordOf(id))));
   const ids = pick(usable(), dayKey(), seen);
   if (!ids.length) return go('#/bac');
+  if (more !== true && !dueNow(usable()).total) return finished('Mèo con đang ngủ', `Hôm nay không còn mục nào đến hạn. Lần ôn gần nhất: ${nextTime(app.state.cards, Object.keys(usable()))}.`, '#/', 'Về trang chính', [link('Học từ mới', '#/tuvung', '.btn'), button('Ôn thêm', () => quickScreen(true), '.btn')], true, undefined, 'ngu');
   let i = 0, right = 0;
   const step = () => {
     stopAll(); app.view++;
     if (i === ids.length) {
       const left = dueNow(usable()).total, text = `Bạn nhớ ${right}/${ids.length} mục. Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`;
-      return finished('Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', quickScreen, '.btn'), left > 0);
+      return finished('Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0);
     }
     const id = ids[i], done = ok => { record(id, ok); if (ok) right++; i++; step(); };
     if (!bank[id]) stage({ name: 'Ôn từ', guide: 'Nhìn nghĩa, tự nhớ lại từ.', count: `${i + 1}/${ids.length}` }, ...recallCard(wordOf(id), done, { next: () => i + 1 === ids.length ? 'Xem kết quả' : bank[ids[i + 1]] ? 'Câu tiếp theo' : 'Từ tiếp theo' }));
     else stage({ name: 'Ôn từ', guide: 'Trả lời câu ngữ pháp.', count: `${i + 1}/${ids.length}`, tag: bank[id].about }, taskCard(bank[id], done));
   };
   step();
-}
+};
 
 /* ---------- Tìm từ đã học ---------- */
 export function bankScreen() {

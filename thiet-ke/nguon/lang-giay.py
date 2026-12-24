@@ -1,7 +1,7 @@
 # Dựng cảnh giấy bằng Blender. Cài: python3.13 -m pip install bpy
 # Chạy: python3.13 lang-giay.py RỘNG CAO SỐ_MẪU /đường/dẫn/tuyệt/đối/ra.png CHẾ_ĐỘ
 #   wide: cả cảnh, ngang      tall: cả cảnh, cho điện thoại
-#   dan:  dàn mèo đứng cạnh nhau, nền trong suốt, hợp khung 2000 760. Thêm chữ cam, trang, tamthe, con ở sau để xuất riêng một con
+#   dan:  dàn mèo đứng cạnh nhau, nền trong suốt, hợp khung 2000 760. Thêm chữ cam, trang, tamthe, con ở sau để xuất riêng một con; thêm dau để lấy khung nửa người như cat, thêm nham để nhắm mắt
 #   bg:   cảnh mờ, không mèo  cat:  riêng mèo, nền trong suốt
 #   pho, xe, cap, tui, tim, mat, mu, may, dat, me, nha, cup, bao, can, tien, binh, vali, lang, bang, phieu: riêng từng vật, nền trong suốt, cùng đèn với cat, nên xuất khung vuông
 # Nhân vật trong app là mèo, không vẽ người. Mèo dựng bằng meo().
@@ -13,6 +13,7 @@
 import bpy,math,random,sys,mathutils
 W,Hh,SPP,OUT,MODE=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],(sys.argv[5] if len(sys.argv)>5 else 'wide')
 NET=sys.argv[6] if len(sys.argv)>6 else 'thuong'
+DAU_='dau' in sys.argv[7:];NHAM='nham' in sys.argv[7:] # dan cam dau nham: khung nửa người như cat, mắt nhắm
 random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc=bpy.context.scene
@@ -245,9 +246,9 @@ def meo(dx=0,dz=0,dy=0,s=1,mau={},huong=1,dai=1):
     C([bez((-.5,1.5),((-.2,1.32),(.2,1.32),(.5,1.5)),(.46,1.64),((.2,1.48),(-.2,1.48),(-.46,1.64)))],-.25,'#C9402E');C([ell(0,1.36,.1,.1,24)],-.32,'#F0B840');C([ribbon([(-.05,1.33),(.05,1.33)],.01)],-.345,'#7E4A1E',t=.01,jit=0)
     return C,dau
 _ve,_dau=meo()
-def net_mat(net):
+def net_mat(net,C=_ve,mi='#FFC93C',thu=0):
     """Đổi nét mặt. Mảnh cũ chỉ ẩn đi, mảnh mới dựng sau cùng, nên vân giấy và mép cắt chỗ khác không đổi."""
-    C=_ve;moi=[]
+    moi=[]
     if net in('cuoi','gio'):
         for o in MAT[0]+MAT[1]+MIENG:o.hide_render=True;o.name='an-'+o.name
         for q in(-1,1):
@@ -259,10 +260,10 @@ def net_mat(net):
         for q in(-1,1):moi.append(C([ribbon([(q*(.1-.1*math.cos(a)),1.835-.065*math.sin(a)) for a in [math.pi*k/12 for k in range(13)]],.014)],-.445,'#E8827B',t=.01,jit=.0005))
     if net=='nham':
         # mí khép: đường cong võng xuống, khác mắt cười cong lên
-        for o in MAT[0]+MAT[1]:o.hide_render=True;o.name='an-'+o.name
+        for o in MAT[thu]+MAT[thu+1]:o.hide_render=True;o.name='an-'+o.name
         for q in(-1,1):
             P=[(q*.4+.215*math.cos(a),2.17-.13*math.sin(a)) for a in [math.radians(6+168*i/22) for i in range(23)]]
-            moi.append(C([ribbon(P,lambda u:.03*math.sin(math.pi*(.12+.76*u))+.008)],-.40,'#FFC93C',t=.03,jit=.002))
+            moi.append(C([ribbon(P,lambda u:.03*math.sin(math.pi*(.12+.76*u))+.008)],-.40,mi,t=.03,jit=.002))
     if net=='xuong':
         # nhìn xuống ô gõ: đồng tử to và hạ sát mép dưới của mắt
         for m,q in zip(MAT,(-1,1)):
@@ -685,6 +686,7 @@ def dan_meo():
             ve([bez((.9,2.4),(.91,3.05),(.35,2.66),((.16,2.66),(.1,2.5),(.2,2.4)),((.4,2.52),(.66,2.44),(.7,2.14)),(.85,2.1))],-.325,CAM_,t=.014)
             ve([bez((.62,1.0),((.72,.8),(.83,.45),(.76,.12)),((.6,.3),(.42,.6),(.44,.98)),((.48,1.16),(.56,1.16),(.62,1.0)))],-.13,CAM_,t=.014)
             ve([bez((-.44,1.42),((-.62,1.2),(-.78,.85),(-.8,.5)),((-.66,.62),(-.5,.85),(-.42,1.1)),((-.36,1.26),(-.36,1.4),(-.44,1.42)))],-.05,DEN_,t=.014)
+        if NHAM and ten!='con':net_mat('nham',ve,'#5A3A2E',len(MAT)-2)
         if ten=='con':
             LO,DAM,SANG='#8E98AD','#6E7890','#E9E6DE'
             def C(l,y,col,**k):return sheet(l,cy+y,col,loc=(cx+dx,cz),jit=k.pop('jit',.003),**k)
@@ -709,7 +711,11 @@ if MODE=='dan':
     for o in bpy.data.objects:
         if o.name in cu and (o.type not in('CAMERA','LIGHT','EMPTY') or o.type=='LIGHT' and o.data.type=='POINT'):o.hide_render=True
     area((CX+4.5,6,7),(-5,-6,-4.5),5,1300,(1,.72,.4));area((CX-5.5,5,6),(6,-5,-4),5,800,(.6,.85,1))
+    if DAU_:
+        for o in [o for o in bpy.data.objects if o.name not in cu and o.type=='LIGHT']:bpy.data.objects.remove(o)
+        area((3,6,7),(-5,-6,-4.5),3,900,(1,.72,.4));area((-7,5,6),(6,-5,-4),3,500,(.6,.85,1))
     mot=NET!='thuong';cam.dof.use_dof=False;co.location=(CX+(.15 if mot else 0),-26 if not mot else -13,2.5);tgt.location=(CX+(.12 if mot else .1),.4,1.72);cam.lens=106 if mot else 68
+    if DAU_:co.location=(CX+.15,-13,2.5);tgt.location=(CX+.02,.4,2.02);cam.lens=112
     sc.render.film_transparent=True;sc.render.image_settings.color_mode='RGBA'
 elif NET not in('thuong','lop'):net_mat(NET)
 r=sc.render;r.engine='CYCLES';c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.max_bounces=6;c.diffuse_bounces=4;c.transmission_bounces=4;c.sample_clamp_indirect=4;c.device='CPU'

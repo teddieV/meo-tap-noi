@@ -120,7 +120,7 @@ export function lookupScreen(first = '') {
   };
   input.addEventListener('input', draw);
   const page = h('div.man.tra', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Tra từ')),
-    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, h('span', {}, 'Từ tiếng Anh hoặc tiếng Việt'), input), out, more,
+    h('div.giua', {}, peek('trang'), h('div.chop', {}, h('div.card.the', {}, h('label', {}, h('span', {}, 'Từ tiếng Anh hoặc tiếng Việt'), input), out, more,
       h('p.small', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.')))));
   show(page); loadLevels().catch(() => {}); loadDict().then(() => { ready = true; }, () => {}); // tải trước, gõ là có ngay
   if (start) draw(); else input.focus({ preventScroll: true });

@@ -57,9 +57,15 @@ export const top = (text, back = '#/', count) => h('header.bar', {}, h('div.bar-
 export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', count), h('div.lesson', {}, h('p.guide', {}, h('b', {}, guide), count ? ' ' + count : ''), body));
 /** Một cách ghi tiến độ cho mọi màn. “học” cho chủ đề, “qua” cho bậc vì gồm cả từ đã biết sẵn. */
 export const progress = (n, all, verb = 'qua') => n ? `Đã ${verb} ${n.toLocaleString('vi-VN')}/${all.toLocaleString('vi-VN')} từ` : `${all.toLocaleString('vi-VN')} từ`;
+export const paperImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, alt: '', width: 320, height: 320, decoding: 'async', onerror: e => { e.target.style.visibility = 'hidden'; } });
+/** Tờ giấy trượt lên để xem lại bài đọc hay quy tắc mà không rời câu đang làm. */
+export function sheet(label, ...body) {
+  const box = h('dialog.sheet.phang', { 'aria-label': label, onclick: e => { if (e.target === box) box.close(); }, onclose: () => box.remove() }, h('div.sheet-body', {}, body), h('div.row', {}, button('Đóng', () => box.close(), '.btn')));
+  main.append(box); box.showModal();
+}
 /** Màn chọn: cảnh làng và một thẻ mời ở trên (bên trái khi màn rộng), danh sách ở dưới. */
-export const scenePage = (heading, back, card, ...below) => show(h('div.chon', {},
-  h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(), h('div.chop', {}, card))),
+export const scenePage = (who, heading, back, card, ...below) => show(h('div.chon', {},
+  h('div.canh', {}, h('header.dau', {}, h('a.back', { href: back, 'aria-label': 'Quay lại', html: ICON.back }), title(heading)), h('div.giua', {}, peek(who), h('div.chop', {}, card))),
   h('div.duoi', {}, below)));
 /**
  * Màn tập trung: cảnh làng giấy phía sau, một thẻ giấy ở giữa, nút nằm ở đáy.
@@ -88,12 +94,12 @@ export const wordHead = (word, ipa, listen) => h('div.dong', {}, h('div', {}, h(
 export const gaps = (text, mark) => text.split(mark).flatMap((x, i) => i ? [h('span.trong', { role: 'img', 'aria-label': 'chỗ trống', lang: 'vi' }, '_____'), x] : x);
 export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i % 2 ? h('mark', {}, x) : x);
 
-/** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. mood: mèo phản ứng gì, null thì chỉ chớp mắt. */
+/** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. mood: mèo phản ứng gì, null thì chỉ chớp mắt, ngu thì mèo con nằm ngủ trên thẻ. */
 export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third, mood = 'gio') {
-  app.view++; reactNext(mood); if (mood === 'gio') sound('xong');
+  const nap = mood === 'ngu'; app.view++; reactNext(nap ? null : mood); if (mood === 'gio') sound('xong');
   const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
   main.className = 'btn main'; for (const x of rest) x.className = 'text';
-  show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
+  show(h('div.man.bao-xong', {}, h('div.giua', {}, !nap && peek(), h('div.chop', {}, nap && peek('con'), h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
 }
 export const failedScreen = back => show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title('Chưa tải được từ'), h('p', {}, 'Kiểm tra mạng rồi thử lại. Chỉ cần tải một lần.')))),
   h('div.nut', {}, button('Thử lại', () => app.route(), '.btn.main'), link('Quay lại', back, '.text'))));

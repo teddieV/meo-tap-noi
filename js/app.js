@@ -1,11 +1,10 @@
-import { COURSE, UNITS } from './course.js';
+import { COURSE, PARTS } from './course.js';
 import { PHRASES } from './lessons.js';
 import { KEY, load, exportText, parseImport } from './store.js';
 import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
 import { startSounds, sound } from './tieng.js';
-import { cat, SCENES, STOPS } from './art.js';
-import { app, h, button, link, toast, persist, say, show, top } from './ui.js';
-import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
+import { app, h, button, link, toast, persist, say, show, top, scenePage } from './ui.js';
+import { nextUnit, unitDone, unitNo, unitImage, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
 import { storyScreen } from './story.js';
 import { vocabScreen } from './words.js';
 import { lookupScreen, pasteScreen } from './look.js';
@@ -17,47 +16,22 @@ import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 const main = document.querySelector('main');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-/* ---------- Bản đồ khóa 10 bài ---------- */
+/* ---------- Con đường của khóa 10 bài ---------- */
+/** Đoạn đường từ một bài sang bài kế tiếp, rẽ phải rồi rẽ trái. */
+const bend = i => { const f = x => i % 2 ? 100 - x : x, d = `M${f(30)} 0C${f(76)} 0 ${f(90)} 22 ${f(90)} 100`; return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="le" d="${d}"/><path class="mat" d="${d}"/><path class="vach-giua" d="${d}"/></svg>`; };
 function mapScreen() {
-  const next = nextUnit(), at = next ?? UNITS.at(-1);
-  const lands = COURSE.map(land => h('section.land', { 'aria-label': land.name },
-    h('div', { html: `<svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="none" aria-hidden="true">${SCENES[land.id]}</svg>` }),
-    h('h2', {}, land.name),
-    land.lessons.map((l, i) => {
-      const done = unitDone(l.id);
-      return h('a.stop' + (done ? '.done' : '') + (l === next ? '.next' : ''), { href: `#/hoc/${l.id}`, 'data-i': i },
-        h('b', {}, `Bài ${UNITS.indexOf(l) + 1}`), h('span', {}, l.title, h('small', {}, l.grammar.short)), h('i.sr', {}, done ? ', đã học' : l === next ? ', bài kế tiếp' : ''));
-    })));
-  show(h('div.home', {}, top('Khóa 10 bài', '#/luyenthem'),
-    h('div.world', {}, lands),
-    h('div.actions', {},
-      h('div', {}, next ? link(app.state.parts[next.id]?.length ? 'Học tiếp' : 'Học bài tiếp', `#/hoc/${next.id}`, '.btn.main') : link('Ôn lại', '#/5phut', '.btn.main'),
-        null),
-      h('p', {}, next ? `Bài ${UNITS.indexOf(next) + 1}: ${next.title}, gồm 5 phần ngắn` : 'Mèo đã đi hết hai vùng đất. Bấm vào bài nào cũng học lại được.'))));
-
-  const pointAt = (land, i) => {
-    const p = land.querySelector('.road'), q = p.getPointAtLength(p.getTotalLength() * i);
-    return [q.x / 6, q.y / 6.4];
-  };
-  const els = [...main.querySelectorAll('.land')];
-  els.forEach(el => el.querySelectorAll('.stop').forEach(s => { const [x, y] = pointAt(el, STOPS[s.dataset.i]); s.style.left = x + '%'; s.style.top = y + '%'; }));
-  const place = id => { const li = COURSE.findIndex(l => l.lessons.some(x => x.id === id)); return [li, COURSE[li].lessons.findIndex(x => x.id === id)]; };
-  const [land, i] = place(at.id), pet = h('div.pet', { html: cat() });
-  els[land].append(pet);
-  const put = f => { const [x, y] = pointAt(els[land], f); pet.style.left = x + '%'; pet.style.top = y + '%'; };
-  const end = STOPS[i], from = app.walkFrom && place(app.walkFrom), mine = app.view; app.walkFrom = null;
-  if (!from || from[0] !== land || from[1] === i || calm.matches) put(end);
-  else {
-    const start = STOPS[from[1]], t0 = performance.now();
-    put(start); pet.classList.add('walk');
-    const step = t => {
-      if (mine !== app.view) return;
-      const k = Math.min(1, (t - t0) / 1800);
-      put(start + (end - start) * (1 - (1 - k) ** 2));
-      if (k < 1) requestAnimationFrame(step); else pet.classList.remove('walk');
-    };
-    requestAnimationFrame(step);
-  }
+  const next = nextUnit(), parts = next && app.state.parts[next.id]?.length || 0;
+  const card = next ? h('article.the', {}, unitImage(next.id), h('div', {}, h('p', {}, `Bài ${unitNo(next.id)}${parts ? ', đang học dở' : ''}`), h('h2.dai', {}, next.title), h('p', {}, parts ? `Đã xong ${parts}/${PARTS.length} phần` : next.grammar.short)), link(parts ? 'Học tiếp' : 'Học bài tiếp', `#/hoc/${next.id}`, '.btn.main'))
+    : h('article.the.het', {}, h('div', {}, h('h2.dai', {}, 'Đã đi hết 10 bài'), h('p', {}, 'Bài nào cũng học lại được.')), link('Ôn lại', '#/5phut', '.btn.main'));
+  scenePage('', 'Khóa 10 bài', '#/luyenthem', card, ...COURSE.map(land => { const n = land.lessons.filter(l => unitDone(l.id)).length; return h('section.chang', {},
+    h('div.muc', {}, h('h2', {}, land.name), h('small', {}, n ? `Đã xong ${n}/${land.lessons.length} bài` : `${land.lessons.length} bài`)),
+    h('ol.duong', {}, land.lessons.map((l, i) => { const done = unitDone(l.id), now = l === next; return h('li' + (now ? '.nay-day' : ''), {}, i < land.lessons.length - 1 && h('div', { html: bend(i) }),
+      h('a.tram' + (done ? '.done' : ''), { href: `#/hoc/${l.id}`, 'data-id': l.id }, unitImage(l.id), h('div', {}, h('span', {}, `Bài ${unitNo(l.id)}`), h('b', {}, l.title), h('small', {}, l.grammar.short)), done ? h('i.tick', {}, 'Đã học') : now && h('i.tick.nay', {}, parts ? 'Đang học' : 'Kế tiếp'))); }))); }));
+  // Vừa xong một bài: nhãn đỏ trượt từ bài cũ sang bài mới
+  const from = app.walkFrom && main.querySelector(`[data-id="${app.walkFrom}"]`), tag = main.querySelector('.tick.nay'); app.walkFrom = null;
+  if (!from || !tag || calm.matches) return;
+  const a = from.getBoundingClientRect(), b = tag.parentElement.getBoundingClientRect(); tag.parentElement.scrollIntoView({ block: 'center' });
+  tag.animate([{ transform: `translate(${a.right - b.right}px,${a.top - b.top}px)` }, { transform: 'none' }], { duration: 900, easing: 'cubic-bezier(.4,0,.2,1)' });
 }
 
 /* ---------- Cài đặt ---------- */

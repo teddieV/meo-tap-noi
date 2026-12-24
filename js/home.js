@@ -81,7 +81,7 @@ const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div'
 export function levelsScreen(level) {
   if (!level) return withLevels(() => {
     const next = nextPack(app.state.cards);
-    scenePage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
+    scenePage('tamthe', 'Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
       : next.first ? packCard(next, 'Chưa rõ mình ở bậc nào?', `Thử ${next.level}`, 'Biết gần hết thì lên bậc trên.')
       : packCard(next, next.known ? 'Đang học dở' : 'Bộ tiếp theo', packName(next), next.known ? progress(next.known, next.words.length) : LEVELS.find(l => l[0] === next.level)[1]),
     h('section', {}, h('h2', {}, 'Chọn bậc'),
@@ -92,7 +92,7 @@ export function levelsScreen(level) {
   if (at < 0) return go('#/bac');
   withLevels(() => {
     const next = nextPack(app.state.cards, level);
-    scenePage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? level === 'A1' ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Những từ hay gặp, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
+    scenePage('tamthe', `Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? level === 'A1' ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Những từ hay gặp, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
       : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
     ...GROUPS.filter(g => g.level === level).map(g => h('section', {}, h('h2', {}, g.name), packList(setsOf(level).filter(s => s.group === g.name)))),
     h('section', {}, h('h2', {}, 'Chọn bộ từ'),
