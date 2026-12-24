@@ -34,3 +34,7 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 - Đủ đuôi, chớp mắt, một tai, ba đèn lồng, ba cụm cỏ, cửa sổ, và bấm vào mèo thì mèo cười. Thêm 222 KB ảnh cho cả hai khung hình; mỗi máy chỉ tải một khung, điện thoại 90 KB, máy tính 131 KB.
 - Bóng của đèn lồng và đuôi trên nền đứng yên, không chạy theo. Biên độ nhỏ nên khó thấy. Đề xuất: để vậy.
 - Mới thử bằng Chrome trên máy tính ở nhiều khổ, chưa thử trên điện thoại Android thật.
+
+## Bước 9 và 10: âm thanh và dàn mèo
+- Trang nghe thử: `thiet-ke/nguon/am-thanh/nghe-thu.html`. Ảnh dàn mèo: `thiet-ke/nguon/dan-meo.webp`. Cả hai chưa gắn vào app.
+- Mèo con được vẽ màu xám xanh vì bạn chưa nói màu. Đề xuất: giữ, để không lẫn với ba con kia.

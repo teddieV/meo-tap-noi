@@ -1,6 +1,7 @@
 # Dựng cảnh giấy bằng Blender. Cài: python3.13 -m pip install bpy
 # Chạy: python3.13 lang-giay.py RỘNG CAO SỐ_MẪU /đường/dẫn/tuyệt/đối/ra.png CHẾ_ĐỘ
 #   wide: cả cảnh, ngang      tall: cả cảnh, cho điện thoại
+#   dan:  dàn mèo đứng cạnh nhau, nền trong suốt, hợp khung 2000 760. Thêm chữ cam, trang, tamthe, con ở sau để xuất riêng một con
 #   bg:   cảnh mờ, không mèo  cat:  riêng mèo, nền trong suốt
 #   pho, xe, cap, tui, tim, mat, mu, may, dat, me, nha, cup, bao, can, tien, binh, vali, lang, bang, phieu: riêng từng vật, nền trong suốt, cùng đèn với cat, nên xuất khung vuông
 # Nhân vật trong app là mèo, không vẽ người. Mèo dựng bằng meo().
@@ -20,7 +21,7 @@ def lin(h):
     return tuple((c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4) for c in v)+(1,)
 mats={}
 # Hình chủ đề: giấy trắng tự sáng nhẹ để ra trắng ấm, không ngả xám vì đèn xanh
-VAT_LE=MODE not in('wide','tall','bg','cat','card','btn');TRANG={'#F8EBCF','#FFFFFF','#FBF5E6','#F3E6C8','#F6E3BC'}
+VAT_LE=MODE not in('wide','tall','bg','cat','card','btn','dan');TRANG={'#F8EBCF','#FFFFFF','#FBF5E6','#F3E6C8','#F6E3BC'}
 def mat(h,tr=.18,bump=.62):
     k=(h,tr,bump)
     if k in mats:return mats[k]
@@ -661,7 +662,56 @@ if MODE=='cat' or MODE in VAT:
     cam.dof.use_dof=False;co.location=(CX+.15,-13,2.5);tgt.location=(CX+.02,.4,2.02);cam.lens=112
     if MODE in VAT:co.location=(CX+.15,-13,2.5);tgt.location=(CX,.4,2.05);cam.lens=106
     sc.render.film_transparent=True;sc.render.image_settings.color_mode='RGBA'
-if NET not in('thuong','lop'):net_mat(NET)
+def dan_meo():
+    """Mèo cam, trắng đeo kính, tam thể: cùng thân với mèo đen, đổi màu giấy. Mèo con ngủ thì cuộn tròn."""
+    CAM={K:'#E58A3C','#3B3848':'#C8622A','#2B2937':'#DB7C33','#2F2D3C':'#FBEBD0','#6A6680':'#C98A50','#34313F':'#FBEBD0','#4A4660':'#BC5A22','#FFC93C':'#8FBF4F','#FFDB6E':'#BBDD7C','#E07F78':'#F2B49A','#C9402E':'#2F7880'}
+    TRANG_={K:'#FBF1DC','#3B3848':'#E2D3B8','#2B2937':'#ECE0C9','#2F2D3C':'#FFF8EA','#6A6680':'#B9A88A','#34313F':'#FFF8EA','#4A4660':'#DCCBAC','#FFC93C':'#6FAECB','#FFDB6E':'#A6D3E6','#F7EEDC':'#8A7A66','#C9402E':'#C9402E'}
+    TAM={**TRANG_,'#FFC93C':'#D9A03A','#FFDB6E':'#F2CB6B','#C9402E':'#3F8069'}
+    cho={'cam':-5,'trang':-2.5,'thuong':0,'tamthe':2.5,'con':4.95} if NET=='thuong' else {NET:0}
+    for ten,dx in cho.items():
+        if ten in('thuong',):ve,_=meo(dx,dai=.72)
+        if ten=='cam':ve,_=meo(dx,mau=CAM,dai=.72)
+        if ten=='trang':
+            ve,_=meo(dx,mau=TRANG_,dai=.72)
+            for q in(-1,1):
+                ve([ell(q*.4,2.11,.345,.35,44),ell(q*.4,2.11,.29,.295,44)[::-1]],-.5,'#5A3A2E',t=.03,jit=.001)
+                ve([ribbon([(q*.74,2.14),(q*.9,2.2)],.024)],-.49,'#5A3A2E',t=.02,jit=.001)
+            ve([ribbon([(-.07,2.15),(0,2.19),(.07,2.15)],.026)],-.505,'#5A3A2E',t=.03,jit=.001)
+        if ten=='tamthe':
+            ve,_=meo(dx,mau=TAM,dai=.72);DEN_,CAM_='#2D2B3A','#E08A3E'
+            for o in DUOI[-6:]:o.data.materials.clear();o.data.materials.append(mat(DEN_))
+            # mảng lông dán lên đầu và thân, nằm trong mép giấy
+            ve([bez((-.9,2.4),(-.91,3.05),(-.35,2.66),((-.12,2.62),(-.08,2.42),(-.16,2.28)),((-.3,2.5),(-.62,2.46),(-.72,2.2)),(-.86,2.1))],-.325,DEN_,t=.014)
+            ve([bez((.9,2.4),(.91,3.05),(.35,2.66),((.16,2.66),(.1,2.5),(.2,2.4)),((.4,2.52),(.66,2.44),(.7,2.14)),(.85,2.1))],-.325,CAM_,t=.014)
+            ve([bez((.62,1.0),((.72,.8),(.83,.45),(.76,.12)),((.6,.3),(.42,.6),(.44,.98)),((.48,1.16),(.56,1.16),(.62,1.0)))],-.13,CAM_,t=.014)
+            ve([bez((-.44,1.42),((-.62,1.2),(-.78,.85),(-.8,.5)),((-.66,.62),(-.5,.85),(-.42,1.1)),((-.36,1.26),(-.36,1.4),(-.44,1.42)))],-.05,DEN_,t=.014)
+        if ten=='con':
+            LO,DAM,SANG='#8E98AD','#6E7890','#E9E6DE'
+            def C(l,y,col,**k):return sheet(l,cy+y,col,loc=(cx+dx,cz),jit=k.pop('jit',.003),**k)
+            # gối, thân cuộn tròn, đuôi quấn phía trước, đầu gục lên chân
+            C([bez((-1.25,.1),((-1.3,-.1),(1.3,-.1),(1.25,.1)),((1.2,.34),(-1.2,.34),(-1.25,.1)))],-.02,'#C9402E',t=.05)
+            C([bez((-.95,.2),((-1.02,.75),(-.6,1.12),(0,1.12)),((.65,1.12),(1.08,.72),(1.0,.2)),((.6,.08),(-.6,.08),(-.95,.2)))],-.06,LO,t=.03)
+            for i in range(4):C([ribbon([(.3+.17*i,1.02-.05*i*i*.6),(.34+.17*i,.78-.05*i*i*.6)],lambda u:.03*(1-u)+.004)],-.09,DAM,t=.012,jit=.001)
+            C([ribbon(cr([(.98,.36),(.8,.14),(.3,.08),(-.2,.1),(-.46,.2)]),lambda u:.125*(1-.3*u))],-.42,LO,t=.03)
+            for u in(6,13,20,27):q=cr([(.98,.36),(.8,.14),(.3,.08),(-.2,.1),(-.46,.2)])[u];C([ell(q[0],q[1],.022,.1,12)],-.45,DAM,t=.012,jit=.001)
+            for q in(-1,1):C([ell(-.38+q*.2,.16,.17,.09,24)],-.36,SANG)
+            hx,hz=-.38,.62
+            C([bez((hx-.6,hz),((hx-.64,hz+.2),(hx-.64,hz+.45),(hx-.58,hz+.68)),(hx-.24,hz+.42),((hx-.1,hz+.46),(hx+.1,hz+.46),(hx+.24,hz+.42)),(hx+.58,hz+.68),((hx+.64,hz+.45),(hx+.64,hz+.2),(hx+.6,hz)),((hx+.5,hz-.46),(hx-.5,hz-.46),(hx-.6,hz)))],-.26,LO,t=.034)
+            for q in(-1,1):
+                C([[(hx+q*.51,hz+.28),(hx+q*.52,hz+.55),(hx+q*.31,hz+.38)]],-.295,'#F0B0A4')
+                C([ribbon([(hx+q*.28+.15*math.cos(a),hz+.08-.075*math.sin(a)) for a in [math.pi*k/12 for k in range(13)]],lambda u:.02*math.sin(math.pi*(.15+.7*u))+.004)],-.33,'#34313F',t=.012,jit=.0005)
+                for k in range(2):C([ribbon([(hx+q*(.36+.4*u),hz-.13+.05*(1-k)+.03*u*(1-2*k)) for u in [i/6 for i in range(7)]],lambda u:.008*(1-u)+.002)],-.36,'#F7EEDC',t=.008,jit=.0005)
+            C([ell(hx,hz-.16,.18,.115,26)],-.3,SANG);C([[(hx-.055,hz-.075),(hx+.055,hz-.075),(hx,hz-.14)]],-.335,'#E8827B',jit=.001)
+            for q in(-1,1):C([ribbon([(hx,hz-.14),(hx+q*.03,hz-.19),(hx+q*.08,hz-.19)],.009)],-.335,'#C9645C',t=.01,jit=.0005)
+            for d in(-.1,0,.1):C([[(hx+d*1.1-.02,hz+.4),(hx+d*1.1+.02,hz+.4),(hx+d*.8,hz+.24)]],-.29,DAM,t=.012,jit=.001)
+if MODE=='dan':
+    cu=set(bpy.data.objects.keys());dan_meo()
+    for o in bpy.data.objects:
+        if o.name in cu and (o.type not in('CAMERA','LIGHT','EMPTY') or o.type=='LIGHT' and o.data.type=='POINT'):o.hide_render=True
+    area((CX+4.5,6,7),(-5,-6,-4.5),5,1300,(1,.72,.4));area((CX-5.5,5,6),(6,-5,-4),5,800,(.6,.85,1))
+    mot=NET!='thuong';cam.dof.use_dof=False;co.location=(CX+(.15 if mot else 0),-26 if not mot else -13,2.5);tgt.location=(CX+(.12 if mot else .1),.4,1.72);cam.lens=106 if mot else 68
+    sc.render.film_transparent=True;sc.render.image_settings.color_mode='RGBA'
+elif NET not in('thuong','lop'):net_mat(NET)
 r=sc.render;r.engine='CYCLES';c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.max_bounces=6;c.diffuse_bounces=4;c.transmission_bounces=4;c.sample_clamp_indirect=4;c.device='CPU'
 r.resolution_x=W;r.resolution_y=Hh;r.image_settings.file_format='PNG';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.view_settings.exposure=.45
 def xuat_lop():
