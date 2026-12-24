@@ -29,7 +29,7 @@ function inviteCard() {
   const learn = label => next ? link(label ?? `Học ${Math.min(5, next.left)} từ mới`, `#/tuvung/${next.topic.id}/hoc`, '.btn.main') : link('Học từ theo bậc', '#/bac', '.btn.main');
   const none = `Bạn đã học hết ${TOPICS.length} chủ đề.`;
   if (state === 'on') return h('article.the.moi-on', {}, h('h2', {}, [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ') + ' cần ôn'), h('p', {}, due.total > 5 ? 'Mỗi lượt 5 mục, chừng 5 phút.' : 'Chỉ mất vài phút.'), link('Ôn ngay', '#/5phut', '.btn.main'));
-  if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut', '.text'));
+  if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut/them', '.text'));
   return h('article.the.moi-on', {}, h('h2', {}, 'Bắt đầu với 5 từ'), h('p', {}, next ? `Chủ đề ${next.topic.name}, toàn từ hay gặp.` : none), learn('Học thử'));
 }
 export function homeScreen() {
@@ -47,7 +47,7 @@ export function homeScreen() {
       h('section', {}, h('h2', {}, 'Xem thêm'), h('ul.list', {},
         row('#/tuvung/toi', 'Từ của tôi', own ? `${vn(own)} từ bạn tự lưu` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
         row('#/nguphap', 'Ngữ pháp theo bậc', tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : `${GRAMMAR.length} bài từ A1 tới C2`),
-        row('#/ipa', 'Bảng IPA', '44 âm, có mẹo đọc cho người Việt'),
+        row('#/ipa', 'Bảng IPA', '46 âm giọng Mỹ, có mẹo đọc cho người Việt'),
         row('#/congthuc', 'Bảng công thức', 'Các thì, cấu trúc, động từ bất quy tắc'),
         row('#/luyenthem', 'Luyện thêm', 'Khóa 10 bài, truyện, luyện nói'))))));
   wakeVillage();

@@ -85,7 +85,7 @@ app.route = () => {
   const [, page, id, part] = location.hash.split('/');
   switch (page) {
     case 'hoc': return part === 'truyen' ? storyScreen(id) : part ? partScreen(id, part) : unitScreen(id);
-    case '5phut': return quickScreen();
+    case '5phut': return quickScreen(id === 'them');
     case 'tuvung': return vocabScreen(id, part);
     case 'tra': return lookupScreen(id);
     case 'docbai': return pasteScreen();

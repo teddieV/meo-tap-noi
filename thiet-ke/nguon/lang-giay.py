@@ -618,7 +618,32 @@ def phieu():
     # ngôi sao và khóa
     O(ell(0,-.86,.5,.5,40),-.16,N,t=.03);O([(( .4 if i%2==0 else .17)*math.sin(i*math.pi/5),-.86+(.4 if i%2==0 else .17)*math.cos(i*math.pi/5)) for i in range(10)],-.2,Y,t=.03)
     for q in(-1,1):O(tay(q*1.2-.14,-.3,q*1.2+.14,.02,.03),-.24,Y,t=.03);O(ell(q*1.2,-.2,.04,.04,12),-.27,D,t=.014)
-VAT={'pho':pho,'xe':xe,'cap':cap,'tui':tui,'tim':tim,'mat':mat_,'mu':mu,'may':may,'dat':dat,'me':me,'nha':nha,'cup':cup,'bao':bao,'can':can,
+def phe():
+    N='#F8EBCF';M='#B9B2C4';MD='#8C879C';C='#5A3426';CD='#3E241B';Y='#E9B24A';R='#C9402E';D='#8E261C';G='#CFEAF0'
+    # khói
+    for x,h,y in((-.42,1.92,.5),(.3,1.86,.56)):O(ribbon([(x+.12*math.sin(u*6.2),1.15+(h-1.15)*u) for u in [i/24 for i in range(25)]],lambda u:.07*math.sin(math.pi*min(1,u*.9+.08))+.008),y,'#F3E6C8',tilt=(0,0,.12))
+    # đĩa lót
+    O(ell(0,-1.44,1.66,.3,56),.1,D,t=.05);O(ell(0,-1.38,1.62,.27,56),.02,R,t=.05);O(ell(0,-1.36,1.12,.17,48),-.04,D,t=.02)
+    # ly thủy tinh: cà phê đen trên, sữa đặc dưới
+    w=lambda z:.72+.2*(z+1.4)/1.75
+    q=lambda a,b,k=1:[(-w(a)*k,a),(w(a)*k,a),(w(b)*k,b),(-w(b)*k,b)]
+    O(kin(arc(0,-1.3,.72,.16,180,360,20),[(w(.42),.42),(-w(.42),.42)]),-.1,G,t=.06)
+    O(kin(arc(0,-1.22,.62,.12,180,360,20),[(w(-.72)*.87,-.72),(-w(-.72)*.87,-.72)]),-.17,'#F3E6C8',t=.03)
+    O(kin([(-w(-.8)*.87,-.78)],bez((-w(-.8)*.87,-.78),((-.3,-.62),(.25,-.92),(w(-.8)*.87,-.76))),[(w(.12)*.87,.12),(-w(.12)*.87,.12)]),-.2,C,t=.035)
+    O(kin(bez((-w(-.78)*.87,-.7),((-.3,-.54),(.25,-.84),(w(-.78)*.87,-.68)),((.25,-.94),(-.3,-.72),(-w(-.78)*.87,-.8)))),-.24,'#B57F2E',t=.02)
+    O(ell(0,.12,w(.12)*.87,.09,40),-.23,CD,t=.02)
+    O(ribbon([(-.6,.0),(-.52,-1.1)],.05),-.29,'#FFFFFF',t=.02)
+    # phin nhôm: đế, thân, quai, nắp
+    O(kin(arc(0,.44,1.16,.13,0,360,50)),-.24,MD,t=.05);O(ell(0,.5,1.12,.12,50),-.29,M,t=.04)
+    O(ribbon(arc(.72,.86,.36,.24,-80,80),.055),-.2,MD,t=.05)
+    O(hop(-.7,.5,.7,1.16,.08),-.3,M,t=.07)
+    O(hop(-.6,.58,-.42,1.1,.05),-.36,'#EDE6F0',t=.016);O(hop(-.7,.72,.7,.8,.03),-.37,Y,t=.02)
+    O(kin(arc(0,1.16,.8,.24,0,180,30)),-.34,MD,t=.05);O(ell(0,1.16,.84,.09,44),-.38,M,t=.04);O(ell(0,1.42,.14,.11,22),-.38,R,t=.04)
+    # hai hạt cà phê
+    for x,z,a in((-1.3,-1.3,.5),(1.26,-1.42,-.4),(.98,-1.18,.9)):
+        O([(x+.24*math.cos(u)*math.cos(a)-.16*math.sin(u)*math.sin(a),z+.24*math.cos(u)*math.sin(a)+.16*math.sin(u)*math.cos(a)) for u in [i/30*2*math.pi for i in range(30)]],-.4,C,t=.06)
+        O(ribbon([(x+.18*v*math.cos(a)-.04*math.sin(v*3)*math.sin(a),z+.18*v*math.sin(a)+.04*math.sin(v*3)*math.cos(a)) for v in [i/8-1 for i in range(17)]],.02),-.45,'#B4764C',t=.014)
+VAT={'phe':phe,'pho':pho,'xe':xe,'cap':cap,'tui':tui,'tim':tim,'mat':mat_,'mu':mu,'may':may,'dat':dat,'me':me,'nha':nha,'cup':cup,'bao':bao,'can':can,
     'tien':tien,'binh':binh,'vali':vali,'lang':pho_lang,'bang':bang,'phieu':phieu}
 if MODE in VAT:
     _before=set(o.name for o in bpy.data.objects);VAT[MODE]();_cat=set(o.name for o in bpy.data.objects)-_before

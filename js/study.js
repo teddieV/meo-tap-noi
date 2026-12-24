@@ -34,7 +34,7 @@ export function wordOf(id) {
 }
 export const unitDone = id => PARTS.every(([p]) => app.state.parts[id]?.includes(p));
 export const unitNo = id => UNITS.findIndex(u => u.id === id) + 1;
-const PICTURES = { 'mot-ngay': 'nha-o', 'dem-mat-dien': 'gia-dinh', 'trai-nghiem': 'van-hoa', 'ke-hoach': 'the-thao', 'lua-chon': 'mua-sam', 'neu-nhu': 'cam-xuc', 'quy-tac': 'cong-viec', 'ly-ca-phe': 'an-uong', 'nguoi-va-noi': 'thanh-pho', 'noi-lai-loi': 'truyen-thong' };
+const PICTURES = { 'mot-ngay': 'nha-o', 'dem-mat-dien': 'gia-dinh', 'trai-nghiem': 'van-hoa', 'ke-hoach': 'the-thao', 'lua-chon': 'mua-sam', 'neu-nhu': 'cam-xuc', 'quy-tac': 'cong-viec', 'ly-ca-phe': 'ca-phe', 'nguoi-va-noi': 'thanh-pho', 'noi-lai-loi': 'truyen-thong' };
 /** Mượn hình giấy của chủ đề gần nhất với bài. */
 export const unitImage = id => paperImage(PICTURES[id]);
 export const nextUnit = () => UNITS.find(u => !unitDone(u.id));

@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs';
 import { GRAMMAR, GRAMMAR_TASKS, LEVELS, TIERS, QUIZ } from '../js/ngu-phap.js'; import { useLevels, byLevel, packsOf, levelWord, TOTAL, KNOWN } from '../js/bac.js';
-import { IPA, FIXED } from '../js/ipa.js'; import { SOUNDS, PAIRS } from '../js/am.js'; import { FORMULAS, VERBS } from '../js/cong-thuc.js'; import { clean, fresh, parseImport, exportText } from '../js/store.js';
+import { IPA, FIXED } from '../js/ipa.js'; import { SOUNDS, PAIRS, soundsIn, toCard } from '../js/am.js'; import { BASE } from '../js/nen-tang.js'; import { FORMULAS, VERBS } from '../js/cong-thuc.js'; import { clean, fresh, parseImport, exportText } from '../js/store.js';
 const LIST = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), 'utf8');
 test('ngữ pháp: đủ sáu bậc, mỗi mức đủ câu, không trùng', () => {
   assert.equal(GRAMMAR.length, 40); assert.equal(new Set(GRAMMAR.map(l => l.id)).size, 40); assert.equal(Object.keys(GRAMMAR_TASKS).length, 480);
@@ -20,8 +20,8 @@ test('lưu: giữ điểm kiểm tra và thẻ từ theo bậc, bỏ dữ liệu
   const bad = clean({ quiz: { x: { de: 4 }, [GRAMMAR[0].id]: { de: 9, la: 1 } }, cards: { 'bac-<img src=x>': card, 'gp-khong-co': card, __proto__: card } }); assert.deepEqual(bad.quiz, {}); assert.deepEqual(bad.cards, {});
 });
 test('từ đã biết không bao giờ đến hạn ôn', () => assert.ok(KNOWN > '2100-01-01'));
-test('bảng tra: 44 âm, cặp âm có trong bảng, công thức trỏ đúng bài', () => {
-  const all = SOUNDS.flatMap(s => s[1]), names = all.map(s => s[0]); assert.equal(names.length, 44); assert.equal(new Set(names).size, 44); assert.ok(all.every(s => s[1] && s[2].split(' ').length === 3));
+test('bảng tra: 46 âm, cặp âm có trong bảng, công thức trỏ đúng bài', () => {
+  const all = SOUNDS.flatMap(s => s[1]), names = all.map(s => s[0]); assert.equal(names.length, 46); assert.equal(new Set(names).size, 46); assert.ok(all.every(s => s[1] && s[2].split(' ').length === 3));
   for (const [a, b, list] of PAIRS) { assert.ok(names.includes(a) && names.includes(b)); for (const p of list.split('|')) assert.equal(p.split(' ').length, 2, p); }
   const ids = new Set(GRAMMAR.map(l => l.id)); for (const [name, id, rows] of FORMULAS.flatMap(f => f[1])) { assert.ok(!id || ids.has(id), name); assert.ok(rows.every(r => r.length === 2 && r[0] && r[1]), name); }
   assert.ok(VERBS.every(v => v.length === 4 && v.every(Boolean))); assert.equal(new Set(VERBS.map(v => v[0])).size, VERBS.length);
@@ -72,5 +72,18 @@ test('nguồn phiên âm chung đã được áp vào mọi file', () => {
   for (const [word, ipa] of rows) { const key = word.toLowerCase(); assert.equal(FIXED[key], ipa, word); if (heard.has(key)) assert.equal(heard.get(key), ipa, 'từ điển: ' + word); const card = LEVEL.find(r => r[1].toLowerCase() === key); if (card) assert.ok(card[2] && card[2].split(';').every(x => ipa.split(';').includes(x)), 'bậc: ' + word); }
   const several = [...heard.values(), ...LEVEL.map(r => r[2]), ...Object.values(IPA)].filter(i => i.includes(';'));
   for (const i of several) { const parts = i.split(';').map(x => x.split('~')); assert.equal(new Set(parts.map(p => p[0])).size, parts.length, i); assert.ok(parts.every(p => p[1]) || (parts.length === 2 && !parts[0][1] && ['nói nhanh', 'nhấn mạnh', 'trước nguyên âm'].includes(parts[1][1])), i); }
+});
+test('bảng IPA khớp thẻ: ký hiệu nào trên thẻ cũng có trong bảng, âm nào trong bảng cũng có trên thẻ', () => {
+  const cards = [...LEVEL.map(r => [r[1], r[2]]), ...Object.entries(IPA), ...Object.entries(FIXED), ...[...BASE.values()].map(w => [w.word, w.ipa])], met = new Set();
+  for (const [word, ipa] of cards) for (const x of (ipa || '').split(';').filter(Boolean)) { const got = soundsIn(x.split('~')[0]); assert.ok(got, `${word} /${x}/`); got.forEach(s => met.add(s)); }
+  for (const [s] of SOUNDS.flatMap(x => x[1])) { assert.ok(met.has(s), 'không thẻ nào dùng ' + s); assert.doesNotMatch(s, /[ɒː]/); }
+  // Từ lưu từ từ điển cũng thành thẻ: đổi về cách ghi của app, ghi hỏng thì không hiện
+  let lost = 0; for (const r of DICT.split('\n')) { const [word, ipa] = r.split('\t'); for (const x of (ipa || '').split(';').filter(Boolean)) { const s = toCard(x.split('~')[0], word); if (s) assert.ok(soundsIn(s), word); else lost++; } } assert.ok(lost < 15, 'mất ' + lost);
+  assert.equal(toCard('ˈdɒdʒi', 'dodgy'), 'ˈdɑdʒi'); assert.equal(toCard('ˈbɑːkəʊd', 'barcode'), 'ˈbɑrkoʊd'); assert.equal(toCard('ˈliːtə(r)', 'litre'), 'ˈlitər'); assert.equal(toCard('ˈɡɜːli', 'girly'), 'ˈgɜrli'); assert.equal(toCard('saibesIkjereti', 'cybersecurity'), '');
+});
+test('từ ví dụ của mỗi âm có đúng âm đó, mỗi cặp luyện nghe chỉ khác đúng một âm', () => {
+  const say = w => { const x = LEVEL.find(r => r[1] === w)?.[2] || IPA[w] || heard.get(w); return x && soundsIn(toCard(x.split(';')[0].split('~')[0], w)); };
+  for (const [s, , words] of SOUNDS.flatMap(x => x[1])) for (const w of words.split(' ')) { const got = say(w); if (got) assert.ok(got.includes(s) || (s === 'r' && got.some(x => x.endsWith('r'))), `${w} không có âm ${s}: ${got}`); }
+  for (const [a, b, list] of PAIRS) for (const p of list.split('|')) { const [x, y] = p.split(' ').map(say); if (!x || !y) continue; const diff = x.map((s, i) => [s, y[i]]).filter(([s, t]) => s !== t); assert.equal(x.length, y.length, p); assert.deepEqual(diff, [[a, b]], p); }
 });
 test('phiên âm không nằm trong phần nghĩa của thẻ bậc', () => { for (const [, word, , , vi] of LEVEL) assert.doesNotMatch(vi, /\/[^/]*[ˈəɪʊæɑɔʌðθʃʒŋ][^/]*\//, word); });

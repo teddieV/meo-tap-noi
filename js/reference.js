@@ -20,9 +20,9 @@ export function ipaScreen(part) {
   show(top('Bảng IPA'), h('div.lesson.wide', {},
     h('p', {}, 'Bấm vào một âm để xem cách đặt miệng và nghe trong từ. Máy không đọc được âm đứng lẻ nên app đọc cả từ.'),
     h('div.row.gap-s', {}, link('Luyện phân biệt âm', '#/ipa/luyen', '.btn.main')),
-    SOUNDS.map(([name, list], i) => h('section.gap', {}, h('h2.sub', {}, name), h('ul.sounds' + (i < 3 ? '.vowel' : ''), {}, list.map(s => h('li', {}, h('button', { type: 'button', onclick: () => openSound(s) }, h('b', {}, s[0]), ' ', h('span', { lang: 'en' }, s[2].split(' ')[0]))))))),
-    h('section.gap', {}, h('h2.sub', {}, 'Ký hiệu khác'), h('dl', {}, h('dt', {}, 'ˈ'), h('dd', {}, 'Trọng âm chính: đọc mạnh âm tiết ngay sau dấu. Ví dụ /əˈbaʊt/.'), h('dt', {}, 'ˌ'), h('dd', {}, 'Trọng âm phụ, nhẹ hơn trọng âm chính.'), h('dt', {}, 'ː'), h('dd', {}, 'Âm đứng trước kéo dài.'))),
-    h('p.small.gap', {}, 'Bảng này theo cách ghi Anh-Anh hay gặp trong sách. Phiên âm của từng từ trong app theo giọng Mỹ, chỗ khác nhau có ghi chú trong mỗi âm.')));
+    SOUNDS.map(([name, list], i) => h('section.gap', {}, h('h2.sub', {}, name), h('ul.sounds' + (i < 4 ? '.vowel' : ''), {}, list.map(s => h('li', {}, h('button', { type: 'button', onclick: () => openSound(s) }, h('b', {}, s[0]), ' ', h('span', { lang: 'en' }, s[2].split(' ')[0]))))))),
+    h('section.gap', {}, h('h2.sub', {}, 'Ký hiệu khác'), h('dl', {}, h('dt', {}, 'ˈ'), h('dd', {}, 'Trọng âm chính: đọc mạnh âm tiết ngay sau dấu. Ví dụ /əˈbaʊt/.'), h('dt', {}, 'ˌ'), h('dd', {}, 'Trọng âm phụ, nhẹ hơn trọng âm chính.'), h('dt', {}, 'ː'), h('dd', {}, 'Dấu kéo dài trong sách và từ điển khác. App không ghi dấu này: iː chính là i trên thẻ, ɑː là ɑ, ɔː là ɔ, uː là u.'))),
+    h('p.small.gap', {}, 'Bảng này theo giọng Mỹ, ký hiệu giống hệt phiên âm trên thẻ từ. Chỗ sách Anh-Anh ghi khác có ghi chú trong mỗi âm.')));
 }
 function earScreen() {
   if (noEnglishVoice()) { toast('Máy chưa có giọng đọc tiếng Anh. Xem cách cài trong Cài đặt.'); return go('#/ipa'); }

@@ -91,3 +91,11 @@ Chưa sửa, cần bạn quyết:
 - Nâng cấp từ bản 37 đang chạy thật và từ bản 27: tiến độ, từ tự thêm, bài viết còn nguyên. Mất mạng ngay sau lần mở đầu vẫn học được.
 - Tìm ra khi soát và đã sửa: micro đè lên câu trả lời mẫu, lời xin micro bị nút che.
 - Chưa thử trên điện thoại Android thật, chưa nghe tiếng thật, chưa thử micro với giọng người thật.
+
+## Sửa trước khi đưa đợt 3 lên bản thật
+- Bản main ngay trước lần merge này (bản 37): commit `2ab176f337a32fb5acbe0b03c9a47aecf26e770e`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- "Ôn thêm" ở trang chính vào ôn luôn. Màn mèo con chỉ còn hiện khi mở lượt ôn bằng đường khác mà không có gì đến hạn.
+- Bảng IPA theo giọng Mỹ, 46 âm, ký hiệu giống hệt trên thẻ, bỏ ɒ và dấu ː. "Luyện phân biệt âm" bỏ các cặp không đúng với giọng Mỹ hoặc có từ đọc được hai cách (cut/cart, live/leave, lead/read).
+- 386 mục hiếm trong từ điển ghi kiểu Anh-Anh được đổi cách ghi lúc hiện, không sửa dữ liệu. Ba mục ghi hỏng (cybersecurity, ICC, Luftwaffe) thì không hiện phiên âm.
+- Bài "Ly cà phê từ đâu đến" có hình ly cà phê phin riêng.
+- Đã chốt: giữ nguyên balcony, carrot và trọng âm các cụm. Truyện của Mai để sau.
