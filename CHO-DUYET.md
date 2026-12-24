@@ -85,3 +85,9 @@ Chưa sửa, cần bạn quyết:
 - Cài đặt: mỗi mục một tờ giấy, trên máy tính xếp hai cột.
 - Luyện thêm: năm ô có hình, mượn hình chủ đề có sẵn.
 - IPA, Ngữ pháp, Công thức: giữ nền phẳng, chỉ đổi kiểu chữ, góc, nút. Riêng câu bài tập của ba màn này dùng thẻ giấy như lượt ôn.
+
+## Bước 7: tự soát cả app
+- Mở 166 màn ở 375x667 và 1280: không lỗi, không tràn ngang, không ảnh vỡ, không màn nào quá một mèo dẫn.
+- Nâng cấp từ bản 37 đang chạy thật và từ bản 27: tiến độ, từ tự thêm, bài viết còn nguyên. Mất mạng ngay sau lần mở đầu vẫn học được.
+- Tìm ra khi soát và đã sửa: micro đè lên câu trả lời mẫu, lời xin micro bị nút che.
+- Chưa thử trên điện thoại Android thật, chưa nghe tiếng thật, chưa thử micro với giọng người thật.
