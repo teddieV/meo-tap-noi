@@ -79,3 +79,9 @@ Chưa sửa, cần bạn quyết:
 - Xong một bài thì nhãn đỏ trượt sang bài kế tiếp, thay cho mèo đi bộ.
 - Câu hỏi ngữ pháp, đọc hiểu, nghe chép dùng thẻ giấy như lượt ôn. Bài đọc, quy tắc và bài viết để nền kem phẳng.
 - Truyện: Mai là mèo tam thể đeo nơ đỏ, Mực vẫn là mèo đen của Mai. Lời truyện không đổi chữ nào. Tranh truyện là hình vẽ phẳng có thêm bóng và vân giấy, chưa phải giấy dựng 3D như trang chính.
+
+## Bước 6: Luyện nói, Cài đặt và các màn tra cứu
+- Luyện nói: thẻ giấy, micro ở đáy màn, mèo vểnh tai khi đang nghe. Trước bài đầu tiên có một thẻ riêng xin dùng micro, để lời báo về giọng nói không bị nút che.
+- Cài đặt: mỗi mục một tờ giấy, trên máy tính xếp hai cột.
+- Luyện thêm: năm ô có hình, mượn hình chủ đề có sẵn.
+- IPA, Ngữ pháp, Công thức: giữ nền phẳng, chỉ đổi kiểu chữ, góc, nút. Riêng câu bài tập của ba màn này dùng thẻ giấy như lượt ôn.

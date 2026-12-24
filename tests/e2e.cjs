@@ -43,7 +43,7 @@ const fake = mode => {
     await p.getByRole('button', { name: 'Bấm để nói' }).click(); await p.locator('.verdict').waitFor();
     if (miss) { await shot(p, 'sai'); assert.ok(await p.locator('.miss').count() > 0); }
     await fits(p, `bước ${s + 1} câu ${i + 1}`);
-    if (s === 1 && i === 2) { await p.reload(); assert.ok((await p.locator('.guide').innerText()).includes('3/5'), 'mở lại phải đúng chỗ'); await p.evaluate(t => { window.__say = t; }, plain(L.phrases[i].en)); await p.getByRole('button', { name: 'Bấm để nói' }).click(); }
+    if (s === 1 && i === 2) { await p.reload(); await p.getByText('3/5').waitFor(); await p.evaluate(t => { window.__say = t; }, plain(L.phrases[i].en)); await p.getByRole('button', { name: 'Bấm để nói' }).click(); }
     await tap(p, 'Tiếp');
   }
   for (let i = 0; i < 2; i++) {
@@ -231,7 +231,7 @@ const fake = mode => {
   const reference = async () => {
   const p = await open('ok', phone); await p.getByRole('heading', { name: 'Mèo Học Tiếng Anh', exact: true }).waitFor(); assert.equal(await p.title(), 'Mèo Học Tiếng Anh'); assert.equal((await p.evaluate(() => fetch('manifest.webmanifest').then(r => r.json()))).name, 'Mèo Học Tiếng Anh'); await p.getByRole('searchbox').fill('office'); await p.keyboard.press('Enter'); await p.getByText('văn phòng').first().waitFor(); await p.goto(url + '#/');
   await p.getByRole('link', { name: 'Bảng IPA' }).click(); await p.locator('.sounds button').first().waitFor(); assert.equal(await p.locator('.sounds button').count(), 44); await p.getByRole('button', { name: /^θ/ }).click(); await tap(p, 'think'); await p.waitForFunction(() => __log.includes('say:think')); await p.keyboard.press('Escape'); await p.locator('dialog').waitFor({ state: 'detached' });
-  await p.getByRole('link', { name: 'Luyện phân biệt âm' }).click(); for (let i = 1; i <= 10; i++) { await p.getByText(`Câu ${i}/10`).waitFor(); const w = (await p.evaluate(() => __log.filter(x => x.startsWith('say:')).at(-1))).slice(4); await tap(p, w); await p.locator('.verdict.good').waitFor(); await tap(p, 'Tiếp'); } await p.getByRole('heading', { name: 'Đúng 10/10' }).waitFor();
+  await p.getByRole('link', { name: 'Luyện phân biệt âm' }).click(); for (let i = 1; i <= 10; i++) { await p.getByText(`${i}/10`).waitFor(); const w = (await p.evaluate(() => __log.filter(x => x.startsWith('say:')).at(-1))).slice(4); await tap(p, w); await p.locator('.verdict.good').waitFor(); await tap(p, 'Tiếp'); } await p.getByRole('heading', { name: 'Đúng 10/10' }).waitFor();
   await p.goto(url + '#/congthuc'); await p.locator('.fx').first().waitFor(); assert.equal(await p.locator('.fx').count(), 12); await p.getByRole('searchbox').fill('went'); await p.getByRole('cell', { name: 'gone', exact: true }).waitFor(); await p.getByRole('searchbox').fill('bi dong'); await p.getByRole('heading', { name: 'Câu bị động' }).waitFor(); await p.getByRole('searchbox').fill('<b>zz'); await p.getByText('Không tìm thấy').waitFor(); await p.goto(url + '#/congthuc/7'); await p.getByRole('cell', { name: 'written' }).waitFor();
   const q = await open('novoice', phone, '#/ipa/luyen'); await q.waitForFunction(() => location.hash === '#/ipa');
   };

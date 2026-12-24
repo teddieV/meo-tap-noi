@@ -1,5 +1,5 @@
 // Ngữ pháp theo bậc: danh sách, lý thuyết, bài kiểm tra ba mức.
-import { app, h, link, button, iconButton, persist, go, say, show, top, finished, frame } from './ui.js';
+import { app, h, link, button, iconButton, persist, go, say, show, top, finished, stage, sheet } from './ui.js';
 import { GRAMMAR, GRAMMAR_IDS, LEVELS, TIERS, QUIZ } from './ngu-phap.js';
 import { record, taskCard } from './study.js';
 import { stopAll } from './speech.js';
@@ -43,9 +43,9 @@ function quiz(l, tier) {
       return finished(`Đúng ${right}/${tasks.length} câu`, ok ? right === tasks.length ? `Mức ${name} không sai câu nào.` : `Bạn đã qua mức ${name}. Câu sai sẽ quay lại trong lượt ôn.` : `Đúng ${PASS} câu là qua. Xem lại lý thuyết rồi làm lại nhé.`, href, label, ok ? link('Về bài học', back, '.btn') : button('Làm lại', () => quiz(l, tier), '.btn'), false, null, ok ? 'gio' : null);
     }
     const t = tasks[i];
-    frame(back, l.title, `Mức ${name}.`, `Câu ${i + 1}/${tasks.length}`,
+    stage({ u: back, name: l.title, guide: `Mức ${name}.`, count: `${i + 1}/${tasks.length}`, tag: `Mức ${name.toLowerCase()}` },
       taskCard(t, ok => { if (!ok || Object.hasOwn(app.state.cards, t.id)) record(t.id, ok); if (ok) right++; i++; step(); }),
-      h('details.gap', {}, h('summary', {}, 'Xem lại lý thuyết'), theory(l)));
+      h('div.nut', {}, button('Xem lại lý thuyết', () => sheet(l.title, theory(l)), '.text')));
   };
   step();
 }

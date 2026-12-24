@@ -34,6 +34,8 @@ export function react(name) {
   settle(name); cat.classList.remove(...MOTION); void cat.offsetWidth;
   cat.classList.add({ cuoi: 'nhun', nghieng: 'ngo', gio: 'mung' }[name]);
 }
+/** Vểnh tai nghe lúc người học đang nói vào micro, xong thì về mặt thường. */
+export const listening = on => { if (cat && set === FACES) settle(on ? 'nghieng' : 'thuong'); };
 /** Phản ứng ở màn kế tiếp, vì bấm Nhớ hay Chưa nhớ là sang thẻ mới liền. null thì bỏ. */
 export const reactNext = name => { next = name; };
 /** Đang gõ: nhìn xuống ô gõ, ngừng tay một lúc thì ngẩng lên. */

@@ -1,5 +1,5 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, setCount, scenePage, progress } from './ui.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, setCount, scenePage, progress, paperImage } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
@@ -54,13 +54,13 @@ export function homeScreen() {
 }
 
 export const moreScreen = () => {
-  const row = (href, name, note) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note)));
-  show(top('Luyện thêm'), h('div.lesson', {}, h('ul.list', {},
-    row('#/bando', 'Khóa 10 bài', 'Mỗi bài có từ mới, ngữ pháp, đọc, nghe và viết về một tình huống'),
-    row('#/hoc/mot-ngay/truyen', 'Truyện: một ngày của Mai', 'Đọc truyện và chọn câu trả lời, khoảng 10 phút'),
-    row('#/noi', 'Luyện nói', '10 bài nói theo tình huống, cần micro'),
-    row('#/docbai', 'Đọc bài của bạn', 'Dán bài tiếng Anh, chạm vào từ lạ để xem nghĩa'),
-    row('#/them', 'Đọc nghe thêm', 'Trang miễn phí nên xem'))));
+  const row = (href, picture, name, note) => h('li', {}, h('a.tram', { href }, paperImage(picture), h('div', {}, h('b', {}, name), h('small', {}, note))));
+  show(top('Luyện thêm'), h('div.lesson.wide', {}, h('ul.o-luyen', {},
+    row('#/bando', 'giao-duc', 'Khóa 10 bài', 'Mỗi bài có từ mới, ngữ pháp, đọc, nghe và viết về một tình huống'),
+    row('#/hoc/mot-ngay/truyen', 'gia-dinh', 'Truyện: một ngày của Mai', 'Đọc truyện và chọn câu trả lời, khoảng 10 phút'),
+    row('#/noi', 'truyen-thong', 'Luyện nói', '10 bài nói theo tình huống, cần micro'),
+    row('#/docbai', 'cong-nghe', 'Đọc bài của bạn', 'Dán bài tiếng Anh, chạm vào từ lạ để xem nghĩa'),
+    row('#/them', 'khoa-hoc', 'Đọc nghe thêm', 'Trang miễn phí nên xem'))));
 };
 
 /* ---------- Từ theo bậc ---------- */

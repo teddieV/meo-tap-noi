@@ -1,5 +1,5 @@
 // Khu tra cứu: bảng IPA, luyện nghe cặp âm, bảng công thức.
-import { app, h, link, button, say, show, top, finished, go, frame, toast } from './ui.js';
+import { app, h, link, button, say, show, top, finished, go, stage, toast } from './ui.js';
 import { SOUNDS, PAIRS } from './am.js';
 import { FORMULAS, VERBS } from './cong-thuc.js';
 import { shuffle, choices, verdict } from './study.js';
@@ -33,7 +33,7 @@ function earScreen() {
     stopAll(); app.view++;
     if (i === round.length) return finished(`Đúng ${right}/${round.length}`, 'Âm nào hay nhầm thì mở lại trong bảng IPA, xem cách đặt miệng rồi nghe lại.', '#/ipa', 'Về bảng IPA', button('Luyện lượt nữa', earScreen, '.btn'));
     const { a, b, w } = round[i], n = Math.random() < .5 ? 0 : 1, word = w[n], other = w[1 - n];
-    frame('#/ipa', 'Phân biệt âm', 'Bạn nghe thấy từ nào?', `Câu ${i + 1}/${round.length}`, h('div.card', {},
+    stage({ u: '#/ipa', name: 'Phân biệt âm', guide: 'Bạn nghe thấy từ nào?', count: `${i + 1}/${round.length}` }, h('div.card', {}, h('p.hoi', {}, 'Bạn nghe thấy từ nào?'),
       h('div.row', {}, button('Nghe lại', () => say(word), '.btn', 'play'), button('Nghe chậm', () => say(word, true), '.btn', 'play')),
       choices([word, other], (ok, out) => { if (ok) right++; out.append(verdict(ok, ok ? 'Đúng rồi!' : `Đó là “${word}”.`), h('p', {}, h('b', { lang: 'en' }, w[0]), ` có âm /${a}/, `, h('b', { lang: 'en' }, w[1]), ` có âm /${b}/.`), h('div.row', {}, button(w[0], () => say(w[0]), '.btn', 'play'), button(w[1], () => say(w[1]), '.btn', 'play')), h('div.row', {}, button('Tiếp', () => { i++; step(); }, '.btn.main'))); })));
     say(word);
