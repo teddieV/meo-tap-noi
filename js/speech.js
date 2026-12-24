@@ -2,7 +2,10 @@
 const synth = globalThis.speechSynthesis;
 const Rec = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
 export const canListen = () => Boolean(Rec());
-let current = null, playing = 0;
+let current = null, playing = 0, talking = false, warn = () => {};
+/** Đang đọc hoặc đang nghe micro. */
+export const busy = () => talking || Boolean(current);
+export const beforeTalk = fn => { warn = fn; };
 
 export const voices = () => (synth?.getVoices() ?? []).filter(v => /^en\b/i.test(v.lang.replace('_', '-')));
 export const onVoices = fn => synth?.addEventListener?.('voiceschanged', fn);
@@ -12,7 +15,7 @@ export const noEnglishVoice = () => !synth || (synth.getVoices().length > 0 && v
 export function speak(text, { rate = 1, voice = '' } = {}) {
   stopAll();
   if (noEnglishVoice()) return Promise.resolve(false);
-  const id = ++playing;
+  const id = ++playing; talking = true; warn();
   return new Promise(resolve => {
     const u = new SpeechSynthesisUtterance(text), list = voices();
     // Ưu tiên giọng cài trong máy: giọng trực tuyến gửi chữ cần đọc lên máy chủ.
@@ -23,7 +26,7 @@ export function speak(text, { rate = 1, voice = '' } = {}) {
     u.rate = rate;
     // Có trình duyệt không báo khi đọc xong: tự kết thúc sau thời gian ước lượng.
     const timer = setTimeout(() => done(false), 4000 + text.length * 150 / rate);
-    const done = ok => { clearTimeout(timer); resolve(ok && id === playing); };
+    const done = ok => { clearTimeout(timer); if (id === playing) talking = false; resolve(ok && id === playing); };
     u.onend = () => done(true);
     u.onerror = () => done(false);
     synth.speak(u);
@@ -57,13 +60,13 @@ export function listen({ long = false, onText = () => {} } = {}) {
     };
     rec.onerror = e => { error = e.error; };
     rec.onend = finish;
-    current = { rec, cancel() { settled = true; resolve({ error: 'cancelled' }); try { rec.abort(); } catch { /* đã dừng */ } } };
+    warn(); current = { rec, cancel() { settled = true; resolve({ error: 'cancelled' }); try { rec.abort(); } catch { /* đã dừng */ } } };
     try { rec.start(); } catch { error = 'audio-capture'; finish(); }
   });
 }
 export const stopListening = () => { try { current?.rec.stop(); } catch { /* đã dừng */ } };
 export function stopAll() {
-  playing++;
+  playing++; talking = false;
   synth?.cancel();
   const c = current; current = null; c?.cancel();
 }

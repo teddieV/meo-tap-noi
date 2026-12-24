@@ -6,11 +6,12 @@ import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.js';
-import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
+import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress, paperImage } from './ui.js';
 import { wordOf, record, shuffle, recallCard, openCard, noteLine, learnWords } from './study.js';
 
 import { known, slot, twin } from './trung.js';
 import { reactNext } from './meo.js';
+import { sound } from './tieng.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
 
@@ -43,7 +44,7 @@ const modeButtons = key => h('div.row.cach', {}, Object.entries(MODES).map(([m, 
 const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note), tick && h('i.tick', {}, tick)));
 
 const knownIn = t => t.words.filter(w => learned(w.id)).length;
-export const topicImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, alt: '', width: 320, height: 320, decoding: 'async', onerror: e => { e.target.style.visibility = 'hidden'; } });
+export const topicImage = paperImage;
 /** Ô chủ đề trong lưới. */
 const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, progress(n, all, 'học')), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
 /** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
@@ -54,7 +55,7 @@ function homeScreen() {
   const card = t ? h('article.the', {}, topicImage(t.id), h('div', {}, h('p', {}, next.known ? 'Đang học dở' : next.first ? 'Nên bắt đầu từ đây' : 'Chủ đề tiếp theo'), h('h2' + (t.name.length > 14 ? '.dai' : ''), {}, t.name), h('p', {}, progress(next.known, t.words.length, 'học'))),
     link(next.known ? `Học ${Math.min(NEW, next.left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, `${HOME}/${t.id}/hoc`, '.btn.main'))
     : h('article.the.het', {}, h('div', {}, h('h2.dai', {}, `Đã học hết ${TOPICS.length} chủ đề`), h('p', {}, 'Học thêm từ mới ở phần từ theo bậc.')), link('Chọn bậc', '#/bac', '.btn.main'));
-  scenePage('Từ theo chủ đề', '#/', card,
+  scenePage('cam', 'Từ theo chủ đề', '#/', card,
       h('section', {}, h('h2', {}, t ? 'Chọn chủ đề khác' : 'Xem lại chủ đề'), topicGrid(TOPICS.filter(x => x !== t))),
       all.length > 0 && h('section', {}, h('h2', {}, 'Luyện các từ đã học'), modeButtons('tat-ca')),
       h('section', {}, h('h2', {}, 'Từ bạn tự lưu'),
@@ -77,7 +78,7 @@ function setScreen(key, set) {
     : !left ? ['Đã xong', done, set.next ? big('Bộ tiếp theo', set.next) : big('Lật thẻ', `${HOME}/${key}/the`)]
     : [known.length ? 'Đang học dở' : done, known.length ? done : set.level ? 'Từ nào biết rồi thì bỏ qua, chỉ học từ chưa biết.' : 'Mỗi lượt học 5 từ.', big(set.level ? known.length ? `Lọc tiếp ${left} từ` : 'Bắt đầu lọc' : known.length ? `Học ${Math.min(NEW, left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, hoc)];
   const face = set.level ? h('b.code', { 'aria-hidden': 'true' }, set.level) : set.topic && topicImage(key);
-  scenePage(set.name, set.level ? `#/bac/${set.level}` : HOME, h('article.the' + (face ? '' : '.het'), {}, face, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), act),
+  scenePage(set.level ? 'tamthe' : 'cam', set.name, set.level ? `#/bac/${set.level}` : HOME, h('article.the' + (face ? '' : '.het'), {}, face, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), act),
     known.length > 0 && h('section', {}, h('h2', {}, set.level ? 'Luyện các từ đã qua' : 'Luyện các từ đã học'), modeButtons(key)),
     shown.length > 0 && h('section', {}, h('h2', {}, set.topic ? 'Các từ trong bộ' : 'Danh sách từ'), h('ul.bank', {}, shown.map(id => { const w = wordOf(id); return h('li', {},
       h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, w.word), ' ', ipaOf(w) && h('span.ipa', {}, ipaText(w)), ' ', set.topic && learned(id) && (app.state.cards[slot(app.state.cards, id)].due === KNOWN ? h('i.tick.inline.biet', {}, 'Đã biết') : h('i.tick.inline', {}, 'Đã học'))), h('p', {}, w.vi), w.en && h('p.vi', { lang: 'en' }, slots(w.en)),
@@ -129,7 +130,7 @@ function choose(ids) {
 function flashCard(w, done) {
   const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w, true), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
-    card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes); if (w.note) card.querySelector('.mean').after(noteLine(w));
+    sound('lat'); card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes); if (w.note) card.querySelector('.mean').after(noteLine(w));
     bar.replaceChildren(button('Chưa nhớ', () => { reactNext('nghieng'); done(false); }, '.btn'), button('Nhớ', () => { reactNext('cuoi'); done(true); }, '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
   }, '.btn.main'));
   setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);

@@ -1,5 +1,5 @@
 // Trang chính, trang chọn bậc và mục Luyện thêm.
-import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, setCount, scenePage, progress } from './ui.js';
+import { app, NAME, h, link, button, go, say, show, title, top, finished, persist, stage, wordHead, failedScreen, setCount, scenePage, progress, paperImage } from './ui.js';
 import { GRAMMAR, LEVELS, TIERS } from './ngu-phap.js';
 import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
@@ -29,7 +29,7 @@ function inviteCard() {
   const learn = label => next ? link(label ?? `Học ${Math.min(5, next.left)} từ mới`, `#/tuvung/${next.topic.id}/hoc`, '.btn.main') : link('Học từ theo bậc', '#/bac', '.btn.main');
   const none = `Bạn đã học hết ${TOPICS.length} chủ đề.`;
   if (state === 'on') return h('article.the.moi-on', {}, h('h2', {}, [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ') + ' cần ôn'), h('p', {}, due.total > 5 ? 'Mỗi lượt 5 mục, chừng 5 phút.' : 'Chỉ mất vài phút.'), link('Ôn ngay', '#/5phut', '.btn.main'));
-  if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut', '.text'));
+  if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut/them', '.text'));
   return h('article.the.moi-on', {}, h('h2', {}, 'Bắt đầu với 5 từ'), h('p', {}, next ? `Chủ đề ${next.topic.name}, toàn từ hay gặp.` : none), learn('Học thử'));
 }
 export function homeScreen() {
@@ -47,20 +47,20 @@ export function homeScreen() {
       h('section', {}, h('h2', {}, 'Xem thêm'), h('ul.list', {},
         row('#/tuvung/toi', 'Từ của tôi', own ? `${vn(own)} từ bạn tự lưu` : 'Lưu từ bạn gặp khi đọc hoặc xem phim'),
         row('#/nguphap', 'Ngữ pháp theo bậc', tests ? `Đã qua ${tests}/${GRAMMAR.length * TIERS.length} bài kiểm tra` : `${GRAMMAR.length} bài từ A1 tới C2`),
-        row('#/ipa', 'Bảng IPA', '44 âm, có mẹo đọc cho người Việt'),
+        row('#/ipa', 'Bảng IPA', '46 âm giọng Mỹ, có mẹo đọc cho người Việt'),
         row('#/congthuc', 'Bảng công thức', 'Các thì, cấu trúc, động từ bất quy tắc'),
         row('#/luyenthem', 'Luyện thêm', 'Khóa 10 bài, truyện, luyện nói'))))));
   wakeVillage();
 }
 
 export const moreScreen = () => {
-  const row = (href, name, note) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note)));
-  show(top('Luyện thêm'), h('div.lesson', {}, h('ul.list', {},
-    row('#/bando', 'Khóa 10 bài', 'Mỗi bài có từ mới, ngữ pháp, đọc, nghe và viết về một tình huống'),
-    row('#/hoc/mot-ngay/truyen', 'Truyện: một ngày của Mai', 'Đọc truyện và chọn câu trả lời, khoảng 10 phút'),
-    row('#/noi', 'Luyện nói', '10 bài nói theo tình huống, cần micro'),
-    row('#/docbai', 'Đọc bài của bạn', 'Dán bài tiếng Anh, chạm vào từ lạ để xem nghĩa'),
-    row('#/them', 'Đọc nghe thêm', 'Trang miễn phí nên xem'))));
+  const row = (href, picture, name, note) => h('li', {}, h('a.tram', { href }, paperImage(picture), h('div', {}, h('b', {}, name), h('small', {}, note))));
+  show(top('Luyện thêm'), h('div.lesson.wide', {}, h('ul.o-luyen', {},
+    row('#/bando', 'giao-duc', 'Khóa 10 bài', 'Mỗi bài có từ mới, ngữ pháp, đọc, nghe và viết về một tình huống'),
+    row('#/hoc/mot-ngay/truyen', 'gia-dinh', 'Truyện: một ngày của Mai', 'Đọc truyện và chọn câu trả lời, khoảng 10 phút'),
+    row('#/noi', 'truyen-thong', 'Luyện nói', '10 bài nói theo tình huống, cần micro'),
+    row('#/docbai', 'cong-nghe', 'Đọc bài của bạn', 'Dán bài tiếng Anh, chạm vào từ lạ để xem nghĩa'),
+    row('#/them', 'khoa-hoc', 'Đọc nghe thêm', 'Trang miễn phí nên xem'))));
 };
 
 /* ---------- Từ theo bậc ---------- */
@@ -81,7 +81,7 @@ const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div'
 export function levelsScreen(level) {
   if (!level) return withLevels(() => {
     const next = nextPack(app.state.cards);
-    scenePage('Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
+    scenePage('tamthe', 'Từ theo bậc', '#/', !next ? allDone('Đã qua hết 6 bậc', 'Ôn đều để giữ các từ đã học.', 'Về trang chính', '#/')
       : next.first ? packCard(next, 'Chưa rõ mình ở bậc nào?', `Thử ${next.level}`, 'Biết gần hết thì lên bậc trên.')
       : packCard(next, next.known ? 'Đang học dở' : 'Bộ tiếp theo', packName(next), next.known ? progress(next.known, next.words.length) : LEVELS.find(l => l[0] === next.level)[1]),
     h('section', {}, h('h2', {}, 'Chọn bậc'),
@@ -92,7 +92,7 @@ export function levelsScreen(level) {
   if (at < 0) return go('#/bac');
   withLevels(() => {
     const next = nextPack(app.state.cards, level);
-    scenePage(`Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? level === 'A1' ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Những từ hay gặp, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
+    scenePage('tamthe', `Từ bậc ${level}`, '#/bac', next ? packCard(next, next.known ? 'Đang học dở' : next.n > 1 || !next.group ? 'Bộ tiếp theo' : 'Nên bắt đầu từ đây', packName(next), next.known ? progress(next.known, next.words.length) : next.group ? level === 'A1' ? 'Những từ căn bản nhất, từ nào cũng có câu ví dụ.' : 'Những từ hay gặp, từ nào cũng có câu ví dụ.' : 'Từ hay gặp nằm ở các bộ đầu.')
       : allDone(`Đã qua hết bậc ${level}`, up ? `Bậc tiếp theo là ${up[0]}, ${up[1].toLowerCase()}.` : 'Đây là bậc cao nhất.', up ? `Lên bậc ${up[0]}` : 'Chọn bậc khác', up ? `#/bac/${up[0]}` : '#/bac'),
     ...GROUPS.filter(g => g.level === level).map(g => h('section', {}, h('h2', {}, g.name), packList(setsOf(level).filter(s => s.group === g.name)))),
     h('section', {}, h('h2', {}, 'Chọn bộ từ'),

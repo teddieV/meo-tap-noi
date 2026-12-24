@@ -1,5 +1,5 @@
 // Khu tra cứu: bảng IPA, luyện nghe cặp âm, bảng công thức.
-import { app, h, link, button, say, show, top, finished, go, frame, toast } from './ui.js';
+import { app, h, link, button, say, show, top, finished, go, stage, toast } from './ui.js';
 import { SOUNDS, PAIRS } from './am.js';
 import { FORMULAS, VERBS } from './cong-thuc.js';
 import { shuffle, choices, verdict } from './study.js';
@@ -20,9 +20,9 @@ export function ipaScreen(part) {
   show(top('Bảng IPA'), h('div.lesson.wide', {},
     h('p', {}, 'Bấm vào một âm để xem cách đặt miệng và nghe trong từ. Máy không đọc được âm đứng lẻ nên app đọc cả từ.'),
     h('div.row.gap-s', {}, link('Luyện phân biệt âm', '#/ipa/luyen', '.btn.main')),
-    SOUNDS.map(([name, list], i) => h('section.gap', {}, h('h2.sub', {}, name), h('ul.sounds' + (i < 3 ? '.vowel' : ''), {}, list.map(s => h('li', {}, h('button', { type: 'button', onclick: () => openSound(s) }, h('b', {}, s[0]), ' ', h('span', { lang: 'en' }, s[2].split(' ')[0]))))))),
-    h('section.gap', {}, h('h2.sub', {}, 'Ký hiệu khác'), h('dl', {}, h('dt', {}, 'ˈ'), h('dd', {}, 'Trọng âm chính: đọc mạnh âm tiết ngay sau dấu. Ví dụ /əˈbaʊt/.'), h('dt', {}, 'ˌ'), h('dd', {}, 'Trọng âm phụ, nhẹ hơn trọng âm chính.'), h('dt', {}, 'ː'), h('dd', {}, 'Âm đứng trước kéo dài.'))),
-    h('p.small.gap', {}, 'Bảng này theo cách ghi Anh-Anh hay gặp trong sách. Phiên âm của từng từ trong app theo giọng Mỹ, chỗ khác nhau có ghi chú trong mỗi âm.')));
+    SOUNDS.map(([name, list], i) => h('section.gap', {}, h('h2.sub', {}, name), h('ul.sounds' + (i < 4 ? '.vowel' : ''), {}, list.map(s => h('li', {}, h('button', { type: 'button', onclick: () => openSound(s) }, h('b', {}, s[0]), ' ', h('span', { lang: 'en' }, s[2].split(' ')[0]))))))),
+    h('section.gap', {}, h('h2.sub', {}, 'Ký hiệu khác'), h('dl', {}, h('dt', {}, 'ˈ'), h('dd', {}, 'Trọng âm chính: đọc mạnh âm tiết ngay sau dấu. Ví dụ /əˈbaʊt/.'), h('dt', {}, 'ˌ'), h('dd', {}, 'Trọng âm phụ, nhẹ hơn trọng âm chính.'), h('dt', {}, 'ː'), h('dd', {}, 'Dấu kéo dài trong sách và từ điển khác. App không ghi dấu này: iː chính là i trên thẻ, ɑː là ɑ, ɔː là ɔ, uː là u.'))),
+    h('p.small.gap', {}, 'Bảng này theo giọng Mỹ, ký hiệu giống hệt phiên âm trên thẻ từ. Chỗ sách Anh-Anh ghi khác có ghi chú trong mỗi âm.')));
 }
 function earScreen() {
   if (noEnglishVoice()) { toast('Máy chưa có giọng đọc tiếng Anh. Xem cách cài trong Cài đặt.'); return go('#/ipa'); }
@@ -33,7 +33,7 @@ function earScreen() {
     stopAll(); app.view++;
     if (i === round.length) return finished(`Đúng ${right}/${round.length}`, 'Âm nào hay nhầm thì mở lại trong bảng IPA, xem cách đặt miệng rồi nghe lại.', '#/ipa', 'Về bảng IPA', button('Luyện lượt nữa', earScreen, '.btn'));
     const { a, b, w } = round[i], n = Math.random() < .5 ? 0 : 1, word = w[n], other = w[1 - n];
-    frame('#/ipa', 'Phân biệt âm', 'Bạn nghe thấy từ nào?', `Câu ${i + 1}/${round.length}`, h('div.card', {},
+    stage({ u: '#/ipa', name: 'Phân biệt âm', guide: 'Bạn nghe thấy từ nào?', count: `${i + 1}/${round.length}` }, h('div.card', {}, h('p.hoi', {}, 'Bạn nghe thấy từ nào?'),
       h('div.row', {}, button('Nghe lại', () => say(word), '.btn', 'play'), button('Nghe chậm', () => say(word, true), '.btn', 'play')),
       choices([word, other], (ok, out) => { if (ok) right++; out.append(verdict(ok, ok ? 'Đúng rồi!' : `Đó là “${word}”.`), h('p', {}, h('b', { lang: 'en' }, w[0]), ` có âm /${a}/, `, h('b', { lang: 'en' }, w[1]), ` có âm /${b}/.`), h('div.row', {}, button(w[0], () => say(w[0]), '.btn', 'play'), button(w[1], () => say(w[1]), '.btn', 'play')), h('div.row', {}, button('Tiếp', () => { i++; step(); }, '.btn.main'))); })));
     say(word);

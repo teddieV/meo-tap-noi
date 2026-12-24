@@ -1,30 +1,34 @@
-// Bảng 44 âm tiếng Anh, tự soạn. [ký hiệu, cách đọc cho người Việt, từ nghe thử, ghi chú giọng Mỹ]
+// Bảng âm giọng Mỹ, tự soạn, dùng đúng ký hiệu trên thẻ từ. [ký hiệu, cách đọc cho người Việt, từ nghe thử, ghi chú]
 export const SOUNDS = [
   ['Nguyên âm ngắn', [
     ['ɪ', 'Ngắn, giữa “i” và “ê”. Miệng thả lỏng.', 'sit big fish'],
-    ['e', 'Gần như “e” tiếng Việt, đọc gọn.', 'bed ten head', 'Từ điển Mỹ ghi là ɛ.'],
+    ['e', 'Gần như “e” tiếng Việt, đọc gọn.', 'bed ten head', 'Có từ điển ghi là ɛ.'],
     ['æ', 'Há miệng rộng, giữa “a” và “e”, hơi kéo dài.', 'cat bad apple'],
-    ['ʌ', 'Gần “ă” trong “ăn”, ngắn và dứt khoát.', 'cup love money', 'Trong app, âm này có khi ghi là ə.'],
+    ['ʌ', 'Gần “ă” trong “ăn”, ngắn và dứt khoát.', 'cup love money'],
     ['ʊ', 'Ngắn, giữa “u” và “ư”. Môi chỉ hơi tròn.', 'book good put'],
-    ['ɒ', 'Gần “o” ngắn, môi tròn.', 'hot dog job', 'Giọng Mỹ đọc thành ɑ, nghe gần “a”.'],
-    ['ə', 'Gần “ơ”, rất nhẹ và ngắn. Chỉ nằm ở âm tiết không nhấn.', 'about sofa teacher'],
+    ['ə', 'Gần “ơ”, rất nhẹ và ngắn. Chỉ nằm ở âm tiết không nhấn.', 'about sofa banana'],
   ]],
   ['Nguyên âm dài', [
-    ['iː', 'Như “i” kéo dài, miệng cười rộng.', 'see eat green', 'Trong app ghi là i.'],
-    ['ɑː', 'Như “a” kéo dài, miệng mở to.', 'father car heart', 'Giọng Mỹ thêm r khi có chữ r.'],
-    ['ɔː', 'Như “o” kéo dài, môi tròn.', 'saw door talk'],
-    ['uː', 'Như “u” kéo dài, môi chu ra.', 'food blue shoe', 'Trong app ghi là u.'],
-    ['ɜː', 'Như “ơ” kéo dài.', 'bird work girl', 'Giọng Mỹ cong lưỡi thành ɜr, ər.'],
+    ['i', 'Như “i” kéo dài, miệng cười rộng.', 'see eat green', 'Sách khác ghi là iː. Ở cuối từ như happy thì đọc ngắn hơn.'],
+    ['ɑ', 'Như “a”, miệng mở to, không tròn môi.', 'hot job father', 'Sách khác ghi là ɑː. Từ như hot, job thì người Anh đọc tròn môi và ghi là ɒ, app dạy giọng Mỹ.'],
+    ['ɔ', 'Như “o” kéo dài, môi tròn.', 'saw talk dog', 'Sách khác ghi là ɔː.'],
+    ['u', 'Như “u” kéo dài, môi chu ra.', 'food blue shoe', 'Sách khác ghi là uː.'],
   ]],
   ['Nguyên âm đôi', [
     ['eɪ', 'Trượt từ “ê” sang “i”.', 'day name eight'],
     ['aɪ', 'Trượt từ “a” sang “i”, gần “ai”.', 'my time light'],
     ['ɔɪ', 'Trượt từ “o” sang “i”, gần “oi”.', 'boy coin noise'],
     ['aʊ', 'Trượt từ “a” sang “u”, gần “ao”.', 'now house loud'],
-    ['əʊ', 'Trượt từ “ơ” sang “u”.', 'go home road', 'Giọng Mỹ ghi oʊ, trượt từ “ô” sang “u”.'],
-    ['ɪə', 'Trượt từ “i” sang “ơ”, gần “ia”.', 'here near beer', 'Giọng Mỹ ghi ɪr.'],
-    ['eə', 'Trượt từ “e” sang “ơ”.', 'hair where chair', 'Giọng Mỹ ghi er.'],
-    ['ʊə', 'Trượt từ “u” sang “ơ”, gần “ua”.', 'tour sure poor', 'Giọng Mỹ ghi ʊr.'],
+    ['oʊ', 'Trượt từ “ô” sang “u”.', 'go home road', 'Sách Anh-Anh ghi là əʊ.'],
+  ]],
+  ['Nguyên âm đi với r', [
+    ['ɜr', 'Như “ơ” rồi cong lưỡi, đọc rõ vì nằm ở âm tiết nhấn.', 'bird work girl', 'Sách Anh-Anh ghi là ɜː, không đọc r.'],
+    ['ər', 'Như “ơ” rất nhẹ rồi cong lưỡi. Hay gặp ở cuối từ.', 'teacher water dinner', 'Sách Anh-Anh ghi là ə.'],
+    ['ɪr', 'Đọc ɪ rồi cong lưỡi, gần “ia”.', 'near beer clear', 'Sách Anh-Anh ghi là ɪə. Vài thẻ ghi ir, như here, đọc cũng vậy.'],
+    ['er', 'Đọc e rồi cong lưỡi.', 'hair where chair', 'Sách Anh-Anh ghi là eə.'],
+    ['ʊr', 'Đọc ʊ rồi cong lưỡi, gần “ua”.', 'tour sure poor', 'Sách Anh-Anh ghi là ʊə.'],
+    ['ɑr', 'Đọc ɑ rồi cong lưỡi.', 'car heart park', 'Sách Anh-Anh ghi là ɑː.'],
+    ['ɔr', 'Đọc ɔ rồi cong lưỡi.', 'door four sort', 'Sách Anh-Anh ghi là ɔː.'],
   ]],
   ['Phụ âm không rung cổ', [
     ['p', 'Mím môi rồi bật hơi mạnh. Không đọc thành “b”.', 'pen happy stop'],
@@ -57,16 +61,34 @@ export const SOUNDS = [
 ];
 /** Cặp từ dễ nghe nhầm: [âm 1, âm 2, các cặp]. */
 export const PAIRS = [
-  ['ɪ', 'iː', 'ship sheep|live leave|sit seat|fill feel'],
+  ['ɪ', 'i', 'ship sheep|fit feet|sit seat|fill feel'],
   ['e', 'æ', 'bed bad|men man|pen pan|send sand'],
-  ['ʌ', 'ɑː', 'cut cart|hut heart|duck dark|much march'],
-  ['ʊ', 'uː', 'full fool|pull pool|look Luke'],
+  ['ʌ', 'ɑ', 'cut cot|hut hot|duck dock|luck lock'],
+  ['ʊ', 'u', 'full fool|pull pool'],
   ['s', 'ʃ', 'see she|sip ship|sort short|same shame'],
   ['θ', 's', 'think sink|thick sick|mouth mouse|path pass'],
-  ['ð', 'd', 'they day|then den|those doze'],
-  ['l', 'r', 'light right|long wrong|lead read|glass grass'],
+  ['ð', 'd', 'they day|then den|breathe breed'],
+  ['l', 'r', 'light right|long wrong|lock rock|glass grass'],
   ['p', 'b', 'pea bee|pack back|pie buy|cap cab'],
   ['t', 'd', 'two do|town down|seat seed|write ride'],
   ['tʃ', 'ʃ', 'chair share|watch wash|cheap sheep|catch cash'],
-  ['n', 'l', 'night light|need lead|no low|snow slow'],
+  ['n', 'l', 'night light|net let|no low|snow slow'],
 ];
+const NAMES = new Set(SOUNDS.flatMap(([, list]) => list.map(x => x[0])));
+/** Tách phiên âm thành các âm trong bảng. Trả null nếu có ký hiệu bảng không có. */
+export function soundsIn(ipa) {
+  const out = [], text = ipa.replace(/[ˈˌ\s.'-]/g, '');
+  for (let i = 0; i < text.length;) { const x = [text.slice(i, i + 2), text[i]].find(s => NAMES.has(s)); if (!x) return null; out.push(x); i += x.length; }
+  return out;
+}
+/** Từ điển mở có vài trăm từ hiếm ghi kiểu Anh-Anh. Đổi sang cách ghi trên thẻ; ghi hỏng, không đọc được thì trả rỗng. */
+export function toCard(ipa, word = '') {
+  if (soundsIn(ipa)) return ipa;
+  let x = ipa.replace(/\((.)\)/g, '$1').replace(/ɡ/g, 'g').replace(/c/g, 'k').replace(/ɛ/g, 'e').replace(/ɑɪ|ʌɪ/g, 'aɪ').replace(/əʊ/g, 'oʊ').replace(/ɜː?r?/g, 'ɜr').replace(/([ɪeʊ])ər/g, '$1r').replace(/ɒ/g, 'ɑ');
+  // Giọng Anh bỏ r sau nguyên âm, giọng Mỹ thì đọc: nhìn chữ viết để trả lại r.
+  if (/ar(?![aeiour])/i.test(word)) x = x.replace(/ɑː(?!ˌ?r)/, 'ɑr');
+  if (/(or|oar|our)(?![aeiour])/i.test(word)) x = x.replace(/ɔː(?!r)/, 'ɔr');
+  if (/r?re?$/i.test(word)) x = x.replace(/ə$/, 'ər');
+  x = x.replace(/ː/g, '');
+  return soundsIn(x) ? x : '';
+}
