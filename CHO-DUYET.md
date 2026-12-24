@@ -29,3 +29,8 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 - Gõ có dấu thì tìm đúng dấu, gõ không dấu thì dấu nào cũng được. "con mèo", "con meo" và "mèo" đều ra cat.
 - Chữ vừa là tiếng Anh vừa là tiếng Việt không dấu (can, the, ban): app hiện nghĩa tiếng Anh trước, bên dưới có tối đa 3 từ nếu bạn định gõ tiếng Việt.
 - Từ do app soạn nghĩa đứng trước từ của từ điển mở. Cuối danh sách đôi khi vẫn có từ lạ hoặc cổ, vì từ điển mở không ghi độ hay gặp.
+
+## Bước 8: trang chính chuyển động
+- Đủ đuôi, chớp mắt, một tai, ba đèn lồng, ba cụm cỏ, cửa sổ, và bấm vào mèo thì mèo cười. Thêm 222 KB ảnh cho cả hai khung hình; mỗi máy chỉ tải một khung, điện thoại 90 KB, máy tính 131 KB.
+- Bóng của đèn lồng và đuôi trên nền đứng yên, không chạy theo. Biên độ nhỏ nên khó thấy. Đề xuất: để vậy.
+- Mới thử bằng Chrome trên máy tính ở nhiều khổ, chưa thử trên điện thoại Android thật.

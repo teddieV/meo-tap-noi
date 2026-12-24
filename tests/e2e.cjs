@@ -316,9 +316,24 @@ const undoSift = async () => {
     const after = await p.evaluate(() => JSON.parse(localStorage.getItem('meo-tap-noi')).cards); assert.deepEqual(Object.keys(after).sort(), Object.keys(cards).sort()); assert.deepEqual(after['bac-meeting'], cards['bac-meeting'], 'thẻ trùng để nguyên'); assert.equal(after['cd-cong-viec-5'].step, 1); assert.equal(after['bac-skill'].step, 1);
     await p.goto(url + '#/kho'); await p.locator('.bank li').first().waitFor(); assert.equal(await p.locator('.bank li').count(), 3); await p.goto(url + '#/tuvung/tat-ca/the'); await p.getByText('1/3').waitFor(); await p.context().close();
   };
-  const parts = { twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
+  // Trang chính chuyển động: lớp tải sau, tự ngừng, bấm mèo thì cười, giảm chuyển động thì đứng yên, dùng được khi mất mạng
+  const village = async () => {
+    const page = async (size, calm) => { const c = await b.newContext({ viewport: size, reducedMotion: calm ? 'reduce' : 'no-preference' }), p = await c.newPage(); p.setDefaultTimeout(12000); p.on('pageerror', e => errors.push(e.message)); await p.goto(url); return p; };
+    for (const size of [phone, { width: 1280, height: 800 }]) {
+      const p = await page(size), paused = () => p.locator('.dong').evaluate(x => x.classList.contains('ngung'));
+      await p.locator('.moi-on .btn').waitFor(); await p.locator('.dong').waitFor(); assert.ok(!await paused()); assert.equal(await p.locator('.dong img').count(), 13); await fits(p, 'trang chính có lớp động');
+      const [still, layer] = await p.evaluate(() => { const i = document.querySelector('.lang picture img').getBoundingClientRect(), d = document.querySelector('.dong').getBoundingClientRect(), k = Math.max(i.width / 1600, i.height / 860); return [innerWidth > 560 ? [k * 1600, i.bottom] : [i.width, i.bottom], [d.width, d.bottom]]; });
+      assert.ok(Math.abs(still[0] - layer[0]) < 1 && Math.abs(still[1] - layer[1]) < 1, `lớp động lệch ảnh tĩnh: ${still} và ${layer}`);
+      await p.locator('.vuot').click({ position: { x: 20, y: 40 } }); await p.locator('.l-cuoi.hien').waitFor({ state: 'attached' });
+      await p.evaluate(() => scrollTo(0, document.body.scrollHeight)); await p.waitForFunction(() => document.querySelector('.dong').classList.contains('ngung')); await p.evaluate(() => scrollTo(0, 0)); await p.waitForFunction(() => !document.querySelector('.dong').classList.contains('ngung'));
+      if (size === phone) { await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload(); await p.locator('.dong').waitFor(); await p.waitForTimeout(400); await p.context().setOffline(true); await p.reload(); await p.locator('.dong').waitFor(); await p.context().setOffline(false); }
+      await p.emulateMedia({ reducedMotion: 'reduce' }); await p.locator('.dong').waitFor({ state: 'detached' }); await p.goto(url + '#/bac'); await p.locator('.ladder').waitFor(); await p.context().close();
+    }
+    const q = await page(phone, true); await q.locator('.moi-on .btn').waitFor(); await q.waitForTimeout(1500); assert.equal(await q.locator('.dong').count(), 0); await q.context().close();
+  };
+  const parts = { village, twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' ')); process.exitCode = 1; }); await b.close(); return server.close(); }
-  await Promise.all([twins(), reactions(), basics(), noNull(), reviewMore(), dueCount(), undoSift(), readings(), grammar(), levels(), reference(), reader(), writer(), safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
+  await Promise.all([village(), twins(), reactions(), basics(), noNull(), reviewMore(), dueCount(), undoSift(), readings(), grammar(), levels(), reference(), reader(), writer(), safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
   await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;

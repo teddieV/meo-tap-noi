@@ -5,6 +5,7 @@ import { passed } from './grammar-screens.js';
 import { TOPICS, nextTopic } from './vocab.js';
 import { ALL, KNOWN, isPackId, loadLevels, wordsOf, setsOf, nextPack } from './bac.js';
 import { known, twin } from './trung.js';
+import { wakeVillage, layerImages } from './lang.js';
 import { GROUPS } from './nen-tang.js';
 import { learnWords, wordOf } from './study.js';
 import { ipaLine } from './look.js';
@@ -20,7 +21,7 @@ const village = () => h('picture', {}, h('source', { media: '(max-width:560px)',
 /** Lưu đúng tấm ảnh máy này dùng, để lần sau mất mạng vẫn có cảnh. */
 export function keepVillage() {
   const img = document.querySelector('.lang img');
-  if (navigator.serviceWorker?.controller && navigator.onLine && img?.currentSrc) fetch(img.currentSrc).catch(() => {});
+  if (navigator.serviceWorker?.controller && navigator.onLine && img?.currentSrc) for (const src of [img.currentSrc, ...layerImages()]) fetch(src).catch(() => {});
 }
 /** Thẻ trên cảnh: mỗi lúc chỉ mời một việc. */
 function inviteCard() {
@@ -49,6 +50,7 @@ export function homeScreen() {
         row('#/ipa', 'Bảng IPA', '44 âm, có mẹo đọc cho người Việt'),
         row('#/congthuc', 'Bảng công thức', 'Các thì, cấu trúc, động từ bất quy tắc'),
         row('#/luyenthem', 'Luyện thêm', 'Khóa 10 bài, truyện, luyện nói'))))));
+  wakeVillage();
 }
 
 export const moreScreen = () => {

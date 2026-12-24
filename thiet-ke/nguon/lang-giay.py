@@ -5,6 +5,7 @@
 #   pho, xe, cap, tui, tim, mat, mu, may, dat, me, nha, cup, bao, can, tien, binh, vali, lang, bang, phieu: riêng từng vật, nền trong suốt, cùng đèn với cat, nên xuất khung vuông
 # Nhân vật trong app là mèo, không vẽ người. Mèo dựng bằng meo().
 # Nét mặt mèo: thêm chữ thứ sáu sau cat: thuong, cuoi, nghieng, nham, xuong, gio. Thân, đèn và khung giữ y nguyên.
+# Lớp động cho trang chính: wide lop, tall lop. OUT là thư mục có sẵn, xuất nhiều ảnh cùng máy quay và đèn, rồi ghép bằng ghep-lop.py.
 # Vật mới: thêm một hàm vào VAT, vẽ quanh gốc (0,0) trong khoảng -1.9 tới 1.9.
 # Thử nhanh: 640 344 16. Bản nét: 1600 860 40, mất vài phút trên máy 2 nhân.
 # Vật mới: ghép từ sheet(), ell(), bez(), ribbon(); xem house() và lantern() làm mẫu.
@@ -190,7 +191,7 @@ def lantern(x,y,z,r,col='#D8402C'):
         a=k/9*2*math.pi;c=sheet([[(-.012,0),(.012,0),(.014,-r*.85),(-.014,-r*.85)]],y+r*.22*math.sin(a),'#E9B24A',loc=(x+r*.22*math.cos(a),z-r*.88),tilt=(random.uniform(-.1,.1),random.uniform(-.06,.06),a),t=.008,jit=.002)
     c=bpy.data.curves.new('t','CURVE');c.dimensions='3D';c.bevel_depth=.009;p=c.splines.new('POLY');p.points.add(1);p.points[0].co=(x,y,z+r*.8,1);p.points[1].co=(x,y,12,1);oo=bpy.data.objects.new('t',c);sc.collection.objects.link(oo);c.materials.append(mat('#F3E6C8'))
     li=bpy.data.lights.new('l','POINT');li.energy=62*r*r;li.color=(1,.62,.26);li.shadow_soft_size=r*.3;lo=bpy.data.objects.new('l',li);sc.collection.objects.link(lo);lo.location=(x,y,z)
-lantern(.62,1.15,4.35,.5,'#CF2F20');lantern(-5.7,1.5,4.3,.42,'#E8793A');lantern(1.75,2.0,5.35,.33,'#E8793A')
+_t=set(bpy.data.objects.keys());lantern(.62,1.15,4.35,.5,'#CF2F20');lantern(-5.7,1.5,4.3,.42,'#E8793A');lantern(1.75,2.0,5.35,.33,'#E8793A');DEN=[o for o in bpy.data.objects if o.name not in _t and o.type!='LIGHT']
 _before=set(o.name for o in bpy.data.objects)
 # ---------- mèo ----------
 K='#2C2A39';cx,cy,cz=CX,.55,.18;S=1.0
@@ -202,14 +203,14 @@ def cr(p,n=10):
         for k in range(n):
             t=k/n;o.append(tuple(.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t**3) for j in(0,1)))
     return o+[p[-1]]
-MAT,MIENG=[],[]
+MAT,MIENG,DUOI,TAI,DAU=[],[],[],[],[]
 def meo(dx=0,dz=0,dy=0,s=1,mau={},huong=1,dai=1):
     """mèo ngồi: dời, phóng, đổi màu theo bảng mau, hướng đuôi và độ dài đuôi"""
     def C(l,y,col,**k):return sheet(l,cy+dy+y*s,mau.get(col,col),loc=(cx+dx,cz+dz),scale=s,jit=k.pop('jit',.004),**k)
     T=[(x*huong*(dai if x>.4 else 1),z) for x,z in tail]
-    C([ribbon(cr(T),lambda u:.155*(1-.25*u)*(1 if u<.97 else .75))],.16,K,tilt=(0,0,-.12*huong))
+    DUOI.append(C([ribbon(cr(T),lambda u:.155*(1-.25*u)*(1 if u<.97 else .75))],.16,K,tilt=(0,0,-.12*huong)))
     for i in range(5):
-        q=cr(T)[22+i*7];C([ell(q[0],q[1],.1,.018,12)],.1,'#3B3848',jit=.001)
+        q=cr(T)[22+i*7];DUOI.append(C([ell(q[0],q[1],.1,.018,12)],.1,'#3B3848',jit=.001))
     C([bez((-.78,0),((-.98,.55),(-.72,1.3),(-.42,1.62)),((-.15,1.75),(.15,1.75),(.42,1.62)),((.72,1.3),(.98,.55),(.78,0)))],0,K,t=.03)
     # đùi, chân trước
     for q in(-1,1):
@@ -225,10 +226,10 @@ def meo(dx=0,dz=0,dy=0,s=1,mau={},huong=1,dai=1):
     # đầu
     _dau=set(bpy.data.objects.keys())
     hd=bez((-.86,2.02),((-.93,2.35),(-.95,2.75),(-.93,3.12)),(-.36,2.68),((-.15,2.75),(.15,2.75),(.36,2.68)),(.93,3.12),((.95,2.75),(.93,2.35),(.86,2.02)),((.74,1.42),(-.74,1.42),(-.86,2.02)))
-    C([hd],-.3,K,t=.034)
+    DAU.append(C([hd],-.3,K,t=.034))
     for q in(-1,1):
-        C([[(q*.8,2.48),(q*.83,2.93),(q*.48,2.62)]],-.335,'#E07F78',jit=.004)
-        for d in range(3):C([[(q*(.79-.09*d),2.44+.03*d),(q*(.76-.09*d),2.72-.03*d),(q*(.70-.09*d),2.47+.03*d)]],-.36,'#3B3848',t=.012)
+        TAI.append((q,C([[(q*.8,2.48),(q*.83,2.93),(q*.48,2.62)]],-.335,'#E07F78',jit=.004)))
+        for d in range(3):TAI.append((q,C([[(q*(.79-.09*d),2.44+.03*d),(q*(.76-.09*d),2.72-.03*d),(q*(.70-.09*d),2.47+.03*d)]],-.36,'#3B3848',t=.012)))
         C([ell(q*.4,2.12,.285,.295,40)],-.345,'#3B3848');mat_=[C([ell(q*.4,2.12,.25,.26,40)],-.385,'#FFC93C'),C([ell(q*.4,2.12,.18,.2,40)],-.41,'#FFDB6E')]
         mat_+=[C([ell(q*.385,2.12,.075,.2,30)],-.445,'#15141B'),C([ell(q*.385+.045,2.215,.042,.045,16)],-.47,'#FFFFFF',jit=.001)];MAT.append(mat_)
         for k in range(3):
@@ -660,7 +661,37 @@ if MODE=='cat' or MODE in VAT:
     cam.dof.use_dof=False;co.location=(CX+.15,-13,2.5);tgt.location=(CX+.02,.4,2.02);cam.lens=112
     if MODE in VAT:co.location=(CX+.15,-13,2.5);tgt.location=(CX,.4,2.05);cam.lens=106
     sc.render.film_transparent=True;sc.render.image_settings.color_mode='RGBA'
-if NET!='thuong':net_mat(NET)
+if NET not in('thuong','lop'):net_mat(NET)
 r=sc.render;r.engine='CYCLES';c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.03;c.use_denoising=True;c.max_bounces=6;c.diffuse_bounces=4;c.transmission_bounces=4;c.sample_clamp_indirect=4;c.device='CPU'
 r.resolution_x=W;r.resolution_y=Hh;r.image_settings.file_format='PNG';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.view_settings.exposure=.45
-bpy.ops.render.render(write_still=True)
+def xuat_lop():
+    """Xuất từng lớp. Vật không thuộc lớp chỉ khuất khỏi máy quay, vẫn hắt sáng và đổ bóng, nên các lớp khớp nhau."""
+    vat=[o for o in bpy.data.objects if o.type not in('CAMERA','LIGHT','EMPTY')]
+    def chup(ten,hien=None,an=()):
+        for o in vat:o.visible_camera=(hien is None or o in hien) and o not in an
+        r.film_transparent=hien is not None;r.image_settings.color_mode='RGBA' if hien is not None else 'RGB';r.filepath=OUT+'/'+ten+'.png';bpy.ops.render.render(write_still=True)
+    co=[o for o in vat if o.type=='CURVE' and o.location.y<-.45 and not o.parent];x0=-5.2 if MODE=='wide' else -3.9;x1=1.3 if MODE=='wide' else -.2
+    cum=[[o for o in co if o.location.x<x0+(x1-x0)*.42],[o for o in co if x0+(x1-x0)*.42<=o.location.x<x1],[o for o in co if o.location.x>=x1]]
+    meo_=[o for o in vat if o.name in _cat]
+    chup('goc');chup('den',DEN);chup('duoi',DUOI);chup('than',[o for o in meo_ if o not in DUOI]);chup('co1',cum[0]);chup('co2',cum[1]);chup('co3',cum[2])
+    # cửa sổ tối bớt
+    nha_=[o for o in bpy.data.objects if o.type=='LIGHT' and o.parent];cu_=[o.data.energy for o in nha_]
+    for o in nha_:o.data.energy*=.45
+    chup('toi')
+    for o,e in zip(nha_,cu_):o.data.energy=e
+    # nền: bỏ đèn, đuôi, cỏ trước và tai bên phải; đầu thay bằng đầu cụt tai
+    tai=[o for q,o in TAI if q>0];DAU[0].hide_render=True
+    for o in tai:o.hide_render=True
+    moi=_ve([bez((-.86,2.02),((-.93,2.35),(-.95,2.75),(-.93,3.12)),(-.36,2.68),((-.15,2.75),(.15,2.75),(.36,2.68)),((.6,2.6),(.84,2.5),(.86,2.02)),((.74,1.42),(-.74,1.42),(-.86,2.02)))],-.3,K,t=.034)
+    chup('nen',None,set(DEN+DUOI+co));moi.hide_render=True;DAU[0].hide_render=False
+    for o in tai:o.hide_render=False
+    chup('tai',[DAU[0]]+tai)
+    truoc=set(bpy.data.objects)
+    for net in('nham','cuoi'):
+        net_mat(net);chup(net)
+        for o in bpy.data.objects:
+            if o not in truoc:o.hide_render=True
+        for o in MAT[0]+MAT[1]+MIENG:o.hide_render=False;o.name=o.name.replace('an-','')
+        vat[:]=[o for o in bpy.data.objects if o.type not in('CAMERA','LIGHT','EMPTY')]
+if NET=='lop':xuat_lop()
+else:bpy.ops.render.render(write_still=True)

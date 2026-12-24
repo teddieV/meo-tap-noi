@@ -80,6 +80,7 @@ Chữ thường phải đạt tương phản ít nhất 4.5:1. Chữ kem #FFF3DA
 - CSP hiện chỉ cho tài nguyên từ chính web, và chặn script lẫn thẻ style viết trong HTML. Bản mẫu có cả hai và tải font từ Google, nên đừng chép nguyên; tách CSS, JS ra file và dùng font trong `font/`.
 - Font, `nen.webp`, `meo.webp`, `van-giay.webp` thêm vào `FILES` trong `sw.js` và tăng số phiên bản cache.
 - Điện thoại chỉ tải `tall.webp`, máy tính chỉ tải `wide.webp`. Vì vậy không đưa hai ảnh này vào `FILES`; máy dùng ảnh nào thì lưu sẵn ảnh đó để xem khi mất mạng.
+- Trang chính chuyển động: `js/lang.js` đặt các lớp trong `hinh/dong/` lên ảnh tĩnh. Làm lại lớp: chạy `lang-giay.py` chế độ `wide lop` và `tall lop`, rồi `ghep-lop.py`. Đổi cảnh thì phải xuất lại lớp, nếu không sẽ lệch.
 - Không thêm thư viện.
 - `nguon/lang-giay.py` là mã dựng cảnh bằng Blender, chỉ dùng khi cần xuất hình mới. Không đưa vào web.
 
