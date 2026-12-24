@@ -14,7 +14,7 @@ import { loadLevels } from './bac.js';
 import { fromVietnamese } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
-const FORMS = new Set(['lướt', 'nhấn mạnh', 'trước nguyên âm']);
+const FORMS = new Set(['nói nhanh', 'nhấn mạnh', 'trước nguyên âm']);
 const keyOf = w => tokens(w).join(' ');
 const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
 const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';

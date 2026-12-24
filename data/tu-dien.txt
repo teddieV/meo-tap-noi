@@ -872,7 +872,7 @@ alumni	əˈlʌmnaɪ	n~học sinh; (nguyên) học sinh đại học
 alumnus	əˈlʌmnəs	n~học sinh; (nguyên) sinh viên đại học
 alveolar	ælˈviələr	a~túi phôi|a~ổ răng|a~như lỗ tổ ong
 always	ˈɔlweɪz	r~luôn luôn|r~luôn luôn, lúc nào cũng, bao giờ cũng, mãi mãi, hoài
-am	æm;əm~lướt	v~buổi sáng; trước buổi trưa
+am	æm;əm~nói nhanh	v~buổi sáng; trước buổi trưa
 amalgam	əˈmælgəm	n~hỗn hống|n~vật hỗn hợp (nghĩa đen) & (nghĩa bóng)
 amalgamated	əˈmælgəmeɪtɪd	a~đã hỗn hồng|a~đã pha trộn, đã trộn lẫn, đã hỗn hợp; đã hợp nhất
 amalgamation	əmælgəˈmeɪʃən	n~sự hỗn hồng hoá|n~sự pha trộn, sự trộn lẫn, sự hỗn hợp; sự hợp nhất
@@ -980,7 +980,7 @@ anchorage	ˈæŋkrɪdʒ	n~sự thả neo, sự bỏ neo, sự đạu|n~chỗ đ�
 anchored	ˈæŋkərd	a~đậu, tả neo|a~hình mỏ neo
 ancient	ˈeɪnʃənt	n~xưa, cổ|n~lá cờ, cờ hiệu; người cầm cờ hiệu|n~tác giả cổ điển
 ancillary	ˈænsəleri	a~phụ thuộc, lệ thuộc
-and	ænd;ənd~lướt	c~và|c~và, cùng, với|c~còn|c~là, thì|c~cộng
+and	ænd;ənd~nói nhanh	c~và|c~và, cùng, với|c~còn|c~là, thì|c~cộng
 android	ˈændrɔɪd	n~người máy, robot được thiết kế để trông và hoạt động giống như con người|n~một hệ điều hành trên các thiết bị di động như smartphone và máy tính bảng
 andromeda	ænˈdrɑmədə	n~chòm sao tiên nữ
 anecdotal	ænɪkˈdoʊtəl	a~chuyện vặt, (thuộc) giai thoại; có tính chất chuyện vặt, có tính chất giai thoại
@@ -1325,7 +1325,7 @@ archivist	ˈɑrkaɪvɪst	n~chuyên viên lưu trữ
 arctic	ˈɑrktɪk	a~giá rét, băng giá|a~bắc cực; (thuộc) phương bắc|n~ủng bao (ủng cao su bọc ngoài một đôi giày khác)|n~bắc cực
 ardent	ˈɑrdənt	a~cháy, nóng rực|a~hăng hái, sôi nổi, mãnh liệt, nồng nhiệt, nồng nàn, nồng cháy
 arduous	ˈɑrdʒuəs	a~khó khăn, gian khổ, gay go|a~hết sức mình, miệt mài, gắng gỏi|a~dốc khó trèo
-are	ɑr;ər~lướt	n~a (đơn vị diện tích ruộng đất, bằng 100m2)|v~ngôi 3 số nhiều thời hiện tại của be
+are	ɑr;ər~nói nhanh	n~a (đơn vị diện tích ruộng đất, bằng 100m2)|v~ngôi 3 số nhiều thời hiện tại của be
 area	ˈeriə	n~khu vực; diện tích|n~diện tích, bề mặt|n~vùng, khu vực|n~khoảng đất trống|n~sân trước nhà ở (có hàng rào cách vỉa hè đường)
 area chart	ˈeriə tʃɑrt	n~biểu đồ khu vực
 area expansion	ˈeriə ɪkˈspænʃən	n~sự nở diện tích
@@ -1423,7 +1423,7 @@ articulate	ɑrˈtɪkjələt~nói rõ ràng;ɑrˈtɪkjəleɪt~diễn đạt	a~có
 articulation	ɑrtɪkjəˈleɪʃən	n~khớp|n~sự nối bằng khớp; sự khớp lại với nhau|n~cách đọc rõ ràng; cách phát âm rõ ràng|n~phụ âm|n~trục bản lề
 artifact	ˈɑrtəfækt	n~sự giả tạo, giả tượng|n~đồ tạo tác (do người tiền sử tạo ra, để phân biệt với những đồ vật lấy sẵn trong thiên nhiên)
 artificial	ɑrtəˈfɪʃəl	a~nhân tạo|a~không tự nhiên, giả tạo; giả
-artificial intelligence	ɑrtəˈfɪʃəl ɪnˈtelədʒəns	n~trí tuệ nhân tạo
+artificial intelligence	ˌɑrtəfɪʃəl ɪnˈtelədʒəns	n~trí tuệ nhân tạo
 artificial language	ɑrtəˈfɪʃəl ˈlæŋgwɪdʒ	n~ngôn ngữ nhân tạo
 artificial line	ɑrtəˈfɪʃəl laɪn	n~đường dây giả, đường dây nhân tạo
 artificial satellite	ɑrtəˈfɪʃəl ˈsætəlaɪt	n~vệ tinh nhân tạo
@@ -1440,7 +1440,7 @@ arts	ɑrts	n~hệ thống điện tử kích hoạt gối hơi theo những thô
 artwork	ˈɑrtwərk	n~nguyên cảo; nguyên đồ; đồ trang sức; đồ nghệ thuật
 arty	ˈɑrti	a~làm ra vẻ nghệ sĩ; làm ra vẻ có mỹ thuật
 aryan	ˈɑriən	a~người A-ri-an
-as	æz;əz~lướt	p~như, với vai trò|c~khi; vì|c~lúc khi, trong khi mà; đúng lúc mà ((cũng) just as)|c~vì, bởi vì|c~để, cốt để|c~tuy rằng, dù rằng
+as	æz;əz~nói nhanh	p~như, với vai trò|c~khi; vì|c~lúc khi, trong khi mà; đúng lúc mà ((cũng) just as)|c~vì, bởi vì|c~để, cốt để|c~tuy rằng, dù rằng
 as a function of	æz ə ˈfʌŋkʃən əv	~là hàm của; theo
 As easy as ABC	æz ˈizi æz ˈeɪbisi	d~dễ như trở bàn tay, dễ như ăn kẹo
 As easy as pie	æz ˈizi æz paɪ	d~dễ như ăn bánh, dễ như trở bàn tay
@@ -1571,7 +1571,7 @@ asymmetrical	eɪsəˈmetrɪkəl	a~không đối xứng
 asymmetry	eɪˈsɪmətri	n~tính không đối xứng
 asymptomatic	eɪsɪmptəˈmætɪk	a~không có triệu chứng bị bệnh
 asynchronous	ˈeɪˈsɪŋkrənəs	a~không đồng thời|a~không đồng bộ, bất đồng bộ|a~không đồng bộ: để trình khách tiếp tục xử lý trong khi trình chủ đang xử lý một yêu cầu hay tin nhắn
-at	æt;ət~lướt	p~ở, tại; lúc|n~ở tại (chỉ vị trí)|n~vào, vào lúc, vào hồi (chỉ thời gian)|n~đang, đang lúc|n~vào, nhắm vào, về phía
+at	æt;ət~nói nhanh	p~ở, tại; lúc|n~ở tại (chỉ vị trí)|n~vào, vào lúc, vào hồi (chỉ thời gian)|n~đang, đang lúc|n~vào, nhắm vào, về phía
 At best	æt best	d~tốt nhất là, cùng lắm là
 at constant pressure	æt ˈkɑnstənt ˈpreʃər	~ở áp suất không đổi
 at constant temperature	æt ˈkɑnstənt ˈtemprətʃər	~ở nhiệt độ không đổi
@@ -1912,7 +1912,7 @@ back resistance	bæk rɪˈzɪstəns	n~điện trở ngược
 back stroke	bæk stroʊk	n~chuyển động lùi
 Back to square one	bæk tə skwer wʌn	d~trở lại điểm xuất phát, làm lại từ đầu
 Back to the drawing board	bæk tə ðə drɔɪŋ bɔrd	d~bắt đầu lại từ đầu, vạch lại kế hoạch mới
-back up	bæk ʌp	v~sao lưu dữ liệu|v~ủng hộ; hỗ trợ|v~lùi xe
+back up	ˌbæk ˈʌp	v~sao lưu dữ liệu|v~ủng hộ; hỗ trợ|v~lùi xe
 back-action	bæk ˈækʃən	n~phản tác dụng, tác dụng ngược
 back-blocks	bæk blɑks	n~đất hoang vu (ở sâu trong lục địa) (Uc)
 back-breaking	bæk ˈbreɪkɪŋ	a~phải làm cật lực, làm sụm lưng (công việc...)
@@ -3127,7 +3127,7 @@ break the circuit	breɪk ðə ˈsɜrkət	v~ngắt mạch
 Break the ice	breɪk ðə aɪs	d~phá vỡ bầu không khí ngượng ngùng; làm quen, mở lời
 Break the news	breɪk ðə njuz	d~báo tin (thường là tin xấu hoặc quan trọng)
 break through	breɪk θru	v~vượt qua một rào cản
-break up	breɪk ʌp	v~vỡ thành nhiều mảnh|v~bắt đầu kỳ nghỉ lễ (trường học)|v~chia tay, chấm dứt mối quan hệ|v~bị mất tín hiệu (điện thoại)
+break up	ˌbreɪk ˈʌp	v~vỡ thành nhiều mảnh|v~bắt đầu kỳ nghỉ lễ (trường học)|v~chia tay, chấm dứt mối quan hệ|v~bị mất tín hiệu (điện thoại)
 break-dancing	breɪk ˈdænsɪŋ	n~kiểu khiêu vũ cuồng nhiệt của người Mỹ da đen
 break-even analysis	breɪk ˈivɪn əˈnæləsəs	n~phân tích điểm hoà vốn
 break-even level of income	breɪk ˈivɪn ˈlevəl əv ˈɪnkəm	n~mức hoà vốn của thu nhập
@@ -3229,9 +3229,9 @@ bring round	brɪŋ raʊnd	v~làm ai đó tỉnh lại
 bring to an end	brɪŋ tə ən end	v~kết thúc, chấm dứt cái gì
 bring to light	brɪŋ tə laɪt	d~đưa ra ánh sáng, phơi bày sự thật bị che giấu
 bring to rest	brɪŋ tə rest	v~làm dừng lại
-bring up	brɪŋ ʌp	v~đề cập đến|v~nuôi dưỡng|v~bị buộc tội chính thức
-Bring up	brɪŋ ʌp	d~nuôi nấng (trẻ em); đề cập, gợi lên (một chủ đề)
-bring Up	brɪŋ ʌp	v~đề cập đến|v~nuôi dưỡng|v~bị buộc tội chính thức
+bring up	ˌbrɪŋ ˈʌp	v~đề cập đến|v~nuôi dưỡng|v~bị buộc tội chính thức
+Bring up	ˌbrɪŋ ˈʌp	d~nuôi nấng (trẻ em); đề cập, gợi lên (một chủ đề)
+bring Up	ˌbrɪŋ ˈʌp	v~đề cập đến|v~nuôi dưỡng|v~bị buộc tội chính thức
 bringing up a family	ˈbrɪŋɪŋ ʌp ə ˈfæməli	d~nuôi nấng một gia đình, nuôi dạy con cái
 brink	brɪŋk	n~bờ miệng (vực)
 brisk	brɪsk	a~nhanh, nhanh nhẩu, nhanh nhẹn; lanh lợi|a~hoạt động, phát đạt|a~nổi bọt lóng lánh (rượu sâm banh); sủi bọt (bia)|a~trong lành, mát mẻ (không khí)|a~lồng lộng (gió)|v~làm hoạt động lên, làm sôi nổi lên, làm phấn khởi lên, làm vui lên|v~to brisk up phấn khởi lên, vui lên
@@ -3282,7 +3282,7 @@ brown	braʊn	a~màu nâu|v~nhuộm nâu; quệt nâu, sơn nâu|v~rán vàng (th
 brownie	ˈbraʊni	n~ma thiện, phúc thần|n~chim non (nữ hướng đạo từ 8 đến 11 tuổi)|n~máy ảnh nhỏ|n~bánh sôcôla có hình vuông hay thỏi, có thể dai hay mềm, có thể có hạt nhân, đường, nhân sôcôla
 browning	ˈbraʊnɪŋ	n~súng braoninh
 brownish	ˈbraʊnɪʃ	n~hơi nâu, nâu nâu
-browse	braʊz	v~cho (súc vật) gặm (cành non, chồi non)|v~duyệt, điều hướng|v~gặm (cành non, chồi non)|v~đọc lướt qua, xem lướt qua, đọc bỏ quãng (một cuốn sách)|n~cành non, chồi non|n~sự gặm (cành non, chồi non)
+browse	braʊz	v~cho (súc vật) gặm (cành non, chồi non)|v~duyệt, điều hướng|v~gặm (cành non, chồi non)|v~đọc nhanh qua, xem lướt qua, đọc bỏ quãng (một cuốn sách)|n~cành non, chồi non|n~sự gặm (cành non, chồi non)
 browser	ˈbraʊzər	n~người kiểm tra hàng hóa để bán nhưng không mua gì|n~trình duyệt web
 bruh	brʌ	i~thể hiện sự ngạc nhiên hoặc bất ngờ|i~bày tỏ cảm xúc một cái gì đó ngớ ngẩn khác thường, không thích hợp để nghĩ đến hoặc đề xuất làm|i~thể hiện sự thất vọng|n~khỉ Rêzut|n~dạng thay thế của bro
 bruise	bruz	v~làm thâm tím (mình mẩy); làm cho thâm lại (hoa quả)|v~làm méo mó (đồ đồng...); làm sứt sẹo (gỗ)|v~tán, giã (vật gì)|v~thâm tím lại; thâm lại|n~vết thâm tím (trên người), vết thâm (trên hoa quả)
@@ -3460,7 +3460,7 @@ burp	bɜrp	n~sự ợ|v~bur
 burr	bɜr	n~bur|n~quầng (mặt trăng...)|n~gờ sắc, gờ ráp (mảnh kim loại, tờ giấy)|n~đá mài, đá làm cối xay|n~tiếng vù vù (bánh xe, máy...)|n~sự phát âm r trong cổ|v~phát âm r trong cổ|v~nói nghe khó (vì phát âm không rõ), nói không rõ
 burrow	ˈbɜroʊ	v~đào, đào, bới|v~tìm tòi, tra cứu, điều tra|v~đi mất hút|n~hang (cầy, thỏ)
 burst	bɜrst	n~sự nổ tung, sự vỡ tung; tiếng nổ (bom)|n~sự gắng lên, sự dấn lên, sự nỗ lực lên|n~sự bật lên, sự nổ ra, sự bùng lên|n~sự xuất hiện đột ngột|n~sự phi nước đại (ngựa)|n~sự chè chén say sưa|v~nổ, nổ tung (bom, đạn...); vỡ (mụn nhọt); nổ, vỡ (bong bóng); vỡ, vỡ tung ra (để); nhú, nở (lá, nụ hoa)|v~đầy ních, tràn đầy|v~nóng lòng háo hức
-burst duration	bɜrst ˈdʊˈreɪʃən	n~thời khoảng chớp màu (xung)
+burst duration	bɜrst dʊˈreɪʃən	n~thời khoảng chớp màu (xung)
 burst into	bɜrst ˈɪntu	v~đột nhiên bốc cháy|v~bật (cười, khóc)
 burst signal	bɜrst ˈsɪgnəl	n~tín hiệu chớp (mầu)
 burst-up	bɜrst ʌp	n~sự suy sụp
@@ -3500,7 +3500,7 @@ busy line	ˈbɪzi laɪn	n~đường dây bận
 busy signal	ˈbɪzi ˈsɪgnəl	n~tín hiệu báo bận
 busy testing	ˈbɪzi ˈtestɪŋ	n~thử bận, thử chiếm dây [ĐL]
 busy tone	ˈbɪzi toʊn	n~âm hiệu bận
-but	bʌt;bət~lướt	c~nhưng|c~nhưng, nhưng mà|c~nếu không; không còn cách nào khác|c~mà lại không|r~chỉ, chỉ là, chỉ mới
+but	bʌt;bət~nói nhanh	c~nhưng|c~nhưng, nhưng mà|c~nếu không; không còn cách nào khác|c~mà lại không|r~chỉ, chỉ là, chỉ mới
 butch	bʊtʃ	a~có tính cách như đàn ông, nam tính trội hơn nữ tính
 butcher	ˈbʊtʃər	n~người hàng thịt; đồ tể|n~kẻ hung bạo, kẻ hay tàn sát|n~người bán hàng kẹo, hoa quả, thuốc lá... trên xe lửa|n~mồi giả để câu cá hồi|v~giết, mổ (lợn, bò...)|v~giết chóc tàn sát|v~làm sai lạc, làm hỏng (một đoạn văn, một bản nhạc khi đọc, khi in, khi trình diễn|v~mạt sát
 butler	ˈbʌtlər	n~quản gia|n~người hầu (giữ hầm rượu, bát đĩa, cốc chén)
@@ -3669,7 +3669,7 @@ calling rate	ˈkɔlɪŋ reɪt	n~suất gọi
 callous	ˈkæləs	a~thành chai; có chai (ở tay, chân)|a~nhẫn tâm
 calm	kɑm	a~bình tĩnh|a~êm đềm, lặng gió (thời tiết); lặng, không nổi sóng (biển)|a~bình tĩnh, điềm tĩnh|a~trơ tráo, vô liêm sỉ, không biết xấu hổ|n~sự yên lặng, sự êm ả
 Calm before the storm	kɑm bɪˈfɔr ðə stɔrm	d~sự bình yên trước cơn bão
-calm down	kɑm daʊn	v~bình tĩnh lại
+calm down	ˌkɑm ˈdaʊn	v~bình tĩnh lại
 Calm someone down	kɑm ˈsʌmwən daʊn	d~làm ai đó bình tĩnh lại
 calmly	ˈkɑmli	r~yên lặng, êm ả, êm đềm|r~bình tĩnh, điềm tĩnh
 calmness	ˈkɑmnəs	n~sự yên lặng, sự bình tĩnh, sự điềm tĩnh
@@ -3704,7 +3704,7 @@ camper	ˈkæmpər	n~người cắm trại
 camping	ˈkæmpɪŋ	n~sự cắm trại
 campsite	ˈkæmpsaɪt	n~địa điểm cắm trại
 campus	ˈkæmpəs	n~khu sân bãi (của các trường trung học, đại học), khuôn viên trường|n~khu trường sở, khuôn viên trường
-can	kæn;kən~lướt	v~có thể|v~đóng hộp (thịt, cá, quả...)|v~ghi vào băng ghi âm, thu vào đĩa (bản nhạc)|v~đuổi ra khỏi trường (học sinh); đuổi ra, thải ra|v~chấm dứt, chặn lại, ngăn lại
+can	kæn;kən~nói nhanh	v~có thể|v~đóng hộp (thịt, cá, quả...)|v~ghi vào băng ghi âm, thu vào đĩa (bản nhạc)|v~đuổi ra khỏi trường (học sinh); đuổi ra, thải ra|v~chấm dứt, chặn lại, ngăn lại
 can't	kænt	~viết gọn của cannot
 Canada	ˈkænədə	n~nước Canada|n~quốc gia nằm ở cực bắc của Bắc Mỹ|n~họ người
 canadian	kəˈneɪdiən	a~ca-na-đa|n~người Ca-na-đa
@@ -3782,7 +3782,7 @@ capital asset	ˈkæpətəl ˈæset	n~tài sản vốn
 capital equipment	ˈkæpətəl ɪˈkwɪpmənt	n~thiết bị sản xuất, thiết bị vốn
 capital gain	ˈkæpətəl geɪn	n~khoản lãi vốn
 capital intensity	ˈkæpətəl ɪnˈtensəti	n~cường độ vốn
-capital letter	ˈkæpətəl ˈletər	n~chữ hoa
+capital letter	ˌkæpətəl ˈletər	n~chữ hoa
 capital loss	ˈkæpətəl lɔs	n~khoản lỗ vốn
 capital market	ˈkæpətəl ˈmɑrkɪt	n~thị trường vốn
 capital stock	ˈkæpətəl stɑk	n~dung lượng vốn
@@ -3927,7 +3927,7 @@ carry off	ˈkæri ɔf	v~giành chiến thắng, thành công|v~chết vì bệnh
 carry on	ˈkæri ɑn	v~tiếp tục|v~cư xử tệ
 carry on with	ˈkæri ɑn wɪð	v~ngoại tình
 carry operation	ˈkæri ɑpərˈeɪʃən	n~phép toán mang sang
-carry out	ˈkæri aʊt	v~thực hiện (nhiệm vụ...)|v~thi hành|v~đáp ứng (lòng mong muốn, mục đích)|v~thực hiện|v~mua đồ ăn mang về
+carry out	ˌkæri ˈaʊt	v~thực hiện (nhiệm vụ...)|v~thi hành|v~đáp ứng (lòng mong muốn, mục đích)|v~thực hiện|v~mua đồ ăn mang về
 carry over	ˈkæri ˈoʊvər	n~nhớ, mang sang|v~kéo dài quá thời gian
 Carry the ball	ˈkæri ðə bɔl	d~chịu trách nhiệm chính, gánh vác công việc
 carry through	ˈkæri θru	v~hoàn thành xuất sắc
@@ -4384,7 +4384,7 @@ check bit	tʃek bɪt	n~bit kiểm
 check by	tʃek baɪ	v~ghé qua kiểm tra
 check character	tʃek ˈkerɪktər	n~ký tự kiểm
 check code	tʃek koʊd	n~mã kiểm
-check in	tʃek ɪn	v~nhận phòng
+check in	ˌtʃek ˈɪn	v~nhận phòng
 check into	tʃek ˈɪntu	v~nhận phòng
 check off	tʃek ɔf	n~trừ công đoàn phí trực tiếp|v~đánh dấu đã làm xong
 check out	tʃek aʊt	v~trả phòng|v~chết|v~kiểm tra thông tin
@@ -5295,7 +5295,7 @@ come to rest	kʌm tə rest	v~dừng lại
 come to terms with	kʌm tə tɜrmz wɪð	d~chấp nhận, đành lòng làm quen với một sự thật đau buồn
 come up	kʌm ʌp	v~xuất hiện|v~mọc (mặt trời)
 come up against	kʌm ʌp əˈgenst	v~gặp phải các vấn đề hoặc khó khăn
-come up with	kʌm ʌp wɪð	v~nghĩ ra giải pháp, viện cớ, v.v
+come up with	ˌkʌm ˈʌp wɪð	v~nghĩ ra giải pháp, viện cớ, v.v
 come upon	kʌm əˈpɑn	v~tình cờ tìm thấy
 come-about	kʌm əˈbaʊt	n~sự xoay chuyển bất ngờ (của sự việc)
 come-back	kʌm bæk	n~sự quay lại, sự trở lại (địa vị, quyền lợi...)|n~sự hồi tỉnh lại|n~(từ lóng) sự cãi lại, sự phản đối lại|n~lời đáp lại sắc sảo|n~(từ lóng) lý do để kêu ca
@@ -6276,7 +6276,7 @@ Couch potato	kaʊtʃ pəˈteɪtoʊ	d~người lười biếng suốt ngày dán 
 couch-grass	kaʊtʃ græs	n~cỏ băng
 cougar	ˈkugər	n~loài báo cuga, báo sư tử (Mỹ)
 cough	kɑf	n~chứng ho; sự ho; tiếng ho|v~ho
-could	kʊd;kəd~lướt	v~có thể (quá khứ của can, hoặc hỏi lịch sự)|v~đóng hộp (thịt, cá, quả...)|v~ghi vào băng ghi âm, thu vào đĩa (bản nhạc)|v~đuổi ra khỏi trường (học sinh); đuổi ra, thải ra|v~(từ lóng) chấm dứt, chặn lại, ngăn lại
+could	kʊd;kəd~nói nhanh	v~có thể (quá khứ của can, hoặc hỏi lịch sự)|v~đóng hộp (thịt, cá, quả...)|v~ghi vào băng ghi âm, thu vào đĩa (bản nhạc)|v~đuổi ra khỏi trường (học sinh); đuổi ra, thải ra|v~(từ lóng) chấm dứt, chặn lại, ngăn lại
 could do with	kʊd du wɪð	v~cần hoặc muốn thứ gì đó
 couldn't	ˈkʊdən	~viết gọn của could not
 Couldn't care less	ˈkʊdən ker les	d~hoàn toàn không quan tâm, không mảy may bận tâm
@@ -7215,7 +7215,7 @@ deaf-aid	def eɪd	n~cái máy nghe (của người nặng tai)
 deafening	ˈdefnɪŋ	a~làm điếc; làm inh tai, làm chói tai
 deafness	ˈdefnəs	n~tật điếc
 deal	dil	n~thỏa thuận; món hời|v~giải quyết, xử lý (deal with)|v~phân phát, phân phối|v~chia (bài)|v~ban cho|v~giáng cho, nện cho (một cú đòn...)
-deal with	dil wɪð	v~đối phó, xử lý, giải quyết vấn đề
+deal with	ˈdil wɪð	v~đối phó, xử lý, giải quyết vấn đề
 dealer	ˈdilər	n~người buôn bán|n~người chia bài|n~người đối xử, người ăn ở, người xử sự
 dealing	ˈdilɪŋ	n~sự chia, sự phân phát|n~sự buôn bán; (số nhiều) sự giao dịch buôn bán|n~thái độ đối xử, cách đối xử, cách xử sự, cách cư xử|n~quan hệ, sự giao thiệp|n~sự thông đồng; việc làm ám muội
 dean	din	n~chủ nhiệm khoa (trường đại học)|n~trưởng tu viện; linh mục địa phận|n~người cao tuổi nhất (trong nghị viện)|n~thung lũng sâu và hẹp (đặc biệt ở trong tên địa điểm) ((cũng) dene)
@@ -8259,7 +8259,7 @@ dizziness	ˈdɪzinəs	n~sự hoa mắt, sự choáng váng, sự chóng mặt
 dizzy	ˈdɪzi	a~hoa mắt, choáng váng, chóng mặt; làm hoa mắt, làm choáng váng, làm chóng mặt|a~cao ngất (làm chóng mặt...)|a~quay tít, xoáy cuộn (làm chóng mặt)|v~làm hoa mắt, làm chóng mặt
 dj	ˈdiˈdʒeɪ	~áo vét đi ăn tối (dinner- jacket)|~người giới thiệu các ca khúc trên radio (disk-jockey)
 dna	ˌdi en ˈeɪ	~cấu tử cơ bản của tế bào di truyền (acid deoxyribonucleic)|n~phân tử mang thông tin di truyền mã hóa, xem ADN
-do	du;də~lướt	v~làm|v~làm, thực hiện|v~làm, làm cho, gây cho|v~làm, học (bài...); giải (bài toán); dịch|v~làm xong, xong, hết
+do	du;də~nói nhanh	v~làm|v~làm, thực hiện|v~làm, làm cho, gây cho|v~làm, học (bài...); giải (bài toán); dịch|v~làm xong, xong, hết
 Do a number on something	du ə ˈnʌmbər ɑn ˈsʌmθɪŋ	d~gây tổn hại nghiêm trọng, tàn phá
 do away with	du əˈweɪ wɪð	v~bãi bỏ, loại bỏ
 do in	du ɪn	v~giết
@@ -8299,7 +8299,7 @@ dodger	ˈdɑdʒər	n~người chạy lắt léo; người né tránh; người l
 dodgy	ˈdɒdʒi	a~tinh ranh, láu cá, lắm mưu; khéo lẩn tránh, khéo thoái thác
 dodo	ˈdoʊdoʊ	n~chim cưu (thuộc bộ bồ câu, nay đã tuyệt chủng)
 doe	doʊ	n~hươu cái, hoãng cái; nai cái|n~thỏ cái; thỏ rừng cái
-does	dʌz;dəz~lướt	v~chỉ hành động làm gì việc gì đó
+does	dʌz;dəz~nói nhanh	v~chỉ hành động làm gì việc gì đó
 doesn't	ˈdʌzən	~viết gọn của does not
 Doesn't hold water	ˈdʌzən hoʊld ˈwɔtər	d~không đáng tin, vô lý
 Doesn't know beans about it	ˈdʌzən noʊ binz əˈbaʊt ɪt	d~không biết tí gì về chuyện đó, mù tịt
@@ -8739,7 +8739,7 @@ Drop by	drɑp baɪ	d~ghé ngang qua, tạt qua thăm
 drop by	drɑp baɪ	v~ghé thăm chốc lát|d~ghé ngang qua, tạt qua (thăm viếng ngắn)
 drop in	drɑp ɪn	v~tiện đường ghé thăm
 drop off	drɑp ɔf	v~đưa ai/cái gì đến một nơi rồi để đó|v~ngủ gật|v~giảm số lượng
-drop out	drɑp aʊt	v~bỏ học
+drop out	ˌdrɑp ˈaʊt	v~bỏ học
 drop out of school	drɑp aʊt əv skul	d~bỏ học giữa chừng
 drop over	drɑp ˈoʊvər	v~tạt qua chơi
 drop round	drɑp raʊnd	v~tạt ngang thăm ai đó|v~giao đồ
@@ -8872,8 +8872,8 @@ duplicate	ˈdupləkət~bản sao;ˈdupləkeɪt~sao lại	n~bản sao|n~vật tr�
 duplication	djupləˈkeɪʃən	n~sự sao lại, sự sao lục, sự làm thành hai bản|n~sự gấp đôi, sự nhân đôi
 durability	dərəˈbɪlɪti	n~tính bền, tính lâu bền
 durable	ˈdʊrəbəl	a~bền, lâu bền
-duration	ˈdʊˈreɪʃən	n~thời gian, khoảng thời gian (tồn tại của một sự việc)
-duration of unemployment	ˈdʊˈreɪʃən əv ənɪmˈplɔɪmənt	n~thời gian thất nghiệp
+duration	dʊˈreɪʃən	n~thời gian, khoảng thời gian (tồn tại của một sự việc)
+duration of unemployment	dʊˈreɪʃən əv ənɪmˈplɔɪmənt	n~thời gian thất nghiệp
 duress	ˈdʊres	n~sự câu thúc, sự cầm tù|n~sự cưỡng ép, sự ép buộc
 during	ˈdjʊrɪŋ	p~trong suốt, trong lúc|p~trải qua, trong lúc, trong thời gian
 dusk	dʌsk	n~bóng tối|n~lúc chạng vạng, lúc tối nhá nhem|a~tối mờ mờ|a~tối màu|v~tối lại, mờ tối lại; trông tối, trông mờ tối|v~làm tối, làm mờ tối
@@ -9057,7 +9057,7 @@ eat like a bird	it laɪk ə bɜrd	d~ăn nhỏ nhẻ, ăn ít như mèo
 eat like a horse	it laɪk ə hɔrs	d~ăn thùng bất chiêng, ăn rất khỏe
 eat one's hat	it wʌnz hæt	d~chắc chắn không xảy ra (nếu xảy ra thì tôi đi đầu xuống đất)
 eat one's heart out	it wʌnz hɑrt aʊt	d~ghen tị đi nha, cứ thèm thuồng đi
-eat out	it aʊt	v~đi ăn hàng
+eat out	ˌit ˈaʊt	v~đi ăn hàng
 eat up	it ʌp	v~ăn sạch, ăn hết|v~ngốn (xăng, tài nguyên)|v~ngốn mất thứ bạn không muốn bị
 eaten	ˈitən	v~ăn; (từ Mỹ, nghĩa Mỹ) ăn cơm|v~ăn mòn, ăn thủng, làm hỏng|v~nấu cơm (cho ai)
 eater	ˈitər	n~người ăn|n~quả ăn tươi
@@ -9482,7 +9482,7 @@ encyclopaedia	ɪnsaɪkləˈpidiə	n~bộ sách bách khoa|n~sách giáo khoa v�
 encyclopedia	ɪnsaɪkləˈpidiə	n~bộ sách bách khoa|n~sách giáo khoa về kiến thức chung
 end	end	v~kết thúc|n~phần cuối, kết thúc|n~sự kết thúc|n~đầu, đuôi, đoạn cuối, cuối cùng|n~giới hạn|v~kết liễu
 end in	end ɪn	v~kết thúc theo một cách nào đó
-end up	end ʌp	v~trở thành hoặc làm việc gì đó ngoài dự kiến
+end up	ˌend ˈʌp	v~trở thành hoặc làm việc gì đó ngoài dự kiến
 end up with	end ʌp wɪð	v~nhận được kết quả của việc gì đó
 end-all	end ɔl	n~sự kết thúc|n~điều kết thúc, điều chấm dứt (mọi sự việc)
 end-around carry	end əˈraʊnd ˈkæri	n~số nhớ tuần hoàn = cyclic carry
@@ -10129,7 +10129,7 @@ extant	ˈekstənt	a~hiện có, hiện còn
 extend	ɪkˈstend	v~duỗi thẳng (tay, chân...); đưa ra, giơ ra|v~kéo dài (thời hạn...), gia hạn, mở rộng|v~dàn rộng ra (quân đội)|v~(từ lóng) làm việc dốc hết|v~dành cho (sự đón tiếp...); gửi tới (lời chúc...)|v~đánh giá (tài sản) (để tịch thu); tịch thu (tài sản, vì nợ)
 extended	ɪkˈstendɪd	a~mở rộng
 extended code set	ɪkˈstendɪd koʊd set	n~bộ mã nối dài
-extended family	ɪkˈstendɪd ˈfæməli	d~đại gia đình (bao gồm ông bà, cô dì chú bác, anh em họ)
+extended family	ɪkˌstendɪd ˈfæməli	d~đại gia đình (bao gồm ông bà, cô dì chú bác, anh em họ)
 extended memory	ɪkˈstendɪd ˈmeməri	n~bộ nhớ nối dài
 extension	ɪkˈstenʃən	n~sự duỗi thẳng ra; sự đưa ra|n~sự kéo dài ra, sự gia hạn; sự mở rộng|n~phần kéo dài, phần mở rộng, phần nối thêm (vào nhà, vào dây nói...)|n~sự dàn rộng ra|n~(từ lóng) sự làm dốc hết sức|n~sự dành cho (sự đón tiếp nồng nhiệt...); sự gửi tới (lời chúc tụng...)
 extension line	ɪkˈstenʃən laɪn	n~dây nối dài
@@ -10887,7 +10887,7 @@ financier	faɪnænˈsɪr	v~đuốm nhoét lạu chùi phuyễn ngoại động t
 finch	fɪntʃ	n~chim họ sẻ
 find	faɪnd	v~tìm thấy|v~tìm, tìm thấy, tìm ra, bắt được|v~nhận, nhận được, được|v~thấy, nhận thấy, xét thấy|v~thấy có (thời gian, can đảm...)
 Find fault with	faɪnd fɔlt wɪð	d~bắt bẻ, bới lông tìm vết, chê bai
-find out	faɪnd aʊt	v~phát hiện ra, tìm ra
+find out	ˌfaɪnd ˈaʊt	v~phát hiện ra, tìm ra
 Find your feet	faɪnd jɔr fit	d~trở nên tự tin, quen thuộc với môi trường mới
 finder	ˈfaɪndər	n~người tìm ra, người tìm thấy|n~bộ tìm
 finding	ˈfaɪndɪŋ	n~phát hiện, kết quả nghiên cứu|n~sự tìm ra, sự khám phá; sự phát hiện; sự phát minh|n~vật tìm thấy; điều khám phá, tài liệu phát hiện; vật bắt được|n~sự tuyên án|n~đồ nghề và nguyên liệu của thợ thủ công
@@ -11311,7 +11311,7 @@ flee	fli	v~chạy trốn, bỏ chạy; lẩn trốn|v~biến mất; qua đi, tr�
 fleece	flis	n~bộ lông (cừu...); mớ lông cừu (cắt ở một con)|n~mớ tóc xù, mớ tóc xoắn bồng (như lông cừu)|n~cụm xốp nhẹ, bông|n~tuyết|v~phủ (một lớp như bộ lông cừu)|v~lừa đảo|v~cắt (lông cừu)
 fleet	flit	n~đội tàu, hạm đội|n~đội máy bay, phi đội|n~đoàn tàu, đoàn xe (của ai)|n~vịnh nhỏ|a~nhanh, mau, mau chóng, nhanh chóng|a~nông cạn|v~biến, lướt qua, lướt nhanh|v~bay nhanh|r~nông
 fleet-footed	flit ˈfʊtɪd	a~chạy nhanh; nhanh chân
-fleeting	ˈflitɪŋ	a~lướt nhanh, thoáng qua; phù du
+fleeting	ˈflitɪŋ	a~nói nhanh nhanh, thoáng qua; phù du
 flesh	fleʃ	v~kích thích (chó săn)|v~làm cho hăng máu|v~tập cho quen cảnh đổ máu|v~đâm (gươm...) vào thịt|v~vỗ béo, nuôi béo; làm cho có da có thịt|v~nạo thịt (ở miếng da để thuộc)|n~thịt|n~thịt, cùi (quả)|n~sự mập, sự béo
 Flesh and blood	fleʃ ənd blʌd	d~máu mủ ruột thịt, người nhà
 flesh out	fleʃ aʊt	v~thêm chi tiết hoặc thông tin
@@ -11647,7 +11647,7 @@ footprint	ˈfʊtprɪnt	n~dấu chân, vết chân
 footwear	ˈfʊtwer	n~giày dép
 footwork	ˈfʊtwərk	n~động tác chân (trong các môn quyền Anh, bóng đá, bóng bàn...)
 footy	ˈfʊti	a~không có giá trị; tồi tàn; không đáng đếm xỉa
-for	fɔr;fər~lướt	p~cho; trong (khoảng thời gian)|p~thay cho, thế cho, đại diện cho|p~ủng hộ, về phe, về phía|p~để, với mục đích là|p~để lấy, để được
+for	fɔr;fər~nói nhanh	p~cho; trong (khoảng thời gian)|p~thay cho, thế cho, đại diện cho|p~ủng hộ, về phe, về phía|p~để, với mục đích là|p~để lấy, để được
 For crying out loud	fər kraɪɪŋ aʊt laʊd	d~bực mình quá đi mất, thật là bực bội!
 For goodness' sake		d~trời đất ơi, lạy Chúa tôi (thể hiện sự mất kiên nhẫn)
 For the birds	fər ðə bɜrdz	d~vô nghĩa, vớ vẩn, nhảm nhí
@@ -12058,7 +12058,7 @@ frog	frɑg	n~con ếch, con nhái, con ngoé|n~đế guốc (chân ngựa)|n~qua
 frog-fish	frɑg fɪʃ	n~cá vây chân
 frog-march	frɑg mɑrtʃ	n~cách khiêng ếch (khiêng người tù nằm úp, bốn người cầm bốn chân tay)
 frog-spawn	frɑg spɔn	a~trứng ếch|a~tảo trứng ếch
-from	frʌm;frəm~lướt	p~từ|p~dựa vào, theo, do từ, xuất phát từ|p~khỏi, đừng; tách khỏi, rời xa, cách|p~vì, do, do bởi|p~với
+from	frʌm;frəm~nói nhanh	p~từ|p~dựa vào, theo, do từ, xuất phát từ|p~khỏi, đừng; tách khỏi, rời xa, cách|p~vì, do, do bởi|p~với
 From day one	frʌm deɪ wʌn	d~ngay từ ngày đầu tiên, từ thuở ban đầu
 From the get-go	frʌm ðə get goʊ	d~ngay từ đầu
 From the word go	frʌm ðə wɜrd goʊ	d~ngay từ lúc bắt đầu
@@ -12690,7 +12690,7 @@ get it on	get ɪt ɑn	v~trở nên hứng thú hoặc phấn khích|v~quan hệ 
 get it on with	get ɪt ɑn wɪð	v~quan hệ tình dục với ai
 get it together	get ɪt təˈgeðər	v~sắp xếp cuộc sống vào guồng, chấn chỉnh lại bản thân|v~bắt đầu một mối quan hệ
 get it up	get ɪt ʌp	v~bị kích thích (ở nam giới)
-get off	get ɔf	v~trốn được hình phạt|v~xuống xe buýt, tàu, v.v|v~tan làm|v~bắt đầu hành trình, khởi hành|v~dỗ cho trẻ ngủ|v~đạt cực khoái, quan hệ tình dục
+get off	ˌget ˈɔf	v~trốn được hình phạt|v~xuống xe buýt, tàu, v.v|v~tan làm|v~bắt đầu hành trình, khởi hành|v~dỗ cho trẻ ngủ|v~đạt cực khoái, quan hệ tình dục
 get off it	get ɔf ɪt	v~không tin, nói ai đó sai (Bớt xạo đi/Thôi đi)
 get off on	get ɔf ɑn	v~thỏa mãn nhờ dùng thuốc/ma túy|v~cảm thấy phấn khích vì điều gì
 Get off on the wrong foot	get ɔf ɑn ðə rɔŋ fʊt	d~khởi đầu không suôn sẻ; mất lòng từ đầu
@@ -12713,7 +12713,7 @@ Get out of hand	get aʊt əv hænd	d~vượt tầm kiểm soát; mất kiểm so
 get over	get ˈoʊvər	v~bình phục, vượt qua, cảm thấy tốt hơn|v~giải quyết, tìm ra giải pháp|v~truyền đạt, làm cho người khác hiểu|v~vô cùng ngạc nhiên về một sự thật|v~băng qua, sang bờ bên kia|v~đến một nơi nào đó
 Get over it	get ˈoʊvər ɪt	d~vượt qua; quên đi để bước tiếp
 get over with	get ˈoʊvər wɪð	v~làm xong việc không vừa ý để không phải trì hoãn thêm
-Get rid of	get rɪd əv	d~loại bỏ, vứt bỏ, tống khứ
+Get rid of	ˌget ˈrɪd əv	d~loại bỏ, vứt bỏ, tống khứ
 get round	get raʊnd	v~được biết đến rộng rãi (tin tức, lời đồn)|v~tìm ra giải pháp
 Get something off one's chest	get ˈsʌmθɪŋ ɔf wʌnz tʃest	d~nói ra cho nhẹ lòng; trút bầu tâm sự
 Get something out of one's system	get ˈsʌmθɪŋ aʊt əv wʌnz ˈsɪstəm	d~thỏa mãn mong muốn; xả hết bực tức/cảm xúc
@@ -12840,7 +12840,7 @@ Give someone the cold shoulder	gɪv ˈsʌmwən ðə koʊld ˈʃoʊldər	d~tỏ t
 Give someone the heads-up	gɪv ˈsʌmwən ðə hedz ʌp	d~báo trước, cảnh báo trước
 Give someone the slip	gɪv ˈsʌmwən ðə slɪp	d~trốn thoát, cắt đuôi ai đó đang bám theo mình
 give thought to	gɪv θɔt tə	v~suy ngẫm, dành suy nghĩ cân nhắc về điều gì
-give up	gɪv ʌp	v~từ bỏ một thói quen|v~cắt đứt quan hệ|v~ngừng làm việc gì|v~bỏ cuộc, đầu hàng|v~dành thời gian, hy sinh cho việc gì|v~nhường chỗ
+give up	ˌgɪv ˈʌp	v~từ bỏ một thói quen|v~cắt đứt quan hệ|v~ngừng làm việc gì|v~bỏ cuộc, đầu hàng|v~dành thời gian, hy sinh cho việc gì|v~nhường chỗ
 give up on	gɪv ʌp ɑn	v~mất niềm tin vào ai/cái gì|v~hết hy vọng
 give up to	gɪv ʌp tə	v~tố giác cho nhà chức trách
 give way	gɪv weɪ	v~nhường đường|v~đổ sập, vỡ
@@ -12997,7 +12997,7 @@ go on at	goʊ ɑn æt	v~quấy rầy, cố gắng thuyết phục ai đó làm g
 go on to	goʊ ɑn tə	v~chuyển sang, tiếp tục tới
 go on with	goʊ ɑn wɪð	v~tiếp tục làm
 go one	goʊ wʌn	v~một cách để khuyến khích ai đó. (Go on)
-go out	goʊ aʊt	v~ngừng cháy, bị dập tắt|v~ra ngoài|v~đình công|v~lỗi thời|v~rút xuống (thủy triều)|v~bị loại trong một cuộc thi
+go out	ˌgoʊ ˈaʊt	v~ngừng cháy, bị dập tắt|v~ra ngoài|v~đình công|v~lỗi thời|v~rút xuống (thủy triều)|v~bị loại trong một cuộc thi
 go out for	goʊ aʊt fər	v~trở thành ứng cử viên, đăng ký tham gia
 Go out of one's way	goʊ aʊt əv wʌnz weɪ	d~cất công, chịu khó làm việc gì (thường là để giúp đỡ người khác)
 go out to	goʊ aʊt tə	v~cảm thấy cảm thông với ai đó
@@ -13322,7 +13322,7 @@ gravy	ˈgreɪvi	n~nước thịt (chảy ra trong khi và sau khi nấu); nướ
 gravy-boat	ˈgreɪvi boʊt	n~bát đựng nước xốt
 gray	greɪ	n~dạng viết khác của grey|n~gray
 Gray area	greɪ ˈeriə	d~vùng xám, ranh giới không rõ ràng
-graze	greɪz	v~lướt qua, sượt qua, làm sầy da, làm xước da|v~ăn cỏ, chăn thả (súc vật)|v~sạt qua, sượt qua|n~chỗ da bị sầy, chỗ da bị xước
+graze	greɪz	v~nói nhanh qua, sượt qua, làm sầy da, làm xước da|v~ăn cỏ, chăn thả (súc vật)|v~sạt qua, sượt qua|n~chỗ da bị sầy, chỗ da bị xước
 grazing	ˈgreɪzɪŋ	n~sự thả súc vật cho ăn cỏ, sự chăn thả
 grease	gris	n~mỡ (của súc vật)|n~dầu, mỡ, mỡ, dầu nhờn|n~bệnh thối gót (ngựa)|n~thuốc mỡ|v~bôi mỡ, bơm mỡ, xoa mỡ|v~làm cho trơn tru (công việc)|v~làm thối gót (ngựa)
 grease-box	gris bɑks	n~bầu dầu, bầu tra mỡ
@@ -13830,7 +13830,7 @@ handle-bar	ˈhændəl bɑr	n~tay lái, ghi đông (xe đạp)|n~bộ râu ghi đ
 handled	ˈhændəld	a~có cán (dùng trong tính từ ghép)
 handler	ˈhændlər	n~người điều khiển, người xử dụng (máy...)|n~người huấn luyện võ sĩ quyền Anh|n~người tàng trữ, mua bán đồ đánh cắp
 handling	ˈhændlɪŋ	n~cách trình bày, diễn xuất (tác phẩm (sân khấu))|n~tội chứa chấp hàng ăn cắp|n~quá trình tiến hành công việc mua bán (đóng gói đưa lên tàu cho người tiêu thụ)
-handmade	ˈhændˈmeɪd	a~sản xuất bằng tay, làm bằng tay
+handmade	ˌhændˈmeɪd	a~sản xuất bằng tay, làm bằng tay
 handout	ˈhændaʊt	n~của bố thí cho ăn mày|n~bản phát tay, Bản thông cáo chưa đăng báo; bản tin phân phát đi
 handover	ˈhændoʊvər	n~sự bàn giao (quyền lực, trách nhiệm)
 hands-on	hændz ɑn	a~thực hành
@@ -13852,7 +13852,7 @@ hang in there	hæŋ ɪn ðer	v~kiên trì, không bỏ cuộc
 hang it up	hæŋ ɪt ʌp	v~nghỉ hưu, từ bỏ
 hang on	hæŋ ɑn	v~chờ đợi|v~nắm chặt
 hang onto	hæŋ ˈɔntu	v~giữ lại
-hang out	hæŋ aʊt	v~dành thời gian giao lưu xã hội
+hang out	ˌhæŋ ˈaʊt	v~dành thời gian giao lưu xã hội
 hang out for	hæŋ aʊt fər	v~chờ đợi hoặc từ chối làm gì đó cho đến khi nhận được những gì mong muốn
 hang over	hæŋ ˈoʊvər	v~lo lắng hoặc rắc rối
 Hang tight	hæŋ taɪt	d~cứ chờ ở đó, kiên nhẫn đợi một chút
@@ -13953,7 +13953,7 @@ harvest-bug	ˈhɑrvəst bʌg	n~con muỗi mắt (hay có về mùa gặt) ((cũn
 harvest-fly	ˈhɑrvəst flaɪ	n~con ve sầu
 harvest-mite	ˈhɑrvəst maɪt	n~con muỗi mắt (hay có về mùa gặt) ((cũng) harvester)
 harvester	ˈhɑrvəstər	n~người gặt|n~máy gặt|n~con muỗi mắt (hay có về mùa gặt) ((cũng) harvest-bug)
-has	hæz;həz~lướt	v~có|v~nói, cho là, chủ trương; tin chắc là|v~nhận được, biết được|v~ăn; uống; hút|v~hưởng; bị|v~cho phép; muốn (ai làm gì)|n~the haves and havenots (thông tục) những người giàu và những người nghèo|n~sự lừa bịp; hành động lừa bịp
+has	hæz;həz~nói nhanh	v~có|v~nói, cho là, chủ trương; tin chắc là|v~nhận được, biết được|v~ăn; uống; hút|v~hưởng; bị|v~cho phép; muốn (ai làm gì)|n~the haves and havenots (thông tục) những người giàu và những người nghèo|n~sự lừa bịp; hành động lừa bịp
 has to	həz tə	v~phải, có bổn phận phải, bắt buộc phải
 has-been	həz bɪn	n~người đã nổi danh tài sắc một thì, người hết thời|n~vật hết thời (đã mất hết vẻ đẹp, tác dụng xưa)
 hash	hæʃ	n~món thịt băm|n~bình mới rượu cũ (đồ cũ sửa lại với hình thức mới)|n~mớ lộn xộn, mớ linh tinh|n~dấu thăng, dấu băm|v~băm (thịt...)|v~làm hỏng, làm rối tinh lên
@@ -13981,7 +13981,7 @@ haul	hɔl	v~kéo mạnh, lôi mạnh|v~đẩy (goòng than)|v~chuyên chở (hà
 haunt	hɔnt	n~nơi thường lui tới, nơi hay lai vãng|n~nơi thú thường đến kiếm mồi|n~sào huyệt (của bọn lưu manh...)|v~năng lui tới, hay lui tới (nơi nào, người nào)|v~ám ảnh (ai) (ý nghĩ)|v~thường lảng vảng, thường lui tới, thường lai vãng
 haunted	ˈhɔntɪd	a~thường được năng lui tới|a~có ma (nhà)
 havana	həˈvænə	n~xì gà havan
-have	hæv;həv~lướt	v~có|v~nhận được, biết được|v~ăn; uống; hút|v~hưởng; bị|v~cho phép; muốn (ai làm gì)
+have	hæv;həv~nói nhanh	v~có|v~nhận được, biết được|v~ăn; uống; hút|v~hưởng; bị|v~cho phép; muốn (ai làm gì)
 have against	hæv əˈgenst	v~không thích, không đồng ý hoặc có ác cảm (Thường là tiêu cực)
 Have another thing coming	hæv əˈnʌðər θɪŋ ˈkʌmɪŋ	d~lầm to rồi, cứ chờ đấy mà xem
 have around	hæv əˈraʊnd	v~tiếp đãi ai đó ở nhà của bạn
@@ -14247,7 +14247,7 @@ hentai	ˈhɛntaɪ	n~tác phẩm anime hoặc manga (hay bất kỳ loại hình 
 hep	hep	a~(từ lóng) biết thừa, biết tỏng|a~am hiểu những cái mới
 hepatic	həˈpætɪk	a~gan|a~bổ gan|a~màu gan|a~lớp rêu tản|n~thuốc bổ gan; thuốc chữa bệnh gan|n~cây rêu tản, cây địa tiền
 hepatitis	hepəˈtaɪtəs	n~bệnh viêm gan
-her	hɜr;hər~lướt	o~cô ấy (tân ngữ); của cô ấy|n~nó, cô ấy, bà ấy, chị ấy|a~của nó, của cô ấy, của bà ấy, của chị ấy
+her	hɜr;hər~nói nhanh	o~cô ấy (tân ngữ); của cô ấy|n~nó, cô ấy, bà ấy, chị ấy|a~của nó, của cô ấy, của bà ấy, của chị ấy
 herald	ˈherəld	n~viên quan phụ trách huy hiệu|n~người đưa tin, sứ giả; điềm, triệu|n~sứ truyền lệnh|v~báo trước
 herb	hɜrb	n~cỏ, cây thảo, thảo mộc
 herbal	ˈhɜrbəl	a~cỏ, (thuộc) cây thảo|n~sách nghiên cứu về cỏ
@@ -14322,7 +14322,7 @@ hiding-place	ˈhaɪdɪŋ pleɪs	n~nơi ẩn náu; nơi trốn tránh
 hierarchical	haɪˈrɑrkəkəl	a~có thứ bậc, có tôn ti|a~hệ thống cấp bậc|a~giáo hội; (thuộc) thầy tu
 hierarchy	ˈhaɪərɑrki	n~hệ thống cấp bậc; thứ bậc|n~hệ thống cấp bậc; thứ bậc, tôn ti (trong giới tu hành công giáo, trong chính quyền, trong các tổ chức...)|n~thiên thần, các thiên thần
 high	haɪ	a~cao|a~cao giá, đắt|a~lớn, trọng; tối cao, cao cấp; thượng, trên|a~cao quý, cao thượng, cao cả|a~mạnh, dữ dội, mãnh liệt, giận dữ
-high school	haɪ skul	n~trường trung học, trường trung học phổ thông
+high school	ˈhaɪ skul	n~trường trung học, trường trung học phổ thông
 high-binder	haɪ ˈbaɪndər	n~con buôn chính trị, kẻ đầu cơ chính trị|n~kẻ côn đồ (trong nhóm chuyên giết người thuê và tống tiền)
 high-blower	haɪ bloʊər	n~con ngựa hay khịt mũi to
 high-born	haɪ bɔrn	a~thuộc dòng dõi (quý phái)
@@ -14465,7 +14465,7 @@ hit-or-miss	hɪt ɔr mɪs	a~hú hoạ, bất chấp thành công hay thất bạ
 hit-skip	hɪt skɪp	a~chớp nhoáng (tấn công)|a~đánh rồi chạy, chẹt rồi bỏ chạy (ô tô)
 hitch	hɪtʃ	v~giật mình, kéo mạnh; (+ up) giật lên, kéo mạnh lên|v~buộc vào, buộc móc vào, buộc thòng lọng, buộc vòng vào|v~cố lồng (một ý gì...) vào (câu chuyện)|v~chạy giật lên|v~bị buộc vào, bị buộc móc vào, bị buộc thòng lọng|v~đi cà nhắc, đi tập tễnh|n~cái giật mạnh bất ngờ, cái đẩy mạnh bất ngờ, cái kéo mạnh bất ngờ|n~nút thòng lọng, nút dây|n~sự ngưng tạm thời; sự bế tắc tạm thời; sự vướng mắc, sự khó khăn, sự cản trở
 hitch-hike	hɪtʃ haɪk	n~mỹ sự đi nhờ xe, sự đi xe boóng|v~đi nhờ xe, đi xe boóng; vẫy xe xin đi nhờ
-hitherto	ˈhɪðərˈtu	r~cho đến nay
+hitherto	ˌhɪðərˈtu	r~cho đến nay
 hiv	ˈeɪˈtʃaɪˈvi	~human immunodeficiency virus|~vi rút gây ra bệnh AIDS (Human Immunodeficiency Vírus)
 hive	haɪv	v~đưa (ong) vào tổ|v~cho (ai) ở nhà một mình một cách ấm cúng thoải mái|v~chứa, trữ (như ong trữ mật trong tổ)|v~vào tổ (ong), sống trong tổ (ong)|v~sống đoàn kết với nhau (như ong)|n~tổ ong, đõ ong|n~đám đông, bầy đàn lúc nhúc|n~vật hình tổ ong|n~chỗ đông đúc ồn ào náo nhiệt
 hives	haɪvz	n~chứng phát ban|n~viêm thanh quản|n~viêm ruột
@@ -15211,7 +15211,7 @@ impure	ɪmˈpjʊr	a~không trong sạch, không tinh khiết; dơ bẩn, ô uế
 in	ɪn	p~trong, ở trong|p~Ở, tại, trong (nơi chốn, không gian...)|p~về, vào, vào lúc, trong, trong lúc (thời gian)|p~ở vào, trong (phạm vi, hoàn cảnh, điều kiện, trạng thái, tâm trạng...); trong khi, trong lúc, đang lúc, đang|p~vào, vào trong
 In a jam	ɪn ə dʒæm	d~đang kẹt cứng; rơi vào hoàn cảnh khó khăn
 in a straight line	ɪn ə streɪt laɪn	~theo đường thẳng
-In charge of	ɪn tʃɑrdʒ əv	d~chịu trách nhiệm (quản lý, điều hành)
+In charge of	ˌɪn ˈtʃɑrdʒ əv	d~chịu trách nhiệm (quản lý, điều hành)
 in contact	ɪn ˈkɑntækt	~tiếp xúc
 in due course	ɪn dju kɔrs	d~đúng lúc, vào thời điểm thích hợp trong tương lai
 In full swing	ɪn fʊl swɪŋ	d~đang ở lúc cao trào; đang hoạt động hết công suất
@@ -16277,7 +16277,7 @@ juror	ˈdʒʊrər	n~hội thẩm, bồi thẩm|n~người đã tuyên thệ
 jury	ˈdʒʊri	n~ban hội thẩm, ban bồi thẩm|n~ban giám khảo
 jury-box	ˈdʒʊri bɑks	n~chỗ ngồi của ban hội thẩm
 jury-mast	ˈdʒʊri mæst	n~cột buồm tạm thời (thay thế cột buồm đã bị gãy)
-just	dʒʌst;dʒəst~lướt	r~chỉ; vừa mới|r~đúng, chính|r~vừa đúng, vừa đủ, vừa kịp|r~vừa mới|r~chỉ
+just	dʒʌst;dʒəst~nói nhanh	r~chỉ; vừa mới|r~đúng, chính|r~vừa đúng, vừa đủ, vừa kịp|r~vừa mới|r~chỉ
 Just a moment	dʒʌst ə ˈmoʊmənt	d~chờ một lát, xin đợi một chút
 Just around the corner	dʒʌst əˈraʊnd ðə ˈkɔrnər	d~sắp tới rồi, rất gần (về mặt thời gian hoặc khoảng cách)
 Just now	dʒʌst naʊ	d~vừa mới đây, cách đây một lát
@@ -17047,7 +17047,7 @@ libyan	ˈlɪbiən	a~người Libi|n~tiếng Libi
 licence	ˈlaɪsəns	v~xem license
 license	ˈlaɪsəns	n~sự cho phép; giấy phép, môn bài, đăng ký|n~bằng, chứng chỉ|n~bằng cử nhân|n~sự phóng túng, sự bừa bãi; sự dâm loạn|n~sự phóng túng về niêm luật|v~cho phép; cấp giấy phép, cấp môn bài, cấp đăng ký
 licensee	laɪsənˈsi	n~người được cấp giấy phép, người được cấp môn bài, người được cấp đăng ký
-lick	lɪk	n~cái liềm|n~cú đám, cái vụt; đòn đau|n~sự cố gắng, sự nỗ lực|n~tốc độ đi|n~bãi liếm (nơi đất mặn, dã thú thường đến liếm muối|v~liếm|v~lướt qua, đốt trụi|v~đánh; được, thắng|v~đi, đi hối hả
+lick	lɪk	n~cái liềm|n~cú đám, cái vụt; đòn đau|n~sự cố gắng, sự nỗ lực|n~tốc độ đi|n~bãi liếm (nơi đất mặn, dã thú thường đến liếm muối|v~liếm|v~nói nhanh qua, đốt trụi|v~đánh; được, thắng|v~đi, đi hối hả
 licking	ˈlɪkɪŋ	n~sự liếm; cái liếm|n~sự đánh bại
 licorice	ˈlɪkərɪʃ	n~cam thảo
 lid	lɪd	n~nắp, vung|n~mi mắt ((cũng) eyelid)|n~cái mũ
@@ -17516,7 +17516,7 @@ look	lʊk	v~nhìn; trông có vẻ|v~nhìn, xem, ngó, để ý, chú ý|v~mở 
 look after	lʊk ˈæftər	v~chăm sóc
 look down on	lʊk daʊn ɑn	v~khinh thường
 Look down one's nose	lʊk daʊn wʌnz noʊz	d~khinh khỉnh, coi thường người khác
-look for	lʊk fər	v~tìm kiếm
+look for	ˈlʊk fər	v~tìm kiếm
 look forward to	lʊk ˈfɔrwərd tə	v~mong đợi
 look high and low	lʊk haɪ ənd loʊ	d~tìm kiếm khắp nơi, lùng sục mọi xó xỉnh
 look in	lʊk ɪn	v~ghé thăm nhanh
@@ -17533,17 +17533,17 @@ look out for	lʊk aʊt fər	v~chăm sóc, trông chừng cho|v~để ý, coi ch�
 look over	lʊk ˈoʊvər	v~kiểm tra, xem xét
 look round	lʊk raʊnd	v~nhìn quanh xem xét
 look the other way	lʊk ðə ˈʌðər weɪ	d~làm ngơ, quay mặt đi giả vờ không thấy chuyện xấu
-look through	lʊk θru	v~đọc lướt qua
+look through	lʊk θru	v~đọc nhanh qua
 look to	lʊk tə	v~kỳ vọng
 look up	lʊk ʌp	v~tra cứu|v~khởi sắc|v~tìm và liên lạc
-look up to	lʊk ʌp tə	v~tôn trọng, ngưỡng mộ
+look up to	ˌlʊk ˈʌp tə	v~tôn trọng, ngưỡng mộ
 look upon as	lʊk əˈpɑn æz	v~coi như là
 look-alike	lʊk əˈlaɪk	n~người giống (người khác); vật giống (vật khác)
 look-in	lʊk ɪn	n~cái nhìn thoáng qua|n~sự ghé thăm chốc lát|n~khả năng thành công, khả năng thắng
 look-out	lʊk aʊt	n~sự giám thị; sự giám sát; sự canh gác, sự canh phòng; sự đề phòng; sự coi chừng|n~người gác, người đứng canh; đội gác; tàu đứng gác|n~trạm gác, nơi đứng để canh phòng|n~tiền đồ, triển vọng|n~việc riêng|n~cảnh
 look-over	lʊk ˈoʊvər	n~sự kiểm tra nhanh, sự duyệt sơ qua
 look-see	lʊk si	n~cái nhìn lướt qua; sự xem xét|n~kính tiềm vọng|n~ống nhòm
-look-through	lʊk θru	n~sự đọc nhanh qua, sự đọc lướt
+look-through	lʊk θru	n~sự đọc nhanh qua, sự đọc nhanh
 looking-for	ˈlʊkɪŋ fər	n~sự tìn kiếm, sự mong đợi, sự hy vọng
 looking-glass	ˈlʊkɪŋ glæs	n~gương soi
 lookup	ˈlʊkəp	n~sự truy tìm thông tin; sự tra cứu
@@ -17918,7 +17918,7 @@ Make the grade	meɪk ðə greɪd	d~đạt tiêu chuẩn; đủ điều kiện
 make the most of	meɪk ðə moʊst əv	v~tận dụng tối đa, tận hưởng hết mức
 make towards	meɪk tɔrdz	v~đi về hướng
 Make tracks	meɪk træks	d~rời đi gấp gáp; chuồn nhanh
-make up	meɪk ʌp	v~làm hòa|v~trang điểm|v~bịa ra một câu chuyện
+make up	ˌmeɪk ˈʌp	v~làm hòa|v~trang điểm|v~bịa ra một câu chuyện
 make up for	meɪk ʌp fər	v~đền bù
 make up for lost time	meɪk ʌp fər lɔst taɪm	d~bù đắp lại khoảng thời gian đã mất
 make up one's mind	meɪk ʌp wʌnz maɪnd	d~quyết định, đưa ra lựa chọn dứt khoát
@@ -18971,7 +18971,7 @@ move in	muv ɪn	v~chuyển đến sống tại một nơi
 move in on	muv ɪn ɑn	v~tiến lại gần, thường là lén lút
 move into	muv ˈɪntu	v~bắt đầu sống ở một nơi
 move on	muv ɑn	v~chuyển chủ đề hoặc công việc|v~yêu cầu mọi người di chuyển khỏi một nơi
-move out	muv aʊt	v~rời khỏi nơi bạn đang sống hoặc làm việc|v~rời đi|v~đổi làn đường để vượt xe
+move out	ˌmuv ˈaʊt	v~rời khỏi nơi bạn đang sống hoặc làm việc|v~rời đi|v~đổi làn đường để vượt xe
 Move some things around	muv sʌm θɪŋz əˈraʊnd	d~thay đổi lịch trình; sắp xếp lại kế hoạch
 move towards	muv tɔrdz	v~chuẩn bị cho điều gì
 move up	muv ʌp	v~di chuyển để lấy chỗ|v~di chuyển lên vị trí cao hơn
@@ -19079,7 +19079,7 @@ musk-pear	mʌsk per	n~lễ xạ
 musk-rat	mʌsk ræt	n~chuột xạ
 musket	ˈmʌskət	n~súng hoả mai; súng trường
 muslim	ˈmʌzlɪm	n~tín đồ Hồi giáo
-must	mʌst;məst~lướt	v~phải|n~sự cần thiết|n~hèm rượu nho|n~mốc|n~cơn hăng, cơn hung dữ (của voi đực, lạc đà đực) ((cũng) musth)
+must	mʌst;məst~nói nhanh	v~phải|n~sự cần thiết|n~hèm rượu nho|n~mốc|n~cơn hăng, cơn hung dữ (của voi đực, lạc đà đực) ((cũng) musth)
 must-list	mʌst lɪst	n~danh mục/bản ghi những công việc cần làm ngay
 mustache	ˈmʌstæʃ	n~râu mép, ria ((từ Mỹ, nghĩa Mỹ) (cũng) mustache)
 mustang	ˈmʌstæŋ	n~ngựa thảo nguyên|n~(hàng hải), (từ lóng) lính được đề bạt làm sĩ quan
@@ -19435,7 +19435,7 @@ newspaper	ˈnuzpeɪpər	n~báo, báo chí|n~giấy in báo
 newt	nut	n~sa giông
 newton	ˈnutən	n~niutơn
 next	nekst	a~tiếp theo|a~sát, gần, ngay bên, bên cạnh|a~sau, ngay sau, tiếp sau|r~sau, lần sau, tiếp sau, nữa|r~ngay
-next to	nekst tə	r~xem bên cạnh, sát bên
+next to	ˈnekst tə	r~xem bên cạnh, sát bên
 next-best	nekst best	a~tốt thứ nhì
 next-door	nekst dɔr	a~ngay bên cạnh, kế bên; sát vách
 nexus	ˈneksəs	n~mối quan hệ, mối liên hệ
@@ -19769,7 +19769,7 @@ nuance	ˈnuɑns	n~sắc thái
 nuclear	ˈnukliər	a~hạt nhân|a~có nhân
 nuclear density	ˈnukliər ˈdensəti	n~mật độ hạt nhân
 nuclear energy	ˈnukliər ˈenərdʒi	n~năng lượng hạt nhân
-nuclear family	ˈnukliər ˈfæməli	d~gia đình hạt nhân (gia đình chỉ gồm cha mẹ và con cái)
+nuclear family	ˌnukliər ˈfæməli	d~gia đình hạt nhân (gia đình chỉ gồm cha mẹ và con cái)
 nuclear force	ˈnukliər fɔrs	n~lực hạt nhân
 nuclear fuel	ˈnukliər ˈfjuəl	n~nhiên liệu hạt nhân
 nuclear model	ˈnukliər ˈmɑdəl	n~mô hình nguyên tử có hạt nhân
@@ -19960,7 +19960,7 @@ odor	ˈoʊdər	n~odour
 odour	ˈoʊdər	n~mùi (nghĩa đen) & (nghĩa bóng)|n~mùi thơm, hương thơm|n~hơi hướng, dấu vết|n~tiếng tăm|n~cảm tình|n~chất thơm, nước hoa
 odyssey	ˈɑdəsi	n~Ô-đi-xê (tác phẩm)|n~cuộc phiêu lưu
 oedipus	ˈedɪpəs	n~người giải đáp câu đố
-of	ʌv;əv~lướt	p~của|p~thuộc, của, ở|p~về|p~vì|p~làm bằng, bằng
+of	ʌv;əv~nói nhanh	p~của|p~thuộc, của, ở|p~về|p~vì|p~làm bằng, bằng
 of course	əv kɔrs	r~dĩ nhiên
 off	ɔf	r~tắt; rời ra, xa ra; được nghỉ|p~khỏi, rời khỏi
 off color	ɔf ˈkʌlər	d~sắc mặt nhợt nhạt, trông có vẻ không được khỏe
@@ -20183,7 +20183,7 @@ one-time	wʌn taɪm	a~cựu, nguyên là, trước là, trước đây, xưa
 one-track	wʌn træk	a~chỉ có một đường (đường sắt)|a~hạn chế, thiển cận
 one-two	wʌn tu	n~đánh hai quả liên tiếp
 one-up	wʌn ʌp	v~chiếm ưu thế hơn (đối thủ của mình)
-one-way	wʌn weɪ	r~chỉ một chiều (cho phép di chuyển)
+one-way	ˌwʌn ˈweɪ	r~chỉ một chiều (cho phép di chuyển)
 oneness	ˈwʌnnəs	n~tính chất duy nhất, tính chất độc nhất|n~tính chất thống nhất|n~tính chất tổng thể, tính chất hoà hợp|n~tính chất không thay đổi
 onerous	ˈoʊnərəs	a~nặng nề, khó nhọc, phiền hà
 ongoing	ˈɑngoʊɪŋ	a~đang diễn ra, đang tiếp diễn, liên tục
@@ -20305,7 +20305,7 @@ option value	ˈɑpʃən ˈvælju	n~giá trị của quyền lựa chọn
 optional	ˈɑpʃənəl	a~tuỳ ý, không bắt buộc|a~để cho chọn
 opulent	ˈɑpjələnt	a~giàu có, phong phú
 opus	ˈoʊpəs	n~tác phẩm (nhạc...)
-or	ɔr;ər~lướt	c~hoặc|c~hoặc, hay là; hoặc... hoặc|c~nếu không|c~tức là|c~trước, trước khi
+or	ɔr;ər~nói nhanh	c~hoặc|c~hoặc, hay là; hoặc... hoặc|c~nếu không|c~tức là|c~trước, trước khi
 or-gate	ɔr geɪt	v~sơ đồ [" hay là", " hoặc" ]
 ora	ˈɔrə	n~số nhiều|n~xem os|n~bờ
 oracle	ˈɔrəkəl	n~lời sấm; thẻ (lời thánh dạy, bói toán); lời tiên tri|n~nhà tiên tri|n~người có uy tín; thánh nhân; người chỉ đường vạch lối; vật hướng dẫn|n~miếu thờ (nơi xin thẻ dạy)
@@ -20426,7 +20426,7 @@ our-station	ɑr ˈsteɪʃən	n~trạm tiền tiêu
 ourselves	aʊərˈselvz	o~chính chúng tôi, tự chúng tôi
 oust	aʊst	v~đuổi, trục xuất; hất cẳng|v~tước, buộc từ nhiệm, buộc từ chức
 out	aʊt	r~ra ngoài, ở ngoài|r~ngoài, ở ngoài, ra ngoài|r~ra|r~hẳn, hoàn toàn hết|r~không nắm chính quyền
-Out of date	aʊt əv deɪt	d~lỗi thời, cũ rích; không còn theo kịp xu hướng hoặc không còn được áp dụng
+Out of date	ˌaʊt əv ˈdeɪt	d~lỗi thời, cũ rích; không còn theo kịp xu hướng hoặc không còn được áp dụng
 Out of left field	aʊt əv left fild	d~bất thình lình, bất ngờ; đến từ nơi không ai lường trước được
 Out of my hands	aʊt əv maɪ hændz	d~nằm ngoài tầm kiểm soát; không thuộc quyền quyết định hay trách nhiệm của mình nữa
 Out of order	aʊt əv ˈɔrdər	d~bị hỏng, trục trặc (máy móc); hoặc cư xử không đúng mực
@@ -21564,7 +21564,7 @@ pick off	pɪk ɔf	v~nhắm mục tiêu vào các cá nhân để thay đổi m�
 pick on	pɪk ɑn	v~làm phiền, chọc tức, chỉ trích hoặc chế nhạo ai đó
 pick out	pɪk aʊt	v~chọn lựa|v~nhận dạng từ một bức ảnh
 pick through	pɪk θru	v~tìm kiếm một cái gì đó trong một đống lộn xộn
-pick up	pɪk ʌp	v~cải thiện|v~học nhanh|v~lấy|v~bắt được (sóng truyền hình). Đón (một người)|v~đón (một người)
+pick up	ˌpɪk ˈʌp	v~cải thiện|v~học nhanh|v~lấy|v~bắt được (sóng truyền hình). Đón (một người)|v~đón (một người)
 pick up after	pɪk ʌp ˈæftər	v~dọn dẹp mớ hỗn độn do người khác bày ra
 pick up on	pɪk ʌp ɑn	v~sửa sai ai đó khi họ nói sai|v~chú ý đến điều gì đó mà hầu hết mọi người không thấy|v~phản ứng với một cái gì đó|v~bình luận về một điều gì đó đã nói trước đó trong một cuộc trò chuyện
 pick yourself up	pɪk jɔrˈself ʌp	v~phục hồi sau một cú ngã hoặc vấn đề
@@ -24529,7 +24529,7 @@ rid	rɪd	v~giải thoát (cho ai khỏi...)
 riddance	ˈrɪdəns	n~sự giải thoát, sự tống khứ, sự trừ khử, sự khử bỏ
 ridden	ˈrɪdən	a~đầy|a~bị khống chế
 riddle	ˈrɪdəl	v~nói những điều bí ẩn, nói những điều khó hiểu|v~giải, đoán (một điều bí ẩn khó hiểu, một câu đố)|v~sàng (gạo...)|v~sàng lọc; xem xét tỉ mỉ|v~bắn thủng lỗ, làm thủng lỗ chỗ|v~hỏi (ai) dồn dập|n~điều bí ẩn, điều khó hiểu|n~câu đố|n~người khó hiểu; vật khó hiểu
-ride	raɪd	v~đi (xe, ngựa)|v~đi ngựa, cưỡi ngựa|v~cưỡi lên|v~đi xe (xe buýt, xe lửa, xe điện...); đi xe đạp|v~lướt đi; trôi nổi bập bềnh, lênh đênh
+ride	raɪd	v~đi (xe, ngựa)|v~đi ngựa, cưỡi ngựa|v~cưỡi lên|v~đi xe (xe buýt, xe lửa, xe điện...); đi xe đạp|v~nói nhanh đi; trôi nổi bập bềnh, lênh đênh
 ride off	raɪd ɔf	v~cưỡi xe, ngựa đi mất
 ride on	raɪd ɑn	v~phụ thuộc vào
 ride out	raɪd aʊt	v~vượt qua thời kỳ khó khăn
@@ -25008,7 +25008,7 @@ run like the wind	rʌn laɪk ðə wɪnd	d~chạy nhanh như gió
 run off	rʌn ɔf	v~tạo các bản photocopy
 run on	rʌn ɑn	v~được cung cấp năng lượng bởi
 run one's mouth off	rʌn wʌnz maʊθ ɔf	d~nói nhiều, ba hoa, ăn nói thiếu suy nghĩ
-run out of	rʌn aʊt əv	v~không còn nữa
+run out of	ˌrʌn ˈaʊt əv	v~không còn nữa
 run out of steam	rʌn aʊt əv stim	d~đuối sức, mất đà
 run out of time	rʌn aʊt əv taɪm	d~hết thời gian, cạn thời gian
 run over	rʌn ˈoʊvər	v~giải thích nhanh chóng|v~tông bằng xe|v~vượt quá giới hạn thời gian
@@ -25362,7 +25362,7 @@ save as	seɪv æz	v~vào mục trình đơn để lưu dạng
 save face	seɪv feɪs	d~giữ thể diện, giữ danh dự
 save on	seɪv ɑn	v~giảm hoặc tránh tiêu thụ để cắt giảm chi phí
 Save someone's skin	seɪv ˈsʌmwənz skɪn	d~cứu nguy cho ai đó, cứu ai khỏi rắc rối
-save up	seɪv ʌp	v~dành dụm tiền cho một mục đích cụ thể|v~thu thập hoặc lưu trữ một cái gì đó để sử dụng trong tương lai
+save up	ˌseɪv ˈʌp	v~dành dụm tiền cho một mục đích cụ thể|v~thu thập hoặc lưu trữ một cái gì đó để sử dụng trong tương lai
 Saved by the bell	seɪvd baɪ ðə bel	d~thoát nạn trong gang tấc (nhờ sự can thiệp kịp thời)
 saver	ˈseɪvər	n~cái để tiết kiệm; mẹo để tiết kiệm
 saving	ˈseɪvɪŋ	n~sự tiết kiệm|n~tiền tiết kiệm
@@ -25422,7 +25422,7 @@ scaling-ladder	ˈskeɪlɪŋ ˈlædər	n~thang leo tường pháo đài
 scalp	skælp	n~da đầu|n~mảnh da đầu còn tóc (người da đỏ thường lấy của kẻ thù bại trận)|n~mảnh da chó, mảnh da đầu chó sói|n~đầu cá voi (không có hàm dưới)|n~ngọn đồi trọc|n~(thông tục) tiền lãi kiếm được do mua đi bán lại lặt vặt|v~lột lấy mảnh da đầu (người bại trận)|v~đả kích kịch liệt|v~lừa bịp; ăn trộm
 scaly	ˈskeɪli	a~có vảy; xếp như vảy cá|a~có cáu, có cặn|a~ti tiện, đê tiện, đáng khinh
 scam	skæm	n~mưu đồ bất lương
-scan	skæn	v~đọc thử xem có đúng âm luật và nhịp điệu (thơ)|v~ngâm, bình (thơ)|v~đúng nhịp điệu|v~nhìn chăm chú; xem xét từng điểm một|v~nhìn lướt, đọc lướt|v~phân hình (thành từng yếu tố nhỏ) để truyền đi
+scan	skæn	v~đọc thử xem có đúng âm luật và nhịp điệu (thơ)|v~ngâm, bình (thơ)|v~đúng nhịp điệu|v~nhìn chăm chú; xem xét từng điểm một|v~nhìn lướt, đọc nhanh|v~phân hình (thành từng yếu tố nhỏ) để truyền đi
 scandal	ˈskændəl	n~sự tai tiếng|n~việc xúc phạm đến công chúng; việc làm cho công chúng phẫn nộ; việc xấu xa; việc nhục nhã|n~sự gièm pha, sự nói xấu, sự nói sau lưng|n~sự phỉ báng; lời thoá mạ (ở toà án)
 scandal-bearer	ˈskændəl ˈberər	n~kẻ gièm pha, kẻ nói xấu sau lưng
 scandalous	ˈskændələs	a~xúc phạm đến công chúng, gây phẫn nộ trong công chúng; xấu xa, nhục nhã|a~hay gièm pha, hay nói xấu sau lưng|a~phỉ báng, thoá mạ
@@ -26519,7 +26519,7 @@ shakespearean	ʃeɪkˈspɪriən	a~sếch-xpia; theo lối văn của Sếch-xpia
 shaking	ˈʃeɪkɪŋ	n~sự lắc, sự giũ; hành động lắc, hành động giũ
 shaky	ˈʃeɪki	a~run, yếu|a~không vững chãi, dễ lung lay, hay dao động
 shale	ʃeɪl	n~đá phiến sét
-shall	ʃæl;ʃəl~lướt	v~sẽ|v~thế nào cũng sẽ, nhất định sẽ phải|v~chắc sẽ, hẳn là sẽ|v~nếu (sẽ), khi (sẽ), lại (sẽ)
+shall	ʃæl;ʃəl~nói nhanh	v~sẽ|v~thế nào cũng sẽ, nhất định sẽ phải|v~chắc sẽ, hẳn là sẽ|v~nếu (sẽ), khi (sẽ), lại (sẽ)
 shallow	ˈʃæloʊ	a~nông, cạn|a~nông cạn, hời hợt|n~chỗ nông, chỗ cạn|v~làm cạn; cạn đi
 shallow-draught	ˈʃæloʊ dræft	a~mắc cạn
 shallow-hearted	ˈʃæloʊ ˈhɑrtəd	a~đầu óc thiển cận
@@ -26792,7 +26792,7 @@ Shot in the dark	ʃɑt ɪn ðə dɑrk	d~sự phỏng đoán, mò mẫm trong bó
 shot-gun	ʃɑt gʌn	n~xem shotgun
 shot-putter	ʃɑt ˈpʌtər	n~người đẩy tạ, người ném tạ
 shotgun	ˈʃɑtgən	n~súng ngắn, súng săn
-should	ʃʊd;ʃəd~lướt	v~nên
+should	ʃʊd;ʃəd~nói nhanh	v~nên
 shoulder	ˈʃoʊldər	n~vai|n~vai núi, vai chai, vai áo|n~miếng thịt vai (thịt lợn...)|n~tư thế bồng súng|v~che bằng vai, lách, len lỏi|v~vác lên vai; gánh trách nhiệm|v~bồng súng
 shoulder-blade	ˈʃoʊldər bleɪd	n~xương vai
 shoulder-knot	ˈʃoʊldər nɑt	n~dải nơ đeo ở vai (làm phù hiệu...)
@@ -27108,7 +27108,7 @@ skill	skɪl	n~kỹ năng|v~đáng kể, thành vấn đề|v~huấn luyện (m�
 skilled	skɪld	a~khéo léo, lành nghề
 skillet	ˈskɪlət	n~xoong nhỏ có cán (thường có ba chân)|n~chảo rán
 skillful	ˈskɪlfəl	a~khéo tay; tài giỏi
-skim	skɪm	v~hớt bọt, hớt váng|v~gạn chất kem, gạn chất béo|v~làm cho lướt sát qua, ném là là mặt đất, ném thia lia|v~đọc lướt, đọc qua loa|v~lượm lặt (sự kiện quan trọng)|v~đi lướt qua, đi sát qua, bay là là (mặt đất...)
+skim	skɪm	v~hớt bọt, hớt váng|v~gạn chất kem, gạn chất béo|v~làm cho lướt sát qua, ném là là mặt đất, ném thia lia|v~đọc nhanh, đọc qua loa|v~lượm lặt (sự kiện quan trọng)|v~đi lướt qua, đi sát qua, bay là là (mặt đất...)
 skimming-dish	ˈskɪmɪŋ dɪʃ	n~thuyền đua đáy bằng|n~thuyền máy nhẹ và nhanh
 skin	skɪn	n~da|v~lột da|v~bóc vỏ, gọt vỏ|v~lột quần áo (ai)|v~lừa đảo
 skin up	skɪn ʌp	v~cuốn cần sa
@@ -27199,7 +27199,7 @@ slept	slept	v~ngủ|v~ngủ giấc ngàn thu|v~ngủ trọ, ngủ đỗ|v~ngủ,
 slice	slaɪs	n~miếng mỏng, lát mỏng|n~phần, phần chia|n~dao cắt cá (ở bàn ăn) ((cũng) fish-slice)|n~slice-bar|n~thanh phết mực|n~cú đánh xoáy sang tay thuận (bóng gôn)|v~cắt ra từng miếng mỏng, lạng
 slice-bar	slaɪs bɑr	n~que chọc lò|n~xẻng xúc xỉ than|n~xẻng rán (của nhà bếp)
 slick	slɪk	a~bóng, mượt; trơn|a~tài tình, khéo léo; nhanh nhẹn|a~(thông tục) tài lừa, khéo nói dối|a~(thông tục) viết hay nhưng không sâu (sách...)|a~(từ lóng) hay thú vị, tốt|a~(từ lóng) hấp dẫn|n~vết mỡ bóng loang trên mặt nước|n~cái để giũa bóng|n~(từ lóng) tạp chí in trên giấy bóng
-slide	slaɪd	n~sự trượt|n~đường trượt trên tuyết|n~mặt nghiêng, ván trượt (để trượt hàng hoá...)|n~khe trượt; bộ phận trượt (trong máy)|n~bản kính mang vật (ở kính hiển vi)|n~bản kính dương (đèn chiếu)|v~trượt, tuột, chuyển động nhẹ nhàng|v~lướt qua, đi lướt|v~đi qua, trôi qua
+slide	slaɪd	n~sự trượt|n~đường trượt trên tuyết|n~mặt nghiêng, ván trượt (để trượt hàng hoá...)|n~khe trượt; bộ phận trượt (trong máy)|n~bản kính mang vật (ở kính hiển vi)|n~bản kính dương (đèn chiếu)|v~trượt, tuột, chuyển động nhẹ nhàng|v~nói nhanh qua, đi lướt|v~đi qua, trôi qua
 slider	ˈslaɪdər	n~con trượt|n~một bánh hamburger nhỏ và nhiều chất béo
 sliding	ˈslaɪdɪŋ	n~sự trượt|a~dễ trượt
 slight	slaɪt	a~mỏng mảnh, thon, gầy, mảnh khảnh, yếu ớt|a~nhẹ, qua loa, sơ sài; không đáng kể, mong manh|n~sự coi thường, sự coi nhẹ, sự xem khinh|v~coi thường, coi nhẹ, xem khinh
@@ -27517,7 +27517,7 @@ soma	ˈsoʊmɑ	n~thân thể; thể; khúc; đốt|n~phần sinh dưỡng
 somatic	soʊˈmɑtɪk	a~xôma, (thuộc) thể
 somber	ˈsɑmbər	a~tối, mờ, tối tăm, mờ mịt, ảm đạm|a~u sầu, ủ rũ; buồn rười rượi
 sombre	ˈsɒmbə	a~tối, mờ, tối tăm, mờ mịt, ảm đạm|a~u sầu, ủ rũ; buồn rười rượi
-some	sʌm;səm~lướt	o~một vài, một ít|a~nào đó|a~một ít, một vài, dăm ba|a~khá nhiều, đáng kể|a~(từ lóng) đúng (thật) là, ra trò
+some	sʌm;səm~nói nhanh	o~một vài, một ít|a~nào đó|a~một ít, một vài, dăm ba|a~khá nhiều, đáng kể|a~(từ lóng) đúng (thật) là, ra trò
 somebody	ˈsʌmbədi	o~một người nào đó, có người ((cũng) someone)|o~ông này ông nọ
 someday	ˈsʌmdeɪ	r~một ngày nào đó; rồi đây
 somehow	ˈsʌmhaʊ	r~vì lý do này khác, không biết làm sao|r~bằng cách này cách khác
@@ -27727,7 +27727,7 @@ speed-counter	spid ˈkaʊntər	n~cái chỉ tốc độ
 speed-indicator	spid ˈɪndəkeɪtər	n~đồng hồ tốc độ
 speed-limit	spid ˈlɪmət	n~tốc độ cao nhất, tốc độ tối đa (quy định)
 speed-merchant	spid ˈmɜrtʃənt	n~người thích lái ô tô thật nhanh
-speed-reading	spid ˈridɪŋ	n~cách đọc nhanh; đọc lướt
+speed-reading	spid ˈridɪŋ	n~cách đọc nhanh; đọc nhanh
 speed-up	spid ʌp	n~sự tăng tốc độ
 speeding	ˈspidɪŋ	n~sự lái xe quá tốc độ quy định
 speedway	ˈspidweɪ	n~trường đua mô tô|n~tuyến đường dành riêng ô tô chạy nhanh; đường dành riêng cho ô tô chạy nhanh
@@ -29125,7 +29125,7 @@ sure-fire	ʃʊr faɪər	a~(thông tục) chắc chắn thành công, chắc ch�
 sure-footed	ʃʊr ˈfʊtɪd	a~chắc chân, không ngã được, không trượt được|a~không nhầm được
 surely	ˈʃʊrli	r~chắc chắn|r~rõ ràng, không ngờ gì nữa|r~nhất định rồi (trong câu trả lời)
 surety	ˈʃʊrəti	n~người bảo đảm|n~vật bảo đảm|n~sự chắc chắn
-surf	sɜrf	n~sóng nhào|v~lướt sóng
+surf	sɜrf	n~sóng nhào|v~nói nhanh sóng
 surf-boat	sɜrf boʊt	n~thuyền lướt sóng (loại thuyền nhẹ)
 surf-riding	sɜrf ˈraɪdɪŋ	n~môn lướt sóng
 surface	ˈsɜrfəs	n~bề mặt|n~mặt, mặt ngoài bề mặt|n~bề ngoài|n~ở mặt biển|n~mặt
@@ -29258,7 +29258,7 @@ sweaty	ˈsweti	a~đầy mồ hôi, đẫm mồ hôi|a~như mồ hôi|a~làm đ�
 swede	swid	n~của cải Thuỵ điển|n~người Thuỵ điển
 sweden	ˈswidən	n~thụy Điển
 swedish	ˈswidɪʃ	n~người Thuỵ Điển|n~tiếng Thuỵ Điển|a~thuỵ Điển
-sweep	swip	n~sự quét|n~sự đảo (mắt), sự khoát (tay), sự lướt|n~đoạn cong, đường cong|n~tầm, khả năng|n~sự xuất kích (máy bay)|n~mái chèo dài|v~lướt nhanh, vút nhanh|v~đi một cách đường bệ|v~trải ra, chạy (về phía)
+sweep	swip	n~sự quét|n~sự đảo (mắt), sự khoát (tay), sự lướt|n~đoạn cong, đường cong|n~tầm, khả năng|n~sự xuất kích (máy bay)|n~mái chèo dài|v~nói nhanh nhanh, vút nhanh|v~đi một cách đường bệ|v~trải ra, chạy (về phía)
 sweep-net	swip net	n~lưới vét (lưới đánh cá)|n~vợt, lưới (để bắt bướm, sâu bộ...)
 sweeper	ˈswipər	n~người quét; máy quét|n~người ở (ở Ân độ)
 sweeping	ˈswipɪŋ	n~sự quét|n~rác rưởi quét đi|a~quét đi, cuốn đi, chảy xiết|a~bao quát; chung chung
@@ -29301,7 +29301,7 @@ swift-flowing	swɪft floʊɪŋ	a~chảy mau, chảy xiết
 swift-footed	swɪft ˈfʊtɪd	a~mau chân, nhanh chân
 swift-handed	swɪft ˈhændəd	a~nhanh tay
 swiftly	ˈswɪftli	r~nhanh; nhanh chóng|r~ngay lập tức
-swim	swɪm	v~bơi|v~nổi|v~lướt nhanh|v~trông như đang quay tít, trông như đang rập rình|v~choáng váng|v~trần ngập, đẫm ướt|n~sự bơi lội|n~vực sâu nhiều cá (ở sông)|n~tình hình chung, chiều hướng chung
+swim	swɪm	v~bơi|v~nổi|v~nói nhanh nhanh|v~trông như đang quay tít, trông như đang rập rình|v~choáng váng|v~trần ngập, đẫm ướt|n~sự bơi lội|n~vực sâu nhiều cá (ở sông)|n~tình hình chung, chiều hướng chung
 swimmer	ˈswɪmər	n~người bơi; con vật bơi
 swimming	ˈswɪmɪŋ	a~bơi|a~dùng để bơi|a~đẫm nước, ướt đẫm|n~sự bơi
 swimming pool	ˈswɪmɪŋ pul	n~bể bơi, hồ bơi
@@ -29567,7 +29567,7 @@ take the floor	teɪk ðə flɔr	d~phát biểu ý kiến, lên tiếng
 take through	teɪk θru	v~giải thích điều gì đó cho ai đó
 take time	teɪk taɪm	v~cần có thời gian, mất thời gian; thong thả không vội
 take to	teɪk tə	v~tập thói quen làm việc gì đó
-take up	teɪk ʌp	v~chiếm thời gian hoặc không gian|v~làm cho quần áo ngắn lại|v~bắt đầu một sở thích mới, thú tiêu khiển, v.v
+take up	ˌteɪk ˈʌp	v~chiếm thời gian hoặc không gian|v~làm cho quần áo ngắn lại|v~bắt đầu một sở thích mới, thú tiêu khiển, v.v
 take up on	teɪk ʌp ɑn	v~chấp nhận lời mời hoặc đề nghị của ai
 take with a grain of salt	teɪk wɪð ə greɪn əv sɔlt	d~bán tín bán nghi, nghe với thái độ dè dặt có chọn lọc
 take your time	teɪk jɔr taɪm	d~cứ từ từ, thong thả mà làm (không cần phải vội)
@@ -29983,7 +29983,7 @@ textual	ˈtekstʃuəl	a~nguyên văn|a~theo đúng nguyên văn (bản dịch...
 textured	ˈtekstʃərd	a~có một kết cấu được nói rõ
 thai	taɪ	n~người Thái|n~tiếng Thái|a~thái Lan
 thailand	ˈtaɪlænd	n~thái Lan
-than	ðæn;ðən~lướt	p~hơn (so sánh)|c~xuất hiện trong so sánh tiếng Anh, đi cùng với more, less, và fewer
+than	ðæn;ðən~nói nhanh	p~hơn (so sánh)|c~xuất hiện trong so sánh tiếng Anh, đi cùng với more, less, và fewer
 thank	θæŋk	v~cảm ơn|v~cám ơn, biết ơn|v~xin, yêu cầu
 thank you	θæŋk ju	n~sự cảm ơn, sự biểu thị cảm ơn|n~lời cảm ơn|i~cám ơn, cảm ơn: biểu thị sự biết ơn hay sự lịch sự, sau khi được nhận một sự giúp đỡ, một việc được làm
 thank-offering	θæŋk ˈɔfərɪŋ	n~sự tạ ơn|n~lễ tạ ơn
@@ -29992,7 +29992,7 @@ thankful	ˈθæŋkfəl	a~biết ơn, cám ơn
 thankfully	ˈθæŋkfəli	r~một cách biết ơn|r~[[/]] tôi/ chúng tôi rất vui mừng; may mắn
 thanks	θæŋks	n~lời cảm ơn, sự cảm ơn
 thanksgiving	θæŋksˈgɪvɪŋ	n~sự tạ ơn (Chúa)
-that	ðæt;ðət~lướt	o~đó, kia|c~rằng, là|c~để, để mà|c~đến nỗi|c~giá mà
+that	ðæt;ðət~nói nhanh	o~đó, kia|c~rằng, là|c~để, để mà|c~đến nỗi|c~giá mà
 that is to say	ðæt ɪz tə seɪ	d~có nghĩa là, nói cách khác
 that's	ðæts	~viết gọn của that is
 that's all she wrote	ðæts ɔl ʃi roʊt	d~thế là hết, chấm hết
@@ -30025,7 +30025,7 @@ theatrical	θiˈætrɪkəl	a~sự diễn kịch, (thuộc ngành) sân khẩu|a~
 thee	ði	n~(tôn giáo) ngươi, anh, người
 theft	θeft	n~sự ăn trộm, sự trộm cắp
 their	ðer	a~của chúng, của chúng nó, của họ
-them	ðem;ðəm~lướt	o~chúng, chúng nó, họ
+them	ðem;ðəm~nói nhanh	o~chúng, chúng nó, họ
 thematic	θiˈmætɪk	a~chủ đề
 theme	θim	n~chủ đề|n~một chủ đề của buổi nói chuyện hoặc tác phẩm nghệ thuật|n~một kiểu mẫu lặp lại, như trong giao diện đồ họa trên máy tính|n~giai điệu chính của bản nhạc, đặc biệt trong trường hợp giai điệu này là nguồn tạo ra các biến tấu khác|n~chủ tố
 theme park	θim pɑrk	n~công viên chủ đề
@@ -30045,11 +30045,11 @@ therapeutic	θerəpˈjutɪk	a~phép chữa bệnh
 therapeutics	θerəpˈjutɪks	n~phép chữa bệnh
 therapist	ˈθerəpɪst	n~nhà trị liệu, bác sĩ chuyên khoa về một phép chữa bệnh nào đó
 therapy	ˈθerəpi	n~phép chữa bệnh
-there	ðer;ðər~lướt	r~ở đó; có (there is, there are)|r~ở đó, tại đó, chỗ đó, chỗ ấy, đấy|i~đó, đấy|n~chỗ đó, nơi đó, chỗ đấy
+there	ðer;ðər~nói nhanh	r~ở đó; có (there is, there are)|r~ở đó, tại đó, chỗ đó, chỗ ấy, đấy|i~đó, đấy|n~chỗ đó, nơi đó, chỗ đấy
 there's	ðerz	~viết gọn của there is
 There's no such thing as a free lunch	ðerz noʊ sʌtʃ θɪŋ æz ə fri lʌntʃ	d~không có bữa trưa nào là miễn phí; Không ai cho không ai cái gì
 thereafter	ðeˈræftər	r~sau đó, về sau
-thereby	ˈðerˈbaɪ	r~bằng cách ấy, theo cách ấy, do đó|r~có dính dáng tới cái đó, có liên quan tới cái đó
+thereby	ˌðerˈbaɪ	r~bằng cách ấy, theo cách ấy, do đó|r~có dính dáng tới cái đó, có liên quan tới cái đó
 therefor	ðɛrˈfɔr	r~về việc đó
 therefore	ˈðerfɔr	r~bởi vậy, cho nên, vì thế, vậy thì, thành thử, thành ra
 therein	ðeˈrɪn	r~tại đó, ở đấy, trong đó|r~về mặt ấy, trong trường hợp ấy
@@ -30421,7 +30421,7 @@ titular	ˈtɪtʃələr	a~giữ chức|a~danh nghĩa|n~người giữ chức|n~ng
 tm	ˌtiː ˈem	~nhãn hiệu đăng ký (trademark)
 tn	ˈtɪn	~tấn (ton (s), tonne (s))
 tnt	ˌtiː en ˈtiː	~loại thuốc nổ mạnh (trinitrotoluene)
-to	tu;tə~lướt	p~đến, tới; để (làm gì)|p~đến, tới, về|p~cho đến|p~cho, với|p~đối với, về phần
+to	tu;tə~nói nhanh	p~đến, tới; để (làm gì)|p~đến, tới, về|p~cho đến|p~cho, với|p~đối với, về phần
 to first order	tə fɜrst ˈɔrdər	~đến bậc nhất
 to make matters worse	tə meɪk ˈmætərz wɜrs	d~tệ hơn nữa là, lại làm cho tình hình thêm tồi tệ
 to scale	tə skeɪl	~đúng tỉ lệ
@@ -31036,8 +31036,8 @@ try	traɪ	v~cố gắng; thử|v~thử, thử xem, làm thử|v~dùng thử|v~th
 try back	traɪ bæk	v~gọi lại
 try for	traɪ fər	v~cố gắng để có được thứ gì đó
 try it on	traɪ ɪt ɑn	v~khiêu khích ai đó bằng cách làm phiền hoặc cư xử tồi tệ|v~cố gắng để có được thứ gì đó, thường là bằng sự lừa dối, mà không có hy vọng thành công lớn
-try on	traɪ ɑn	v~mặc quần áo vào để xem chúng có vừa không
-try out	traɪ aʊt	v~kiểm tra|v~kiểm tra cái gì đó để xem bạn có thích hay muốn mua nó không
+try on	ˌtraɪ ˈɑn	v~mặc quần áo vào để xem chúng có vừa không
+try out	ˌtraɪ ˈaʊt	v~kiểm tra|v~kiểm tra cái gì đó để xem bạn có thích hay muốn mua nó không
 try out for	traɪ aʊt fər	v~được thử nghiệm cho một đội thể thao
 try-on	traɪ ɑn	n~mánh lưới, đòn phép
 try-out	traɪ aʊt	n~sự thử
@@ -31131,7 +31131,7 @@ turn against	tɜrn əˈgenst	v~ngừng thích và bắt đầu ghét
 turn around	tɜrn əˈraʊnd	v~quay đầu lại; xoay chuyển tình thế khó khăn thành thành công
 turn away	tɜrn əˈweɪ	v~không cho phép ai đó vào một nơi
 turn back	tɜrn bæk	v~quay trở lại, quay đầu; đảo ngược tiến trình
-turn down	tɜrn daʊn	v~giảm âm lượng, nhiệt độ, v.v|v~từ chối một lời đề nghị, lời mời, v.v|v~gấp ga giường xuống để sẵn sàng cho ai đó đi ngủ
+turn down	ˌtɜrn ˈdaʊn	v~giảm âm lượng, nhiệt độ, v.v|v~từ chối một lời đề nghị, lời mời, v.v|v~gấp ga giường xuống để sẵn sàng cho ai đó đi ngủ
 turn in	tɜrn ɪn	v~đi ngủ|v~nộp, giao
 turn into	tɜrn ˈɪntu	v~trở thành
 turn off	tɜrn ɔf	v~dừng một cái máy
@@ -31799,7 +31799,7 @@ urine	ˈjʊrən	n~nước đái, nước tiểu
 urn	ɜrn	n~cái lư; cái vạc|n~bình đựng di cốt, bình đựng tro hỏa táng|n~bình hãm trà, bình hãm cà phê (ở các tiệm cà phê và căng tin)
 urology	jərˈɑlədʒi	n~khoa tiết niệu
 uruguay	ˈjɜrəgwaɪ	n~uruguay (quốc gia Nam Mỹ)
-us	ʌs;əs~lướt	o~chúng tôi, chúng ta, chúng mình
+us	ʌs;əs~nói nhanh	o~chúng tôi, chúng ta, chúng mình
 usa	jueˈseɪ	~nước Mỹ; Hợp chúng quốc Hoa Kỳ (United States of America)|~quân đội Mỹ, quân đội Hoa Kỳ (United States Army)
 usability	jˌuːzəbˈɪlɪti	n~xem usable
 usable	ˈjuzəbəl	a~có thể dùng được, sử dụng được
@@ -32380,7 +32380,7 @@ warfare	ˈwɔrfer	n~chiến tranh
 warhead	ˈwɔrhed	n~đầu nổ của một tên lửa hay ngư lôi
 warlock	ˈwɔrlɔk	n~thầy phù thủy
 warm	wɔrm	a~ấm|a~nóng: có nhiệt độ cao|a~ấm: làm người nóng
-warm up	wɔrm ʌp	v~khởi động trước khi chơi thể thao|v~ấm lên; làm nóng lên
+warm up	ˌwɔrm ˈʌp	v~khởi động trước khi chơi thể thao|v~ấm lên; làm nóng lên
 warm-blooded	wɔrm ˈblʌdɪd	a~có máu nóng|a~hay giận, nóng nảy (người)|a~nhiệt tình, sôi nổi|a~đa cảm (người)
 warm-hearted	wɔrm ˈhɑrtəd	a~nhiệt tâm, nhiệt tình; tốt bụng
 warm-up	wɔrm ʌp	n~sự khởi động (trước cuộc đấu)
@@ -32408,7 +32408,7 @@ warrior	ˈwɔriər	n~quân nhân, chiến sĩ; (thơ ca) chính phủ
 warrior-steed	ˈwɔriər stid	n~chiến mã
 warship	ˈwɔrʃɪp	n~tàu chiến
 wary	ˈweri	a~thận trọng, cẩn thận, cảnh giác
-was	wʌz;wəz~lướt	v~thì, là|v~có, tồn tại, ở, sống|v~trở nên, trở thành|v~xảy ra, diễn ra|v~giá|v~be to phải, định, sẽ
+was	wʌz;wəz~nói nhanh	v~thì, là|v~có, tồn tại, ở, sống|v~trở nên, trở thành|v~xảy ra, diễn ra|v~giá|v~be to phải, định, sẽ
 wash	wɑʃ	v~rửa, giặt|v~rửa|v~giặt|v~chảy, chảy sát gần, vỗ vào|v~cuốn đi, giạt vào
 wash away	wɑʃ əˈweɪ	v~bị lũ lụt hoặc sóng cuốn trôi hoàn toàn một cấu trúc, tòa nhà, v.v
 wash down	wɑʃ daʊn	v~uống nước để nuốt thứ gì đó đặc
@@ -32848,7 +32848,7 @@ welsh	welʃ	v~chạy làng (đánh cá ngựa...)|v~không làm tròn nhiệm v�
 welt	welt	n~đường viền (găng tay, túi áo)|n~diềm (ở mép đế giày dép)|n~lằn roi ((cũng) weal)|v~viền (găng tay, túi áo)|v~khâu diềm (vào mép đế giày dép)|v~quất, vụt ((cũng) weal)
 welterweight	ˈweltərweɪt	n~võ sự hạng bán trung (cân nặng trong khoảng từ 61 đến 66,6 kg)
 wen	wen	n~bướu giáp|n~u mỡ|n~thành phố quá đông đúc
-were	wɜr;wər~lướt	v~thì, là|v~có, tồn tại, ở, sống|v~trở nên, trở thành|v~xảy ra, diễn ra|v~giá|v~be to phi, định, sẽ
+were	wɜr;wər~nói nhanh	v~thì, là|v~có, tồn tại, ở, sống|v~trở nên, trở thành|v~xảy ra, diễn ra|v~giá|v~be to phi, định, sẽ
 weren't	ˈwɜrənt	~viết gọn của were not
 werewolf	ˈwerwʊlf	n~ma chó sói
 wesleyan	ˈwezliən	n~thành viên của nhà thờ hội Giám lý do John Wesley sáng lập|a~nhà thờ hội Giám lý; (thuộc) thành viên của nhà thờ hội Giám lý do John Wesley sáng lập
@@ -32936,7 +32936,7 @@ whipping-boy	ˈwɪpɪŋ bɔɪ	n~người làm bung xung
 whirl	wɜrl	v~xoay tít, xoáy, quay lộn|v~lao đi, chạy nhanh như gió|v~quay cuồng (đầu óc); chóng mặt|v~làm cho xoay tít, làm xoáy, làm quay lộn|v~cuốn đi|n~sự xoay tít, sư xoáy, sự quay lộn|n~gió cuốn, gió lốc|n~sự hoạt động quay cuồng
 whirlpool	ˈwɜrlpul	n~xoáy nước
 whirlwind	ˈwɜrlwɪnd	n~cơn gió cuốn, gió lốc
-whisk	wɪsk	v~vụt, đập vút vút|v~vẫy (đuôi)|v~đánh (trứng, kem...)|v~lướt nhanh như gió|n~sự cử động mau lẹ; cái lướt nhanh, động tác vút nhanh; cái vẫy nhẹ|n~phất trần, chổi quét bụi; cái xua ruồi|n~cái đánh trứng, cái đánh kem
+whisk	wɪsk	v~vụt, đập vút vút|v~vẫy (đuôi)|v~đánh (trứng, kem...)|v~nói nhanh nhanh như gió|n~sự cử động mau lẹ; cái lướt nhanh, động tác vút nhanh; cái vẫy nhẹ|n~phất trần, chổi quét bụi; cái xua ruồi|n~cái đánh trứng, cái đánh kem
 whiskers	ˈwɪskərz	n~tóc mai dài (người)|n~râu, ria (mèo, chuột)
 whiskey	ˈwɪski	n~rượu uytky
 whisky	ˈwɪski	n~rượu uýt-ki
@@ -33271,7 +33271,7 @@ work done by a gas	wɜrk dʌn baɪ ə gæs	n~công do chất khí thực hiện
 work function	wɜrk ˈfʌŋkʃən	n~công thoát
 work off	wɜrk ɔf	v~tập thể dục để loại bỏ căng thẳng hoặc giảm cân
 work on	wɜrk ɑn	v~cải thiện hoặc phát triển
-work out	wɜrk aʊt	v~kết thúc tốt đẹp|v~tìm ra câu trả lời hoặc giải pháp
+work out	ˌwɜrk ˈaʊt	v~kết thúc tốt đẹp|v~tìm ra câu trả lời hoặc giải pháp
 work over	wɜrk ˈoʊvər	v~tấn công, đánh đập|v~lặp lại, làm lại|v~kiểm tra cẩn thận
 work through	wɜrk θru	v~giải quyết một vấn đề, thường là về mặt cảm xúc
 work-basket	wɜrk ˈbæskət	n~giỏ khâu
@@ -33347,7 +33347,7 @@ worth-while	wɜrθ waɪl	a~đáng giá, bõ công
 worthless	ˈwɜrθləs	a~không có giá trị, vô dụng, không ra gì; không xứng đáng
 worthwhile	ˈwɜrθˈwaɪl	a~quan trọng, thú vị hoặc đáng bỏ thời gian, tiền của hoặc nỗ lực; đáng giá; bõ công
 worthy	ˈwɜrði	a~xứng đáng, có phẩm giá đáng kính, đáng trọng (người)|a~xứng đáng, thích đáng; thích hợp|a~đáng|n~(đùa cợt) vị|n~danh nhân
-would	wʊd;wəd~lướt	v~sẽ (giả định, hoặc hỏi lịch sự)
+would	wʊd;wəd~nói nhanh	v~sẽ (giả định, hoặc hỏi lịch sự)
 would-be	wʊd bi	a~muốn trở thành, thích trở thành; thích làm ra vẻ; cứ làm ra vẻ
 wouldn't	ˈwʊdənt	~viết gọn của would not
 Wouldn't be caught dead	ˈwʊdənt bi kɔt ded	d~thà chết còn hơn, nhất quyết không bao giờ làm
@@ -33513,7 +33513,7 @@ yolk	joʊk	n~lòng đỏ trứng; (sinh vật học) noãn hoàng|n~mỡ lông c
 yolo	ˈjoʊloʊ	~viết tắt của You (“bạn”) + only (“chỉ”) + live (“sống”) + once (“1 lần”)
 yon	jɑn	a~(thơ ca) (như) yonder
 yonder	ˈjɑndər	a~kia, đằng kia, đằng xa kia
-you	ju;jə~lướt	o~bạn, các bạn|o~anh, chị, ông, bà, ngài, ngươi, mày; các anh, các chị, các ông, các bà, các ngài, các người, chúng mày|o~ai, người ta|~được sử dụng trước tính ngữ để nhấn mạnh
+you	ju;jə~nói nhanh	o~bạn, các bạn|o~anh, chị, ông, bà, ngài, ngươi, mày; các anh, các chị, các ông, các bà, các ngài, các người, chúng mày|o~ai, người ta|~được sử dụng trước tính ngữ để nhấn mạnh
 You bet	ju bet	d~chắc chắn rồi, tất nhiên rồi
 You can bet your boots	ju kən bet jɔr buts	d~dám cá là, chắc chắn một trăm phần trăm
 You can bet your bottom dollar	ju kən bet jɔr ˈbɑtəm ˈdɑlər	d~đảm bảo luôn, dám cá bằng đồng xu cuối cùng
@@ -33532,7 +33532,7 @@ You've sold me	juv soʊld mi	d~thuyết phục được tôi rồi đấy
 young	jʌŋ	a~trẻ|a~trẻ, trẻ tuổi, thiếu niên, thanh niên|a~non|a~non trẻ, trẻ tuổi|a~non nớt, mới mẻ, chưa có kinh nghiệm
 younger	ˈjʌŋgər	a~út|a~em
 youngster	ˈjʌŋstər	n~người thanh niên; đứa bé con; đứa con trai
-your	jɔr;jər~lướt	a~của anh, của chị, của ngài, của mày; của các anh, của các chị, của các ngài, của chúng mày
+your	jɔr;jər~nói nhanh	a~của anh, của chị, của ngài, của mày; của các anh, của các chị, của các ngài, của chúng mày
 your guess is as good as mine	jɔr ges ɪz æz gʊd æz maɪn	d~tôi cũng không biết; tôi cũng mờ mịt như bạn
 yours	jɔrz	o~thân mến
 yourself	jɔrˈself	o~chính bạn, tự bạn

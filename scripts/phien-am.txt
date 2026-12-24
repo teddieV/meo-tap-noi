@@ -3,44 +3,44 @@
 # Mỗi dòng: từ|cách đọc~nghĩa;cách đọc~nghĩa|số thứ tự cách đọc hiện ở thẻ theo bậc (bỏ trống là hiện hết)
 # "lướt" là cách đọc khi từ nằm trong câu và không được nhấn.
 
-# Từ có cách đọc đầy đủ và cách đọc lướt
-to|tu;tə~lướt
-and|ænd;ənd~lướt
-of|ʌv;əv~lướt
-them|ðem;ðəm~lướt
-than|ðæn;ðən~lướt
-her|hɜr;hər~lướt
-can|kæn;kən~lướt
-at|æt;ət~lướt
-for|fɔr;fər~lướt
-from|frʌm;frəm~lướt
-as|æz;əz~lướt
-was|wʌz;wəz~lướt
-were|wɜr;wər~lướt
+# Từ có cách đọc đầy đủ và cách đọc nhanh
+to|tu;tə~nói nhanh
+and|ænd;ənd~nói nhanh
+of|ʌv;əv~nói nhanh
+them|ðem;ðəm~nói nhanh
+than|ðæn;ðən~nói nhanh
+her|hɜr;hər~nói nhanh
+can|kæn;kən~nói nhanh
+at|æt;ət~nói nhanh
+for|fɔr;fər~nói nhanh
+from|frʌm;frəm~nói nhanh
+as|æz;əz~nói nhanh
+was|wʌz;wəz~nói nhanh
+were|wɜr;wər~nói nhanh
 the|ðə;ði~trước nguyên âm
 a|ə;eɪ~nhấn mạnh
 an|ən;æn~nhấn mạnh
-am|æm;əm~lướt
-are|ɑr;ər~lướt
-do|du;də~lướt
-does|dʌz;dəz~lướt
-have|hæv;həv~lướt
-has|hæz;həz~lướt
-had|hæd;həd~lướt
-could|kʊd;kəd~lướt
-would|wʊd;wəd~lướt
-should|ʃʊd;ʃəd~lướt
-shall|ʃæl;ʃəl~lướt
-must|mʌst;məst~lướt
-but|bʌt;bət~lướt
-or|ɔr;ər~lướt
-that|ðæt;ðət~lướt
-some|sʌm;səm~lướt
-just|dʒʌst;dʒəst~lướt
-us|ʌs;əs~lướt
-you|ju;jə~lướt
-your|jɔr;jər~lướt
-there|ðer;ðər~lướt
+am|æm;əm~nói nhanh
+are|ɑr;ər~nói nhanh
+do|du;də~nói nhanh
+does|dʌz;dəz~nói nhanh
+have|hæv;həv~nói nhanh
+has|hæz;həz~nói nhanh
+had|hæd;həd~nói nhanh
+could|kʊd;kəd~nói nhanh
+would|wʊd;wəd~nói nhanh
+should|ʃʊd;ʃəd~nói nhanh
+shall|ʃæl;ʃəl~nói nhanh
+must|mʌst;məst~nói nhanh
+but|bʌt;bət~nói nhanh
+or|ɔr;ər~nói nhanh
+that|ðæt;ðət~nói nhanh
+some|sʌm;səm~nói nhanh
+just|dʒʌst;dʒəst~nói nhanh
+us|ʌs;əs~nói nhanh
+you|ju;jə~nói nhanh
+your|jɔr;jər~nói nhanh
+there|ðer;ðər~nói nhanh
 
 # Từ có nhiều cách đọc tùy nghĩa
 abstract|ˈæbstrækt~trừu tượng;æbˈstrækt~rút ra
@@ -457,3 +457,143 @@ semi-final|ˌsemi ˈfaɪnəl
 upside down|ˌʌpsaɪd ˈdaʊn
 fed up|ˌfed ˈʌp
 implement|ˈɪmpləment~triển khai;ˈɪmpləmənt~dụng cụ|1
+# Cụm từ: mỗi cụm đúng một trọng âm chính. Danh từ ghép nhấn từ đầu, cụm động từ nhấn từ sau.
+out of|ˈaʊt əv
+next to|ˈnekst tə
+ought to|ˈɔt tə
+first name|ˈfɜrst neɪm
+high school|ˈhaɪ skul
+board game|ˈbɔrd geɪm
+main course|ˌmeɪn ˈkɔrs
+car park|ˈkɑr pɑrk
+fast food|ˌfæst ˈfud
+police officer|pəˈlis ˌɔfɪsər
+police station|pəˈlis ˌsteɪʃən
+bus stop|ˈbʌs stɑp
+capital letter|ˌkæpətəl ˈletər
+web page|ˈweb peɪdʒ
+digital camera|ˌdɪdʒɪtəl ˈkæmrə
+tour guide|ˈtʊr gaɪd
+soft drink|ˈsɑft drɪŋk
+table tennis|ˈteɪbəl ˌtenɪs
+classical music|ˌklæsɪkəl ˈmjuzɪk
+washing machine|ˈwɑʃɪŋ məˌʃin
+mineral water|ˈmɪnərəl ˌwɔtər
+petrol station|ˈpetrəl ˌsteɪʃən
+full stop|ˌfʊl ˈstɑp
+air force|ˈer fɔrs
+next door|ˌnekst ˈdɔr
+first floor|ˌfɜrst ˈflɔr
+fire station|ˈfaɪər ˌsteɪʃən
+ground floor|ˌgraʊnd ˈflɔr
+public transport|ˌpʌblɪk ˈtrænspɔrt
+travel agent|ˈtrævəl ˌeɪdʒənt
+pocket money|ˈpɑkət ˌmʌni
+remote control|rɪˌmoʊt kənˈtroʊl
+science fiction|ˌsaɪəns ˈfɪkʃən
+health care|ˈhelθ ker
+point of view|ˌpɔɪnt əv ˈvju
+hard drive|ˈhɑrd draɪv
+rush hour|ˈrʌʃ aʊər
+native speaker|ˌneɪtɪv ˈspikər
+virtual reality|ˌvɜrtʃuəl riˈæləti
+junk food|ˈdʒʌŋk fud
+global warming|ˌgloʊbəl ˈwɔrmɪŋ
+take notes|ˌteɪk ˈnoʊts
+day off|ˌdeɪ ˈɔf
+try on|ˌtraɪ ˈɑn
+on sale|ˌɑn ˈseɪl
+sold out|ˌsoʊld ˈaʊt
+look for|ˈlʊk fər
+eat out|ˌit ˈaʊt
+work out|ˌwɜrk ˈaʊt
+catch a cold|ˌkætʃ ə ˈkoʊld
+lose weight|ˌluz ˈweɪt
+cheer up|ˌtʃɪr ˈʌp
+stressed out|ˌstrest ˈaʊt
+miss the bus|ˌmɪs ðə ˈbʌs
+get off|ˌget ˈɔf
+one-way|ˌwʌn ˈweɪ
+get lost|ˌget ˈlɔst
+on foot|ˌɑn ˈfʊt
+give me a ride|ˌgɪv mi ə ˈraɪd
+drop out|ˌdrɑp ˈaʊt
+distance learning|ˈdɪstəns ˌlɜrnɪŋ
+vocational training|voʊˌkeɪʃənəl ˈtreɪnɪŋ
+artificial intelligence|ˌɑrtəfɪʃəl ɪnˈtelədʒəns
+user-friendly|ˌjuzər ˈfrendli
+out of date|ˌaʊt əv ˈdeɪt
+back up|ˌbæk ˈʌp
+screen time|ˈskrin taɪm
+renewable energy|riˌnuəbəl ˈenərdʒi
+endangered species|enˌdeɪndʒərd ˈspiʃiz
+carbon footprint|ˌkɑrbən ˈfʊtprɪnt
+single-use plastic|ˌsɪŋgəl jus ˈplæstɪk
+eco-friendly|ˌekoʊ ˈfrendli
+run out of|ˌrʌn ˈaʊt əv
+bring up|ˌbrɪŋ ˈʌp
+nuclear family|ˌnukliər ˈfæməli
+extended family|ɪkˌstendɪd ˈfæməli
+make up|ˌmeɪk ˈʌp
+close to|ˈkloʊs tə
+look up to|ˌlʊk ˈʌp tə
+break up|ˌbreɪk ˈʌp
+keep in touch|ˌkip ɪn ˈtʌtʃ
+move out|ˌmuv ˈaʊt
+get rid of|ˌget ˈrɪd əv
+warm up|ˌwɔrm ˈʌp
+take up|ˌteɪk ˈʌp
+keep fit|ˌkip ˈfɪt
+hang out|ˌhæŋ ˈaʊt
+fake news|ˌfeɪk ˈnjuz
+gas station|ˈgæs ˌsteɪʃən
+carry out|ˌkæri ˈaʊt
+tidy up|ˌtaɪdi ˈʌp
+space exploration|ˈspeɪs eksplərˌeɪʃən
+reliable information|rɪˌlaɪəbəl ɪnfərˈmeɪʃən
+up to date|ˌʌp tə ˈdeɪt
+break the law|ˌbreɪk ðə ˈlɔ
+tourist attraction|ˈtʊrɪst əˌtrækʃən
+book a room|ˌbʊk ə ˈrum
+check in|ˌtʃek ˈɪn
+pace of life|ˌpeɪs əv ˈlaɪf
+green space|ˌgrin ˈspeɪs
+handmade|ˌhændˈmeɪd
+aging population|ˌeɪdʒɪŋ pɑpjəˈleɪʃən
+gender equality|ˌdʒendər ɪˈkwɑləti
+vote for|ˈvoʊt fər
+hardly ever|ˌhɑrdli ˈevər
+take a break|ˌteɪk ə ˈbreɪk
+go out|ˌgoʊ ˈaʊt
+end up|ˌend ˈʌp
+give up|ˌgɪv ˈʌp
+proud of|ˈpraʊd əv
+try out|ˌtraɪ ˈaʊt
+so far|ˌsoʊ ˈfɑr
+just in case|ˌdʒʌst ɪn ˈkeɪs
+pick up|ˌpɪk ˈʌp
+save up|ˌseɪv ˈʌp
+turn down|ˌtɜrn ˈdaʊn
+on time|ˌɑn ˈtaɪm
+in charge of|ˌɪn ˈtʃɑrdʒ əv
+deal with|ˈdil wɪð
+by hand|ˌbaɪ ˈhænd
+come up with|ˌkʌm ˈʌp wɪð
+calm down|ˌkɑm ˈdaʊn
+find out|ˌfaɪnd ˈaʊt
+duration|dʊˈreɪʃən
+thereby|ˌðerˈbaɪ
+hitherto|ˌhɪðərˈtu
+vis-a-vis|ˌviz ə ˈvi
+grounds|graʊndz
+compromised|ˈkɑmprəmaɪzd
+contested|kənˈtestɪd
+norms|nɔrmz
+genome|ˈdʒinoʊm
+waterfront|ˈwɔtərfrʌnt
+adrenaline|əˈdrenələn
+chilly|ˈtʃɪli
+centralized|ˈsentrəlaɪzd
+all-encompassing|ˌɔl ɪnˈkʌmpəsɪŋ
+topography|təˈpɑgrəfi
+burgeoning|ˈbɜrdʒənɪŋ

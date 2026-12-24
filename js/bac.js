@@ -18,7 +18,7 @@ export const byLevel = {};
 export function useLevels(text) {
   words = new Map(); for (const k in byLevel) delete byLevel[k];
   for (const row of text.trim().split('\n')) {
-    const [level, word, ipa, , vi] = row.split('\t'), w = { id: `bac-${word.toLowerCase()}`, word, ipa, vi, en: '', exVi: '', level };
+    const [level, word, ipa, , vi, note = ''] = row.split('\t'), w = { id: `bac-${word.toLowerCase()}`, word, ipa, vi, note, en: '', exVi: '', level };
     words.set(w.id, w); (byLevel[level] ??= []).push(w);
   }
   // thẻ dùng chung với các nhóm được thêm câu ví dụ

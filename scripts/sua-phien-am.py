@@ -22,7 +22,7 @@ for line in (ROOT / 'scripts/phien-am.txt').read_text('utf8').splitlines():
     words[w.lower()] = i.split(';')
     if n:
         card[w.lower()] = int(n[0])
-weak = {w for w, x in words.items() if any(r.endswith(('~lướt', '~nhấn mạnh', '~trước nguyên âm')) for r in x)}
+weak = {w for w, x in words.items() if any(r.endswith(('~nói nhanh', '~nhấn mạnh', '~trước nguyên âm')) for r in x)}
 bare = lambda x: x.split('~')[0]
 
 
@@ -34,7 +34,7 @@ def fix(name, old):
     parts, sounds = re.split('[ -]', key), old.split(' ')
     if len(parts) > 1 and len(parts) == len(sounds):
         for k, p in enumerate(parts):
-            if p in words and p not in weak:            # trong cụm, từ lướt vẫn đọc lướt
+            if p in words and p not in weak:            # trong cụm, từ nói nhanh vẫn đọc nhanh
                 n = phrase.get(key, {}).get(p, default.get(p, 1))
                 sounds[k] = bare(words[p][min(n, len(words[p])) - 1])
     out = ' '.join(sounds)

@@ -7,7 +7,7 @@ import { dayKey } from './srs.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { ipaLine, ipaOf, ipaText, meaningHints, findIpa, addOwn } from './look.js';
 import { app, h, button, iconButton, link, toast, persist, go, say, show, top, slots, finished, stage, wordHead, scenePage, progress } from './ui.js';
-import { wordOf, record, shuffle, recallCard, openCard, learnWords } from './study.js';
+import { wordOf, record, shuffle, recallCard, openCard, noteLine, learnWords } from './study.js';
 
 import { known, slot, twin } from './trung.js';
 import { reactNext } from './meo.js';
@@ -129,7 +129,7 @@ function choose(ids) {
 function flashCard(w, done) {
   const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w, true), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
-    card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes);
+    card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes); if (w.note) card.querySelector('.mean').after(noteLine(w));
     bar.replaceChildren(button('Chưa nhớ', () => { reactNext('nghieng'); done(false); }, '.btn'), button('Nhớ', () => { reactNext('cuoi'); done(true); }, '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
   }, '.btn.main'));
   setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);

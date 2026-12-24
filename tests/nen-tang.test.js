@@ -18,7 +18,7 @@ test('đúng các từ này chỉ luyện bằng câu có chỗ trống', () => 
   assert.deepEqual(TWO.filter(w => w.cloze).map(w => w.word ?? w.shared).sort(), ['as', 'bac-more', 'bac-most', 'bac-up', 'so']);
 });
 test('nghĩa và phiên âm đã chốt', () => {
-  assert.equal(get('one').vi, 'một; một cái'); assert.equal(get('been').vi, 'đã, đã từng (đi với have)'); assert.equal(get('had').exVi, 'Hồi đó mình có một căn nhà lớn.');
+  assert.equal(get('one').vi, 'một; một cái'); assert.equal(get('been').vi, 'đã, đã từng'); assert.equal(get('had').exVi, 'Hồi đó mình có một căn nhà lớn.');
   assert.equal(get('a').ipa, 'ə;eɪ~nhấn mạnh'); assert.equal(get('an').ipa, 'ən;æn~nhấn mạnh'); assert.equal(get('the').ipa, 'ðə;ði~trước nguyên âm');
   for (const w of BASE.values()) { const f = FIXED[w.word.toLowerCase()]; if (f) assert.ok(w.ipa.split(';').every(x => f.split(';').includes(x)), w.word); }
 });

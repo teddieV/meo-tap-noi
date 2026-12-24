@@ -6,7 +6,7 @@ Cách chạy:
 Bậc của từ lấy từ CEFR-J (A1–B2) và Octanove (C1–C2), nghĩa tiếng Việt lấy từ
 scripts/bac/*.txt và scripts/nghia-thuong-gap.txt (tự soạn). Từ nào chưa có nghĩa
 tự soạn thì bỏ, không lấy nghĩa máy móc trong từ điển.
-Mỗi dòng: bậc TAB từ TAB phiên âm TAB loại từ TAB nghĩa
+Mỗi dòng: bậc TAB từ TAB phiên âm TAB loại từ TAB nghĩa, có ghi chú thì thêm TAB ghi chú
 """
 import csv
 import subprocess
@@ -73,7 +73,8 @@ for lv, w in kept:
     used.add((lv, key))
     count[lv] += 1
     name, p = fix.get(key, (word, pos))
-    lines.append('\t'.join((lv, name, ipa.get(key, ''), p, vi)))
+    vi, _, note = vi.partition('~')                # ghi chú chỉ hiện sau khi trả lời
+    lines.append('\t'.join((lv, name, ipa.get(key, ''), p, vi) + ((note,) if note else ())))
 path.write_text('\n'.join(lines) + '\n', 'utf8')
 print(dict(count), 'tổng', len(lines))
 print('không có phiên âm:', sum(1 for l in lines if not l.split('\t')[2]))

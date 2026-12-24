@@ -50,3 +50,16 @@ Chưa sửa, cần bạn quyết:
 - Từ điển mở có nghĩa cổ hoặc thô: gõ "mèo" ra cả "puss", "mistress". Đề xuất: đẩy từ không có trong danh sách bậc xuống cuối, không xóa.
 - Gõ "bạn bè" chưa ra "friend". Đề xuất: thêm danh sách nhỏ các cách nói hay gặp.
 - Chữ "lướt" cạnh phiên âm khó hiểu. Đề xuất: đổi thành "nói nhanh".
+
+# Đợt 3
+
+## Bước 1: sửa trước khi merge
+- 128 thẻ theo bậc và 12 thẻ nền tảng đổi nghĩa hoặc tách ghi chú. Ghi chú như "belong to: thuộc về ai" nằm ở ô riêng, chỉ hiện sau khi trả lời hoặc lật thẻ.
+- Từ mượn như pizza, taxi, video nay được tả bằng tiếng Việt ("bánh Ý nướng, mặt phủ phô mai"), vì để nguyên thì lộ đáp án. Có cả virus, vitamin, vaccine, guitar.
+- Hai từ giữ nguyên dù hơi giống tiếng Anh: balcony (ban công) và carrot (cà rốt), vì tiếng Việt chỉ có một cách gọi. Đề xuất: giữ.
+- Trọng âm của 106 cụm do mình ghi theo quy tắc: danh từ ghép nhấn từ đầu, cụm động từ nhấn từ sau. cmudict không có trọng âm của cụm nên không đối chiếu được bằng máy. Vài cụm người Mỹ đọc cả hai kiểu, ví dụ ice cream, first floor.
+- hurt gộp một thẻ lúc đọc, không sửa dữ liệu đã lưu. Máy học cả hai thẻ thì ôn thẻ học xa hơn, bằng nhau thì ôn thẻ có câu ví dụ.
+- Tra tiếng Việt: từ hiếm nay nằm cuối, kể cả khi khớp trọn cụm. Riêng khi không có từ thường nào khớp thì từ hiếm vẫn được lên đầu.
+
+## Bước 2: đưa lên bản thật
+- Bản main ngay trước lần merge này (bản 27): commit `c337c839032ec8ae4cea8a8e6b80b285c35e2ec6`. Muốn quay lại thì hoàn tác (revert) commit merge, hoặc trỏ main về commit này.

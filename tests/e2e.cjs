@@ -339,9 +339,17 @@ const undoSift = async () => {
       await p.goto(url + '#/tuvung/an-uong/hoc'); await check('thẻ học'); await p.goto(url + '#/tuvung/nen-1/hoc'); await check('thẻ lọc'); await p.getByRole('button', { name: 'Xem nghĩa' }).click(); await check('thẻ lọc, có nghĩa'); await p.context().close();
     }
   };
-  const parts = { inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
+  // Ghi chú có chữ tiếng Anh (belong to) chỉ hiện sau khi trả lời
+  const noteAfter = async () => {
+    const c = await b.newContext({ viewport: phone, serviceWorkers: 'block' }); c.setDefaultTimeout(6000); await c.addInitScript(() => localStorage.setItem('meo-tap-noi', JSON.stringify({ cards: { 'bac-belong': { step: 1, due: '2020-01-01', lapses: 0 } } })));
+    const p = await c.newPage(); await p.goto(url + '#/5phut'); await p.locator('.answer input').waitFor(); assert.doesNotMatch(await p.locator('main').innerText(), /belong/i);
+    await p.locator('.answer input').fill('belong'); await tap(p, 'Kiểm tra'); assert.match(await p.locator('.ghi-chu').innerText(), /^belong to/); await c.close();
+  };
+  const parts = { noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' ')); process.exitCode = 1; }); await b.close(); return server.close(); }
-  await Promise.all([inside(), village(), twins(), reactions(), basics(), noNull(), reviewMore(), dueCount(), undoSift(), readings(), grammar(), levels(), reference(), reader(), writer(), safety(), vocab(), course(), full(), noMic(), trouble(), narrow()]);
+  // Mỗi lúc chỉ chạy vài phần, chạy hết cùng lúc thì trình duyệt tải trang quá chậm và báo hỏng oan
+  const queue = [course, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
+  await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await queue.shift()(); }));
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
   await p.goto(url + '#/hoc/mot-ngay/viet'); await p.locator('textarea').fill('Draft'); release = 1;

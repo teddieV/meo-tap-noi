@@ -133,7 +133,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
-      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
+      h('p.vi.big.mean', {}, w.vi), noteLine(w), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
     react(ok ? 'cuoi' : 'nghieng'); card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
@@ -143,6 +143,8 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
   setTimeout(() => { if (input.isConnected) input.focus({ preventScroll: true }); }, 50);
   return [card, bar];
 }
+/** Ghi chú có chữ tiếng Anh, dễ lộ đáp án nên chỉ hiện sau khi trả lời. */
+export const noteLine = w => w.note && h('p.ghi-chu', {}, w.note);
 /** Thẻ đã lật: từ, phiên âm, nghĩa, câu ví dụ. */
 export const openCard = (w, hear = false) => h('article.card.sau', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
   w.en && h('div.dong', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi.dich', {}, w.exVi)), hear && iconButton('Nghe câu', () => say(plain(w.en)), 'play')));

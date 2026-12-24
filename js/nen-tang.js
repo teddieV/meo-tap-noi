@@ -1,5 +1,5 @@
 // Từ nền tảng: những từ căn bản nhất, học trước mọi bộ của bậc A1. Mỗi khối là một bộ.
-// từ|phiên âm|nghĩa|câu có {từ}|dịch|c. Chữ c ở cuối: chỉ luyện bằng câu có chỗ trống. Cột phiên âm do scripts/sua-phien-am.py điền.
+// từ|phiên âm|nghĩa~ghi chú hiện sau khi trả lời|câu có {từ}|dịch|c. Chữ c ở cuối: chỉ luyện bằng câu có chỗ trống. Cột phiên âm do scripts/sua-phien-am.py điền.
 const LIST = `
 hello|həˈloʊ|xin chào|{Hello}, my name is Mai.|Xin chào, mình tên là Mai.|
 hi|haɪ|chào (thân mật)|{Hi}, how are you?|Chào, bạn khỏe không?|
@@ -8,23 +8,23 @@ OK|ˌoʊˈkeɪ|được, ổn|Is it {OK} to sit here?|Mình ngồi đây đượ
 yeah|jæ|ừ, đúng vậy (thân mật)|{Yeah}, I think so too.|Ừ, mình cũng nghĩ vậy.|
 I|aɪ|tôi, mình|{I} live in a small town.|Mình sống ở một thị trấn nhỏ.|
 it|ɪt|nó|This bag is cheap, but {it} is good.|Cái túi này rẻ, nhưng nó tốt.|c
-that|ðæt;ðət~lướt|đó, kia; rằng|This is my bag, and {that} is yours.|Đây là túi của mình, còn kia là túi của bạn.|c
+that|ðæt;ðət~nói nhanh|đó, kia; rằng|This is my bag, and {that} is yours.|Đây là túi của mình, còn kia là túi của bạn.|c
 one|wʌn|một; một cái|I only need {one} ticket.|Mình chỉ cần một vé.|
 all|ɔl|tất cả|{All} the shops are closed.|Tất cả cửa hàng đều đóng cửa.|
-lot|lɑt|nhiều (đi với a … of)|A {lot} of people like cats.|Nhiều người thích mèo.|c
+lot|lɑt|nhiều~a lot of: nhiều|A {lot} of people like cats.|Nhiều người thích mèo.|c
 
 be|bi|là, thì, ở|Please {be} careful.|Hãy cẩn thận nhé.|c
-am|æm;əm~lướt|là, thì, ở (đi với I)|I {am} 25 years old.|Mình 25 tuổi.|c
-is|ɪz|là, thì, ở (đi với he, she, một vật)|She {is} my sister.|Cô ấy là em gái mình.|c
-are|ɑr;ər~lướt|là, thì, ở (đi với you, we, they)|They {are} my friends.|Họ là bạn mình.|c
-was|wʌz;wəz~lướt|đã là, đã ở (một người, một vật)|My grandfather {was} a farmer.|Ông mình từng là nông dân.|c
-were|wɜr;wər~lướt|đã là, đã ở (you, we, they)|You {were} right yesterday.|Hôm qua bạn nói đúng.|c
-been|bɪn|đã, đã từng (đi với have)|How have you {been}?|Dạo này bạn thế nào?|c
-have|hæv;həv~lướt|có; đã (đi với động từ khác)|Do you {have} a pen?|Bạn có bút không?|c
-has|hæz;həz~lướt|có (đi với he, she, một vật)|She {has} two children.|Cô ấy có hai đứa con.|c
-had|hæd;həd~lướt|đã có|I {had} a big house then.|Hồi đó mình có một căn nhà lớn.|c
-do|du;də~lướt|làm; dùng để hỏi và phủ định|Where {do} you live?|Bạn sống ở đâu?|c
-does|dʌz;dəz~lướt|dùng để hỏi và phủ định (he, she, một vật)|{Does} he like coffee?|Anh ấy có thích cà phê không?|c
+am|æm;əm~nói nhanh|là, thì, ở (dùng với “tôi”)|I {am} 25 years old.|Mình 25 tuổi.|c
+is|ɪz|là, thì, ở (dùng với anh ấy, cô ấy, một vật)|She {is} my sister.|Cô ấy là em gái mình.|c
+are|ɑr;ər~nói nhanh|là, thì, ở (dùng với bạn, chúng ta, họ)|They {are} my friends.|Họ là bạn mình.|c
+was|wʌz;wəz~nói nhanh|đã là, đã ở (một người, một vật)|My grandfather {was} a farmer.|Ông mình từng là nông dân.|c
+were|wɜr;wər~nói nhanh|đã là, đã ở (bạn, chúng ta, họ)|You {were} right yesterday.|Hôm qua bạn nói đúng.|c
+been|bɪn|đã, đã từng~Đi sau have hoặc has|How have you {been}?|Dạo này bạn thế nào?|c
+have|hæv;həv~nói nhanh|có; đã (đi với động từ khác)|Do you {have} a pen?|Bạn có bút không?|c
+has|hæz;həz~nói nhanh|có (anh ấy, cô ấy, một vật)|She {has} two children.|Cô ấy có hai đứa con.|c
+had|hæd;həd~nói nhanh|đã có|I {had} a big house then.|Hồi đó mình có một căn nhà lớn.|c
+do|du;də~nói nhanh|làm; dùng để hỏi và phủ định|Where {do} you live?|Bạn sống ở đâu?|c
+does|dʌz;dəz~nói nhanh|dùng để hỏi và phủ định (anh ấy, cô ấy, một vật)|{Does} he like coffee?|Anh ấy có thích cà phê không?|c
 did|dɪd|dùng để hỏi và phủ định chuyện đã qua|{Did} you sleep well last night?|Tối qua bạn ngủ có ngon không?|c
 
 go|goʊ|đi|I {go} to work by bus.|Mình đi làm bằng xe buýt.|
@@ -54,7 +54,7 @@ climb|klaɪm|leo, trèo|Cats can {climb} trees.|Mèo biết trèo cây.|
 dance|dæns|nhảy múa|They {dance} very well.|Họ nhảy rất đẹp.|
 swim|swɪm|bơi|I can {swim} but I am slow.|Mình biết bơi nhưng bơi chậm.|
 wash|wɑʃ|rửa, giặt|{Wash} your hands before dinner.|Rửa tay trước bữa tối nhé.|
-wake|weɪk|thức dậy (đi với up)|I {wake} up at six.|Mình thức dậy lúc sáu giờ.|
+wake|weɪk|thức dậy~wake up: thức dậy|I {wake} up at six.|Mình thức dậy lúc sáu giờ.|
 cry|kraɪ|khóc|Don't {cry}. It's OK.|Đừng khóc. Ổn mà.|
 blow|bloʊ|thổi|{Blow} on your soup. It's hot.|Thổi súp đi. Nóng đấy.|
 shake|ʃeɪk|lắc, rung|{Shake} the bottle before you open it.|Lắc chai trước khi mở nhé.|
@@ -66,7 +66,7 @@ shut|ʃʌt|đóng lại|{Shut} the window, please.|Đóng cửa sổ giúp mình
 lead|lid~dẫn dắt|dẫn dắt, dẫn đến|This road will {lead} you to the beach.|Đường này sẽ dẫn bạn ra biển.|
 in|ɪn|trong, ở trong; vào (tháng, năm)|I live {in} Vietnam.|Mình sống ở Việt Nam.|c
 on|ɑn|trên; vào (thứ, ngày)|Your book is {on} the table.|Sách của bạn ở trên bàn.|c
-for|fɔr;fər~lướt|cho; trong (bao lâu)|This gift is {for} you.|Món quà này là cho bạn.|c
+for|fɔr;fər~nói nhanh|cho; trong (bao lâu)|This gift is {for} you.|Món quà này là cho bạn.|c
 about|əˈbaʊt|về (chủ đề); khoảng|This book is {about} cats.|Cuốn sách này nói về mèo.|c
 after|ˈæftər|sau, sau khi|See you {after} lunch.|Gặp bạn sau bữa trưa nhé.|
 since|sɪns|từ khi, từ lúc; vì|I have lived here {since} 2020.|Mình sống ở đây từ năm 2020.|
@@ -80,7 +80,7 @@ downstairs|ˌdaʊnˈsterz|dưới lầu, xuống lầu|Mom is {downstairs}.|Mẹ
 very|ˈveri|rất|This cake is {very} good.|Bánh này rất ngon.|
 far|fɑr|xa|Is the station {far} from here?|Nhà ga có xa đây không?|
 later|ˈleɪtər|sau đó, lát nữa|I will call you {later}.|Lát nữa mình gọi bạn.|
-next|nekst|tiếp theo; kế bên (đi với to)|The {next} train is at nine.|Chuyến tàu tiếp theo lúc chín giờ.|
+next|nekst|tiếp theo; kế bên~next to: kế bên|The {next} train is at nine.|Chuyến tàu tiếp theo lúc chín giờ.|
 a|ə;eɪ~nhấn mạnh|một (người, vật nói lần đầu)|She is {a} doctor.|Cô ấy là bác sĩ.|c
 an|ən;æn~nhấn mạnh|một (đứng trước âm nguyên âm)|He is {an} English teacher.|Anh ấy là giáo viên tiếng Anh.|c
 the|ðə;ði~trước nguyên âm|người, vật mà cả hai đã biết|{The} sun is very bright today.|Hôm nay mặt trời rất chói.|c
@@ -122,11 +122,11 @@ ring|rɪŋ|reo; gọi điện|I heard the phone {ring}.|Mình nghe điện tho�
 present|ˈprezənt~món quà, hiện tại|món quà|I bought a {present} for my mom.|Mình mua một món quà cho mẹ.|
 =bac-email|I got an {email} from my boss.|Mình nhận được một email từ sếp.|
 =bac-mobile|Call me on my {mobile} phone.|Gọi vào điện thoại di động của mình nhé.|
-flat|flæt|căn hộ (Anh-Anh, ở Mỹ nói apartment)|She lives in a small {flat}.|Cô ấy sống trong một căn hộ nhỏ.|
+flat|flæt|căn hộ (Anh-Anh)~Ở Mỹ nói apartment|She lives in a small {flat}.|Cô ấy sống trong một căn hộ nhỏ.|
 kind|kaɪnd|loại, kiểu|What {kind} of music do you like?|Bạn thích loại nhạc nào?|
 
 so|soʊ|vì vậy, nên|I was tired, {so} I went to bed early.|Mình mệt nên đi ngủ sớm.|c
-as|æz;əz~lướt|như, với vai trò là|I work {as} a nurse.|Mình làm y tá.|c
+as|æz;əz~nói nhanh|như, với vai trò là|I work {as} a nurse.|Mình làm y tá.|c
 =bac-more|Can I have some {more} rice?|Cho mình thêm cơm được không?|c
 =bac-most|{Most} people like music.|Hầu hết mọi người thích âm nhạc.|c
 =bac-half|I ate {half} of the cake.|Mình ăn hết một nửa cái bánh.|
@@ -220,7 +220,7 @@ shift|ʃɪft|chuyển, dịch chuyển|Can we {shift} the meeting to Friday?|Mì
 moral|ˈmɔrəl|bài học rút ra (từ câu chuyện)|What is the {moral} of this story?|Bài học rút ra từ câu chuyện này là gì?|
 =bac-designer|She works as a fashion {designer}.|Cô ấy là nhà thiết kế thời trang.|
 objective|əbˈdʒektɪv|mục tiêu|Our main {objective} is to save money.|Mục tiêu chính của chúng tôi là tiết kiệm tiền.|
-regard|rɪˈgɑrd|coi là, xem như (regard … as)|I {regard} her as my best friend.|Mình coi cô ấy là bạn thân nhất.|
+regard|rɪˈgɑrd|coi là, xem như~regard … as: coi … là|I {regard} her as my best friend.|Mình coi cô ấy là bạn thân nhất.|
 =bac-luxury|A holiday is a {luxury} for me now.|Lúc này đi nghỉ là điều xa xỉ với mình.|
 estimate|ˈestəmeɪt~ước tính|ước tính|I {estimate} that it will take two hours.|Mình ước tính việc này mất hai tiếng.|
 =bac-pin|She used a {pin} to fix her dress.|Cô ấy dùng cái ghim để cài lại váy.|
@@ -232,8 +232,8 @@ estimate|ˈestəmeɪt~ước tính|ước tính|I {estimate} that it will take t
 `;
 const packs = list => list.trim().split('\n\n').map(pack => pack.split('\n').map(row => {
   if (row[0] === '=') { const [id, en, exVi, only] = row.slice(1).split('|'); return { shared: id, en, exVi, cloze: only === 'c' }; }
-  const [word, ipa, vi, en, exVi, only] = row.split('|');
-  return { id: `nen-${word.toLowerCase()}`, word, ipa, vi, en, exVi, cloze: only === 'c' };
+  const [word, ipa, sense, en, exVi, only] = row.split('|'), [vi, note = ''] = sense.split('~');
+  return { id: `nen-${word.toLowerCase()}`, word, ipa, vi, note, en, exVi, cloze: only === 'c' };
 }));
 /** Các nhóm đứng trước bộ thường của một bậc, mỗi nhóm nhiều bộ. */
 export const GROUPS = [{ key: 'nen', level: 'A1', name: 'Từ nền tảng', packs: packs(LIST) }, { key: 'nen2', level: 'A1', name: 'Từ nền tảng 2', packs: packs(LIST_2) },

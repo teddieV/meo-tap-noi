@@ -529,3 +529,5 @@ th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cre
 .viet b{font:800 20px/1.2 var(--display);overflow-wrap:anywhere}.viet span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--soft)}
 @media(hover:hover){.viet button:hover b{text-decoration:underline;text-underline-offset:4px}}
 .nguoc{margin-top:16px;padding-top:14px;border-top:2px dashed #D9C7A0}
+
+.ghi-chu{margin:0;font-size:15px;line-height:1.45;color:#655B63}
