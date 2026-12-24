@@ -6,7 +6,7 @@ import { tokens } from './text.js';
 export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
 const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS, GRAMMAR_TASKS].flatMap(Object.keys));
-export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false } });
+export const fresh = () => ({ own: [], text: '', at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false, sound: false } });
 const LEVEL_WORD = /^(?:bac|nen)-[\p{L}' .-]{1,40}$/u;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
@@ -48,6 +48,7 @@ export function clean(raw) {
   if ([0.7, 0.85, 1].includes(set.rate)) s.settings.rate = set.rate;
   if (typeof set.voice === 'string') s.settings.voice = set.voice;
   if (typeof r.text === 'string') s.text = r.text.slice(0, 20000);
+  if (set.sound === true) s.settings.sound = true;
   if (set.deep === true) s.settings.deep = true;
   if (typeof set.mic === 'boolean') s.settings.mic = set.mic;
   return s;

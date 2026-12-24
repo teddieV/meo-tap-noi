@@ -2,6 +2,7 @@ import { COURSE, UNITS } from './course.js';
 import { PHRASES } from './lessons.js';
 import { KEY, load, exportText, parseImport } from './store.js';
 import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
+import { startSounds, sound } from './tieng.js';
 import { cat, SCENES, STOPS } from './art.js';
 import { app, h, button, link, toast, persist, say, show, top } from './ui.js';
 import { nextUnit, unitDone, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
@@ -86,6 +87,8 @@ function settingsScreen() {
           select('Tốc độ', app.state.settings.rate, [[1, 'Bình thường'], [0.85, 'Hơi chậm'], [0.7, 'Chậm']], v => { app.state.settings.rate = +v; }),
           h('p.small', {}, 'Giọng trực tuyến gửi chữ cần đọc lên máy chủ, kể cả chi tiết bạn tự điền. Giọng cài trong máy thì không.'),
           h('div.row', {}, button('Nghe thử', () => say('Hi, nice to meet you.'), '.btn', 'play'))]),
+    h('section', {}, h('h2', {}, 'Tiếng động'), select('Tiếng khi lật thẻ, trả lời, bấm nút', app.state.settings.sound, [['false', 'Tắt'], ['true', 'Bật']], v => { app.state.settings.sound = v === 'true'; sound('dung'); }),
+      h('p.small', {}, 'Nhỏ hơn giọng đọc. Đang đọc từ thì tiếng này tự im.')),
     h('section', {}, h('h2', {}, 'Nhắc học'), h('label', {}, 'Giờ nhắc mỗi ngày', time), h('div.row', {}, button('Thêm vào Google Calendar', calendar, '.btn')),
       h('p.small', {}, 'Kiểm tra lại giờ và lịch lặp rồi bấm Lưu bên Google Calendar.')),
     h('section', {}, h('h2', {}, 'Khi luyện nói'),
@@ -129,6 +132,7 @@ app.route = () => {
     default: homeScreen(); keepVillage();
   }
 };
+startSounds(() => app.state.settings.sound);
 addEventListener('hashchange', app.route);
 addEventListener('pagehide', stopAll);
 // App mở ở hai nơi: luôn làm việc trên bản lưu mới nhất để không ghi đè nhau.

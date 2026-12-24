@@ -17,3 +17,4 @@ test('dữ liệu trong máy bị hỏng thì mở app mới và giữ bản h�
   assert.deepEqual(load(ls), fresh()); assert.equal(m.get('meo-tap-noi-hong'), '{hỏng');
 });
 test('không ghi được thì trả false', () => assert.equal(save(fresh(), { setItem() { throw new Error('đầy'); } }), false));
+test('tiếng động tắt sẵn, bật thì giữ, giá trị lạ coi như tắt', () => { assert.equal(fresh().settings.sound, false); for (const [x, want] of [[true, true], [false, false], ['true', false], [undefined, false]]) assert.equal(clean({ settings: { sound: x } }).settings.sound, want); });

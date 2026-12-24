@@ -63,3 +63,8 @@ Chưa sửa, cần bạn quyết:
 
 ## Bước 2: đưa lên bản thật
 - Bản main ngay trước lần merge này (bản 27): commit `c337c839032ec8ae4cea8a8e6b80b285c35e2ec6`. Muốn quay lại thì hoàn tác (revert) commit merge, hoặc trỏ main về commit này.
+
+## Bước 3: âm thanh
+- "Trả lời đúng B, sai C" kêu ở mọi chỗ app chấm (gõ từ, ngữ pháp, đọc hiểu, nghe chép). Nút "Nhớ" và "Chưa nhớ" khi lật thẻ chỉ có tiếng bấm, vì đó là bạn tự chấm.
+- Đang bật micro thì tiếng động cũng im, để máy khỏi nghe nhầm.
+- Đỉnh tiếng to nhất khoảng 0,17 trên thang 1. Mình đo được tiếng của app, không đo được giọng đọc của máy bạn, nên cần bạn nghe thử trên điện thoại.

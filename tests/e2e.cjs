@@ -345,10 +345,23 @@ const undoSift = async () => {
     const p = await c.newPage(); await p.goto(url + '#/5phut'); await p.locator('.answer input').waitFor(); assert.doesNotMatch(await p.locator('main').innerText(), /belong/i);
     await p.locator('.answer input').fill('belong'); await tap(p, 'Kiểm tra'); assert.match(await p.locator('.ghi-chu').innerText(), /^belong to/); await c.close();
   };
-  const parts = { noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
+  // Tiếng động: tắt sẵn; bật rồi thì mỗi việc một tiếng, nhỏ hơn giọng đọc, đang đọc từ thì im
+  const sounds = async () => {
+    const p = await open('ok', phone, '#/tuvung/an-uong/luyen'); await p.evaluate(() => { window.__t = 0; for (const C of [OscillatorNode, AudioBufferSourceNode]) { const old = C.prototype.start; C.prototype.start = function (...a) { window.__t++; return old.apply(this, a); }; } });
+    const heard = () => p.evaluate(() => { const n = window.__t; window.__t = 0; return n; });
+    await p.goto(url + '#/caidat'); await p.getByRole('heading', { name: 'Tiếng động' }).waitFor(); await p.locator('summary, .back').first().click(); await p.waitForTimeout(100); assert.equal(await heard(), 0, 'tắt sẵn');
+    await p.goto(url + '#/caidat'); await p.getByLabel('Tiếng khi lật thẻ, trả lời, bấm nút').selectOption('true'); assert.equal(await heard(), 8, 'bật thì nghe thử'); assert.equal((await st(p)).settings.sound, true);
+    await p.evaluate(() => import('./js/ui.js').then(m => { const d = '2020-01-01'; m.app.state.cards = { 'cd-an-uong-1': { step: 1, due: d, lapses: 0 } }; m.persist(); }));
+    await p.goto(url + '#/5phut'); await p.locator('.answer input').fill('zzz'); await heard(); await tap(p, 'Kiểm tra'); assert.equal(await heard(), 2, 'sai');
+    const peaks = await p.evaluate(async () => { const { SOUNDS, VOLUME } = await import('./js/tieng.js'), o = {}; for (const [k, f] of Object.entries(SOUNDS)) { const c = new OfflineAudioContext(1, 88200, 44100), g = c.createGain(); g.gain.value = VOLUME; g.connect(c.destination); f(c, g, 0); const d = (await c.startRendering()).getChannelData(0); o[k] = Math.max(...d.map(Math.abs)); } return o; });
+    if (process.env.ONLY) console.log(peaks); for (const [k, x] of Object.entries(peaks)) assert.ok(x > .015 && x < .2, `${k}: ${x}`); await heard();
+    await p.evaluate(() => import('./js/speech.js').then(m => { speechSynthesis.speak = () => {}; m.speak('hello'); })); await p.evaluate(() => import('./js/tieng.js').then(m => { for (const k of Object.keys(m.SOUNDS)) m.sound(k); })); assert.equal(await heard(), 0, 'đang đọc thì im');
+    await p.evaluate(() => import('./js/speech.js').then(m => m.stopAll())); for (const [k, n] of [['lat', 4], ['dung', 8], ['sai', 2], ['bam', 3], ['xong', 15]]) { await p.evaluate(k => import('./js/tieng.js').then(m => m.sound(k)), k); assert.equal(await heard(), n, k); } await p.context().close();
+  };
+  const parts = { sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, readings, reference, noNull };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' ')); process.exitCode = 1; }); await b.close(); return server.close(); }
   // Mỗi lúc chỉ chạy vài phần, chạy hết cùng lúc thì trình duyệt tải trang quá chậm và báo hỏng oan
-  const queue = [course, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
+  const queue = [course, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
   await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await queue.shift()(); }));
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();

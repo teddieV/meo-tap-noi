@@ -7,6 +7,7 @@ import { compare, plain, tokens, fold } from './text.js';
 import { synonymHint } from './dong-nghia.js';
 import { slot } from './trung.js';
 import { react, lookDown } from './meo.js';
+import { sound } from './tieng.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
@@ -42,7 +43,7 @@ let turn = 0;
 export const record = (id, ok) => { const at = slot(app.state.cards, id); seen.set(at, ++turn); app.state.cards[at] = review(app.state.cards[at], ok); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 /** Dòng chấm. Màn có mèo thì mèo phản ứng theo. */
-export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
+export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); sound(ok ? 'dung' : 'sai'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
 const nextButton = (fn, label = 'Tiếp') => h('div.row', {}, button(label, fn, '.btn.main'));
 // Chờ một nhịp để giữ phím Enter không nhảy qua phần giải thích.
 const focusNext = out => setTimeout(() => out.querySelector('.btn.main')?.focus(), 250);
@@ -134,7 +135,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
       h('p.vi.big.mean', {}, w.vi), noteLine(w), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
-    react(ok ? 'cuoi' : 'nghieng'); card.closest('.man')?.classList.add('xong');
+    react(ok ? 'cuoi' : 'nghieng'); sound(ok ? 'dung' : 'sai'); card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); send(false); } });

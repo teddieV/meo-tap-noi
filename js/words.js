@@ -11,6 +11,7 @@ import { wordOf, record, shuffle, recallCard, openCard, noteLine, learnWords } f
 
 import { known, slot, twin } from './trung.js';
 import { reactNext } from './meo.js';
+import { sound } from './tieng.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen } from './home.js';
 
@@ -129,7 +130,7 @@ function choose(ids) {
 function flashCard(w, done) {
   const card = h('article.card.truoc', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w, true), () => say(w.word))), bar = h('div.nut');
   bar.append(button('Lật thẻ', () => {
-    card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes); if (w.note) card.querySelector('.mean').after(noteLine(w));
+    sound('lat'); card.classList.replace('truoc', 'sau'); card.replaceChildren(...openCard(w).childNodes); if (w.note) card.querySelector('.mean').after(noteLine(w));
     bar.replaceChildren(button('Chưa nhớ', () => { reactNext('nghieng'); done(false); }, '.btn'), button('Nhớ', () => { reactNext('cuoi'); done(true); }, '.btn.main')); bar.querySelector('.main').focus({ preventScroll: true });
   }, '.btn.main'));
   setTimeout(() => { if (bar.isConnected) bar.querySelector('.main').focus({ preventScroll: true }); }, 250);

@@ -3,6 +3,7 @@ import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { ICON } from './art.js';
 import { peek, reactNext } from './meo.js';
+import { sound } from './tieng.js';
 
 export const NAME = 'Mèo Học Tiếng Anh';
 const main = document.querySelector('main');
@@ -89,7 +90,7 @@ export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i %
 
 /** Màn hình báo xong: thẻ giấy và mèo như lúc ôn, một nút chính ở đáy. second: nút phụ. swap: nút phụ mới là nút chính. third: nút thêm. mood: mèo phản ứng gì, null thì chỉ chớp mắt. */
 export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third, mood = 'gio') {
-  app.view++; reactNext(mood);
+  app.view++; reactNext(mood); if (mood === 'gio') sound('xong');
   const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
   main.className = 'btn main'; for (const x of rest) x.className = 'text';
   show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
