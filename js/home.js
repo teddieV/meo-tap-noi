@@ -74,7 +74,7 @@ const count = list => list.filter(w => has(w.id)).length;
 /** Danh sách bộ theo số thứ tự. Bộ đang dở có viền xanh. */
 const packList = sets => h('ul.packs', {}, sets.map(s => ({ ...s, known: count(s.words) })).map(s => h('li' + (s.known === s.words.length ? '.full' : s.known ? '.dang' : ''), {}, h('a', { href: `#/tuvung/${s.key}` }, h('b', {}, `Bộ ${s.n}`), h('span', { lang: 'en' }, s.words.slice(0, 3).map(w => w.word).join(', ')), h('small', {}, progress(s.known, s.words.length))))));
 /** Thẻ giấy mời lọc bộ kế tiếp. */
-const packName = p => p.group ? `${p.group.slice(3).replace(/^./u, c => c.toUpperCase()).replace(/ [A-C][12]$/, '')}, bộ ${p.n}` : `Bộ ${p.n}`;
+const packName = p => p.group ? `${p.group.slice(3).replace(/^./u, c => c.toUpperCase()).replace(/ [A-C][12]$/, '').replace(/^(\S+) /, '$1\u00a0')}, bộ\u00a0${p.n}` : `Bộ ${p.n}`;
 const packCard = (next, note, heading, text) => h('article.the', {}, h('b.code', { 'aria-hidden': 'true' }, next.level), h('div', {}, h('p', {}, note), h('h2', {}, heading), h('p', {}, text)),
   link(next.known ? `Lọc tiếp ${next.words.length - next.known} từ` : `Lọc ${next.words.length} từ`, `#/tuvung/${next.key}/hoc`, '.btn.main'));
 const allDone = (heading, text, label, href) => h('article.the.het', {}, h('div', {}, h('h2.dai', {}, heading), h('p', {}, text)), link(label, href, '.btn.main'));

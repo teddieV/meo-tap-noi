@@ -38,3 +38,15 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 ## Bước 9 và 10: âm thanh và dàn mèo
 - Trang nghe thử: `thiet-ke/nguon/am-thanh/nghe-thu.html`. Ảnh dàn mèo: `thiet-ke/nguon/dan-meo.webp`. Cả hai chưa gắn vào app.
 - Mèo con được vẽ màu xám xanh vì bạn chưa nói màu. Đề xuất: giữ, để không lẫn với ba con kia.
+
+## Bước 11: tự soát ở 375x667 và 1280
+Đã sửa:
+- Lỗi nặng do chính bước 8 gây ra: chữ, phiên âm và nút loa văng khỏi thẻ học vì trùng tên kiểu với cảnh động. Đã sửa và thêm test canh lỗi này.
+- "Học kiểu cũ" thành "Học từng phần", bỏ chữ "Bản thử mới", tên bộ không còn bị ngắt giữa chừng, màn "Từ đã học" lúc trống dùng thẻ giấy.
+- Tra tiếng Việt không còn lấy phần trong ngoặc kép làm nghĩa chính.
+
+Chưa sửa, cần bạn quyết:
+- Màn còn kiểu cũ: Khóa 10 bài, trang bài học, Luyện nói, Cài đặt, Công thức, IPA, Ngữ pháp. Truyện của Mai còn vẽ người. Đề xuất: làm Khóa 10 bài và trang bài học trước.
+- Từ điển mở có nghĩa cổ hoặc thô: gõ "mèo" ra cả "puss", "mistress". Đề xuất: đẩy từ không có trong danh sách bậc xuống cuối, không xóa.
+- Gõ "bạn bè" chưa ra "friend". Đề xuất: thêm danh sách nhỏ các cách nói hay gặp.
+- Chữ "lướt" cạnh phiên âm khó hiểu. Đề xuất: đổi thành "nói nhanh".

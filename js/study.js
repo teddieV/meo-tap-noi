@@ -56,9 +56,9 @@ export function unitScreen(id) {
   const done = app.state.parts[id] ?? [], next = nextPart(id), story = id === 'mot-ngay', fresh = story && !(done.includes('tu') && done.includes('ngu-phap'));
   show(top(u.title, '#/bando'), h('div.lesson', {},
     h('p', {}, done.length === 0 ? 'Mỗi phần chỉ vài phút. Dừng lúc nào cũng được.' : next ? `Đã xong ${done.length}/${PARTS.length} phần.` : 'Bài này đã xong. Học lại phần nào cũng được.'),
-    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Bản thử mới: theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
+    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
     h('ol.trail', {}, PARTS.map(([p, name, time], i) => h('li' + (next?.[0] === p ? '.now' : done.includes(p) ? '.past' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('i.num', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'), next?.[0] === p && h('div.sitter', { html: cat() }))))),
-    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học kiểu cũ' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
+    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học từng phần' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
     story && !fresh && h('p.small.gap', {}, h('a', { href: `#/hoc/${id}/truyen` }, 'Đọc lại truyện của bài này')),
     h('p.small.gap', {}, 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.')));
 }
@@ -310,7 +310,7 @@ export async function quickScreen() {
 /* ---------- Tìm từ đã học ---------- */
 export function bankScreen() {
   const items = Object.keys(app.state.cards).filter(id => slot(app.state.cards, id) === id).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
-  if (!items.length) return show(top('Từ đã học', '#/tuvung'), h('div.finish', {}, h('div.listener', { html: cat() }), h('p', {}, 'Từ bạn học sẽ nằm ở đây.'), h('div.row', {}, link('Học từ mới', `#/hoc/${(nextUnit() ?? UNITS[0]).id}/tu`, '.btn.main'))));
+  if (!items.length) return finished('Chưa có từ nào', 'Từ bạn học sẽ nằm ở đây.', '#/tuvung', 'Học từ mới', link('Về trang chính', '#/', '.btn'), false, undefined, null);
   const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' });
   const draw = q => {
     const found = items.filter(x => fold(plain([x.word, x.en, x.vi].join(' '))).includes(fold(q.trim())));

@@ -17,7 +17,7 @@ function pattern(q) {
   return MOVED.reduce((s, [a, b]) => s.replaceAll(a, '#').replaceAll(b, '#').replaceAll('#', `(?:${a}|${b})`), q);
 }
 /** Nghĩa cắt thành từng ý: “gọi món, đặt hàng; đơn hàng” → ba ý. */
-const parts = vi => vi.replace(/\([^)]*\)?/g, ' ').split(/[;,/]/);
+const parts = vi => vi.replace(/\([^)]*\)?|"[^"]*"/g, ' ').split(/[;,/]/);
 function search(q, max) {
   const p = pattern(q), core = pattern(q.replace(ACCENT.test(q) ? HEAD : HEAD_BARE, '')), L = '(?<![\\p{L}\\p{N}])', R = '(?![\\p{L}\\p{N}])';
   const any = new RegExp(L + core + R, 'iu'), all = new RegExp(`^${p}$`, 'u'), bare = new RegExp(`^${core}$`, 'u'), start = new RegExp(`^${p}${R}`, 'u'), inside = new RegExp(L + p + R, 'u');
