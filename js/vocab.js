@@ -1,3 +1,4 @@
+import { known as isKnown } from './trung.js';
 import MORE from './vocab-more.js';
 // Từ theo chủ đề, tự soạn. {dạng cần điền} trong ví dụ. Không đổi id bộ và thứ tự từ, vì tiến độ lưu theo đó.
 const T = (id, name, rows) => ({ id, name, words: rows.map(([word, vi, en, exVi], i) => ({ id: `cd-${id}-${i + 1}`, word, vi, en, exVi })) });
@@ -112,7 +113,7 @@ export const TOPIC_WORDS = Object.fromEntries(TOPICS.flatMap(t => t.words.map(w 
  * Thẻ mới luôn được thêm vào cuối nên thẻ cuối cùng là từ vừa học.
  */
 export function nextTopic(cards) {
-  const known = t => t.words.filter(w => Object.hasOwn(cards, w.id)).length, open = TOPICS.filter(t => known(t) < t.words.length);
+  const known = t => t.words.filter(w => isKnown(cards, w.id)).length, open = TOPICS.filter(t => known(t) < t.words.length);
   const last = Object.keys(cards).reverse().find(id => open.some(t => t.words.some(w => w.id === id)));
   const topic = last ? open.find(t => t.words.some(w => w.id === last)) : open[0];
   return topic ? { topic, known: known(topic), left: topic.words.length - known(topic), first: !Object.keys(cards).some(id => Object.hasOwn(TOPIC_WORDS, id)) } : null;

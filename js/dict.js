@@ -9,6 +9,12 @@ export function useDict(text) {
     entries.set(key, { word, ipa, raw: senses });
   }
 }
+/** Dạng chia bất quy tắc: ate, eaten. Tra ngược chỉ đưa ra từ gốc. */
+export const isForm = word => Object.hasOwn(IRREGULAR, word.toLowerCase()) && !KEEP.has(word.toLowerCase());
+// Vừa là dạng chia vừa là từ riêng hay gặp
+const KEEP = new Set('left thought felt found ground better best worse worst last people lay saw bound'.split(' '));
+/** Mọi mục, để tra ngược từ tiếng Việt. */
+export const rawEntries = () => entries?.values() ?? [];
 export function loadDict() {
   return loading ??= fetch('data/tu-dien.txt').then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(useDict)
     .catch(e => { loading = null; throw e; });

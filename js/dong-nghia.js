@@ -7,6 +7,7 @@ export const IN_SENTENCE = {
   'nen-hello': 'hi hey', 'nen-hi': 'hello hey', 'nen-bye': 'goodbye', 'nen-yeah': 'yes yep', 'nen-start': 'begin', 'nen-pick': 'choose select', 'nen-throw': 'toss',
   'nen-fix': 'repair', 'nen-shut': 'close', 'nen-though': 'although', 'nen-later': 'afterwards', 'nen-kind': 'type sort', 'nen-present': 'gift', 'nen-flat': 'apartment',
   'nen-over': 'above', 'bac-talk': 'speak', 'bac-above': 'over', 'tu-lua-chon-2': 'fix',
+  'bac-ruin': 'spoil', 'bac-underneath': 'under beneath', 'bac-beat': 'defeat', 'bac-defeat': 'beat', 'bac-overseas': 'abroad', 'nen-increase': 'rise', 'nen-objective': 'goal aim',
 };
 // Thẻ chỉ có nghĩa: nghĩa trên thẻ phải khớp mẫu bên cạnh, vì close còn là “gần”, pick còn là “hái”.
 const BY_MEANING = [['shut close', /đóng/], ['start begin', /bắt đầu/], ['fix repair', /sửa/], ['pick choose select', /chọn/], ['hi hello hey', /chào/],

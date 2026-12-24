@@ -3,44 +3,44 @@
 # Mỗi dòng: từ|cách đọc~nghĩa;cách đọc~nghĩa|số thứ tự cách đọc hiện ở thẻ theo bậc (bỏ trống là hiện hết)
 # "lướt" là cách đọc khi từ nằm trong câu và không được nhấn.
 
-# Từ có cách đọc đầy đủ và cách đọc lướt
-to|tu;tə~lướt
-and|ænd;ənd~lướt
-of|ʌv;əv~lướt
-them|ðem;ðəm~lướt
-than|ðæn;ðən~lướt
-her|hɜr;hər~lướt
-can|kæn;kən~lướt
-at|æt;ət~lướt
-for|fɔr;fər~lướt
-from|frʌm;frəm~lướt
-as|æz;əz~lướt
-was|wʌz;wəz~lướt
-were|wɜr;wər~lướt
+# Từ có cách đọc đầy đủ và cách đọc nhanh
+to|tu;tə~nói nhanh
+and|ænd;ənd~nói nhanh
+of|ʌv;əv~nói nhanh
+them|ðem;ðəm~nói nhanh
+than|ðæn;ðən~nói nhanh
+her|hɜr;hər~nói nhanh
+can|kæn;kən~nói nhanh
+at|æt;ət~nói nhanh
+for|fɔr;fər~nói nhanh
+from|frʌm;frəm~nói nhanh
+as|æz;əz~nói nhanh
+was|wʌz;wəz~nói nhanh
+were|wɜr;wər~nói nhanh
 the|ðə;ði~trước nguyên âm
 a|ə;eɪ~nhấn mạnh
 an|ən;æn~nhấn mạnh
-am|æm;əm~lướt
-are|ɑr;ər~lướt
-do|du;də~lướt
-does|dʌz;dəz~lướt
-have|hæv;həv~lướt
-has|hæz;həz~lướt
-had|hæd;həd~lướt
-could|kʊd;kəd~lướt
-would|wʊd;wəd~lướt
-should|ʃʊd;ʃəd~lướt
-shall|ʃæl;ʃəl~lướt
-must|mʌst;məst~lướt
-but|bʌt;bət~lướt
-or|ɔr;ər~lướt
-that|ðæt;ðət~lướt
-some|sʌm;səm~lướt
-just|dʒʌst;dʒəst~lướt
-us|ʌs;əs~lướt
-you|ju;jə~lướt
-your|jɔr;jər~lướt
-there|ðer;ðər~lướt
+am|æm;əm~nói nhanh
+are|ɑr;ər~nói nhanh
+do|du;də~nói nhanh
+does|dʌz;dəz~nói nhanh
+have|hæv;həv~nói nhanh
+has|hæz;həz~nói nhanh
+had|hæd;həd~nói nhanh
+could|kʊd;kəd~nói nhanh
+would|wʊd;wəd~nói nhanh
+should|ʃʊd;ʃəd~nói nhanh
+shall|ʃæl;ʃəl~nói nhanh
+must|mʌst;məst~nói nhanh
+but|bʌt;bət~nói nhanh
+or|ɔr;ər~nói nhanh
+that|ðæt;ðət~nói nhanh
+some|sʌm;səm~nói nhanh
+just|dʒʌst;dʒəst~nói nhanh
+us|ʌs;əs~nói nhanh
+you|ju;jə~nói nhanh
+your|jɔr;jər~nói nhanh
+there|ðer;ðər~nói nhanh
 
 # Từ có nhiều cách đọc tùy nghĩa
 abstract|ˈæbstrækt~trừu tượng;æbˈstrækt~rút ra
@@ -51,7 +51,7 @@ affiliate|əˈfɪlieɪt~liên kết;əˈfɪliət~chi nhánh
 aged|eɪdʒd~ở độ tuổi;ˈeɪdʒɪd~cao tuổi|1
 aggregate|ˈægrəgət~tổng gộp;ˈægrəgeɪt~gộp lại
 ally|ˈælaɪ~đồng minh;əˈlaɪ~liên minh với|1
-alternate|ˈɔltərnət~luân phiên;ˈɔltərneɪt~thay phiên nhau|1
+alternate|ˈɔltərneɪt~thay phiên nhau;ˈɔltərnət~luân phiên|1
 animate|ˈænəmeɪt~làm sinh động;ˈænəmət~có sự sống
 annex|ˈæneks~tòa nhà phụ;əˈneks~sáp nhập|1
 appropriate|əˈproʊpriət~phù hợp;əˈproʊprieɪt~chiếm đoạt|1
@@ -330,3 +330,270 @@ used to|ˈjus tə
 @non-degenerate|degenerate=2
 around|əˈraʊnd
 outside|ˌaʊtˈsaɪd
+
+# Rà bậc A2: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+power|ˈpaʊər
+being|ˈbiɪŋ
+make-up|ˈmeɪk ʌp
+good-looking|ˌgʊd ˈlʊkɪŋ
+lost|lɔst
+right-hand|ˌraɪt ˈhænd
+well-known|ˌwel ˈnoʊn
+left-hand|ˌleft ˈhænd
+developed|dɪˈveləpt
+royal|ˈrɔɪəl
+diet|ˈdaɪət
+PC|ˌpiˈsi
+strongly|ˈstrɔŋli
+dressed|drest
+downtown|ˌdaʊnˈtaʊn
+unfair|ˌʌnˈfer
+fried|fraɪd
+flour|ˈflaʊər
+theirs|ðerz
+hiking|ˈhaɪkɪŋ
+wheelchair|ˈwiltʃer
+skiing|ˈskiɪŋ
+colorful|ˈkʌlərfəl
+stove|stoʊv
+footballer|ˈfʊtbɔlər
+boiled|bɔɪld
+amused|əˈmjuzd
+motorway|ˈmoʊtərweɪ
+lemonade|ˌleməˈneɪd
+toothbrush|ˈtuθbrʌʃ
+snowboarding|ˈsnoʊbɔrdɪŋ
+tablespoon|ˈteɪbəlspun
+sightseeing|ˈsaɪtsiɪŋ
+guidebook|ˈgaɪdbʊk
+bookcase|ˈbʊkkeɪs
+toothache|ˈtuθeɪk
+schoolwork|ˈskulwɜrk
+granddad|ˈgrændæd
+headteacher|ˌhedˈtitʃər
+raincoat|ˈreɪnkoʊt
+omelet|ˈɑmlət
+policewoman|pəˈliswʊmən
+stomachache|ˈstʌməkeɪk
+half-price|ˌhæf ˈpraɪs
+no one|ˈnoʊ wʌn
+ID card|ˌaɪ ˈdi kɑrd
+petrol|ˈpetrəl
+driver's license|ˈdraɪvərz ˌlaɪsəns
+
+# Nguồn thiếu một âm tiết
+Korea|kəˈriə
+
+# Rà bậc B1: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+part-time|ˌpɑrt ˈtaɪm
+full-time|ˌfʊl ˈtaɪm
+written|ˈrɪtən
+via|ˈvaɪə
+brand-new|ˌbrænd ˈnu
+engineering|ˌendʒəˈnɪrɪŋ
+iron|ˈaɪərn
+prepared|prɪˈperd
+fuel|ˈfjuəl
+dating|ˈdeɪtɪŋ
+giant|ˈdʒaɪənt
+mayor|ˈmeɪər
+drunk|drʌŋk
+nearby|ˌnɪrˈbaɪ
+wire|ˈwaɪər
+middle-aged|ˌmɪdəl ˈeɪdʒd
+prayer|prer
+hire|ˈhaɪər
+layer|ˈleɪər
+damaged|ˈdæmɪdʒd
+ruin|ˈruɪn
+chaos|ˈkeɪɑs
+shocked|ʃɑkt
+worn|wɔrn
+second-hand|ˌsekənd ˈhænd
+up-to-date|ˌʌp tə ˈdeɪt
+out-of-date|ˌaʊt əv ˈdeɪt
+well-dressed|ˌwel ˈdrest
+face to face|ˌfeɪs tə ˈfeɪs
+
+# Rà bậc B2: thiếu phiên âm, thiếu dấu nhấn, hoặc có hai dấu nhấn chính
+so-called|ˌsoʊ ˈkɔld
+long-term|ˌlɔŋ ˈtɜrm
+short-term|ˌʃɔrt ˈtɜrm
+lower|ˈloʊər
+son-in-law|ˈsʌn ɪn lɔ
+father-in-law|ˈfɑðər ɪn lɔ
+mother-in-law|ˈmʌðər ɪn lɔ
+brother-in-law|ˈbrʌðər ɪn lɔ
+sister-in-law|ˈsɪstər ɪn lɔ
+growing|ˈgroʊɪŋ
+last-minute|ˌlæst ˈmɪnət
+trial|ˈtraɪəl
+prior|ˈpraɪər
+proposed|prəˈpoʊzd
+grown-up|ˈgroʊn ʌp
+high-tech|ˌhaɪ ˈtek
+remaining|rɪˈmeɪnɪŋ
+estimated|ˈestəmeɪtɪd
+X-ray|ˈeks reɪ
+somewhat|ˈsʌmwʌt
+client|ˈklaɪənt
+worldwide|ˌwɜrldˈwaɪd
+adopted|əˈdɑptɪd
+DNA|ˌdi en ˈeɪ
+alongside|əˌlɔŋˈsaɪd
+designer|dɪˈzaɪnər
+genuine|ˈdʒenjuɪn
+programming|ˈproʊgræmɪŋ
+impressed|ɪmˈprest
+coaching|ˈkoʊtʃɪŋ
+overseas|ˌoʊvərˈsiz
+fluid|ˈfluɪd
+motivated|ˈmoʊtəveɪtɪd
+infected|ɪnˈfektɪd
+nationwide|ˌneɪʃənˈwaɪd
+temporarily|ˌtempəˈrerəli
+well-paid|ˌwel ˈpeɪd
+semi-final|ˌsemi ˈfaɪnəl
+upside down|ˌʌpsaɪd ˈdaʊn
+fed up|ˌfed ˈʌp
+implement|ˈɪmpləment~triển khai;ˈɪmpləmənt~dụng cụ|1
+# Cụm từ: mỗi cụm đúng một trọng âm chính. Danh từ ghép nhấn từ đầu, cụm động từ nhấn từ sau.
+out of|ˈaʊt əv
+next to|ˈnekst tə
+ought to|ˈɔt tə
+first name|ˈfɜrst neɪm
+high school|ˈhaɪ skul
+board game|ˈbɔrd geɪm
+main course|ˌmeɪn ˈkɔrs
+car park|ˈkɑr pɑrk
+fast food|ˌfæst ˈfud
+police officer|pəˈlis ˌɔfɪsər
+police station|pəˈlis ˌsteɪʃən
+bus stop|ˈbʌs stɑp
+capital letter|ˌkæpətəl ˈletər
+web page|ˈweb peɪdʒ
+digital camera|ˌdɪdʒɪtəl ˈkæmrə
+tour guide|ˈtʊr gaɪd
+soft drink|ˈsɑft drɪŋk
+table tennis|ˈteɪbəl ˌtenɪs
+classical music|ˌklæsɪkəl ˈmjuzɪk
+washing machine|ˈwɑʃɪŋ məˌʃin
+mineral water|ˈmɪnərəl ˌwɔtər
+petrol station|ˈpetrəl ˌsteɪʃən
+full stop|ˌfʊl ˈstɑp
+air force|ˈer fɔrs
+next door|ˌnekst ˈdɔr
+first floor|ˌfɜrst ˈflɔr
+fire station|ˈfaɪər ˌsteɪʃən
+ground floor|ˌgraʊnd ˈflɔr
+public transport|ˌpʌblɪk ˈtrænspɔrt
+travel agent|ˈtrævəl ˌeɪdʒənt
+pocket money|ˈpɑkət ˌmʌni
+remote control|rɪˌmoʊt kənˈtroʊl
+science fiction|ˌsaɪəns ˈfɪkʃən
+health care|ˈhelθ ker
+point of view|ˌpɔɪnt əv ˈvju
+hard drive|ˈhɑrd draɪv
+rush hour|ˈrʌʃ aʊər
+native speaker|ˌneɪtɪv ˈspikər
+virtual reality|ˌvɜrtʃuəl riˈæləti
+junk food|ˈdʒʌŋk fud
+global warming|ˌgloʊbəl ˈwɔrmɪŋ
+take notes|ˌteɪk ˈnoʊts
+day off|ˌdeɪ ˈɔf
+try on|ˌtraɪ ˈɑn
+on sale|ˌɑn ˈseɪl
+sold out|ˌsoʊld ˈaʊt
+look for|ˈlʊk fər
+eat out|ˌit ˈaʊt
+work out|ˌwɜrk ˈaʊt
+catch a cold|ˌkætʃ ə ˈkoʊld
+lose weight|ˌluz ˈweɪt
+cheer up|ˌtʃɪr ˈʌp
+stressed out|ˌstrest ˈaʊt
+miss the bus|ˌmɪs ðə ˈbʌs
+get off|ˌget ˈɔf
+one-way|ˌwʌn ˈweɪ
+get lost|ˌget ˈlɔst
+on foot|ˌɑn ˈfʊt
+give me a ride|ˌgɪv mi ə ˈraɪd
+drop out|ˌdrɑp ˈaʊt
+distance learning|ˈdɪstəns ˌlɜrnɪŋ
+vocational training|voʊˌkeɪʃənəl ˈtreɪnɪŋ
+artificial intelligence|ˌɑrtəfɪʃəl ɪnˈtelədʒəns
+user-friendly|ˌjuzər ˈfrendli
+out of date|ˌaʊt əv ˈdeɪt
+back up|ˌbæk ˈʌp
+screen time|ˈskrin taɪm
+renewable energy|riˌnuəbəl ˈenərdʒi
+endangered species|enˌdeɪndʒərd ˈspiʃiz
+carbon footprint|ˌkɑrbən ˈfʊtprɪnt
+single-use plastic|ˌsɪŋgəl jus ˈplæstɪk
+eco-friendly|ˌekoʊ ˈfrendli
+run out of|ˌrʌn ˈaʊt əv
+bring up|ˌbrɪŋ ˈʌp
+nuclear family|ˌnukliər ˈfæməli
+extended family|ɪkˌstendɪd ˈfæməli
+make up|ˌmeɪk ˈʌp
+close to|ˈkloʊs tə
+look up to|ˌlʊk ˈʌp tə
+break up|ˌbreɪk ˈʌp
+keep in touch|ˌkip ɪn ˈtʌtʃ
+move out|ˌmuv ˈaʊt
+get rid of|ˌget ˈrɪd əv
+warm up|ˌwɔrm ˈʌp
+take up|ˌteɪk ˈʌp
+keep fit|ˌkip ˈfɪt
+hang out|ˌhæŋ ˈaʊt
+fake news|ˌfeɪk ˈnjuz
+gas station|ˈgæs ˌsteɪʃən
+carry out|ˌkæri ˈaʊt
+tidy up|ˌtaɪdi ˈʌp
+space exploration|ˈspeɪs eksplərˌeɪʃən
+reliable information|rɪˌlaɪəbəl ɪnfərˈmeɪʃən
+up to date|ˌʌp tə ˈdeɪt
+break the law|ˌbreɪk ðə ˈlɔ
+tourist attraction|ˈtʊrɪst əˌtrækʃən
+book a room|ˌbʊk ə ˈrum
+check in|ˌtʃek ˈɪn
+pace of life|ˌpeɪs əv ˈlaɪf
+green space|ˌgrin ˈspeɪs
+handmade|ˌhændˈmeɪd
+aging population|ˌeɪdʒɪŋ pɑpjəˈleɪʃən
+gender equality|ˌdʒendər ɪˈkwɑləti
+vote for|ˈvoʊt fər
+hardly ever|ˌhɑrdli ˈevər
+take a break|ˌteɪk ə ˈbreɪk
+go out|ˌgoʊ ˈaʊt
+end up|ˌend ˈʌp
+give up|ˌgɪv ˈʌp
+proud of|ˈpraʊd əv
+try out|ˌtraɪ ˈaʊt
+so far|ˌsoʊ ˈfɑr
+just in case|ˌdʒʌst ɪn ˈkeɪs
+pick up|ˌpɪk ˈʌp
+save up|ˌseɪv ˈʌp
+turn down|ˌtɜrn ˈdaʊn
+on time|ˌɑn ˈtaɪm
+in charge of|ˌɪn ˈtʃɑrdʒ əv
+deal with|ˈdil wɪð
+by hand|ˌbaɪ ˈhænd
+come up with|ˌkʌm ˈʌp wɪð
+calm down|ˌkɑm ˈdaʊn
+find out|ˌfaɪnd ˈaʊt
+duration|dʊˈreɪʃən
+thereby|ˌðerˈbaɪ
+hitherto|ˌhɪðərˈtu
+vis-a-vis|ˌviz ə ˈvi
+grounds|graʊndz
+compromised|ˈkɑmprəmaɪzd
+contested|kənˈtestɪd
+norms|nɔrmz
+genome|ˈdʒinoʊm
+waterfront|ˈwɔtərfrʌnt
+adrenaline|əˈdrenələn
+chilly|ˈtʃɪli
+centralized|ˈsentrəlaɪzd
+all-encompassing|ˌɔl ɪnˈkʌmpəsɪŋ
+topography|təˈpɑgrəfi
+burgeoning|ˈbɜrdʒənɪŋ

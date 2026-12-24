@@ -9,7 +9,7 @@ test('ngữ pháp: đủ sáu bậc, mỗi mức đủ câu, không trùng', () 
   for (const t of Object.values(GRAMMAR_TASKS)) { assert.ok(t.q && t.why && t.about, t.id); if (t.options) assert.ok(new Set(t.options).size === t.options.length && t.options.length >= 2, t.id); else assert.ok(t.answers.length && t.answers.every(Boolean), t.id); }
 });
 test('từ theo bậc: đủ cột, không trùng, đủ sáu bậc', () => {
-  const rows = LIST.trim().split('\n').map(r => r.split('\t')); assert.equal(rows.length, TOTAL); assert.ok(rows.every(r => r.length === 5 && r[1] && r[4]));
+  const rows = LIST.trim().split('\n').map(r => r.split('\t')); assert.equal(rows.length, TOTAL); assert.ok(rows.every(r => (r.length === 5 || r.length === 6 && r[5]) && r[1] && r[4]));
   assert.equal(new Set(rows.map(r => r[1].toLowerCase())).size, TOTAL); assert.ok(!/[<>]/.test(LIST));
   useLevels(LIST); assert.deepEqual(Object.keys(byLevel), LEVELS.map(l => l[0])); assert.equal(packsOf('A1').flat().length, byLevel.A1.length); assert.equal(levelWord('bac-' + byLevel.A1[0].word.toLowerCase()), byLevel.A1[0]);
 });
@@ -31,16 +31,16 @@ test('chọn bộ từ học tiếp', async () => {
   const { useLevels, byLevel, nextPack } = await import('../js/bac.js');
   const rows = (level, n) => Array.from({ length: n }, (_, i) => `${level}\t${level}x${i}\t\t\tnghĩa`);
   useLevels([...rows('A1', 20), ...rows('B1', 45), ...rows('B2', 25)].join('\n'));
-  const { BASE, SHARED } = await import('../js/nen-tang.js'), base = Object.fromEntries([...BASE.keys(), ...SHARED.keys()].map(id => [id, {}]));
+  const { BASE, SHARED, GROUPS } = await import('../js/nen-tang.js'), more = Object.fromEntries(GROUPS.filter(g => g.level === 'B1').flatMap(g => g.packs.flat()).map(w => [w.id ?? w.shared, {}])), base = Object.fromEntries([...BASE.keys(), ...SHARED.keys()].map(id => [id, {}]));
   assert.equal(nextPack({ 'cd-suc-khoe-7': {}, 'tu-dem-mat-dien-6': {} }).level, 'B1'); // thẻ dùng chung học ở chủ đề không kéo về A1
   const cards = (...picks) => Object.fromEntries(picks.flatMap(([l, n]) => byLevel[l].slice(0, n).map(w => [w.id, {}])));
   const at = (c, level) => { const p = nextPack(c, level); return p && [p.level, p.n, p.known]; };
   assert.deepEqual(at({}), ['B1', 1, 0]); assert.equal(nextPack({}).first, true);
   assert.deepEqual(at(cards(['B1', 25])), ['B1', 2, 5]); assert.equal(nextPack(cards(['B1', 25])).first, false);
-  assert.deepEqual(at(cards(['B1', 20], ['B2', 3])), ['B1', 2, 0]); // theo bậc học nhiều nhất
-  assert.deepEqual(at(cards(['B1', 45])), ['B2', 1, 0]); // xong bậc thì lên bậc trên
-  assert.deepEqual(at(cards(['B1', 45], ['B2', 25])), ['A1', 1, 0]);
-  assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at(cards(['B1', 45]), 'B1'), null);
+  assert.equal(nextPack(cards(['B1', 20], ['B2', 3])).key, 'them-B1-1'); assert.deepEqual(at({ ...more, ...cards(['B1', 20], ['B2', 3]) }), ['B1', 2, 0]); // theo bậc học nhiều nhất
+  assert.deepEqual(at({ ...more, ...cards(['B1', 45]) }), ['B2', 1, 0]); // xong bậc thì lên bậc trên
+  assert.deepEqual(at({ ...more, ...cards(['B1', 45], ['B2', 25]) }), ['A1', 1, 0]);
+  assert.deepEqual(at(cards(['B1', 45]), 'A1'), ['A1', 1, 0]); assert.equal(at({ ...more, ...cards(['B1', 45]) }, 'B1'), null);
   assert.deepEqual(at({ ...base, ...cards(['A1', 5]) }, 'A1'), ['A1', 1, 5]); assert.equal(nextPack({ ...base }, 'A1').key, 'A1-1'); assert.equal(nextPack({}, 'A1').key, 'nen-1');
   assert.equal(at({ ...base, ...cards(['A1', 20], ['B1', 45], ['B2', 25]) }), null);
   assert.deepEqual(at({ [byLevel.B1[41].id]: {} }, 'B1'), ['B1', 3, 1]); // bộ đang dở đứng trước bộ chưa học
@@ -71,6 +71,6 @@ test('nguồn phiên âm chung đã được áp vào mọi file', () => {
   const rows = SOURCE.split('\n').filter(l => l && !'#@'.includes(l[0])).map(l => l.split('|')); assert.equal(new Set(rows.map(r => r[0].toLowerCase())).size, rows.length);
   for (const [word, ipa] of rows) { const key = word.toLowerCase(); assert.equal(FIXED[key], ipa, word); if (heard.has(key)) assert.equal(heard.get(key), ipa, 'từ điển: ' + word); const card = LEVEL.find(r => r[1].toLowerCase() === key); if (card) assert.ok(card[2] && card[2].split(';').every(x => ipa.split(';').includes(x)), 'bậc: ' + word); }
   const several = [...heard.values(), ...LEVEL.map(r => r[2]), ...Object.values(IPA)].filter(i => i.includes(';'));
-  for (const i of several) { const parts = i.split(';').map(x => x.split('~')); assert.equal(new Set(parts.map(p => p[0])).size, parts.length, i); assert.ok(parts.every(p => p[1]) || (parts.length === 2 && !parts[0][1] && ['lướt', 'nhấn mạnh', 'trước nguyên âm'].includes(parts[1][1])), i); }
+  for (const i of several) { const parts = i.split(';').map(x => x.split('~')); assert.equal(new Set(parts.map(p => p[0])).size, parts.length, i); assert.ok(parts.every(p => p[1]) || (parts.length === 2 && !parts[0][1] && ['nói nhanh', 'nhấn mạnh', 'trước nguyên âm'].includes(parts[1][1])), i); }
 });
 test('phiên âm không nằm trong phần nghĩa của thẻ bậc', () => { for (const [, word, , , vi] of LEVEL) assert.doesNotMatch(vi, /\/[^/]*[ˈəɪʊæɑɔʌðθʃʒŋ][^/]*\//, word); });

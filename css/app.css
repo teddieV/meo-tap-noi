@@ -382,7 +382,7 @@ main:has(.lesson:not(.wide)) .bar-in{max-width:680px}
 /* Trang chính */
 .lang{position:relative;isolation:isolate;padding-bottom:28px;background:#10343A}
 .khung{position:relative;overflow:hidden;background:url(../hinh/nen.webp) 50% 40%/cover,#10343A}
-.khung::after{content:"";position:absolute;inset:0;background:linear-gradient(#0D2D33b3,#0D2D3300 96px,#10343A00 86%,#10343A)}
+.khung::after{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(#0D2D33b3,#0D2D3300 96px,#10343A00 86%,#10343A)}
 .khung img{display:block;width:100%;height:auto;margin-top:-20px}
 .ten{position:absolute;z-index:1;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;color:var(--cream)}
 .ten h1{font-size:clamp(20px,7.2vw,34px);text-shadow:0 2px 14px #06201f,0 0 4px #06201f,0 0 2px #06201f}
@@ -505,5 +505,29 @@ table{width:100%;border-collapse:collapse;font-size:16px}
 th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cream)}td{border-top:1px solid var(--line)}td:first-child{font-weight:800}
 @media(max-width:460px){table{font-size:14.5px}th,td{padding:9px 7px;overflow-wrap:anywhere}}
 @media(min-width:760px){.fxs{grid-template-columns:1fr 1fr}}
+/* Trang chính chuyển động: khung .canh-dong giữ cỡ gốc của cảnh, js/lang.js thu nhỏ cho trùng khít ảnh tĩnh */
+.canh-dong{position:absolute;left:0;top:0;width:800px;height:880px;transform-origin:0 0;animation:hien .5s}.canh-dong.wide{width:1600px;height:860px}
+.khung .canh-dong img{position:absolute;margin:0;object-fit:fill;max-width:none;pointer-events:none;user-select:none}
+.canh-dong .l-toi,.canh-dong .l-nham,.canh-dong .l-cuoi{opacity:0}.canh-dong .hien{opacity:1}
+.canh-dong .vuot{position:absolute;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.canh-dong .l-den1{animation:den 7s ease-in-out infinite}.canh-dong .l-den2{animation:den 6s ease-in-out .8s infinite}.canh-dong .l-den3{animation:den 5s ease-in-out .3s infinite reverse}
+.canh-dong .l-duoi{animation:duoi 5.5s ease-in-out .5s infinite}.canh-dong .l-tai.venh{animation:tai .7s ease-in-out}
+.canh-dong .l-co1{animation:co 6.5s ease-in-out infinite}.canh-dong .l-co2{animation:co 5.4s ease-in-out .9s infinite reverse}.canh-dong .l-co3{animation:co 7.3s ease-in-out .4s infinite}
+.canh-dong .l-toi{animation:toi 8s ease-in-out 1s infinite}
+.canh-dong.ngung *{animation-play-state:paused!important}
+@keyframes den{25%{rotate:1.4deg}75%{rotate:-1.4deg}}
+@keyframes duoi{30%{rotate:4deg}75%{rotate:-3deg}}
+@keyframes tai{25%{rotate:-7deg}45%{rotate:2deg}65%{rotate:-5deg}}
+@keyframes co{25%{transform:skewX(1.6deg)}75%{transform:skewX(-1.3deg)}}
+@keyframes toi{50%{opacity:.85}}
+@keyframes hien{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
 @media(min-width:760px) and (max-height:560px){.ten a{right:auto;left:clamp(18px,3vw,44px);top:6px}.the.moi-on{min-height:0;padding:42px 34px 24px}.the.moi-on::before{background-position:14px 12px,calc(100% - 14px) 12px,0 0}.moi-on h2{font-size:28px}.moi-on .btn.main{min-height:52px;margin-top:8px}}
+/* Tra từ bằng tiếng Việt */
+.viet{list-style:none;width:100%}.viet li+li{border-top:2px dashed #D9C7A0}
+.viet button{display:grid;gap:2px;width:100%;min-height:52px;padding:10px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.viet b{font:800 20px/1.2 var(--display);overflow-wrap:anywhere}.viet span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--soft)}
+@media(hover:hover){.viet button:hover b{text-decoration:underline;text-underline-offset:4px}}
+.nguoc{margin-top:16px;padding-top:14px;border-top:2px dashed #D9C7A0}
+
+.ghi-chu{margin:0;font-size:15px;line-height:1.45;color:#655B63}

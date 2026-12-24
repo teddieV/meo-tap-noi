@@ -1,0 +1,65 @@
+# Chờ duyệt
+
+Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi mục có đề xuất, bạn chỉ cần gật hoặc sửa.
+
+## Bước 2: tag "truoc-dot-2"
+- GitHub từ chối quyền đẩy tag từ máy đang chạy (lỗi 403), đẩy nhánh thì được. Tag chỉ có trên máy tạm, chưa có trên GitHub.
+- Bản main trước đợt 2 là commit `ff7dd0543b413de235eac8ea16a01350057bf3c1`, vẫn nằm trong lịch sử của main nên quay lại lúc nào cũng được.
+- Đề xuất: vào GitHub, mục Releases, tạo tag `truoc-dot-2` trỏ vào commit đó.
+
+## Bước 3: bậc A2
+- Bốn từ có dấu ❓ ở đầu bảng `thiet-ke/ra-nghia/A2.md`: figure, gas, strike, jelly. Đã chọn sẵn một cách, đang dùng trong app.
+- Cụm từ (bus stop, post office…) trước đây không có phiên âm. Nay ghép từ phiên âm từng từ, chưa ghi từ nào nhấn mạnh hơn trong cụm.
+
+## Bước 4: bậc B1 và B2
+- Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/B1.md` và `B2.md`: charge, firm, monitor (B1); found, fellow (B2). Đã chọn sẵn một cách, đang dùng trong app.
+- judge giữ nguyên như bạn đã dặn.
+
+## Bước 5: từ bị xếp cao hơn bậc thật
+- 71 từ đã xuất hiện thêm ở đúng bậc: 45 từ ở nhóm "Từ bổ sung A2", 26 từ ở nhóm "Từ bổ sung B1". 52 từ dùng chung thẻ cũ, 19 từ có thẻ riêng vì khác nghĩa hoặc khác cách đọc.
+- Bốn từ bỏ lại vì nghĩa ở bậc thấp rất hiếm gặp: counter (phản bác), soil (làm bẩn), oral (kỳ thi nói), slight (sự coi thường). Đề xuất: bỏ luôn.
+- Nhóm bổ sung đứng đầu bậc, nên học xong bộ đang dở thì app mời nhóm này trước. Đề xuất: giữ, vì toàn từ hay gặp.
+
+## Bước 6: từ có ở cả chủ đề và bậc
+- Làm được mà không phải sửa tiến độ đã lưu: app chỉ coi hai khóa là một lúc đọc. 219 cặp cùng nghĩa đã ghép.
+- Máy nào đã học cùng một từ ở cả hai nơi thì cả hai thẻ vẫn còn, app chỉ ôn thẻ của chủ đề vì có câu ví dụ.
+- 17 cặp để học riêng vì nghĩa đứng đầu khác nhau: promote, fit, full, hurt, crash, relative, record, coverage, commit, sentence, fine, review, background, book, last, grow, dry. Chưa chắc nhất là hurt, grow và background. Đề xuất: giữ riêng.
+
+## Bước 7: tra từ bằng tiếng Việt
+- Gõ có dấu thì tìm đúng dấu, gõ không dấu thì dấu nào cũng được. "con mèo", "con meo" và "mèo" đều ra cat.
+- Chữ vừa là tiếng Anh vừa là tiếng Việt không dấu (can, the, ban): app hiện nghĩa tiếng Anh trước, bên dưới có tối đa 3 từ nếu bạn định gõ tiếng Việt.
+- Từ do app soạn nghĩa đứng trước từ của từ điển mở. Cuối danh sách đôi khi vẫn có từ lạ hoặc cổ, vì từ điển mở không ghi độ hay gặp.
+
+## Bước 8: trang chính chuyển động
+- Đủ đuôi, chớp mắt, một tai, ba đèn lồng, ba cụm cỏ, cửa sổ, và bấm vào mèo thì mèo cười. Thêm 222 KB ảnh cho cả hai khung hình; mỗi máy chỉ tải một khung, điện thoại 90 KB, máy tính 131 KB.
+- Bóng của đèn lồng và đuôi trên nền đứng yên, không chạy theo. Biên độ nhỏ nên khó thấy. Đề xuất: để vậy.
+- Mới thử bằng Chrome trên máy tính ở nhiều khổ, chưa thử trên điện thoại Android thật.
+
+## Bước 9 và 10: âm thanh và dàn mèo
+- Trang nghe thử: `thiet-ke/nguon/am-thanh/nghe-thu.html`. Ảnh dàn mèo: `thiet-ke/nguon/dan-meo.webp`. Cả hai chưa gắn vào app.
+- Mèo con được vẽ màu xám xanh vì bạn chưa nói màu. Đề xuất: giữ, để không lẫn với ba con kia.
+
+## Bước 11: tự soát ở 375x667 và 1280
+Đã sửa:
+- Lỗi nặng do chính bước 8 gây ra: chữ, phiên âm và nút loa văng khỏi thẻ học vì trùng tên kiểu với cảnh động. Đã sửa và thêm test canh lỗi này.
+- "Học kiểu cũ" thành "Học từng phần", bỏ chữ "Bản thử mới", tên bộ không còn bị ngắt giữa chừng, màn "Từ đã học" lúc trống dùng thẻ giấy.
+- Tra tiếng Việt không còn lấy phần trong ngoặc kép làm nghĩa chính.
+
+Chưa sửa, cần bạn quyết:
+- Màn còn kiểu cũ: Khóa 10 bài, trang bài học, Luyện nói, Cài đặt, Công thức, IPA, Ngữ pháp. Truyện của Mai còn vẽ người. Đề xuất: làm Khóa 10 bài và trang bài học trước.
+- Từ điển mở có nghĩa cổ hoặc thô: gõ "mèo" ra cả "puss", "mistress". Đề xuất: đẩy từ không có trong danh sách bậc xuống cuối, không xóa.
+- Gõ "bạn bè" chưa ra "friend". Đề xuất: thêm danh sách nhỏ các cách nói hay gặp.
+- Chữ "lướt" cạnh phiên âm khó hiểu. Đề xuất: đổi thành "nói nhanh".
+
+# Đợt 3
+
+## Bước 1: sửa trước khi merge
+- 128 thẻ theo bậc và 12 thẻ nền tảng đổi nghĩa hoặc tách ghi chú. Ghi chú như "belong to: thuộc về ai" nằm ở ô riêng, chỉ hiện sau khi trả lời hoặc lật thẻ.
+- Từ mượn như pizza, taxi, video nay được tả bằng tiếng Việt ("bánh Ý nướng, mặt phủ phô mai"), vì để nguyên thì lộ đáp án. Có cả virus, vitamin, vaccine, guitar.
+- Hai từ giữ nguyên dù hơi giống tiếng Anh: balcony (ban công) và carrot (cà rốt), vì tiếng Việt chỉ có một cách gọi. Đề xuất: giữ.
+- Trọng âm của 106 cụm do mình ghi theo quy tắc: danh từ ghép nhấn từ đầu, cụm động từ nhấn từ sau. cmudict không có trọng âm của cụm nên không đối chiếu được bằng máy. Vài cụm người Mỹ đọc cả hai kiểu, ví dụ ice cream, first floor.
+- hurt gộp một thẻ lúc đọc, không sửa dữ liệu đã lưu. Máy học cả hai thẻ thì ôn thẻ học xa hơn, bằng nhau thì ôn thẻ có câu ví dụ.
+- Tra tiếng Việt: từ hiếm nay nằm cuối, kể cả khi khớp trọn cụm. Riêng khi không có từ thường nào khớp thì từ hiếm vẫn được lên đầu.
+
+## Bước 2: đưa lên bản thật
+- Bản main ngay trước lần merge này (bản 27): commit `c337c839032ec8ae4cea8a8e6b80b285c35e2ec6`. Muốn quay lại thì hoàn tác (revert) commit merge, hoặc trỏ main về commit này.

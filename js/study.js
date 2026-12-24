@@ -5,6 +5,7 @@ import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { synonymHint } from './dong-nghia.js';
+import { slot } from './trung.js';
 import { react, lookDown } from './meo.js';
 import { review, pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
@@ -38,7 +39,7 @@ const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ');
 /** Thứ tự các thẻ đã trả lời từ lúc mở app, để “Ôn thêm” không lặp lại ngay. Không lưu vào máy. */
 export const seen = new Map();
 let turn = 0;
-export const record = (id, ok) => { seen.set(id, ++turn); app.state.cards[id] = review(app.state.cards[id], ok); persist(); };
+export const record = (id, ok) => { const at = slot(app.state.cards, id); seen.set(at, ++turn); app.state.cards[at] = review(app.state.cards[at], ok); persist(); };
 export const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 /** Dòng chấm. Màn có mèo thì mèo phản ứng theo. */
 export const verdict = (ok, text) => { react(ok ? 'cuoi' : 'nghieng'); return h('p.verdict' + (ok ? '.good' : '.bad'), {}, text); };
@@ -55,9 +56,9 @@ export function unitScreen(id) {
   const done = app.state.parts[id] ?? [], next = nextPart(id), story = id === 'mot-ngay', fresh = story && !(done.includes('tu') && done.includes('ngu-phap'));
   show(top(u.title, '#/bando'), h('div.lesson', {},
     h('p', {}, done.length === 0 ? 'Mỗi phần chỉ vài phút. Dừng lúc nào cũng được.' : next ? `Đã xong ${done.length}/${PARTS.length} phần.` : 'Bài này đã xong. Học lại phần nào cũng được.'),
-    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Bản thử mới: theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
+    fresh && h('a.teaser', { href: `#/hoc/${id}/truyen` }, h('div.shot', { html: picture({ at: 'phong', time: 'sang' }) }), h('div', {}, h('b', {}, 'Học bằng truyện'), h('span', {}, 'Theo Mai qua một ngày, thay cho phần 1 và 2. Khoảng 10 phút.'), h('strong.btn.main', {}, app.state.at[`${id}/truyen`]?.i ? 'Đọc tiếp truyện' : 'Vào truyện'))),
     h('ol.trail', {}, PARTS.map(([p, name, time], i) => h('li' + (next?.[0] === p ? '.now' : done.includes(p) ? '.past' : ''), {}, h('a', { href: `#/hoc/${id}/${p}` }, h('i.num', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, name), h('span', {}, time), done.includes(p) && h('i.tick', {}, 'Xong'), next?.[0] === p && h('div.sitter', { html: cat() }))))),
-    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học kiểu cũ' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
+    next && h('div.row.gap', {}, link(done.length ? `Học tiếp: ${next[1]}` : fresh ? 'Học từng phần' : 'Bắt đầu', `#/hoc/${id}/${next[0]}`, fresh ? '.btn' : '.btn.main')),
     story && !fresh && h('p.small.gap', {}, h('a', { href: `#/hoc/${id}/truyen` }, 'Đọc lại truyện của bài này')),
     h('p.small.gap', {}, 'Muốn tập nói thì có thêm ', h('a', { href: `#/bai/${u.talk}` }, 'bài luyện nói'), '. Không làm thì bài vẫn tính là xong.')));
 }
@@ -132,7 +133,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
-      h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
+      h('p.vi.big.mean', {}, w.vi), noteLine(w), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
     react(ok ? 'cuoi' : 'nghieng'); card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
@@ -142,6 +143,8 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
   setTimeout(() => { if (input.isConnected) input.focus({ preventScroll: true }); }, 50);
   return [card, bar];
 }
+/** Ghi chú có chữ tiếng Anh, dễ lộ đáp án nên chỉ hiện sau khi trả lời. */
+export const noteLine = w => w.note && h('p.ghi-chu', {}, w.note);
 /** Thẻ đã lật: từ, phiên âm, nghĩa, câu ví dụ. */
 export const openCard = (w, hear = false) => h('article.card.sau', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
   w.en && h('div.dong', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi.dich', {}, w.exVi)), hear && iconButton('Nghe câu', () => say(plain(w.en)), 'play')));
@@ -308,8 +311,8 @@ export async function quickScreen() {
 
 /* ---------- Tìm từ đã học ---------- */
 export function bankScreen() {
-  const items = Object.keys(app.state.cards).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
-  if (!items.length) return show(top('Từ đã học', '#/tuvung'), h('div.finish', {}, h('div.listener', { html: cat() }), h('p', {}, 'Từ bạn học sẽ nằm ở đây.'), h('div.row', {}, link('Học từ mới', `#/hoc/${(nextUnit() ?? UNITS[0]).id}/tu`, '.btn.main'))));
+  const items = Object.keys(app.state.cards).filter(id => slot(app.state.cards, id) === id).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
+  if (!items.length) return finished('Chưa có từ nào', 'Từ bạn học sẽ nằm ở đây.', '#/tuvung', 'Học từ mới', link('Về trang chính', '#/', '.btn'), false, undefined, null);
   const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' });
   const draw = q => {
     const found = items.filter(x => fold(plain([x.word, x.en, x.vi].join(' '))).includes(fold(q.trim())));

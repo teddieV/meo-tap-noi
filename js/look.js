@@ -10,9 +10,11 @@ import { dayKey } from './srs.js';
 import { stopAll } from './speech.js';
 import { app, h, button, link, iconButton, toast, persist, say, show, title, top } from './ui.js';
 import { peek } from './meo.js';
+import { loadLevels } from './bac.js';
+import { fromVietnamese } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
-const FORMS = new Set(['lướt', 'nhấn mạnh', 'trước nguyên âm']);
+const FORMS = new Set(['nói nhanh', 'nhấn mạnh', 'trước nguyên âm']);
 const keyOf = w => tokens(w).join(' ');
 const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
 const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';
@@ -96,6 +98,8 @@ export function aloud(paragraphs) {
 }
 
 /* ---------- Trang Tra từ ---------- */
+/** Kết quả tra từ tiếng Việt: chạm vào một từ để mở mục đầy đủ. */
+const vietList = (q, found, open) => h('ul.viet', { 'aria-label': `Từ tiếng Anh cho “${q}”` }, found.map(x => h('li', {}, h('button', { type: 'button', onclick: () => open(x.word) }, h('b', { lang: 'en' }, x.word), h('span', {}, x.vi)))));
 export function lookupScreen(first = '') {
   const out = h('div', { 'aria-live': 'polite' }), more = h('ul.chips');
   let ready = false, start = ''; try { start = decodeURIComponent(first).slice(0, 60); } catch { /* đường dẫn lạ */ }
@@ -104,19 +108,21 @@ export function lookupScreen(first = '') {
     const q = input.value.trim();
     page.classList.toggle('gon', !!q); more.replaceChildren();
     if (!q) return out.replaceChildren();
-    if (isVietnamese(q)) return out.replaceChildren(h('p.warn', {}, `“${q}” là tiếng Việt.`), h('p', {}, 'App chỉ tra từ tiếng Anh. Gõ từ tiếng Anh để xem nghĩa tiếng Việt.'));
     if (!ready) out.replaceChildren(h('p', {}, 'Đang mở từ điển…'));
-    try { await loadDict(); ready = true; } catch { out.replaceChildren(h('p.warn', {}, failed)); return; }
-    if (q !== input.value.trim()) return;
-    const hit = lookup(q), others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
-    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : `Không tìm thấy “${q}”. App chỉ tra từ tiếng Anh. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.`));
-    more.replaceChildren(...others.map(n => h('li', {}, button(n, () => { input.value = n; draw(); scrollTo(0, 0); }, '.chip'))));
+    try { await Promise.all([loadDict(), loadLevels().catch(() => {})]); ready = true; } catch { out.replaceChildren(h('p.warn', {}, failed)); return; }
+    if (q !== input.value.trim() || !page.isConnected) return;
+    const open = word => { input.value = word; draw(); scrollTo(0, 0); };
+    const viet = isVietnamese(q), hit = viet ? null : lookup(q), found = fromVietnamese(q, 20), whole = found.filter(x => x.whole);
+    if (viet || !hit && whole.length) return out.replaceChildren(found.length ? vietList(q, found, open) : h('p', {}, `Chưa có từ tiếng Anh nào khớp “${q}”. Thử cụm ngắn hơn.`));
+    const others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
+    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : `Không tìm thấy “${q}”. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.`), hit && whole.length ? h('section.nguoc', {}, h('p.small', {}, `Nếu “${q}” là tiếng Việt không dấu:`), vietList(q, whole.slice(0, 3), open)) : '');
+    more.replaceChildren(...others.map(n => h('li', {}, button(n, () => open(n), '.chip'))));
   };
   input.addEventListener('input', draw);
   const page = h('div.man.tra', {}, h('header.dau', {}, h('a.back', { href: '#/', 'aria-label': 'Quay lại', html: ICON.back }), title('Tra từ')),
-    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, h('span', {}, 'Từ hoặc cụm từ tiếng Anh'), input), out, more,
+    h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, h('label', {}, h('span', {}, 'Từ tiếng Anh hoặc tiếng Việt'), input), out, more,
       h('p.small', {}, 'Từ điển mở nên có nghĩa cũ hoặc chưa sát. Chọn nghĩa hợp với câu bạn đang đọc.')))));
-  show(page); loadDict().then(() => { ready = true; }, () => {}); // tải trước, gõ là có ngay
+  show(page); loadLevels().catch(() => {}); loadDict().then(() => { ready = true; }, () => {}); // tải trước, gõ là có ngay
   if (start) draw(); else input.focus({ preventScroll: true });
 }
 
