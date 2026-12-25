@@ -3744,4 +3744,26 @@ gadget|He bought a new kitchen {gadget} that opens bottles in one second.|Anh �
 insensitive|Joking about death at a funeral is {insensitive}.|Đùa về cái chết trong đám tang thật vô tâm.|thoughtless
 pinnacle|Winning the World Cup was the {pinnacle} of his career.|Vô địch World Cup là đỉnh cao sự nghiệp của anh ấy.|peak, highlight, top
 recognizable|With her bright red hair, she is instantly {recognizable}.|Với mái tóc đỏ rực, cô ấy rất dễ nhận ra.|identifiable
+# C1 4
+reluctantly|He {reluctantly} agreed to sell the house he loved.|Anh ấy miễn cưỡng đồng ý bán ngôi nhà mình yêu quý.|unwillingly
+subordinate|A good leader listens to every {subordinate} in the team.|Lãnh đạo giỏi biết lắng nghe từng cấp dưới trong nhóm.|employee, worker
+deprivation|Sleep {deprivation} makes it hard to think clearly.|Thiếu ngủ khiến ta khó suy nghĩ sáng suốt.|loss
+outset|I told you from the {outset} that this plan would fail.|Mình đã nói với bạn ngay từ đầu là kế hoạch này sẽ thất bại.|start, beginning
+peacock|The {peacock} opened its long blue and green tail.|Con công xòe cái đuôi dài màu xanh biếc.
+provocative|His {provocative} speech made the crowd angry.|Bài phát biểu khiêu khích của ông ta làm đám đông nổi giận.
+antiquity|The temple dates from {antiquity}, more than two thousand years ago.|Ngôi đền có từ thời cổ đại, hơn hai nghìn năm trước.|ancient times
+creamy|This soup is thick and {creamy}, with lots of butter.|Món súp này đặc và béo mịn, nhiều bơ.|rich, smooth
+fiddle|Stop {fiddling} with your pen and listen to me!|Đừng nghịch bút nữa, nghe mình nói này!|playing
+rumble|My stomach began to {rumble} because I had skipped lunch.|Bụng mình bắt đầu kêu ầm ầm vì bỏ bữa trưa.|make noises, growl
+psyche|War leaves deep marks on the human {psyche}.|Chiến tranh để lại vết hằn sâu trong tâm lý con người.|mind, soul
+unconventional|She has an {unconventional} teaching style. Her students learn math by dancing.|Cô ấy có cách dạy khác lệ thường. Học trò học toán bằng cách nhảy múa.|unusual, original
+bouquet|The bride threw her {bouquet} of roses to the guests.|Cô dâu tung bó hoa hồng về phía khách mời.|bunch
+depict|The paintings {depict} scenes from everyday life in old Hanoi.|Những bức tranh miêu tả cảnh đời thường ở Hà Nội xưa.|show, portray
+indefinite|The school is closed for an {indefinite} period. Nobody knows when it will open.|Trường đóng cửa trong thời gian không xác định. Chẳng ai biết khi nào mở lại.|unknown
+insightful|The professor's comments were {insightful} and helped me see the problem differently.|Nhận xét của giáo sư rất sâu sắc, giúp mình nhìn vấn đề theo cách khác.|perceptive
+spacious|The apartment is {spacious}, with large rooms and high ceilings.|Căn hộ rộng rãi, phòng lớn và trần cao.|big, huge
+vitality|At eighty, she is still full of energy and {vitality}.|Ở tuổi tám mươi, bà vẫn tràn đầy năng lượng và sức sống.|life
+bribery|The judge was arrested for {bribery} after he accepted money from a killer.|Thẩm phán bị bắt vì tội hối lộ sau khi nhận tiền của kẻ giết người.|corruption
+professionalism|The staff dealt with the emergency with calm and {professionalism}.|Nhân viên xử lý tình huống khẩn cấp bình tĩnh và chuyên nghiệp.
+recharge|My phone is dead. I need to {recharge} the battery.|Điện thoại mình hết pin rồi. Mình cần sạc lại.|charge
 `;
