@@ -17,7 +17,7 @@ def tron(x,z,rx,rz,a=0,n=40):return dat_(ell(0,0,rx,rz,n),x,z,a)
 def song(z,x0,x1,day,y,col,k=7,bien=.07,ph=0):
     """dải nước: mép trên lượn sóng"""
     m=60;O(kin([(x0+(x1-x0)*i/m,z+bien*math.sin(i/m*k*2*math.pi+ph)) for i in range(m+1)],bez((x1,z),((x1-.1,day),(x1-.5,day),(x1-.7,day)),(x0+.7,day),((x0+.5,day),(x0+.1,day),(x0,z)))),y,col,t=.05)
-def la(x,z,a,s,y,col,gan):
+def la(x,z,a,s,y,col,gan="#235A52"):
     O(dat_(bez((0,0),((.3,.38),(.75,.36),(1.1,0)),((.75,-.36),(.3,-.38),(0,0))),x,z,a,s),y,col,t=.03);O(dat_(ribbon([(.06,0),(.95,0)],lambda u:.03*(1-u)+.006),x,z,a,s),y-.035,gan,t=.014)
 def tach():
     """cup: tách trà thấp, miệng loe, có đĩa lót, để rỗng"""
