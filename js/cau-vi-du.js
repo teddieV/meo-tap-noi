@@ -3260,4 +3260,105 @@ skilled|It takes a {skilled} worker to make this chair by hand.|Phải là thợ
 deer|A beautiful {deer} ran out of the forest and across the road.|Một con hươu xinh đẹp chạy từ rừng ra, băng qua đường.
 excessive|{Excessive} drinking is bad for your heart.|Uống rượu quá mức có hại cho tim.|heavy, too much
 journalism|She studied {journalism} and now writes for a newspaper.|Cô ấy học ngành báo chí, giờ viết cho một tờ báo.
+# B2 6
+pursuit|He left home in {pursuit} of a better life.|Anh ấy rời quê để theo đuổi cuộc sống tốt hơn.|search
+reminder|Thanks for the {reminder}. I almost forgot the meeting!|Cảm ơn bạn đã nhắc. Suýt nữa mình quên cuộc họp!
+resume|The game will {resume} after a short break.|Trận đấu sẽ tiếp tục sau giờ nghỉ ngắn.|continue, start again
+tribe|The {tribe} has lived in this forest for hundreds of years.|Bộ lạc này đã sống trong rừng hàng trăm năm.|group
+worrying|The test results are {worrying}. She needs to see a specialist.|Kết quả xét nghiệm đáng lo. Cô ấy cần gặp bác sĩ chuyên khoa.|bad
+alternate|They {alternate}. She cooks one day, and he cooks the next.|Họ thay phiên nhau. Hôm nay cô ấy nấu, hôm sau anh ấy nấu.|take turns
+bankruptcy|The company couldn't pay its debts, so it faced {bankruptcy}.|Công ty không trả được nợ nên đứng trước nguy cơ phá sản.
+closure|The {closure} of the factory left 300 people without work.|Nhà máy đóng cửa khiến 300 người mất việc.|closing, loss
+convert|They plan to {convert} the old school into a hotel.|Họ định chuyển ngôi trường cũ thành khách sạn.|turn, change
+dental|Brush your teeth twice a day for good {dental} health.|Đánh răng ngày hai lần để răng khỏe mạnh.|oral
+editorial|The newspaper's {editorial} said the president was wrong.|Bài xã luận của tờ báo cho rằng tổng thống đã sai.|article
+entertaining|The show was very {entertaining}. We laughed the whole time.|Chương trình rất vui. Bọn mình cười suốt.|funny, amusing
+grip|{Grip} the rope with both hands and don't let go.|Nắm chặt sợi dây bằng hai tay, đừng buông ra.|hold, grab
+humble|He's rich and famous, but he's still {humble}.|Anh ấy giàu và nổi tiếng nhưng vẫn khiêm tốn.|modest, simple
+hybrid|This {hybrid} car uses both gas and electricity.|Chiếc xe lai này dùng cả xăng lẫn điện.
+openly|She talks {openly} about her illness. She doesn't hide anything.|Cô ấy nói cởi mở về bệnh của mình. Cô ấy không giấu gì.|honestly
+respected|She is a highly {respected} doctor. Everyone trusts her.|Bà ấy là bác sĩ rất được kính trọng. Ai cũng tin bà.
+voter|Each {voter} can choose only one name in the election.|Mỗi cử tri chỉ được chọn một cái tên trong cuộc bầu cử.|person
+ally|Britain was an {ally} of France during the war.|Trong chiến tranh, Anh là đồng minh của Pháp.|friend
+booth|She called him from a phone {booth} on the corner.|Cô ấy gọi cho anh ấy từ buồng điện thoại ở góc phố.|box
+breakdown|We were late because of a {breakdown} on the highway.|Bọn mình trễ vì xe hỏng giữa đường cao tốc.
+consensus|After hours of discussion, the group reached a {consensus}.|Sau nhiều giờ thảo luận, cả nhóm đi đến đồng thuận.|agreement
+fatal|The driver died. It was a {fatal} accident.|Tài xế đã chết. Đó là một tai nạn chết người.|deadly
+genuinely|She was {genuinely} surprised. She didn't know about the party.|Cô ấy ngạc nhiên thật sự. Cô ấy không hề biết về bữa tiệc.|really, truly
+import|We don't grow coffee here, so we {import} it from Vietnam.|Ở đây không trồng cà phê nên chúng tôi nhập khẩu từ Việt Nam.|buy, bring
+innovative|It's an {innovative} idea. Nobody has thought of it before.|Đó là một ý tưởng đổi mới. Trước giờ chưa ai nghĩ ra.|new, creative, original
+mighty|The {mighty} army won every battle.|Đội quân hùng mạnh đó thắng mọi trận.|strong, powerful
+pine|The {pine} stays green all winter.|Cây thông xanh tươi suốt mùa đông.|tree
+pose|{Pose} for the camera and smile!|Tạo dáng trước máy ảnh và cười lên nào!|stand
+rental|Car {rental} here costs forty dollars a day.|Ở đây thuê ô tô mất bốn mươi đô một ngày.|hire
+technically|{Technically}, a tomato is a fruit, not a vegetable.|Xét về mặt kỹ thuật, cà chua là quả, không phải rau.|actually, in fact
+unlimited|Pay ten dollars and get {unlimited} coffee all day.|Trả mười đô là được uống cà phê không giới hạn cả ngày.
+darling|Good night, {darling}. I love you.|Chúc em ngủ ngon, em yêu. Anh yêu em.|honey, dear, love
+influential|She is one of the most {influential} people in fashion.|Cô ấy là một trong những người có ảnh hưởng nhất làng thời trang.|important, powerful
+invisible|Air is {invisible}. We can't see it.|Không khí vô hình. Ta không nhìn thấy nó.
+lawsuit|She won a {lawsuit} against the company that fired her.|Cô ấy thắng vụ kiện công ty đã sa thải mình.|case
+olive|Put one green {olive} in the drink.|Bạn cho một quả ô liu xanh vào ly nhé.
+passionate|He is {passionate} about music and can talk about it for hours.|Anh ấy đam mê âm nhạc, nói về nó hàng giờ cũng được.|crazy, excited
+recommendation|We came to this restaurant on a friend's {recommendation}.|Bọn mình đến nhà hàng này theo lời giới thiệu của bạn.|suggestion, advice
+servant|The king had a {servant} who dressed him every morning.|Nhà vua có một người hầu sáng nào cũng mặc đồ cho ngài.
+smash|He was so angry that he {smashed} the plate on the floor.|Anh ấy tức đến mức đập vỡ cái đĩa xuống sàn.|broke
+surrender|The soldiers put down their guns and {surrendered}.|Những người lính hạ súng đầu hàng.|gave up
+suspicious|If you see a {suspicious} bag, call the police.|Nếu thấy túi đồ đáng ngờ, hãy gọi cảnh sát.|strange
+tender|Cook the meat slowly until it is {tender}.|Bạn nấu thịt lửa nhỏ cho đến khi mềm.|soft
+thoroughly|Wash the vegetables {thoroughly} before you eat them.|Rửa rau thật kỹ trước khi ăn nhé.|well, carefully, properly
+beneficial|Regular exercise is {beneficial} for your health.|Tập thể dục đều đặn có lợi cho sức khỏe.|good
+bud|The rose {bud} will open in a few days.|Vài ngày nữa nụ hồng sẽ nở.|flower
+console|She cried, and her friends tried to {console} her.|Cô ấy khóc, bạn bè cố an ủi cô ấy.|comfort, calm
+fabric|This dress is made of a light {fabric}, perfect for summer.|Chiếc váy này may bằng vải nhẹ, rất hợp cho mùa hè.|material, cloth
+fabulous|We had a {fabulous} time in Paris. Everything was perfect!|Bọn mình có khoảng thời gian tuyệt vời ở Paris. Mọi thứ đều hoàn hảo!|great, wonderful, fantastic, amazing
+gambling|He lost his house through {gambling}. He couldn't stop playing cards.|Anh ấy mất nhà vì cờ bạc. Anh ấy không bỏ được bài bạc.
+gently|She touched the baby's face {gently}.|Cô ấy chạm nhẹ nhàng lên mặt em bé.|softly
+grief|She couldn't hide her {grief} at her husband's funeral.|Bà ấy không giấu được nỗi đau buồn trong đám tang chồng.|sadness, pain
+rebel|He's a {rebel} who never follows the rules.|Anh ta là kẻ nổi loạn, chẳng bao giờ theo luật lệ.
+separately|We came together but left {separately}.|Bọn mình đến cùng nhau nhưng về riêng.|alone
+subtle|There's a {subtle} difference between these two greens. Can you see it?|Hai màu xanh này khác nhau rất khó nhận ra. Bạn thấy không?|small, slight
+toll|Drivers pay a {toll} of two dollars at this bridge.|Tài xế trả hai đô phí khi qua cây cầu này.|fee, charge
+trainer|Her {trainer} at the gym shows her how to lift weights.|Huấn luyện viên ở phòng tập chỉ cô ấy cách nâng tạ.|coach, teacher
+variation|There is a lot of {variation} in temperature between day and night.|Nhiệt độ ngày và đêm chênh lệch nhiều.|change, difference
+widow|Her husband died last year, so she's a {widow} now.|Chồng bà mất năm ngoái, giờ bà là góa phụ.
+assumption|You made a wrong {assumption}. He's my brother, not my boyfriend.|Bạn giả định sai rồi. Anh ấy là anh trai mình, không phải bạn trai.|guess, judgment
+capability|This phone has the {capability} to take photos in the dark.|Điện thoại này có khả năng chụp ảnh trong bóng tối.|ability, power
+charming|He's so {charming} that everyone falls in love with him.|Anh ấy duyên dáng đến mức ai cũng mê.|attractive, nice
+drain|{Drain} the water from the pasta before you add the sauce.|Bạn chắt nước khỏi mì rồi hãy cho nước sốt.|remove
+flame|Keep your hair away from the {flame} of the gas cooker.|Đừng để tóc gần ngọn lửa của bếp ga.|fire
+hint|I can't guess. Give me a {hint}!|Mình không đoán được. Gợi ý cho mình đi!|clue
+nationwide|The store has 200 branches {nationwide}.|Cửa hàng có 200 chi nhánh trên toàn quốc.|across the country
+nicely|The children played together {nicely} and didn't fight.|Bọn trẻ chơi với nhau ngoan ngoãn, không đánh nhau.|well, happily
+nomination|She got a {nomination} for Best Actress, but she didn't win.|Cô ấy được đề cử Nữ diễn viên xuất sắc nhất nhưng không thắng.
+obligation|You have a legal {obligation} to pay tax.|Bạn có nghĩa vụ đóng thuế theo luật.|duty
+outlook|He has a positive {outlook} on life, even when things go wrong.|Anh ấy có cái nhìn tích cực về cuộc sống, kể cả khi gặp chuyện.|view
+petty|They stopped talking over a {petty} argument about a pen.|Họ nghỉ chơi với nhau vì cuộc cãi vã nhỏ nhặt về một cây bút.|small, silly, stupid
+rainbow|After the rain, a {rainbow} of many colors appeared in the sky.|Sau cơn mưa, cầu vồng nhiều màu hiện ra trên trời.
+assure|I {assure} you that your money is safe with us.|Tôi cam đoan tiền của quý khách an toàn ở chỗ chúng tôi.|promise, guarantee
+ballot|Write one name on the {ballot} and put it in the box.|Ghi một cái tên vào lá phiếu rồi bỏ vào thùng.|paper
+cemetery|Her grandparents are buried in this {cemetery}.|Ông bà cô ấy được chôn cất ở nghĩa trang này.
+cheat|Don't {cheat} in the exam. Close your book.|Đừng gian lận trong kỳ thi. Gấp sách lại.
+deficit|The government spends more than it earns, so there's a big {deficit}.|Chính phủ chi nhiều hơn thu nên thâm hụt lớn.|debt
+fiber|Vegetables and brown rice are full of {fiber}.|Rau và gạo lứt có nhiều chất xơ.
+independently|He works {independently}, without help from anyone.|Anh ấy làm việc độc lập, không cần ai giúp.|alone
+interactive|The lessons are {interactive}. You click, speak and get answers.|Bài học có tính tương tác. Bạn bấm, nói và nhận câu trả lời.
+intimate|It was a small, {intimate} dinner with close friends only.|Đó là bữa tối nhỏ thân mật, chỉ có bạn thân.|private, cozy
+laundry|She does the {laundry} on Sundays, so there are clean clothes.|Chủ nhật cô ấy giặt đồ nên lúc nào cũng có quần áo sạch.|washing
+presumably|He isn't answering. {Presumably}, he's still asleep.|Anh ấy không trả lời. Chắc là vẫn còn ngủ.|probably, maybe, perhaps
+pulse|The nurse held my arm to check my {pulse}.|Y tá cầm tay mình để bắt mạch.|heartbeat
+temporarily|The shop is {temporarily} closed. It will open again in May.|Cửa hàng tạm thời đóng cửa. Tháng Năm sẽ mở lại.
+adequate|The room is small but {adequate} for one person.|Phòng nhỏ nhưng đủ cho một người.|enough, sufficient, good
+alter|The dress is too long, so I need to {alter} it.|Chiếc váy dài quá nên mình phải sửa lại.|change, cut
+buzz|We could hear the {buzz} of bees in the garden.|Bọn mình nghe tiếng ong vo ve trong vườn.|noise, sound
+detect|Dogs can {detect} smells that humans can't.|Chó phát hiện được những mùi mà con người không ngửi thấy.|notice, find
+dip|{Dip} the bread in the soup before you eat it.|Bạn nhúng bánh mì vào súp rồi ăn.|put
+effectiveness|They tested the {effectiveness} of the new medicine on 500 patients.|Họ thử tính hiệu quả của thuốc mới trên 500 bệnh nhân.
+exceptional|She has an {exceptional} voice, one in a million.|Cô ấy có giọng hát xuất sắc, cả triệu người mới có một.|amazing, outstanding, excellent
+frankly|{Frankly}, I don't like your new haircut. Sorry!|Thẳng thắn mà nói, mình không thích kiểu tóc mới của bạn. Xin lỗi nhé!|honestly
+ignorant|He's {ignorant} about history. He can't name one king.|Anh ấy thiếu hiểu biết về lịch sử. Một vị vua cũng không kể được tên.
+medieval|This castle is {medieval}. It was built in 1250.|Lâu đài này từ thời trung cổ. Nó được xây năm 1250.|old, ancient
+mobility|After the operation, she lost some {mobility} in her leg.|Sau ca mổ, chân cô ấy cử động kém đi phần nào.|movement
+sophisticated|The bank uses a {sophisticated} system that is hard to break into.|Ngân hàng dùng hệ thống tinh vi, khó đột nhập.|complex, advanced, complicated
+stack|There's a {stack} of old newspapers beside the door.|Có một chồng báo cũ cạnh cửa.|pile
+thesis|She spent a year writing her {thesis} to finish her degree.|Cô ấy mất một năm viết luận văn để lấy bằng.|paper, essay
 `;
