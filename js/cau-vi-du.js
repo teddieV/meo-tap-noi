@@ -103,7 +103,7 @@ both|He has two sons, and {both} are tall.|Chú ấy có hai con trai, cả hai 
 every|She runs in the park {every} morning.|Mỗi buổi sáng cô ấy đều chạy bộ trong công viên.
 come|Can you {come} to my party?|Bạn đến dự tiệc của mình được không?
 three|One, two, {three}, go!|Một, hai, ba, chạy!
-between|The bank is {between} the school and the park.|Ngân hàng nằm giữa trường học và công viên.
+between|The cat is {between} the two trees.|Con mèo ở giữa hai cái cây.
 always|She is never late. She is {always} early.|Cô ấy không bao giờ trễ, luôn luôn đến sớm.
 better|I feel {better} today, thank you.|Hôm nay mình thấy khỏe hơn rồi, cảm ơn bạn.
 find|I can't {find} my keys.|Mình không tìm thấy chìa khóa.
@@ -1421,7 +1421,7 @@ anniversary|Today is our wedding {anniversary}. We married in 2010.|Hôm nay là
 attractive|The town is {attractive} to tourists.|Thị trấn này hấp dẫn khách du lịch.
 hardly|It's so dark. I can {hardly} see you.|Tối quá. Mình hầu như không nhìn thấy bạn.
 PC|He plays games on his {PC} at home.|Anh ấy chơi trò chơi trên máy tính cá nhân ở nhà.
-raw|Don't eat that chicken! It's still {raw}.|Đừng ăn thịt gà đó! Nó vẫn còn sống.
+raw|Don't eat that meat! It's still {raw}.|Đừng ăn miếng thịt đó! Nó vẫn còn sống.
 sample|Would you like to try a free {sample}?|Bạn có muốn dùng mẫu thử miễn phí không?
 unknown|This singer was {unknown} before 2020.|Trước năm 2020, ca sĩ này không được biết đến.
 # A2 6

@@ -1,4 +1,5 @@
 // Những thứ mọi màn hình dùng chung. app.state là tiến độ của người học.
+import { cardImage, missing } from './hinh-tu.js';
 import { load, save } from './store.js';
 import { speak, noEnglishVoice } from './speech.js';
 import { ICON } from './art.js';
@@ -58,6 +59,8 @@ export const frame = (u, name, guide, count, ...body) => show(top(name, typeof u
 /** Một cách ghi tiến độ cho mọi màn. “học” cho chủ đề, “qua” cho bậc vì gồm cả từ đã biết sẵn. */
 export const progress = (n, all, verb = 'qua') => n ? `Đã ${verb} ${n.toLocaleString('vi-VN')}/${all.toLocaleString('vi-VN')} từ` : `${all.toLocaleString('vi-VN')} từ`;
 export const paperImage = id => h('img.hinh', { src: `hinh/chu-de/${id}.webp`, alt: '', width: 320, height: 320, decoding: 'async', onerror: e => { e.target.style.visibility = 'hidden'; } });
+/** Hình của từ trên thẻ. cls: to (thẻ từ mới) hay ben (cạnh nghĩa). Không có hoặc tải hỏng thì không để lại gì. */
+export const wordPicture = (w, cls) => { const src = cardImage(w); return src && h(`img.anh-tu.${cls}`, { src, alt: '', width: 320, height: 320, onerror: e => { missing.add(src); e.target.remove(); } }); };
 /** Tờ giấy trượt lên để xem lại bài đọc hay quy tắc mà không rời câu đang làm. */
 export function sheet(label, ...body) {
   const box = h('dialog.sheet.phang', { 'aria-label': label, onclick: e => { if (e.target === box) box.close(); }, onclose: () => box.remove() }, h('div.sheet-body', {}, body), h('div.row', {}, button('Đóng', () => box.close(), '.btn')));

@@ -15,7 +15,8 @@ import { picture } from './story-art.js';
 import { followButton } from './doc-theo.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
 import { ipaLine, tappable, tapTip, aloud } from './look.js';
-import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead, scenePage, paperImage, sheet } from './ui.js';
+import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead, wordPicture, scenePage, paperImage, sheet } from './ui.js';
+import { loadImages } from './hinh-tu.js';
 import { colored, listenButtons } from './talk.js';
 
 /** Từ người học thêm: nếu câu ví dụ có chứa từ đó thì khoét chỗ trống như từ có sẵn. */
@@ -124,7 +125,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
   const want = form(w), first = want.split(' ').map(x => x.length > 1 ? x[0] + '…' : '…').join(' ');
   const clue = listen ? [h('p.hoi', {}, 'Bạn nghe được từ gì?'), h('div.row.ba', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))]
     : cloze ? [h('p.vi.big.mean', {}, w.exVi), h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/))]
-    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && (w.hide || HIDDEN.has(w.id) ? h('p.vi.dich.cho', {}, 'Bản dịch gần giống đáp án, trả lời xong sẽ hiện.') : h('p.vi.dich', {}, w.exVi))];
+    : [h('p.vi.big.mean', {}, w.vi), wordPicture(w, 'ben'), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && (w.hide || HIDDEN.has(w.id) ? h('p.vi.dich.cho', {}, 'Bản dịch gần giống đáp án, trả lời xong sẽ hiện.') : h('p.vi.dich', {}, w.exVi))];
   if (listen) say(want);
   const label = listen ? 'Bạn nghe được từ gì?' : cloze ? 'Điền từ còn thiếu' : `Gõ tiếng Anh: ${first}${gap || want.includes(' ') ? '' : `, ${want.length} chữ cái`}`;
   const input = h('input.field', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: false, autocorrect: 'off', enterKeyHint: 'done', lang: 'en', maxLength: 200, 'aria-label': label, placeholder: listen ? 'Gõ từ bạn nghe được' : label });
@@ -140,7 +141,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
     const exact = cap(text) === cap(want) || same(text, want), base = !exact && same(text, w.word), ok = exact || base;
     card.replaceChildren(...[h(`p.nhan.verdict.${ok ? 'good' : 'bad'}`, {}, ok ? 'Đúng rồi' : text ? 'Chưa đúng' : 'Xem lại nhé'), wordHead(cap(want) === cap(w.word) ? w.word : want, same(want, w.word) && ipaLine(w), () => say(plain(w.en) || w.word)),
       base && h('p', {}, `Bạn nhớ đúng từ. Trong câu này viết là “${want}”.`), !ok && text && h('p.heard', {}, 'Bạn gõ: ', h('b', { lang: 'en' }, text)),
-      h('p.vi.big.mean', {}, w.vi), noteLine(w), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
+      h('p.vi.big.mean', {}, w.vi), wordPicture(w, 'ben'), noteLine(w), gap && h('p.en.small-en', { lang: 'en' }, slots(w.en)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)].filter(Boolean));
     react(ok ? 'cuoi' : 'nghieng'); sound(ok ? 'dung' : 'sai'); card.closest('.man')?.classList.add('xong');
     bar.replaceChildren(button(next(ok), () => done(ok), '.btn.main')); focusNext(bar);
   };
@@ -153,7 +154,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
 /** Ghi chú có chữ tiếng Anh, dễ lộ đáp án nên chỉ hiện sau khi trả lời. */
 export const noteLine = w => w.note && h('p.ghi-chu', {}, w.note);
 /** Thẻ đã lật: từ, phiên âm, nghĩa, câu ví dụ. */
-export const openCard = (w, hear = false) => h('article.card.sau', { 'aria-live': 'polite' }, wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
+export const openCard = (w, hear = false) => h('article.card.sau', { 'aria-live': 'polite' }, wordPicture(w, 'to'), wordHead(w.word, ipaLine(w), () => say(w.word)), h('p.vi.big.mean', {}, w.vi),
   w.en && h('div.dong', {}, h('div', {}, h('p.en.small-en', { lang: 'en' }, slots(w.en)), w.exVi && h('p.vi.dich', {}, w.exVi)), hear && iconButton('Nghe câu', () => say(plain(w.en)), 'play')));
 function wordsPart(u, done) {
   const ids = u.words.map((_, i) => `tu-${u.id}-${i + 1}`), at = spot(u, 'tu');
@@ -163,6 +164,7 @@ function wordsPart(u, done) {
 export function learnWords(u, name, ids, done, { from = 0, wrong = 0, save } = {}) {
   const plan = [], size = ids.length > 5 ? 4 : 5;
   for (let i = from; i < ids.length; i += size) { if (i > from) plan.push(['moc', i]); const group = ids.slice(i, i + size); plan.push(...group.map(id => ['xem', id]), ...shuffle(group).map(id => ['nho', id])); }
+  loadImages(ids.slice(from).map(wordOf));
   const step = () => {
     stopAll(); app.view++;
     if (!plan.length) return done(wrong ? `Bạn còn quên ${wrong} từ. Chúng sẽ quay lại vào ngày mai.` : `Nhớ đủ ${ids.length} từ. Giỏi lắm!`);
@@ -304,6 +306,7 @@ export const quickScreen = async (more = false) => {
   if (!ids.length) return go('#/bac');
   if (more !== true && !dueNow(usable()).total) return finished('Mèo con đang ngủ', `Hôm nay không còn mục nào đến hạn. Lần ôn gần nhất: ${nextTime(app.state.cards, Object.keys(usable()))}.`, '#/', 'Về trang chính', [link('Học từ mới', '#/tuvung', '.btn'), button('Ôn thêm', () => quickScreen(true), '.btn')], true, undefined, 'ngu');
   // Từ quên được hỏi lại ở cuối lượt cho tới khi nhớ. Lịch và điểm chỉ tính lần trả lời đầu.
+  loadImages(ids.filter(id => !bank[id]).map(wordOf));
   const queue = ids.map(id => ({ id, first: true })); let i = 0, right = 0;
   const step = () => {
     stopAll(); app.view++;

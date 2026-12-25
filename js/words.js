@@ -13,6 +13,7 @@ import { known, slot, twin } from './trung.js';
 import { followButton } from './doc-theo.js';
 import { reactNext } from './meo.js';
 import { sound } from './tieng.js';
+import { loadImages } from './hinh-tu.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
 import { withLevels, siftScreen, siftLabel, toLearn } from './home.js';
 
@@ -144,6 +145,7 @@ function practiceScreen(key, set, mode) {
   const back = key === 'tat-ca' ? HOME : `${HOME}/${key}`, queue = choose(set.ids).map(id => [id, true]), total = queue.length;
   if (!total) return go(back);
   if (mode === 'nghe' && noEnglishVoice()) { toast('Máy chưa có giọng đọc tiếng Anh. Xem cách cài trong Cài đặt.'); return go(back); }
+  loadImages(queue.map(([id]) => wordOf(id)));
   let right = 0, seen = 0;
   const step = () => {
     stopAll(); app.view++;
