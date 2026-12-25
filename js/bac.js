@@ -21,7 +21,7 @@ export function useLevels(text, sentences = '') {
     const [level, word, ipa, , vi, note = ''] = row.split('\t'), w = { id: `bac-${word.toLowerCase()}`, word, ipa, vi, note, en: '', exVi: '', level };
     words.set(w.id, w); (byLevel[level] ??= []).push(w);
   }
-  for (const row of sentences.trim().split('\n').filter(row => row && row[0] !== '#')) { const [word, en, exVi] = row.split('|'), w = words.get(`bac-${word.toLowerCase()}`); if (w) Object.assign(w, { en, exVi }); }
+  for (const row of sentences.trim().split('\n').filter(row => row && row[0] !== '#')) { const [word, en, vi, syn] = row.split('|'), hide = vi[0] === '~', w = words.get(`bac-${word.toLowerCase()}`); if (w) Object.assign(w, { en, exVi: hide ? vi.slice(1) : vi, hide, syn: syn?.split(', ') }); }
   // cùng nghĩa với từ ở chủ đề hay bài học thì dùng lại câu ở đó, trừ khi câu đó quá dài hoặc quá khó nên đã có câu riêng
   for (const w of words.values()) { const id = twin(w.id), same = TOPIC_WORDS[id] ?? WORDS[id]; if (same?.en && !w.en) Object.assign(w, { en: same.en, exVi: same.exVi }); }
   // thẻ dùng chung với các nhóm được thêm câu ví dụ

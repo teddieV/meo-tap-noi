@@ -108,7 +108,8 @@ Chưa sửa, cần bạn quyết:
 - Tên nhóm ở A1: Nền tảng 1–7, Hay dùng 1–5, Bộ 1 trở đi. Khóa của bộ và của từ giữ nguyên.
 - Câu ví dụ nằm ở `js/cau-vi-du.js`. Bản 43 có 50 câu A1 đầu tiên, đã duyệt giọng văn.
 
-## Câu ví dụ A1 và A2 (chờ duyệt, bản 44, chưa merge)
-- 856 câu A1 và 1.057 câu A2, trong đó 4 câu A1 và 11 câu A2 viết thay câu dùng lại vì có chữ khó hơn bậc. Bảng đủ câu, câu chưa chắc ở đầu: `thiet-ke/cau-vi-du-A1-A2.md`.
-- Bản dịch không để nguyên chữ tiếng Anh đang hỏi, vì sẽ lộ đáp án.
-- Năm thẻ B1, B2 còn dùng lại câu có chữ khó hơn bậc: afford (laptop), connect (Wi-Fi), reliable (motorbike), welfare (state), global warming (melting). Đề xuất: để tới lúc viết câu cho B1.
+## Câu ví dụ A1 và A2 (đã duyệt, bản 44)
+- Bản main ngay trước lần merge này (bản 43): commit `41ea27232df0ba18d66106adea413e70ef5bf26d`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- 856 câu A1 và 1.057 câu A2. Bảng đủ câu nằm trong `thiet-ke/`.
+- Từ mượn có bản dịch gần giống tiếng Anh (inch, cola, guitar…): dịch tự nhiên, lúc gõ thì giấu bản dịch, trả lời xong mới hiện. Trong file, bản dịch đó bắt đầu bằng dấu ~.
+- Từ cùng nghĩa (fridge/refrigerator, no one/nobody…): ghi ở cột thứ tư, ngay cạnh câu, chỉ nhận từ đặt vào đúng câu đó vẫn đúng. Gõ trúng thì app nhắc chữ đầu và cho gõ lại, không tính sai.

@@ -59,3 +59,8 @@ test('từ bổ sung: khác nghĩa thì thẻ riêng đúng cách đọc, cùng 
 const A1 = new Set(wordsOf('A1').map(w => w.word.toLowerCase()));
 test('các từ căn bản gặp được ở A1', () => { for (const w of 'get come see know think give eat sleep need live leave talk more yes no not who how go have do is the a I it'.split(' ')) assert.ok(A1.has(w.toLowerCase()), w); });
 test('ảnh phản ứng của mèo: đủ file, thêm dưới 150 KB', () => { let n = 0; for (const f of ['nham', 'xuong', 'cuoi', 'nghieng', 'gio']) n += readFileSync(new URL(`../hinh/meo-${f}.webp`, import.meta.url)).length; assert.ok(n < 150 * 1024, String(n)); });
+test('từ đồng nghĩa ghi cạnh câu ví dụ: fridge và refrigerator nhắc gõ lại, từ lạ thì không', () => {
+  const w = { id: 'bac-fridge', word: 'fridge', vi: 'tủ lạnh', en: 'Put the milk back in the {fridge}.', syn: ['refrigerator'] };
+  assert.match(synonymHint('Refrigerator', 'fridge', w), /bắt đầu bằng f/); assert.equal(synonymHint('freezer', 'fridge', w), ''); assert.equal(synonymHint('fridge', 'fridge', w), '');
+  assert.ok(synonymHint('no one', 'nobody', { id: 'bac-nobody', word: 'nobody', vi: 'không ai', en: '{Nobody} was there.', syn: ['no one'] }));
+});

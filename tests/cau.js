@@ -1,5 +1,6 @@
 // Bộ soát câu ví dụ, dùng chung cho test và cho lúc viết.
 import { readFileSync } from 'node:fs';
+import { leaks } from './lo.js';
 import { useLevels, byLevel, wordsOf } from '../js/bac.js';
 export const file = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), 'utf8');
 /** Dạng bất quy tắc: chữ trong câu → dạng gốc. */
@@ -13,6 +14,8 @@ export const isForm = (text, word) => { const a = text.toLowerCase().split(' '),
 /** Số đổi thành # để bắt cả khung kiểu “Ten and three is…”. */
 const NUMBER = /^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven|eigh|nine)teen|(twen|thir|for|fif|six|seven|eigh|nine)ty|\d+)$/;
 const NAMES = new Set('vietnam vietnamese hanoi hue mai nam lan minh london paris japan japanese america american english french france chinese china british york christmas americans asia italy italian mozart'.split(' '));
+/** Giống nhau do ngẫu nhiên: trên/tree, sáng/sing, đừng/during, đang/danger, làn/lane. */
+const CHANCE = new Set('tree sing during danger lane'.split(' '));
 let sets = null;
 const upTo = level => { sets ??= {}; const order = Object.keys(byLevel).sort(); return sets[level] ??= new Set(order.slice(0, order.indexOf(level) + 1).flatMap(wordsOf).flatMap(w => w.word.toLowerCase().split(/[ -]/))); };
 /** Những chữ khó hơn bậc, không tính từ đang học. */
@@ -24,13 +27,13 @@ export const batches = text => { const out = []; for (const row of text.trim().s
 export function check({ rows }, find) {
   const bad = [], heads = {}, bare = en => en.replace(/[{}]/g, '');
   for (const r of rows) {
-    const [word, en = '', vi = ''] = r, card = find(word), say = x => bad.push(`${word}: ${x} | ${en}`);
-    if (r.length !== 3) { say('dòng thiếu hoặc thừa cột'); continue; } if (!card) { say('không có thẻ này'); continue; }
+    const [word, en = '', out = ''] = r, hide = out[0] === '~', vi = out.replace('~', ''), card = find(word), say = x => bad.push(`${word}: ${x} | ${en}`);
+    if (r.length < 3 || r.length > 4 || r[3] === '') { say('dòng thiếu hoặc thừa cột'); continue; } if (!card) { say('không có thẻ này'); continue; }
     const gaps = en.match(/\{[^{}]+\}/g) ?? [], n = length(en), hard = tooHard(en, card.level), rest = en.replace(/\{[^}]+\}/g, ' ').match(/[A-Za-z']+/g) ?? [];
     if (gaps.length !== 1) say('phải có đúng một chỗ trống'); else if (!isForm(gaps[0].slice(1, -1), word)) say('chỗ trống không phải từ này');
     if (n < 4 || n > 9) say(`${n} chữ`); if (hard.length) say(`khó hơn bậc: ${hard}`); if (rest.some(x => x.toLowerCase() === word.toLowerCase())) say('từ lộ ở chỗ khác trong câu');
     if (!/[.?!]$/.test(en) || !/^[{]?[A-Z0-9]/.test(en)) say('dấu câu hoặc chữ hoa'); if (!/^[\p{Lu}\d].*[.?!]$/u.test(vi)) say('bản dịch thiếu dấu câu hoặc chữ hoa');
-    if (vi.toLowerCase().split(/[^\p{L}'-]+/u).includes(word.toLowerCase())) say('bản dịch lộ đáp án');
+    if (!hide && !CHANCE.has(word.toLowerCase()) && leaks(word, vi).length) say('bản dịch lộ đáp án'); for (const s of (r[3] ?? '').split(', ')) if (s === word.toLowerCase()) say('từ đồng nghĩa trùng từ đang học');
     const head = bare(en).toLowerCase().split(' ').slice(0, 3).map(x => NUMBER.test(x) ? '#' : x).join(' '); (heads[head] ??= []).push(word);
   }
   const mine = rows.filter(r => /^\{?(I|My)\b/.test(r[1])).length; if (mine * 3 > rows.length) bad.push(`${mine}/${rows.length} câu bắt đầu bằng I hoặc My`);
