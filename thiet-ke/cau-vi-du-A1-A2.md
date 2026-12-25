@@ -592,7 +592,7 @@ Nếu thấy lạ tai thì gạch, mình viết lại.
 | interview | buổi phỏng vấn; phỏng vấn | He has a job **interview** at two today. | Hai giờ chiều nay anh ấy có buổi phỏng vấn xin việc. |
 | library | thư viện | You can borrow books from the **library**. | Bạn có thể mượn sách ở thư viện. |
 | fat | béo | That cat eats too much. It's **fat**. | Con mèo đó ăn nhiều quá. Nó béo ú. |
-| glass | thủy tinh; cái ly | The table is made of **glass**. Be careful! | Cái bàn làm bằng thủy tinh. Cẩn thận nhé! |
+| glass | cái ly; thủy tinh | Can I have a **glass** of water? | Cho mình xin một ly nước được không? |
 | ride | đi, cưỡi (xe, ngựa); chuyến đi | She can **ride** a horse. | Cô ấy biết cưỡi ngựa. |
 | slow | chậm | This bus is so **slow**! Let's walk. | Xe buýt này chậm quá! Mình đi bộ đi. |
 | speech | bài phát biểu; lời nói | The king gave a long **speech**. | Nhà vua đọc một bài phát biểu dài. |
