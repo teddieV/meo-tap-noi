@@ -1221,4 +1221,105 @@ structure|We learned about the {structure} of the body.|Bọn mình học về c
 traditional|They wear {traditional} clothes on their wedding day.|Họ mặc trang phục truyền thống trong ngày cưới.
 twice|She brushes her teeth {twice} a day.|Cô ấy đánh răng hai lần một ngày.
 cent|There are 100 {cents} in a dollar.|Một đô la có 100 xu.
+# A2 4
+lake|They go fishing on the {lake} in summer.|Mùa hè họ đi câu cá trên hồ.
+mostly|The guests were {mostly} young people.|Khách phần lớn là người trẻ.
+remain|Only two tickets {remain}. Buy them now!|Chỉ còn lại hai vé. Mua ngay đi!
+scale|The {scale} of the problem surprised everyone.|Quy mô của vấn đề khiến ai cũng bất ngờ.
+separate|The boys and girls sleep in {separate} rooms.|Con trai và con gái ngủ ở phòng riêng biệt.
+wedding|She wore a long white dress at her {wedding}.|Cô ấy mặc váy trắng dài trong đám cưới.
+fashion|She reads magazines about clothes and {fashion}.|Cô ấy đọc tạp chí về quần áo và thời trang.
+feature|The best {feature} of this phone is its camera.|Đặc điểm hay nhất của điện thoại này là máy ảnh.
+generation|The younger {generation} loves this music.|Thế hệ trẻ mê loại nhạc này.
+metal|Gold is a yellow {metal}.|Vàng là một kim loại màu vàng.
+pull|Don't push the door. {Pull} it.|Đừng đẩy cửa. Kéo đi.
+target|Our {target} is to sell 100 cars this month.|Mục tiêu của bọn mình là bán 100 xe tháng này.
+village|Only fifty families live in this small {village}.|Ngôi làng nhỏ này chỉ có năm mươi gia đình.
+agent|The travel {agent} found us a cheap flight.|Nhân viên đại lý du lịch tìm cho bọn mình chuyến bay rẻ.
+apply|You can {apply} for this job online.|Bạn có thể nộp đơn xin việc này qua mạng.
+department store|This {department store} sells clothes, toys, and food.|Cửa hàng bách hóa này bán quần áo, đồ chơi và thức ăn.
+enter|Please knock before you {enter} the room.|Bạn gõ cửa trước khi đi vào phòng nhé.
+ring|She wears a gold {ring} on her left hand.|Cô ấy đeo chiếc nhẫn vàng ở tay trái.
+silver|Gold is more expensive than {silver}.|Vàng đắt hơn bạc.
+adult|One ticket for an {adult} and two for children.|Một vé người lớn và hai vé trẻ em.
+apparently|{Apparently}, they're getting married next month.|Nghe nói tháng sau họ cưới.
+chairman|The {chairman} opened the meeting at nine.|Chủ tịch khai mạc cuộc họp lúc chín giờ.
+method|This is a new {method} of teaching English.|Đây là một phương pháp dạy tiếng Anh mới.
+somebody|{Somebody} left a bag on the bus.|Ai đó để quên túi trên xe buýt.
+strength|Exercise gives your arms and legs more {strength}.|Tập thể dục giúp tay chân bạn có thêm sức mạnh.
+wild|Lions are {wild} animals, not pets.|Sư tử là động vật hoang dã, không phải thú cưng.
+winner|There can be only one {winner} in this game.|Trò chơi này chỉ có một người thắng cuộc.
+dangerous|It's {dangerous} to drive too fast.|Lái xe quá nhanh rất nguy hiểm.
+extremely|It's {extremely} hot in the desert.|Sa mạc vô cùng nóng.
+indeed|He is a very good teacher {indeed}.|Thầy ấy quả thật là một giáo viên rất giỏi.
+negative|He is so {negative}. He hates everything.|Anh ấy tiêu cực quá. Cái gì cũng ghét.
+trouble|He's in {trouble} with the police again.|Anh ta lại gặp rắc rối với cảnh sát.
+advantage|Being tall is an {advantage} in basketball.|Cao là một lợi thế khi chơi bóng rổ.
+apart|Our houses are only two streets {apart}.|Nhà bọn mình chỉ cách xa nhau hai con phố.
+decide|Red or blue? I can't {decide}.|Đỏ hay xanh? Mình không quyết định được.
+herself|She made this dress {herself}.|Chính cô ấy may chiếc váy này.
+impossible|It's {impossible} to live without water.|Không thể sống mà không có nước.
+wood|This table is made of {wood}.|Cái bàn này làm bằng gỗ.
+background|The photo has a blue {background}.|Bức ảnh có nền màu xanh.
+host|The {host} welcomed all the guests at the door.|Chủ nhà đón tất cả khách ở cửa.
+labor|The cost of {labor} is high in this city.|Chi phí lao động ở thành phố này cao.
+possibly|This is {possibly} the oldest house in town.|Đây có lẽ là ngôi nhà cổ nhất thị trấn.
+alive|The fish is still {alive}. Put it in water!|Con cá vẫn còn sống. Thả nó vào nước đi!
+boss|My {boss} wants the report by five.|Sếp mình cần báo cáo trước năm giờ.
+magic|The fairy used {magic} to help the girl.|Nàng tiên dùng phép thuật giúp cô gái.
+request|The hotel said yes to our {request}.|Khách sạn đồng ý với yêu cầu của bọn mình.
+beauty|People come here for the {beauty} of the lake.|Người ta đến đây vì vẻ đẹp của cái hồ.
+bus stop|Wait for me at the {bus stop}.|Đợi mình ở trạm xe buýt nhé.
+develop|Children {develop} very fast in the first year.|Trẻ phát triển rất nhanh trong năm đầu.
+frank|Let me be {frank}: your plan is bad.|Mình nói thẳng thắn nhé: kế hoạch của bạn dở.
+raise|{Raise} your hand if you have a question.|Ai có câu hỏi thì giơ tay lên.
+roll|The ball began to {roll} down the hill.|Quả bóng bắt đầu lăn xuống đồi.
+sitting room|British families watch TV in the {sitting room}.|Các gia đình Anh xem tivi ở phòng khách.
+sports center|He plays basketball at the {sports center}.|Anh ấy chơi bóng rổ ở trung tâm thể thao.
+youth|Grandpa was a great dancer in his {youth}.|Thời tuổi trẻ, ông nhảy rất giỏi.
+forever|Wait for me. I won't be gone {forever}.|Chờ mình nhé. Mình đâu có đi mãi mãi.
+mad|Mom got {mad} because we broke the vase.|Mẹ tức giận vì bọn mình làm vỡ lọ hoa.
+somewhere|My keys are {somewhere} in this room.|Chìa khóa của mình ở đâu đó trong phòng này.
+strategy|The coach has a new {strategy} for the game.|Huấn luyện viên có chiến lược mới cho trận đấu.
+web|You can find anything on the {web} today.|Ngày nay tìm gì trên mạng cũng có.
+wine|Would you like red {wine} or white?|Bạn muốn uống rượu vang đỏ hay trắng?
+bay|From the beach you can see the whole {bay}.|Từ bãi biển, bạn nhìn thấy cả vịnh.
+description|He gave the police a {description} of the thief.|Anh ấy mô tả tên trộm cho cảnh sát.
+exist|Do ghosts really {exist}?|Ma có thật sự tồn tại không?
+guard|There's a {guard} at the bank door.|Có một người bảo vệ ở cửa ngân hàng.
+shoot|Don't {shoot}! I don't have a gun!|Đừng bắn! Tôi không có súng!
+traffic light|Stop when the {traffic light} turns red.|Khi đèn giao thông chuyển đỏ thì dừng lại.
+assistant|The manager's {assistant} books his flights.|Trợ lý của quản lý đặt vé máy bay cho ông ấy.
+classic|It's a {classic} film from 1950.|Đó là một bộ phim kinh điển từ năm 1950.
+electric|{Electric} cars don't need gas.|Ô tô chạy bằng điện không cần xăng.
+emergency|Call this number in an {emergency}.|Gọi số này khi có tình huống khẩn cấp.
+ill|She's {ill} and staying in bed today.|Cô ấy ốm nên hôm nay nằm nghỉ trên giường.
+plenty|Don't hurry. We have {plenty} of time.|Đừng vội. Mình còn dư dả thời gian.
+proper|You need {proper} shoes to climb a mountain.|Leo núi thì cần giày phù hợp.
+shape|The cookies are in the {shape} of a star.|Bánh quy có hình dạng ngôi sao.
+toward|The dog ran {toward} me and jumped up.|Con chó chạy về phía mình rồi nhảy lên.
+useful|This map is very {useful} for tourists.|Bản đồ này rất hữu ích cho khách du lịch.
+valley|A river runs through the {valley} between the mountains.|Một dòng sông chảy qua thung lũng giữa các ngọn núi.
+zone|This is a no-parking {zone}.|Đây là khu vực cấm đỗ xe.
+accident|There was a car {accident} on this road.|Đã có một vụ tai nạn ô tô trên con đường này.
+advanced|This class is for {advanced} students, not beginners.|Lớp này dành cho học viên trình độ nâng cao, không phải người mới bắt đầu.
+anywhere|You can sit {anywhere} you like.|Bạn ngồi bất cứ đâu cũng được.
+cheap|Only two dollars? That's so {cheap}!|Chỉ hai đô thôi à? Rẻ quá!
+discussion|We had a long {discussion} about money.|Bọn mình có một cuộc thảo luận dài về tiền bạc.
+fantastic|The show was {fantastic}! We loved it.|Buổi diễn tuyệt vời lắm! Bọn mình mê luôn.
+hundred|Ten times ten is one {hundred}.|Mười nhân mười là một trăm.
+museum|You can see old paintings at this {museum}.|Bạn có thể xem tranh cổ ở bảo tàng này.
+path|A small {path} goes through the forest.|Một con đường nhỏ chạy xuyên qua khu rừng.
+promise|I {promise} I won't tell anyone.|Mình hứa sẽ không kể cho ai.
+beer|He drank a cold {beer} after work.|Tan làm, anh ấy uống một cốc bia lạnh.
+crowd|There was a big {crowd} at the concert.|Có một đám đông lớn ở buổi hòa nhạc.
+forest|Bears live deep in the {forest}.|Gấu sống sâu trong khu rừng.
+intelligence|Everyone talks about the {intelligence} of these dogs.|Ai cũng nói về trí thông minh của mấy con chó này.
+suit|He wears a black {suit} and tie to work.|Anh ấy mặc bộ com-lê đen và đeo cà vạt đi làm.
+text message|She sent him a {text message} at midnight.|Nửa đêm cô ấy gửi cho anh ấy một tin nhắn.
+appearance|He changed his {appearance} with a new haircut.|Anh ấy thay đổi vẻ ngoài bằng kiểu tóc mới.
+behavior|The teacher was angry about his bad {behavior}.|Cô giáo giận vì cách cư xử tệ của cậu ấy.
+honor|It is an {honor} to meet you, sir.|Thưa ông, được gặp ông là một vinh dự.
+native|Our English teacher is a {native} speaker.|Giáo viên tiếng Anh của bọn mình là người bản xứ.
+ray|A {ray} of sunshine came through the window.|Một tia nắng chiếu qua cửa sổ.
 `;
