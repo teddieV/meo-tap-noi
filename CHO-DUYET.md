@@ -141,3 +141,10 @@ Chưa sửa, cần bạn quyết:
 - Đọc theo không đổi lịch ôn, không tính là đã học từ. Có test.
 - Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì chạy `npm run hinh`, script tự điền `DRAWN` và từ dùng chung hình. Hình chờ sửa ghi ở `scripts/hinh-cho-sua.txt`. Vẽ lại hình đã lên trang thì tăng `PICS` trong `sw.js`. Chưa có hình thì bảng chỉ có chữ. Bản 55 có đủ 20 chủ đề và 6 bậc, không còn hình nào chờ sửa.
 - Từ "glass" (A1): nghĩa đứng đầu là cái ly, câu ví dụ mới. Vì đổi file trong `data/` nên từ điển (3,5 MB) phải tải lại một lần.
+
+## Nâng cách học, đợt 1 (bản 56)
+- Danh sách từ dễ gõ nhầm có 1.885 từ, nghĩa ngắn tự soạn. Từ hiếm, tên riêng và cách viết của Anh (favourite) thì coi là sai chính tả nhẹ, được gõ lại. Đề xuất: giữ.
+- Câu nhìn hình vẫn gợi chữ cái đầu, vì nhiều câu điền từ khác vẫn hợp nghĩa. Đề xuất: giữ.
+- Gõ đúng từ gốc khi câu cần dạng khác (resign, resigned) vẫn tính là đúng như trước.
+- Gõ gần đúng áp dụng cả khi học từ mới và khi luyện, không riêng lượt ôn.
+- Chọn "Mới bắt đầu" hoặc "Khá rồi" rồi mất mạng ngay thì chưa học được, vì danh sách từ theo bậc phải tải một lần.

@@ -1,5 +1,5 @@
 // Mục Từ vựng: từ tự thêm, từ theo chủ đề và ba kiểu luyện.
-import { TOPICS, TOPIC_WORDS, nextTopic } from './vocab.js';
+import { TOPICS, TOPIC_WORDS, nextTopic, topicProgress } from './vocab.js';
 import { WORDS } from './course.js';
 import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
@@ -15,7 +15,7 @@ import { reactNext } from './meo.js';
 import { sound } from './tieng.js';
 import { loadImages } from './hinh-tu.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
-import { withLevels, siftScreen, siftLabel, toLearn } from './home.js';
+import { withLevels, followPath, siftScreen, siftLabel, toLearn } from './home.js';
 
 const HOME = '#/tuvung', NEW = 5, ROUND = 10;
 const MODES = { the: 'Lật thẻ', go: 'Nhìn rồi gõ', nghe: 'Nghe rồi gõ' };
@@ -45,16 +45,17 @@ export function vocabScreen(key, mode) {
 const modeButtons = key => h('div.row.cach', {}, Object.entries(MODES).map(([m, name]) => link(name, `${HOME}/${key}/${m}`, '.btn')));
 const row = (href, name, note, tick) => h('li', {}, h('a', { href }, h('b', {}, name), h('span', {}, note), tick && h('i.tick', {}, tick)));
 
+const topicCount = ids => topicProgress(app.state.cards, ids);
 const knownIn = t => t.words.filter(w => learned(w.id)).length;
 export const topicImage = paperImage;
 /** Ô chủ đề trong lưới. */
-const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, progress(n, all, 'học')), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
+const topicTile = t => { const n = knownIn(t), all = t.words.length; return h('li', {}, h('a', { href: `${HOME}/${t.id}` }, topicImage(t.id), h('b', {}, t.name), h('div', {}, h('small', {}, topicCount(t.words.map(w => w.id))), h('div.meter', {}, h('i', { style: `width:${n / all * 100}%` }))))); };
 /** Đang học dở đứng trước, rồi chưa học, rồi đã học hết. */
 export const topicGrid = (topics, most = topics.length) => { const rank = t => knownIn(t) === t.words.length ? 2 : t.words.some(w => Object.hasOwn(app.state.cards, w.id)) ? 0 : 1; return h('ul.luoi', {}, [...topics].sort((a, b) => rank(a) - rank(b)).slice(0, most).map(topicTile)); };
 
 function homeScreen() {
   const all = setOf('tat-ca').ids.filter(learned), fromLessons = Object.keys(WORDS).filter(learned).length, next = nextTopic(app.state.cards), t = next?.topic;
-  const card = t ? h('article.the', {}, topicImage(t.id), h('div', {}, h('p', {}, next.known ? 'Đang học dở' : next.first ? 'Nên bắt đầu từ đây' : 'Chủ đề tiếp theo'), h('h2' + (t.name.length > 14 ? '.dai' : ''), {}, t.name), h('p', {}, progress(next.known, t.words.length, 'học'))),
+  const card = t ? h('article.the', {}, topicImage(t.id), h('div', {}, h('p', {}, next.known ? 'Đang học dở' : next.first ? 'Nên bắt đầu từ đây' : 'Chủ đề tiếp theo'), h('h2' + (t.name.length > 14 ? '.dai' : ''), {}, t.name), h('p', {}, topicCount(t.words.map(w => w.id)))),
     link(next.known ? `Học ${Math.min(NEW, next.left)} từ tiếp` : `Học ${NEW} từ đầu tiên`, `${HOME}/${t.id}/hoc`, '.btn.main'))
     : h('article.the.het', {}, h('div', {}, h('h2.dai', {}, `Đã học hết ${TOPICS.length} chủ đề`), h('p', {}, 'Học thêm từ mới ở phần từ theo bậc.')), link('Chọn bậc', '#/bac', '.btn.main'));
   scenePage('cam', 'Từ theo chủ đề', '#/', card,
@@ -74,7 +75,7 @@ function setScreen(key, set) {
     app.state.own = app.state.own.filter(x => x.id !== w.id); delete app.state.cards[w.id];
     persist(); app.route();
   };
-  const big = (label, href) => link(label, href, '.btn.main'), hoc = `${HOME}/${key}/hoc`, all = set.ids.length, done = progress(known.length, all, set.level ? 'qua' : 'học');
+  const big = (label, href) => link(label, href, '.btn.main'), hoc = `${HOME}/${key}/hoc`, all = set.ids.length, done = set.topic && !set.level ? topicCount(set.ids) : progress(known.length, all, set.level ? 'qua' : 'học');
   const [heading, text, act] = own ? [all ? `${all} từ` : 'Chưa có từ nào', all ? 'Từ bạn lưu sẽ có trong lượt ôn.' : 'Gặp từ hay khi đọc hoặc xem phim thì lưu vào đây.', big('Thêm từ', `${HOME}/them`)]
     : !set.topic ? known.length ? [`${known.length} từ`, 'Gồm các từ bạn đã học trong bài.', big('Lật thẻ', `${HOME}/${key}/the`)] : ['Chưa có từ nào', 'Học phần “Từ mới” của bài đầu tiên thì từ sẽ hiện ở đây.', big('Xem khóa 10 bài', '#/bando')]
     : !left ? ['Đã xong', done, set.next ? big('Bộ tiếp theo', set.next) : big('Lật thẻ', `${HOME}/${key}/the`)]
@@ -122,10 +123,12 @@ function editScreen(id) {
 function learnScreen(key, set) {
   const ids = set.ids.filter(id => !learned(id)).slice(0, NEW);
   if (!ids.length) return go(`${HOME}/${key}`);
-  learnWords(`${HOME}/${key}`, set.name, ids, text => {
+  followPath('chu-de');
+  learnWords(`${HOME}/${key}`, set.name, ids, (text, ids, undo) => {
     const left = Math.min(NEW, set.ids.filter(id => !learned(id)).length); // còn từ thì mời học tiếp luôn
+    if (!ids.length) return finished('Biết hết rồi', 'Các từ còn lại của chủ đề này bạn đều biết, không phải ôn.', `${HOME}/${key}`, 'Về bộ từ', [undo && button('Hoàn tác', undo), link('Về trang chính', '#/', '.btn')], false, undefined, null);
     finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', [left && button(`Học ${left} từ tiếp`, () => learnScreen(key, set), '.btn'), link('Về trang chính', '#/', '.btn')], left > 0, followButton(ids));
-  });
+  }, { more: now => set.ids.find(id => !learned(id) && !now.includes(id)) });
 }
 /** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */
 function choose(ids) {

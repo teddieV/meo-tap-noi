@@ -557,3 +557,15 @@ th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cre
 /* bàn phím mở: hình thu nhỏ, thấp nữa thì ẩn, ô gõ và nút phải còn trên màn */
 @media(max-height:480px){:is(.card,.entry)>.anh-tu.ben{width:60px}.the:has(>.anh-tu.ben)>.vi.big{font-size:24px}.the.sau:has(>.anh-tu.to){grid-template-columns:auto minmax(0,1fr);column-gap:18px}.the.sau>.anh-tu.to{grid-row:1/9;align-self:center;height:min(34vw,44vh)}.the.sau:has(>.anh-tu.to)>:not(.anh-tu,.nhan){grid-column:2}}
 @media(max-height:380px){.the>.anh-tu.ben,.entry>.anh-tu.ben{display:none}}
+/* Chữ sai trong dòng “Bạn gõ”. Gạch chân để không chỉ dựa vào màu. */
+.heard .lech,.heard .thieu{font-style:normal;color:var(--brick);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.heard .thieu::before{content:"_";text-decoration:none}
+.the .nghia-go{font-size:17px}.the .nghia-go+.vi.big{width:100%;padding-top:14px;border-top:2px dashed #D9C7A0}
+/* “Hoàn tác” nằm trên mép thẻ, cạnh mèo, để không chiếm chỗ của thẻ */
+.the>.hoan-tac{position:absolute;top:-52px;left:0;min-height:44px;padding:4px 14px;border:0;border-radius:5px;background:#0D2D33d9;color:var(--cream);font-weight:700;font-size:16px;cursor:pointer}
+@media(max-height:480px){.the>.hoan-tac{top:-40px;left:56px;min-height:36px;font-size:15px}}
+/* Câu nhìn hình: hình to ở trên, bàn phím mở thì hình nằm cạnh câu. */
+.anh-tu.hoi-hinh{justify-self:center;width:auto;height:min(46vw,24vh,190px);margin:-6px 0 -4px}
+.the .xem-nghia,.the .khong-nghe{padding:0;margin:-6px 0 -8px;font-size:17px}
+/* Hỏi trình độ trên trang chính */
+.moi-on.hoi-bac h2{font-size:clamp(25px,7.4vw,32px)}.cac-muc{display:grid;gap:7px;margin-top:4px}.hoi-bac .cac-muc .btn{min-height:50px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:4px 16px;text-align:left;line-height:1.25}.cac-muc small{font-size:15px;font-weight:500}
+@media(max-height:480px){.the.kieu-hinh:has(>.hoi-hinh){grid-template-columns:auto minmax(0,1fr);column-gap:14px}.kieu-hinh:has(>.hoi-hinh)>*{grid-column:1/-1}.kieu-hinh>.anh-tu.hoi-hinh{grid-column:1;grid-row:1/3;height:92px;margin:0;align-self:center}.kieu-hinh:has(>.hoi-hinh)>:is(.small-en,.xem-nghia,.vi.big){grid-column:2}.kieu-nghe .hoi{display:none}}
