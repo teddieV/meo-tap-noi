@@ -35,3 +35,5 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | MÈO DIỄN 3: nghề, cảm xúc | 38 | musician | sửa 1 lần, đúng. clown, barber đoán đúng nhưng hình rối nên vẽ lại |
 | MÈO DIỄN 4: việc nhà, đi lại | 32 | hide, hurry, baby, kiss | xem đợt vét |
 | MÈO DIỄN 5 | 25 | cheer, beg, slide | xem đợt vét |
+| MÈO DIỄN 6 | 23 | measure, receptionist, reporter, search | xem đợt vét |
+| MÈO DIỄN 7 | 26 | parade | xem đợt vét. graduate, kiss đoán đúng nhưng hình lỗi nên vẽ lại |
