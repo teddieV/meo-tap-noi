@@ -109,7 +109,11 @@ def vong_(trong):
     else:a();nhat(b)
 @ve('outer')
 def _():
-    nhom_t(lambda:bap(1),0,-.25,1.2,0);[muiten_t([(q*1.05,1.75),(q*1.4,.85)] if 0 else [(q*.55,1.75),(q*1.45,.75)],.09,-.4,DO) for q in(-1,1)]
+    # cây xà lách nhìn từ trên: vòng lá ngoài xanh rõ, lõi trong nhạt
+    for i in range(8):
+        a=i*math.pi/4;f=lambda p:dat_(p,-.15+.95*math.sin(-a),-.15+.95*math.cos(a),a);S(f([(-.42,-.4),(-.58,.1),(-.35,.5),(-.12,.42),(.1,.56),(.38,.45),(.56,.1),(.42,-.4)]),.1-.03*(i%2),[LA,LAD][i%2],.08);O(f(ribbon([(0,-.35),(0,.35)],.04)),.1-.03*(i%2)-.07,'#DDECC8',t=.014)
+    nhat(lambda:(E(-.15,-.15,.85,.85,-.05,LA,t=.1),[E(-.15+.35*math.cos(k*2.1),-.15+.35*math.sin(k*2.1),.42,.42,-.12-.03*k,[LAD,LA,KEM][k],t=.06) for k in range(3)]))
+    muiten_t([(1.8,1.8),(.95,.95)],.12,-.4,DO);nhat(lambda:muiten_t([(1.8,-1.8),(.35,-.6)],.07,-.4,DO))
 @ve('upper')
 def _():
     # sáu tầng, ba tầng trên rõ màu, ba tầng dưới nhạt, đường chia ngang

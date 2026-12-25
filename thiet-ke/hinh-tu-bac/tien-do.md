@@ -44,3 +44,4 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | SO SÁNH 4 | 24 | pregnant, damaged, outer, inner, middle, next to, plain, upper | sửa 1 lần, đúng, riêng inner chưa đạt |
 | SO SÁNH 5 | 24 | liquid, forward, face to face, along, sandy, without, toward, together, more, elastic | sai 10, vượt mức 8 nên dừng. Xem đợt vét |
 | SO SÁNH vét | 13 | elastic, low, smooth, forward, sandy, without | 9 từ đúng, face to face vẽ lại cho hợp câu. low, forward, elastic, without sửa 2 lần không đạt, bỏ. Hết cả ba nhóm |
+| Duyệt lại | 8 | outer, solid, smile | theo góp ý của người duyệt. big, hot, inside, between, raw vẽ lại, đúng. outer, solid bỏ. smile bản cười hiền ra happy nên giữ hình cũ, bản nháp ở nhap-smile.txt |

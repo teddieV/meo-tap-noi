@@ -109,3 +109,5 @@ low	đã sửa 2 lần, hình ra thành cheapest
 forward	đã sửa 2 lần, hình ra thành above
 elastic	đã sửa 2 lần, hình ra thành wide hoặc stretch
 without	đã sửa 2 lần, hình ra thành black coffee
+outer	hình ra thành petal hoặc leaf
+solid	hình ra thành ice

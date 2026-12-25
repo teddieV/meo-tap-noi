@@ -97,6 +97,5 @@ fried = fried chicken
 grilled = grilled fish
 worn = worn out, worn-out
 elderly = old
-outer = outer leaves
 slim = thin
 face to face = in person
