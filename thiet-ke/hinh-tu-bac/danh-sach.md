@@ -5,9 +5,9 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 | nhóm | A1 | A2 | B1 | B2 | C1 | C2 | cộng | số hình |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | VẬT | 256 | 199 | 60 | 65 | 12 | 2 | 594 | 533 |
-| MÈO DIỄN | 133 | 161 | 49 | 29 | 7 | 3 | 382 | 370 |
+| MÈO DIỄN | 133 | 160 | 49 | 29 | 7 | 3 | 381 | 320 |
 | SO SÁNH | 57 | 49 | 32 | 12 | 3 | 0 | 153 | 131 |
-| CHỮ | 475 | 740 | 718 | 643 | 299 | 221 | 3096 |  |
+| CHỮ | 475 | 741 | 718 | 643 | 299 | 221 | 3097 |  |
 | Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
@@ -94,7 +94,7 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 
 - A1: summer, spring, winter, autumn
 
-## MÈO DIỄN: 382 từ
+## MÈO DIỄN: 381 từ
 
 ### Hành động, hoạt động
 
@@ -108,7 +108,7 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 ### Cảm xúc, cảm giác
 
 - A1: love, happy, sorry, interested, glad, sick, sad, worry, surprise, excited, tired, afraid, angry, hungry, lonely, lazy, fever, shy, headache, merry
-- A2: crazy, fear, mad, ill, surprised, worried, upset, joy, pride, confused, happiness, pleased, confident, disappointed, nervous, grateful, panic, bored, embarrassing, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, impatient, amused, playful, uneasy, dizzy, toothache, stomachache
+- A2: crazy, fear, mad, ill, surprised, worried, joy, pride, confused, happiness, pleased, confident, disappointed, nervous, grateful, panic, bored, embarrassing, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, impatient, amused, playful, uneasy, dizzy, toothache, stomachache
 - B1: pain, proud, scared, calm, curious, anger, satisfied, shocked
 - B2: relief, regret, impressed, grief
 - C1: fatigue
@@ -144,6 +144,6 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - B1: more, through, near, above, face to face, next door, onto, nearby
 - B2: outside, inside, alongside, rear, underneath
 
-## CHỮ: 3096 từ
+## CHỮ: 3097 từ
 
 Danh sách đủ nằm trong `danh-sach.tsv`.

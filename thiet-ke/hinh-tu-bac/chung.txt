@@ -76,3 +76,41 @@ soccer, football, footballer
 blackboard, board
 letter, mail
 soft drink, soda
+sleep, asleep
+read, reading
+angry, mad, anger
+sad, unhappy
+happy, glad, joy, happiness, pleased
+afraid, scared, frightened, fear
+worried, worry, anxious, uneasy
+tired, fatigue
+sick, ill
+relax, relaxed
+surprised, shocked
+grateful, thank
+proud, pride
+doctor, physician
+writer, author
+write, writing
+sing, singing, singer
+dancing, dancer
+running, runner
+walk, walking
+cook, cooking
+skiing, ski
+sailing, sail
+artist, painter
+teacher, teach, professor
+boss, manager
+reporter, journalist
+travel, traveler
+tourist, sightseeing
+barber, haircut
+hurry, rush
+concert, perform, performance
+wedding, marry
+winner, champion
+ride, rider
+drawing, sketch
+pray, prayer
+shout, scream

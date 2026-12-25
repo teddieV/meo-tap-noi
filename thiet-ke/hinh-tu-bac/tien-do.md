@@ -30,3 +30,8 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | B2 | 57 | rocket, spray, blade, cathedral, nut, stick | sửa 1 lần, đúng. trunk, mill đoán đúng nhưng hình xấu nên vẽ lại |
 | C | 13 | pedestal | sửa 1 lần, đúng. Hết nhóm VẬT |
 | thử mèo diễn + so sánh | 24 | full, long, eat, inside, big (hỏi kiểu chỉ danh từ) | câu hỏi trong doan.py ghi "any noun" nên ép động từ, tính từ thành danh từ. Đổi thành mọi từ loại thì còn full, long, chef sai. long, chef sửa 1 lần, full sửa 2 lần, đúng |
+| MÈO DIỄN 1: việc hằng ngày, cảm xúc | 42 | upset, confident, party, touch, disappointed, exercise | party, touch, disappointed, exercise sửa 1 lần, confident sửa 2 lần, đúng. upset bỏ. So câu: passenger (tàu, không phải taxi), pain (đau lưng), drink (bỏ chai) vẽ lại |
+| MÈO DIỄN 2: thể thao | 31 | rugby, stretch | sửa 1 lần, đúng |
+| MÈO DIỄN 3: nghề, cảm xúc | 38 | musician | sửa 1 lần, đúng. clown, barber đoán đúng nhưng hình rối nên vẽ lại |
+| MÈO DIỄN 4: việc nhà, đi lại | 32 | hide, hurry, baby, kiss | xem đợt vét |
+| MÈO DIỄN 5 | 25 | cheer, beg, slide | xem đợt vét |

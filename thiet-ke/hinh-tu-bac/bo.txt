@@ -1,1 +1,2 @@
 tube	đoán là toothpaste sau 1 lần sửa
+upset	không vẽ tách được khỏi sad và angry, đoán ra moody rồi heartbroken
