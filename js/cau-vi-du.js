@@ -760,4 +760,105 @@ a.m.|She gets up at six {a.m.} every day.|Ngày nào cô ấy cũng dậy lúc s
 reporter|The {reporter} is asking the singer some questions.|Phóng viên đang hỏi ca sĩ vài câu.
 tennis|You play {tennis} with a small yellow ball.|Quần vợt chơi bằng một quả bóng nhỏ màu vàng.
 theater|The {theater} is showing a new play.|Nhà hát đang diễn một vở kịch mới.
+# A1 8
+twelve|A year has {twelve} months.|Một năm có mười hai tháng.
+delicious|This soup is {delicious}! Can I have more?|Món súp này ngon quá! Cho mình thêm được không?
+glasses|Grandma needs her {glasses} to read.|Bà cần kính mắt để đọc.
+reader|She is a fast {reader}. One book a day!|Cô ấy là người đọc rất nhanh. Mỗi ngày một cuốn!
+sum|The {sum} of two and three is five.|Tổng của hai và ba là năm.
+elementary|She is in an {elementary} English class.|Cô ấy học lớp tiếng Anh sơ cấp.
+knee|He can't run because his {knee} hurts.|Anh ấy không chạy được vì đau đầu gối.
+jacket|He is wearing jeans and a black {jacket}.|Anh ấy mặc quần bò và áo khoác đen.
+mouse|The cat is running after a {mouse}.|Con mèo đang đuổi theo một con chuột.
+piano|There are black and white keys on a {piano}.|Đàn dương cầm có phím đen và phím trắng.
+toilet|Excuse me, where is the {toilet}?|Xin lỗi, cho mình hỏi nhà vệ sinh ở đâu?
+bat|A {bat} flies at night and sleeps all day.|Con dơi bay ban đêm và ngủ cả ngày.
+tiger|A {tiger} is a big orange and black cat.|Hổ là một loài mèo lớn màu cam và đen.
+toy|This {toy} car is for my little son.|Chiếc xe đồ chơi này là cho con trai nhỏ của mình.
+beef|{Beef} is meat from a cow.|Thịt bò là thịt lấy từ con bò.
+candy|Don't eat too much {candy}. It's all sugar.|Đừng ăn nhiều kẹo quá. Toàn đường thôi.
+celebration|There's a big {celebration} for New Year's Day.|Ngày đầu năm mới có một lễ ăn mừng lớn.
+fifty|This store has {fifty} kinds of cheese.|Cửa hàng này có năm mươi loại phô mai.
+jet|The {jet} flies faster than other planes.|Máy bay phản lực bay nhanh hơn các máy bay khác.
+opera|She sings {opera} at a big theater.|Cô ấy hát nhạc kịch ở một nhà hát lớn.
+autumn|The leaves turn red and yellow in {autumn}.|Lá chuyển màu đỏ và vàng vào mùa thu.
+breathe|Fish can {breathe} in water.|Cá thở được dưới nước.
+lion|The {lion} is the king of the animals.|Sư tử là vua của muôn loài.
+poem|She wrote a short {poem} about the moon.|Cô ấy viết một bài thơ ngắn về mặt trăng.
+rude|Don't be {rude} to your teacher.|Đừng thô lỗ với thầy cô.
+grandfather|Her {grandfather} is eighty years old.|Ông cô ấy tám mươi tuổi.
+lazy|He is so {lazy}. He sleeps all day.|Anh ấy lười lắm, ngủ cả ngày.
+shoe|One {shoe} is here. Where is the other one?|Một chiếc giày ở đây. Chiếc kia đâu rồi?
+spy|The {spy} has three different names.|Điệp viên này có ba cái tên khác nhau.
+brush|Clean your shoes with this {brush}.|Bạn lấy bàn chải này chà giày cho sạch nhé.
+snake|A {snake} is long and has no legs.|Con rắn dài và không có chân.
+suggestion|Thanks for the {suggestion}. We'll try that restaurant.|Cảm ơn lời gợi ý của bạn. Bọn mình sẽ thử nhà hàng đó.
+swimming pool|The water in the {swimming pool} is warm.|Nước trong bể bơi ấm lắm.
+handsome|The prince in this story is tall and {handsome}.|Chàng hoàng tử trong truyện này cao và đẹp trai.
+leaf|A yellow {leaf} is on the ground.|Một chiếc lá vàng nằm trên mặt đất.
+clever|What a {clever} dog! It can open doors.|Con chó lanh lợi quá! Nó biết mở cửa.
+dish|Please wash the {dishes} after dinner.|Ăn tối xong bạn rửa bát đĩa nhé.
+scientist|The {scientist} is studying the stars.|Nhà khoa học đang nghiên cứu các ngôi sao.
+forty|He is {forty}, and his son is ten.|Anh ấy bốn mươi tuổi, còn con trai thì mười tuổi.
+beside|Come and sit {beside} me.|Lại đây ngồi bên cạnh mình đi.
+corn|{Corn} is yellow, and chickens eat it.|Ngô màu vàng, gà hay ăn.
+poster|There's a movie {poster} on her bedroom wall.|Trên tường phòng ngủ cô ấy có tấm áp phích phim.
+sheep|The farmer has fifty {sheep} on the hill.|Bác nông dân có năm mươi con cừu trên đồi.
+taxi|It's too far to walk. Let's take a {taxi}.|Xa quá, không đi bộ được. Mình bắt tắc xi đi.
+garbage|Please take out the {garbage}. It smells bad.|Bạn đổ rác giúp mình nhé. Có mùi rồi.
+cinema|What movie is on at the {cinema}?|Rạp chiếu phim đang chiếu phim gì thế?
+couch|Dad is sleeping on the {couch} again.|Bố lại ngủ trên ghế sofa rồi.
+grammar|This sentence has bad {grammar}.|Câu này sai ngữ pháp.
+rat|A {rat} is bigger than a mouse.|Chuột cống to hơn chuột nhắt.
+aunt|My father's sister is my {aunt}.|Em gái của bố là cô mình.
+ours|This is not their car. It's {ours}.|Đây không phải xe của họ. Của bọn mình đấy.
+shy|He is {shy} and doesn't talk to new people.|Cậu ấy nhút nhát, không nói chuyện với người lạ.
+sunshine|The garden is full of {sunshine} this morning.|Sáng nay khu vườn tràn ngập ánh nắng.
+classroom|There are twenty desks in our {classroom}.|Lớp học của mình có hai mươi cái bàn.
+farmer|The {farmer} gets up early to feed the cows.|Bác nông dân dậy sớm cho bò ăn.
+salad|She made a {salad} with tomatoes and eggs.|Cô ấy làm món rau trộn với cà chua và trứng.
+soup|A bowl of hot {soup} is good in winter.|Mùa đông mà có bát súp nóng thì tuyệt.
+awake|The baby is {awake} at two in the morning.|Hai giờ sáng rồi mà em bé vẫn thức.
+blank|This page is {blank}. There are no words.|Trang này trống trơn, không có chữ nào.
+cow|We get milk from a {cow}.|Chúng mình lấy sữa từ con bò.
+fifteen|The next bus comes in {fifteen} minutes.|Mười lăm phút nữa có chuyến xe buýt tiếp theo.
+grandmother|Her {grandmother} makes the best soup.|Bà cô ấy nấu súp ngon nhất.
+hurry|{Hurry} up! We're going to miss the train.|Nhanh lên! Mình sắp lỡ tàu rồi.
+pig|That pink {pig} eats everything.|Con lợn hồng kia cái gì cũng ăn.
+zoo|There are lions and bears at the {zoo}.|Ở sở thú có sư tử và gấu.
+homework|Do your {homework} before you watch TV.|Làm bài tập về nhà xong rồi hẵng xem tivi.
+sandwich|He had a cheese {sandwich} for lunch.|Bữa trưa anh ấy ăn bánh mì kẹp phô mai.
+dining room|The family is eating in the {dining room}.|Cả nhà đang ăn trong phòng ăn.
+eleven|Go to bed! It's {eleven} at night.|Đi ngủ đi! Mười một giờ đêm rồi.
+jewelry|She wears a lot of gold {jewelry}.|Cô ấy đeo nhiều trang sức vàng.
+drum|Little Nam is playing with his toy {drum}.|Bé Nam đang chơi cái trống đồ chơi.
+grandma|{Grandma}, can you read me a story?|Bà ơi, bà đọc truyện cho cháu nhé?
+potato|She is cutting a {potato} for the soup.|Cô ấy đang cắt khoai tây nấu súp.
+bee|A {bee} is on that flower. Don't touch it!|Có con ong trên bông hoa kia. Đừng chạm vào!
+cafe|They had coffee at a {cafe} near the park.|Họ uống cà phê ở một quán gần công viên.
+jeans|He wears blue {jeans} every day.|Ngày nào anh ấy cũng mặc quần bò xanh.
+cartoon|Kids like this {cartoon} about a cat and mouse.|Trẻ con thích bộ phim hoạt hình về mèo và chuột này.
+fairy|The {fairy} in the story can fly.|Nàng tiên trong truyện biết bay.
+tooth|The baby has only one {tooth}.|Em bé mới có một cái răng.
+bucket|He is carrying a {bucket} of water.|Anh ấy đang xách một xô nước.
+burger|He wants a {burger} with cheese and tomato.|Anh ấy muốn bánh kẹp thịt có phô mai và cà chua.
+cookie|Have a chocolate {cookie} with your milk.|Bạn ăn bánh quy sô cô la với sữa đi.
+monkey|The {monkey} is eating a banana in the tree.|Con khỉ đang ăn chuối trên cây.
+sunny|It's {sunny} today. Let's go to the beach!|Hôm nay có nắng. Mình đi biển đi!
+doll|The little girl is dressing her {doll}.|Bé gái đang mặc quần áo cho búp bê.
+rabbit|A {rabbit} has long ears.|Con thỏ có đôi tai dài.
+subway|In New York, he takes the {subway} to work.|Ở New York, anh ấy đi làm bằng tàu điện ngầm.
+o'clock|The meeting begins at three {o'clock}.|Cuộc họp bắt đầu lúc ba giờ đúng.
+cloth|She bought red {cloth} to make a dress.|Cô ấy mua vải đỏ để may váy.
+paragraph|There are five sentences in this {paragraph}.|Đoạn văn này có năm câu.
+dictionary|You can find new words in a {dictionary}.|Bạn có thể tra từ mới trong từ điển.
+shelf|The books are on the top {shelf}.|Mấy cuốn sách nằm ở kệ trên cùng.
+musician|The {musician} plays piano and guitar.|Người nhạc công chơi đàn piano và ghi ta.
+banana|The monkey wants your {banana}.|Con khỉ muốn lấy quả chuối của bạn.
+borrow|Can I {borrow} your pen for a minute?|Cho mình mượn bút một phút được không?
+bean|There are red {beans} in this soup.|Trong món súp này có hạt đậu đỏ.
+bicycle|A car has four wheels. A {bicycle} has two.|Ô tô có bốn bánh. Xe đạp có hai bánh.
+hers|This isn't his coat. It's {hers}.|Đây không phải áo khoác của anh ấy. Của cô ấy đấy.
+skirt|She wears a white shirt and a blue {skirt}.|Cô ấy mặc áo sơ mi trắng và chân váy xanh.
+lily|A {lily} is a big white flower.|Hoa loa kèn là một loài hoa to màu trắng.
 `;
