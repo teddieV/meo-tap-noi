@@ -3542,4 +3542,105 @@ clutch|I saw the child {clutch} her mother's hand in fear.|Mình thấy đứa b
 credibility|The mayor lost all {credibility} after he was caught lying.|Thị trưởng mất hết uy tín sau khi bị phát hiện nói dối.|trust
 immense|The project was an {immense} success and made billions of dollars.|Dự án thành công to lớn, thu về hàng tỷ đô.|huge, enormous, great
 juvenile|The thief was a {juvenile} of fifteen, so his name was not published.|Tên trộm là trẻ vị thành niên mười lăm tuổi nên không bị nêu tên.|minor, teenager, child
+# C1 2
+gem|The ring has a large red {gem} in the middle.|Chiếc nhẫn có viên đá quý lớn màu đỏ ở giữa.|stone, jewel
+prospective|The agent showed the apartment to three {prospective} customers this morning.|Sáng nay người môi giới dẫn ba khách hàng tiềm năng đi xem căn hộ.|potential, possible
+psychiatric|He spent two months in a {psychiatric} hospital with serious depression.|Anh ấy nằm viện tâm thần hai tháng vì trầm cảm nặng.|mental
+fatigue|Long working hours cause {fatigue}, and tired drivers have accidents.|Làm việc nhiều giờ gây mệt mỏi, và tài xế mệt thì dễ gây tai nạn.|tiredness, exhaustion
+irony|The {irony} is that the fire station burned down.|Trớ trêu là chính trạm cứu hỏa lại bị cháy rụi.
+manipulation|He controls people through lies and emotional {manipulation}.|Anh ta điều khiển người khác bằng lời dối trá và thao túng tình cảm.
+niche|The company found a {niche} in the market: shoes for very tall women.|Công ty tìm ra một thị trường ngách: giày cho phụ nữ rất cao.|gap
+obscure|He collects records by {obscure} bands that nobody has heard of.|Anh ấy sưu tầm đĩa của những ban nhạc ít người biết đến.|unknown
+exploitation|The report describes the {exploitation} of children who work in factories.|Báo cáo mô tả việc bóc lột trẻ em làm trong nhà máy.
+goose|A white {goose} chased the children around the farm.|Một con ngỗng trắng đuổi bọn trẻ chạy quanh trang trại.
+violet|The evening sky turned {violet}, somewhere between blue and purple.|Bầu trời chiều chuyển sang tím xanh, pha giữa xanh dương và tím.
+discourse|Social media has changed the way we take part in political {discourse}.|Mạng xã hội đã thay đổi cách ta tham gia tranh luận chính trị.|debate, discussion
+inherent|There are {inherent} risks in any sport, even walking.|Môn thể thao nào cũng có rủi ro vốn có, kể cả đi bộ.
+organizational|A good manager needs strong {organizational} skills to plan every project.|Người quản lý giỏi cần kỹ năng tổ chức tốt để lên kế hoạch mọi dự án.
+refreshing|A cold drink is so {refreshing} on a hot day.|Ngày nóng mà uống đồ lạnh thì thật sảng khoái.
+vicious|A {vicious} dog attacked the farmer and bit his leg.|Một con chó hung dữ tấn công bác nông dân và cắn vào chân.|fierce, aggressive
+citation|Every essay must include a {citation} for each source you use.|Bài luận nào cũng phải có trích dẫn cho từng nguồn bạn dùng.|reference
+geological|A {geological} survey found oil under the desert.|Cuộc khảo sát địa chất tìm thấy dầu dưới sa mạc.
+predecessor|The new manager is much friendlier than her {predecessor}, who retired last year.|Quản lý mới thân thiện hơn hẳn người tiền nhiệm đã nghỉ hưu năm ngoái.
+premise|The whole argument is based on a false {premise}.|Cả lập luận dựa trên một tiền đề sai.|assumption, idea
+carpenter|A {carpenter} made this table and chairs by hand.|Bộ bàn ghế này do một thợ mộc làm bằng tay.|craftsman
+injustice|She spent her life fighting against social {injustice}.|Bà dành cả đời chống lại bất công xã hội.|inequality
+privileged|He comes from a {privileged} background, with private schools and servants.|Anh ấy xuất thân từ gia đình có đặc quyền, học trường tư, có người hầu.|rich, wealthy
+retention|Higher pay improves staff {retention}, so fewer workers leave.|Lương cao hơn giúp giữ chân nhân viên, ít người nghỉ hơn.
+inheritance|She bought the house with the {inheritance} from her grandmother.|Cô ấy mua nhà bằng tiền thừa kế của bà.
+faction|One {faction} within the party did not support the new leader.|Một phe trong đảng không ủng hộ nhà lãnh đạo mới.|group
+strap|The {strap} of my bag broke, so I had to carry it.|Dây đeo túi của mình đứt nên mình phải ôm nó.|handle
+traumatic|Losing her home in the war was a {traumatic} experience for the child.|Mất nhà trong chiến tranh là trải nghiệm gây chấn thương tâm lý cho đứa trẻ.|terrible, painful
+alignment|The wheels of the car are out of {alignment}, so it pulls left.|Bánh xe bị lệch, chưa căn chỉnh nên xe cứ kéo sang trái.
+bliss|Lying on a quiet beach with a good book is pure {bliss}.|Nằm trên bãi biển vắng với một cuốn sách hay đúng là hạnh phúc tột cùng.|heaven, joy, happiness
+buffer|Savings can {buffer} the effects of a sudden loss of income.|Tiền tiết kiệm có thể làm giảm tác động khi đột ngột mất thu nhập.|reduce, soften, lessen
+collaborative|The book was a {collaborative} effort by six writers.|Cuốn sách là nỗ lực cộng tác của sáu tác giả.|joint, group, team
+compromised|Call your bank now. The security of your account has been {compromised}.|Hãy gọi ngân hàng ngay. Tài khoản của bạn không còn an toàn nữa.|breached
+render|The injury could {render} him unable to walk.|Chấn thương có thể khiến anh ấy không đi lại được.|make, leave
+contested|The islands are a {contested} territory, claimed by three countries.|Quần đảo là vùng lãnh thổ bị tranh chấp, ba nước đều nhận chủ quyền.|disputed
+continuity|Children need {continuity} of care, not a new teacher every month.|Trẻ cần được chăm sóc liên tục, không phải mỗi tháng một cô giáo mới.|consistency
+credible|The police have {credible} evidence from two reliable witnesses.|Cảnh sát có bằng chứng đáng tin từ hai nhân chứng uy tín.|reliable
+maternal|The baby's cries brought out her {maternal} feelings.|Tiếng khóc của em bé đánh thức tình mẫu tử trong cô ấy.|motherly
+offspring|The female bear protects her {offspring} for two years.|Gấu cái bảo vệ con của mình suốt hai năm.|young, babies, children
+prop|He used a brick to {prop} the door open.|Anh ấy dùng viên gạch chống cho cửa mở.|keep, hold
+simplicity|I love the {simplicity} of this design, with only two colors.|Mình thích sự đơn giản của thiết kế này, chỉ có hai màu.
+vegetation|Little {vegetation} grows in the desert because it hardly ever rains.|Sa mạc có rất ít cây cỏ, thảm thực vật vì hầu như không bao giờ mưa.|plant life
+bypass|Take this road to {bypass} the city center and avoid the traffic.|Bạn đi đường này để vòng qua trung tâm, tránh kẹt xe.|avoid, go around
+norms|In a new country, you have to learn different social {norms}.|Đến một đất nước mới, bạn phải học những chuẩn mực xã hội khác.|rules, customs
+phenomenal|The singer had {phenomenal} success, with fifty million records sold.|Ca sĩ đó thành công phi thường, bán được năm mươi triệu đĩa.|incredible, amazing, extraordinary
+endorsement|The candidate won the {endorsement} of three major newspapers.|Ứng viên giành được sự ủng hộ của ba tờ báo lớn.|support, backing
+forensic|{Forensic} experts found his DNA on the murder weapon.|Chuyên gia pháp y tìm thấy ADN của hắn trên hung khí.
+naive|It was {naive} of him to believe that stranger's story.|Anh ấy thật ngây thơ khi tin chuyện của người lạ đó.|foolish
+remotely|She works {remotely} from her home in the mountains.|Cô ấy làm việc từ xa tại nhà mình trên núi.
+specification|The engineers built the machine exactly to the customer's {specifications}.|Kỹ sư chế tạo máy đúng theo thông số kỹ thuật của khách.|requirements
+scrutiny|The company's accounts are under close {scrutiny} by the tax office.|Sổ sách của công ty đang bị cơ quan thuế xem xét kỹ.|examination
+stray|She feeds the {stray} cats that live behind the restaurant.|Cô ấy hay mang đồ ăn cho mấy con mèo hoang sống sau nhà hàng.|homeless
+classy|It's a {classy} hotel, with fresh flowers and soft music everywhere.|Đó là khách sạn sang, chỗ nào cũng có hoa tươi và nhạc nhẹ.|elegant, stylish
+insecure|She looks confident, but deep down she feels {insecure} about her work.|Trông cô ấy tự tin, nhưng trong lòng lại thiếu tự tin về công việc.|unsure, nervous
+occupational|Back pain is a common {occupational} illness among nurses and drivers.|Đau lưng là bệnh nghề nghiệp thường gặp ở y tá và tài xế.|work-related
+persecution|They left their country to escape religious {persecution}.|Họ rời quê hương để thoát khỏi sự ngược đãi vì tôn giáo.
+specimen|The scientist collected a {specimen} of the plant to study in her laboratory.|Nhà khoa học lấy một mẫu vật của cây về nghiên cứu trong phòng thí nghiệm.|sample
+sponsorship|The team needs {sponsorship} from a big company to pay for new shirts.|Đội cần tài trợ từ một công ty lớn để mua áo mới.|funding, support
+voluntarily|Nobody forced him. He left the company {voluntarily}.|Không ai ép anh ấy. Anh ấy tự nguyện rời công ty.|freely, willingly
+induction|All new staff attend a one-day {induction} before they start work.|Mọi nhân viên mới đều dự buổi giới thiệu một ngày trước khi bắt đầu làm.|training, orientation
+marginal|The difference in price is {marginal}, only a few cents.|Chênh lệch giá không đáng kể, chỉ vài xu.|small, tiny, slight
+slack|If you {slack} off at work, your boss will notice.|Nếu bạn lơ là công việc, sếp sẽ để ý đấy.
+spontaneous|It was a {spontaneous} decision. We packed and left within an hour.|Đó là quyết định ngẫu hứng. Bọn mình xếp đồ rồi đi trong vòng một tiếng.|sudden, impulsive
+apprentice|He started as an {apprentice} and learned to repair cars from an expert.|Anh ấy bắt đầu là người học việc, được thợ giỏi dạy sửa ô tô.|trainee
+domination|The Roman {domination} of Europe lasted for centuries.|Sự thống trị của La Mã ở châu Âu kéo dài hàng thế kỷ.|control, rule
+genome|Scientists have mapped the human {genome}, all of our DNA.|Các nhà khoa học đã lập bản đồ bộ gen người, tức toàn bộ ADN của ta.
+meaningless|Without action, his promises are {meaningless}.|Không có hành động thì lời hứa của anh ta vô nghĩa.|empty, worthless
+psychiatrist|Her depression got worse, so she went to see a {psychiatrist}.|Bệnh trầm cảm nặng hơn nên cô ấy đi khám bác sĩ tâm thần.
+apt|The name "Lucky" is {apt} for a cat that survived three accidents.|Cái tên "Lucky" thật phù hợp với con mèo ba lần thoát chết.|appropriate, perfect, good
+exodus|The war caused a mass {exodus} of people from the city.|Chiến tranh gây ra cuộc di cư ồ ạt khỏi thành phố.|movement, migration
+plaque|A {plaque} on the wall says a famous writer lived here.|Tấm biển trên tường ghi rằng một nhà văn nổi tiếng từng sống ở đây.|sign
+preach|Every Sunday the priest {preaches} to a full church.|Chủ nhật nào vị linh mục cũng thuyết giảng trước nhà thờ chật kín.
+purity|They test the {purity} of the water before it is sold.|Họ kiểm tra độ tinh khiết của nước trước khi bán.
+realism|In art, {realism} means showing life exactly as it is.|Trong hội họa, chủ nghĩa hiện thực là miêu tả cuộc sống đúng như nó vốn có.
+durable|These shoes are {durable}. I've worn them for ten years.|Đôi giày này bền lắm. Mình đi mười năm rồi.|strong
+mutually|We found a {mutually} beneficial solution that helped both companies.|Chúng tôi tìm ra giải pháp hai bên cùng có lợi, giúp cả hai công ty.
+preacher|The {preacher} talked about love and faith in the village church.|Người giảng đạo nói về tình yêu và đức tin trong nhà thờ làng.|priest
+staple|Rice is a {staple} in Vietnam, eaten at almost every meal.|Gạo là món ăn chính ở Việt Nam, gần như bữa nào cũng có.|main food, basic food
+cite|In your essay, {cite} at least three books to support your argument.|Trong bài luận, hãy trích dẫn ít nhất ba cuốn sách để củng cố lập luận.|quote, mention
+commercially|The film won many prizes, but it failed {commercially}.|Phim đoạt nhiều giải nhưng thất bại về mặt thương mại.|financially
+fixture|The light {fixture} on the ceiling is broken and must be replaced.|Bộ đèn gắn cố định trên trần bị hỏng, phải thay.
+muscular|He has a {muscular} body because he lifts weights every day.|Anh ấy có thân hình vạm vỡ vì ngày nào cũng tập tạ.|strong
+protagonist|The {protagonist} of the novel is a poor girl who becomes a queen.|Nhân vật chính của tiểu thuyết là cô gái nghèo trở thành hoàng hậu.|hero, heroine, main character
+snail|The {snail} moves slowly and carries its house on its back.|Con ốc sên bò chậm rãi, cõng nhà trên lưng.
+demise|Online shopping led to the {demise} of many small stores.|Mua sắm trên mạng dẫn đến sự sụp đổ của nhiều cửa hàng nhỏ.|end, death, closure
+versatile|She's a {versatile} actress who can sing, dance and do comedy.|Cô ấy là diễn viên đa năng, vừa hát, vừa nhảy, vừa diễn hài.
+anthropology|She studied {anthropology} and lived with a tribe to learn its customs.|Cô ấy học nhân học và sống với một bộ lạc để tìm hiểu phong tục.
+hypocrisy|He tells us never to lie, and then he lies. What {hypocrisy}!|Ông ta dạy ta đừng nói dối, rồi chính ông ta nói dối. Thật đạo đức giả!
+indefinitely|The strike could continue {indefinitely}. No end date has been given.|Cuộc đình công có thể kéo dài vô thời hạn. Chưa có ngày kết thúc.|forever
+posture|Sit up straight. Good {posture} prevents back pain.|Ngồi thẳng lên. Tư thế đúng giúp tránh đau lưng.
+ruthless|The {ruthless} king killed anyone who disagreed with him.|Vị vua tàn nhẫn giết bất cứ ai không đồng ý với mình.|cruel, evil
+salvage|They managed to {salvage} some furniture from the burned house.|Họ cứu vớt được ít đồ đạc từ ngôi nhà bị cháy.|save, rescue, recover
+accustomed|After five years in Norway, she is {accustomed} to the cold.|Sau năm năm ở Na Uy, cô ấy đã quen với cái lạnh.|used
+mythology|In Greek {mythology}, Zeus is the king of the gods.|Trong thần thoại Hy Lạp, Zeus là vua của các vị thần.|legend
+plausible|His excuse sounds {plausible}, but I still don't believe him.|Lý do của anh ấy nghe hợp lý, nhưng mình vẫn không tin.|reasonable, possible, believable
+align|Please {align} the text to the left side of the page.|Vui lòng căn chữ sang lề trái của trang.
+assertion|He offered no evidence to support his {assertion} that the election was unfair.|Ông ta không đưa ra bằng chứng nào cho khẳng định rằng bầu cử không công bằng.|claim, statement
+flick|She {flicked} the insect off her arm with one finger.|Cô ấy lấy một ngón tay búng con côn trùng khỏi cánh tay.|knocked
+portray|The film {portrays} the king as a kind but weak man.|Bộ phim khắc họa nhà vua là người tốt bụng nhưng yếu đuối.|shows, describes, presents
+beforehand|If you plan to visit, please call us {beforehand}.|Nếu định ghé thăm, bạn vui lòng gọi trước cho bọn mình.|first, in advance
 `;
