@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { judge, inflect, oneOff, marks, typedMeaning } from '../js/chinh-ta.js';
+import { judge, retryNote, inflect, oneOff, marks, typedMeaning } from '../js/chinh-ta.js';
 import { OTHERS, HOMOPHONES } from '../js/tu-khac.js';
 import { askKind, soundsLike, askLevel, PATHS } from '../js/kieu-on.js';
 import { fresh, clean, exportText, parseImport } from '../js/store.js';
@@ -35,6 +35,13 @@ test('đúng từ mà sai dạng thì được nhắc, gõ dạng gốc vẫn t�
   const w = { word: 'resign', en: 'She {resigned} last week.', vi: '' };
   assert.equal(judge('resign', 'resigned', w), 'goc'); assert.equal(judge('resigns', 'resigned', w), 'dang'); assert.equal(judge('resignd', 'resigned', w), 'chinh-ta');
   assert.equal(judge('are', 'is', { word: 'is', en: 'He {is} tired.', vi: '', cloze: true }), 'sai', 'từ chỉ học bằng câu thì sai dạng là sai');
+});
+test('cụm từ thiếu một từ hoặc sai giới từ thì được nhắc, không lộ đáp án', () => {
+  for (const [x, w] of [['apply', 'apply for'], ['look', 'look for'], ['applying', 'apply for'], ['look up', 'look up to'], ['foot', 'on foot'], ['give me ride', 'give me a ride']]) assert.equal(grade(x, w), 'thieu', x);
+  for (const [x, w] of [['apply to', 'apply for'], ['look at', 'look for'], ['get of', 'get off'], ['look up at', 'look up to']]) assert.equal(grade(x, w), 'gioi-tu', x);
+  for (const [x, w] of [['look', 'look up to'], ['pay for', 'apply for'], ['design', 'apply for'], ['apply job', 'apply for'], ['for', 'look up to']]) assert.equal(grade(x, w), 'sai', x);
+  assert.equal(grade('apply for', 'apply for'), 'dung'); assert.equal(retryNote('thieu'), 'Đúng rồi nhưng còn thiếu một từ'); assert.equal(retryNote('gioi-tu'), 'Xem lại giới từ');
+  for (const w of allWords().filter(x => x.word.includes(' '))) for (const got of ['thieu', 'gioi-tu']) assert.ok(!retryNote(got).toLowerCase().includes(form(w).toLowerCase()));
 });
 test('gõ ra một từ khác có thật thì sai luôn, kèm nghĩa', () => {
   for (const [x, w] of [['quite', 'quiet'], ['quiet', 'quite'], ['dessert', 'desert'], ['desert', 'dessert'], ['resident', 'president'], ['design', 'resign'], ['whether', 'weather'], ['found', 'sound']]) {

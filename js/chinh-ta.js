@@ -34,6 +34,18 @@ function sameWord(typed, want) {
   const a = norm(typed).split(' '), b = norm(want).split(' ');
   return a.length === b.length && a.every((x, i) => x === b[i] || related(x, b[i])) && a.some((x, i) => x !== b[i]);
 }
+const PREPS = new Set('about above across after against along among around as at away back before behind below beside between by down during for forward from in into near of off on onto out over past round through to toward towards under until up upon with within without'.split(' '));
+const alike = (x, y) => x === y || related(x, y);
+/** Cụm từ thiếu đúng một từ: apply thay cho apply for. */
+function oneShort(typed, want) {
+  const a = norm(typed).split(' '), b = norm(want).split(' ');
+  return b.length > 1 && a.length === b.length - 1 && b.some((_, i) => b.filter((_, j) => j !== i).every((x, k) => alike(a[k], x)));
+}
+/** Cụm từ chỉ sai một giới từ: apply to thay cho apply for. */
+function wrongPrep(typed, want) {
+  const a = norm(typed).split(' '), b = norm(want).split(' '), off = b.map((_, i) => i).filter(i => !alike(a[i] ?? '', b[i]));
+  return b.length > 1 && a.length === b.length && off.length === 1 && PREPS.has(a[off[0]]) && PREPS.has(b[off[0]]);
+}
 /** Lệch đúng một chữ: sai, thiếu, thừa, hoặc đảo hai chữ cạnh nhau. */
 export function oneOff(a, b) {
   if (a === b || Math.abs(a.length - b.length) > 1) return false;
@@ -64,7 +76,7 @@ function swapped(typed, wants) {
 }
 /**
  * Chấm chữ gõ vào. want: dạng cần điền trong câu. w.word: từ gốc.
- * Trả 'dung', 'goc' (đúng từ gốc, câu dùng dạng khác), 'chinh-ta', 'dang' hoặc 'sai'.
+ * Trả 'dung', 'goc' (đúng từ gốc, câu dùng dạng khác), 'chinh-ta', 'dang', 'thieu' (cụm thiếu một từ), 'gioi-tu' hoặc 'sai'.
  */
 export function judge(typed, want, w) {
   const same = (a, b) => tokens(a).join(' ') === tokens(b).join(' ') || a.toLowerCase() === b.toLowerCase();
@@ -74,9 +86,13 @@ export function judge(typed, want, w) {
   const wants = [...new Set([want, w.word])];
   if (wants.some(x => letters(x) === letters(typed))) return 'chinh-ta';
   if (!w.cloze && wants.some(x => sameWord(typed, x))) return 'dang'; // từ chỉ học bằng câu (is, was) thì chính cái dạng là thứ cần nhớ
+  if (wants.some(x => oneShort(typed, x))) return 'thieu';
+  if (wants.some(x => wrongPrep(typed, x))) return 'gioi-tu';
   if (swapped(typed, wants)) return 'sai';
   return wants.some(x => letters(x).length >= 5 && oneOff(norm(typed), norm(x))) ? 'chinh-ta' : 'sai';
 }
+/** Câu nhắc để gõ lại. inLine: người học đang thấy câu có chỗ trống. Đúng hẳn hoặc sai hẳn thì không có. */
+export const retryNote = (got, inLine) => ({ 'chinh-ta': 'Gần đúng rồi, xem lại chính tả', dang: `Đúng từ, xem lại dạng ${inLine ? 'trong câu' : 'của từ'}`, thieu: 'Đúng rồi nhưng còn thiếu một từ', 'gioi-tu': 'Xem lại giới từ' })[got];
 /** Từng chữ người học gõ, kèm đúng hay sai so với đáp án gần nhất. Thiếu chữ thì có một ô trống ở chỗ thiếu. */
 export function marks(typed, wants) {
   const run = want => {

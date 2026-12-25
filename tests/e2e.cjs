@@ -487,6 +487,7 @@ const undoSift = async () => {
     }
     await start(); await send('deadlin'); await p.waitForTimeout(750); await send('deadlime'); await p.locator('.bad').waitFor(); assert.equal(await p.locator('.heard .lech').innerText(), 'm'); assert.match(await p.locator('.heard').innerText(), /Bạn gõ: deadlime/); await tap(p, 'Từ tiếp theo'); assert.deepEqual([(await cards()).step, (await cards()).lapses], [0, 1]);
     await start('cd-cong-viec-2'); await send('design'); await p.locator('.bad').waitFor(); await p.getByText('“design” nghĩa là: thiết kế.').waitFor();
+    for (const [typed, note] of [['apply', 'Đúng rồi nhưng còn thiếu một từ'], ['apply to', 'Xem lại giới từ']]) { await start('cd-cong-viec-2'); await send(typed); await p.getByText(note, { exact: true }).waitFor(); assert.doesNotMatch(await p.locator('.the').innerText(), /apply for/); await send('apply for'); await p.locator('.good').waitFor(); await tap(p, 'Xem kết quả'); assert.equal((await st(p)).cards['cd-cong-viec-2'].step, 2); }
     // thoát khi vừa được nhắc: chưa trả lời nên thẻ còn nguyên
     await start(); await send('deadlin'); await p.goto(url + '#/'); assert.deepEqual(await cards(), card); await p.context().close();
   };
@@ -499,6 +500,7 @@ const undoSift = async () => {
     await start({ 'cd-cong-viec-1': at(2) }); assert.doesNotMatch(await text(), /hạn chót|Friday/i); assert.equal(await p.locator('.anh-tu').count(), 0); assert.ok((await p.evaluate(() => __log)).includes('say:deadline'));
     for (const b of ['Nghe từ', 'Nghe chậm', 'Nghe câu']) await tap(p, b); assert.ok((await p.evaluate(() => __log)).includes('say:The deadline is this Friday.')); await box.fill('deadline'); await tap(p, 'Kiểm tra'); await p.locator('.good').waitFor(); assert.match(await text(), /hạn chót/); assert.equal(await p.locator('.anh-tu').count(), 1); await tap(p, 'Xem kết quả'); assert.equal((await st(p)).cards['cd-cong-viec-1'].step, 3);
     await start({ 'cd-di-lai-13': at(2) }); assert.match(await text(), /The bus _+ is very cheap/, 'từ đồng âm có kèm câu'); assert.doesNotMatch(await text(), /tiền vé/);
+    await p.setViewportSize({ width: 360, height: 640 }); assert.ok(await p.evaluate(() => Math.max(...[...document.querySelectorAll('.ba .btn')].map(x => x.getBoundingClientRect().right)) <= document.querySelector('.answer .field').getBoundingClientRect().right + 1), 'hàng nút nghe nằm trong lề'); await p.setViewportSize({ width: 375, height: 667 });
     // không nghe được: đổi cho cả lượt, chưa tính điểm
     await start({ 'cd-cong-viec-1': at(2), 'cd-cong-viec-2': at(2, { due: '2020-01-02' }) }); await tap(p, 'Không nghe được lúc này'); await p.getByText('hạn chót', { exact: true }).waitFor(); assert.equal((await st(p)).cards['cd-cong-viec-1'].step, 2); await box.fill('deadline'); await tap(p, 'Kiểm tra'); await tap(p, 'Từ tiếp theo'); await box.waitFor(); assert.equal(await p.getByText('Nghe từ').count(), 0, 'cả lượt không hỏi nghe nữa'); assert.equal(await p.locator('.card > .vi.big').count(), 1);
     // mức 3: hình và câu, “Xem nghĩa” không tính sai; bàn phím mở vẫn đủ hình, ô gõ, nút
@@ -537,6 +539,8 @@ const undoSift = async () => {
     await tap(p, 'Biết rồi'); const met = []; for (let i = 1; i <= 5; i++) { await p.getByText(`${i}/5`).waitFor(); met.push(await word()); await tap(p, 'Tiếp'); } assert.equal(new Set(met).size, 5, 'đủ 5 từ khác nhau'); assert.ok(!met.includes('deadline')); await p.locator('.answer input').waitFor(); await fits(p, 'hoàn tác');
     // thoát giữa chừng: từ đã biết còn nguyên, không vào lượt ôn
     await p.goto(url + '#/tuvung/cong-viec'); await p.getByText(/Đã biết 1\/\d+ từ/).first().waitFor(); await p.goto(url + '#/'); await p.getByText('Bắt đầu với 5 từ').waitFor();
+    // màn nhỏ, câu dài: nút không che dòng dịch
+    await p.setViewportSize({ width: 360, height: 640 }); await seed(p, { path: 'sau', cards: { 'cd-cong-viec-1': { step: 0, due: '2099-01-01', lapses: 0 } } }); await p.goto(url + '#/tuvung/cong-viec/hoc'); await p.getByText('apply for').first().waitFor(); await p.waitForTimeout(200); assert.ok(await p.evaluate(() => document.querySelector('.the .dich').getBoundingClientRect().bottom <= document.querySelector('.nut .main').getBoundingClientRect().top && document.documentElement.scrollHeight <= innerHeight), 'nút che dòng dịch');
     // còn 2 từ: một từ học, một từ biết. Rồi biết hết cả
     const { TOPICS } = await import('../js/vocab.js'), ids = TOPICS[0].words.map(w => w.id), done = n => Object.fromEntries(ids.slice(0, ids.length - n).map(id => [id, { step: 1, due: '2099-01-01', lapses: 0 }]));
     await seed(p, { cards: done(2) }); await p.goto(url + '#/tuvung/cong-viec/hoc'); await p.getByText('1/2').waitFor(); await tap(p, 'Biết rồi'); await p.getByText('1/1').waitFor(); await tap(p, 'Biết rồi'); await p.getByRole('heading', { name: 'Biết hết rồi' }).waitFor(); assert.doesNotMatch(await p.locator('.the').innerText(), /0 từ/); await fits(p, 'biết hết');

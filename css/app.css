@@ -569,3 +569,4 @@ th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cre
 /* Hỏi trình độ trên trang chính */
 .moi-on.hoi-bac h2{font-size:clamp(25px,7.4vw,32px)}.cac-muc{display:grid;gap:7px;margin-top:4px}.hoi-bac .cac-muc .btn{min-height:50px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:4px 16px;text-align:left;line-height:1.25}.cac-muc small{font-size:15px;font-weight:500}
 @media(max-height:480px){.the.kieu-hinh:has(>.hoi-hinh){grid-template-columns:auto minmax(0,1fr);column-gap:14px}.kieu-hinh:has(>.hoi-hinh)>*{grid-column:1/-1}.kieu-hinh>.anh-tu.hoi-hinh{grid-column:1;grid-row:1/3;height:92px;margin:0;align-self:center}.kieu-hinh:has(>.hoi-hinh)>:is(.small-en,.xem-nghia,.vi.big){grid-column:2}.kieu-nghe .hoi{display:none}}
+@media(max-width:480px){.the .ba{gap:6px}.the .ba .btn{min-width:0;padding-inline:2px;font-size:clamp(13.5px,4.2vw,16px)}}

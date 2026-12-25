@@ -5,7 +5,7 @@ import { TOPIC_WORDS } from './vocab.js';
 import { loadLevels, levelWord, isLevelId, isPackId, KNOWN } from './bac.js';
 import { compare, plain, tokens, fold } from './text.js';
 import { synonymHint } from './dong-nghia.js';
-import { judge, marks, typedMeaning } from './chinh-ta.js';
+import { judge, retryNote, marks, typedMeaning } from './chinh-ta.js';
 import { askKind, soundsLike } from './kieu-on.js';
 import { slot, twin, answer } from './trung.js';
 import { react, lookDown } from './meo.js';
@@ -146,8 +146,9 @@ export function recallCard(w, done, { listen = false, kind = 'thuong', mute, nex
     const near = !listen && !cloze && synonymHint(text, want, w);
     if (near) return tell(near);
     const got = text ? judge(text, want, w) : 'sai', base = got === 'goc', ok = base || got === 'dung';
-    if (got === 'chinh-ta' || got === 'dang') {
-      if (!tried) { tried = Date.now(); return tell(got === 'dang' ? `Đúng từ, xem lại dạng ${gap && !listen ? 'trong câu' : 'của từ'}` : 'Gần đúng rồi, xem lại chính tả'); }
+    const again = retryNote(got, gap && !listen);
+    if (again) {
+      if (!tried) { tried = Date.now(); return tell(again); }
       if (Date.now() - tried < 700) return; // lỡ bấm hai lần liền
     }
     locked = true;
