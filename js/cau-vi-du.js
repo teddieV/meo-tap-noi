@@ -2957,4 +2957,105 @@ extension|The essay isn't ready. Can I have an {extension} until Monday?|Bài lu
 gear|We packed our camping {gear}: blankets, ropes and lamps.|Bọn mình xếp đồ cắm trại: chăn, dây thừng, đèn.|equipment, things
 moral|Helping poor people is a {moral} duty, not a legal one.|Giúp người nghèo là bổn phận đạo đức, không phải nghĩa vụ pháp lý.
 sensitive|She's very {sensitive}, so be careful what you say to her.|Cô ấy rất nhạy cảm, nên bạn cẩn thận lời nói nhé.|emotional
+# B2 3
+transition|The {transition} from school to work can be hard.|Bước chuyển tiếp từ trường học sang đi làm có thể khó khăn.|change, move
+acid|Be careful. This {acid} can burn your skin.|~Cẩn thận. Axit này có thể làm bỏng da bạn.|chemical
+administrative|She does {administrative} work, like answering emails and keeping records.|Cô ấy làm việc hành chính như trả lời email và lưu hồ sơ.|office
+alongside|He works {alongside} his brother in the family shop.|Anh ấy làm việc cùng em trai trong tiệm của gia đình.|with, beside
+penalty|The {penalty} for driving too fast is 200 dollars.|Hình phạt cho lỗi chạy quá tốc độ là 200 đô.|fine
+publication|This monthly {publication} is about cars.|Ấn phẩm hằng tháng này viết về ô tô.|magazine
+scheduled|The meeting is {scheduled} for ten o'clock on Tuesday.|Cuộc họp đã lên lịch vào mười giờ thứ Ba.|planned, set
+assault|He was sent to prison for {assault} after he hit a waiter.|Anh ta đi tù vì tội hành hung sau khi đánh một người phục vụ.
+concrete|Give me a {concrete} example, not just an idea.|Cho mình một ví dụ cụ thể, đừng chỉ nói ý tưởng.|real, clear, specific
+legend|According to {legend}, a monster lives in this lake.|Theo truyền thuyết, có một con quái vật sống dưới hồ này.
+procedure|Follow the safety {procedure}: stop, call for help, then leave.|Hãy làm theo quy trình an toàn: dừng lại, gọi trợ giúp, rồi rời đi.|rules, steps
+replacement|The {replacement} of the old bridge will take two years.|Việc thay thế cây cầu cũ sẽ mất hai năm.
+semi-final|If we win the {semi-final}, we'll play in the final on Sunday.|Nếu thắng trận bán kết, bọn mình sẽ đá chung kết hôm Chủ nhật.
+tag|The price {tag} says fifty dollars.|Nhãn giá ghi năm mươi đô.|label
+thread|She fixed my shirt with some blue {thread}.|Cô ấy vá áo cho mình bằng ít chỉ xanh.|cotton
+wage|The factory pays a low {wage}, only two dollars an hour.|Nhà máy trả tiền công thấp, chỉ hai đô một giờ.|salary
+label|Read the {label} on the bottle before you take the medicine.|Đọc nhãn trên chai trước khi uống thuốc nhé.|instructions
+output|The factory has doubled its {output} to 1,000 cars a day.|Nhà máy tăng gấp đôi sản lượng, lên 1.000 xe mỗi ngày.|production
+pitch|The players ran onto the football {pitch}.|Các cầu thủ chạy ra sân bóng.|field
+rear|The {rear} door is locked, so use the front one.|Cửa sau khóa rồi, bạn đi cửa trước nhé.|back
+essentially|The two phones are {essentially} the same. Only the color is different.|Về bản chất, hai điện thoại này giống nhau. Chỉ khác màu.|basically, almost
+hunting|He goes {hunting} for wild pigs in the forest.|Anh ấy vào rừng săn lợn rừng.
+odd|That's {odd}. The door was locked, but now it's open.|Lạ thật. Cửa khóa rồi mà giờ lại mở.|strange, weird
+racist|Only a {racist} hates people because of their skin color.|Chỉ kẻ phân biệt chủng tộc mới ghét người khác vì màu da.
+soil|Plants grow well in this rich, dark {soil}.|Cây lớn tốt trong lớp đất màu mỡ, sẫm màu này.|earth, ground
+suck|Babies often {suck} their fingers.|Em bé hay mút ngón tay.
+boost|A win tonight will {boost} the team's confidence.|Trận thắng tối nay sẽ giúp cả đội thêm tự tin.|increase, raise, improve
+crack|There's a {crack} in this cup, so the tea is coming out.|Cái cốc này có vết nứt nên trà rò ra.|hole
+deck|We stood on the {deck} of the ship and watched the sea.|Bọn mình đứng trên boong tàu ngắm biển.
+evolution|The {evolution} of birds took millions of years.|Quá trình tiến hóa của loài chim mất hàng triệu năm.|development
+institution|A university is an {institution} of higher education.|Trường đại học là một tổ chức giáo dục bậc cao.|organization
+memorial|They built a {memorial} to the soldiers who died in the war.|Họ xây đài tưởng niệm những người lính hy sinh trong chiến tranh.|monument
+priority|Safety is our top {priority}. Everything else comes second.|An toàn là ưu tiên hàng đầu của chúng tôi. Mọi thứ khác xếp sau.|concern
+whereas|He is quiet, {whereas} his sister talks all the time.|Anh ấy ít nói, còn em gái thì nói suốt.|while, but
+abandoned|No one has lived in that {abandoned} house for years.|Nhiều năm rồi không ai sống trong ngôi nhà bỏ hoang đó.|empty
+alliance|The two countries formed an {alliance} against their enemy.|Hai nước lập liên minh chống kẻ thù chung.|union
+bid|She {bid} 500 dollars for the painting, but someone offered more.|Cô ấy trả giá 500 đô cho bức tranh, nhưng có người trả cao hơn.|offered
+convinced|She is {convinced} that he is lying.|Cô ấy tin chắc rằng anh ta nói dối.|sure, certain
+decent|He's a {decent} man who always helps his neighbors.|Anh ấy là người tử tế, luôn giúp đỡ hàng xóm.|good, kind, nice
+elite|Only the {elite} can afford that expensive private school.|Chỉ giới thượng lưu mới đủ tiền học trường tư đắt đỏ đó.|rich
+landing|The plane made an emergency {landing} in a field.|Máy bay hạ cánh khẩn cấp xuống một cánh đồng.
+idiot|What an {idiot} I am! I left my keys inside.|Mình đúng là đồ ngốc! Để quên chìa khóa trong nhà rồi.|fool
+lifetime|Seeing the Northern Lights is a once-in-a-{lifetime} experience.|Ngắm cực quang là trải nghiệm cả đời mới có một lần.
+potentially|This is a {potentially} dangerous animal, so don't touch it.|Con vật này có khả năng gây nguy hiểm, nên đừng chạm vào.|possibly
+translation|I read an English {translation} of this Japanese novel.|Mình đọc bản dịch tiếng Anh của cuốn tiểu thuyết Nhật này.|version
+enterprise|She turned her small shop into a large {enterprise}.|Cô ấy biến cửa tiệm nhỏ thành một doanh nghiệp lớn.|company, business
+mill|The farmers take their rice to the {mill}.|Nông dân mang lúa đến nhà máy xay.
+spin|{Spin} the wheel to win a prize!|Hãy quay bánh xe để trúng thưởng!|turn
+valid|This ticket is {valid} for thirty days.|Vé này có hiệu lực trong ba mươi ngày.|good
+vital|Clean water is {vital}. People die without it.|Nước sạch là thứ sống còn. Không có nó, người ta sẽ chết.|very important, essential, important
+commerce|The port became a center of {commerce} between East and West.|Cảng trở thành trung tâm thương mại giữa Đông và Tây.|trade, business
+creek|The children caught small fish in the {creek} behind the farm.|Bọn trẻ bắt cá con ở con lạch sau nông trại.|stream, river
+genuine|Is this {genuine} leather or plastic?|Đây là da thật hay nhựa?|real
+hook|Put your coat on the {hook} behind the door.|Bạn treo áo khoác lên cái móc sau cửa nhé.|hanger, peg
+programming|She learned computer {programming} and now makes games.|Cô ấy học lập trình máy tính, giờ làm trò chơi.
+reverse|The judge will not {reverse} his decision.|Thẩm phán sẽ không đảo ngược quyết định của mình.|change
+self-confident|She is {self-confident} and never afraid to speak in public.|Cô ấy tự tin, không bao giờ ngại nói trước đám đông.|confident
+comprehensive|This {comprehensive} guide covers everything about the city.|Cuốn hướng dẫn toàn diện này có mọi thứ về thành phố.|complete, detailed
+consent|Doctors can't operate without the patient's {consent}.|Bác sĩ không được mổ nếu bệnh nhân chưa đồng ý.|permission, agreement
+divorce|Their marriage was unhappy, so they decided to {divorce}.|Hôn nhân không hạnh phúc nên họ quyết định ly hôn.|separate
+fate|They met on a train by accident. It must be {fate}!|Họ tình cờ gặp nhau trên tàu. Chắc là số phận!|destiny, luck
+headquarters|The company's {headquarters} is in New York, with offices worldwide.|Trụ sở chính của công ty ở New York, văn phòng thì khắp thế giới.|main office, head office
+heritage|This old town is part of our national {heritage}.|Khu phố cổ này là một phần di sản quốc gia.|history, culture
+initiative|The mayor started a new {initiative} to plant more trees.|Thị trưởng khởi xướng sáng kiến mới nhằm trồng thêm cây.|project, plan
+objective|A judge must be {objective} and not take sides.|Thẩm phán phải khách quan, không thiên vị bên nào.|fair, neutral
+regard|He has a high {regard} for his old teacher.|Anh ấy rất kính trọng thầy giáo cũ của mình.|respect
+residence|The president's official {residence} is a large white house.|Nơi ở chính thức của tổng thống là một ngôi nhà trắng lớn.|home
+ambassador|The French {ambassador} to Vietnam gave a speech in Hanoi.|Đại sứ Pháp tại Việt Nam đã phát biểu ở Hà Nội.
+corruption|The mayor lost his job because of {corruption}. He took money.|Thị trưởng mất chức vì tham nhũng. Ông ta đã nhận tiền.
+exception|Everyone must wear a uniform. There are no {exceptions}.|Ai cũng phải mặc đồng phục. Không có ngoại lệ.
+input|The computer needs {input} before it can give you an answer.|Máy tính cần dữ liệu đầu vào rồi mới đưa ra câu trả lời.|data
+outcome|Nobody knows the {outcome} of the election yet.|Chưa ai biết kết quả cuộc bầu cử.|result
+wolf|The {wolf} looks like a big gray dog.|Con sói trông như một con chó xám to.
+commonwealth|Canada and India are both members of the {Commonwealth}.|Canada và Ấn Độ đều thuộc Khối thịnh vượng chung.
+ease|She passed the exam with {ease}. It was simple for her.|Cô ấy đậu kỳ thi một cách dễ dàng. Với cô ấy nó quá đơn giản.
+fame|{Fame} changed him. He forgot his old friends.|Sự nổi tiếng đã thay đổi anh ấy. Anh ấy quên cả bạn cũ.
+impressed|The boss was {impressed} by her work and gave her a promotion.|Sếp ấn tượng với công việc của cô ấy nên cho cô ấy thăng chức.|pleased
+rally|Thousands of people attended the political {rally} in the square.|Hàng nghìn người dự cuộc mít tinh chính trị ở quảng trường.|meeting
+swing|The monkeys {swing} from tree to tree.|Lũ khỉ đu từ cây này sang cây khác.
+tail|The dog is happy. Its {tail} is moving fast.|Con chó đang vui. Cái đuôi nó vẫy lia lịa.
+alert|A flood {alert} was sent to every phone in the area.|Cảnh báo lũ được gửi tới mọi điện thoại trong vùng.|warning
+arena|The fighters entered the {arena}, and the crowd shouted.|Các võ sĩ bước vào đấu trường, đám đông hò reo.|stadium, ring
+compensation|He got 5,000 dollars in {compensation} after the accident at work.|Anh ấy nhận 5.000 đô tiền bồi thường sau tai nạn lao động.
+ethnic|Vietnam has fifty-four {ethnic} groups, each with its own culture.|Việt Nam có năm mươi tư dân tộc, mỗi dân tộc có văn hóa riêng.
+fleet|The company has a {fleet} of thirty trucks.|Công ty có đội xe gồm ba mươi xe tải.
+fundamental|Freedom of speech is a {fundamental} right.|Tự do ngôn luận là một quyền cơ bản.|basic, important
+genius|Einstein was a {genius}. He changed how we see the universe.|Einstein là một thiên tài. Ông thay đổi cách ta nhìn vũ trụ.
+participation|Class {participation} counts, so ask and answer questions.|Mức độ tham gia trong lớp được tính điểm, nên hãy hỏi và trả lời.
+proven|This is a {proven} treatment. Many studies show it helps.|Đây là cách điều trị đã được chứng minh. Nhiều nghiên cứu cho thấy nó có ích.
+radical|The school needs {radical} change, not small improvements.|Trường cần thay đổi triệt để, không phải cải thiện lặt vặt.|big, complete, major
+transmission|Washing your hands stops the {transmission} of disease.|Rửa tay ngăn được sự lây truyền bệnh.|spread
+blast|The {blast} broke every window on the street.|Vụ nổ làm vỡ mọi cửa sổ trên phố.|explosion
+component|The engine has over a hundred {components}.|Động cơ có hơn một trăm linh kiện.|parts
+faculty|She teaches in the {Faculty} of Law at our university.|Cô ấy dạy ở Khoa Luật của trường mình.|department, school
+feedback|My teacher gave me useful {feedback} on my essay.|Cô giáo cho mình những góp ý hữu ích về bài luận.|advice, comments
+legislative|The council has {legislative} power, so it makes the laws.|Hội đồng có quyền lập pháp nên làm ra luật.
+manual|This isn't done by machine. It's hard {manual} work.|Việc này không làm bằng máy. Đó là lao động tay chân vất vả.|physical
+operator|The machine {operator} must wear gloves for safety.|Người vận hành máy phải đeo găng tay để an toàn.|worker
+punch|He tried to {punch} me in the face, but he missed.|Anh ta định đấm vào mặt mình, nhưng trượt.|hit
+trailer|The truck was pulling a {trailer} full of furniture.|Chiếc xe tải kéo theo rơ-moóc chở đầy đồ gỗ.|cart
 `;
