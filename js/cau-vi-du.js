@@ -2391,4 +2391,105 @@ existence|Do you believe in the {existence} of ghosts?|Bạn có tin là ma tồ
 maintenance|The pool is closed for {maintenance} today. It will open tomorrow.|Hôm nay hồ bơi đóng để bảo trì. Mai sẽ mở lại.|repairs
 nearby|She buys bread at a {nearby} shop, just two minutes away.|Cô ấy mua bánh mì ở tiệm gần đó, cách có hai phút.|local
 origin|Nobody knows the {origin} of this old word.|Không ai biết nguồn gốc của từ cổ này.|source
+# B1 5
+retail|She works in a {retail} store and sells clothes.|Cô ấy làm ở cửa hàng bán lẻ, bán quần áo.
+shame|His face was red with {shame} after he lied.|Nói dối xong, mặt anh ấy đỏ bừng vì xấu hổ.|embarrassment
+surely|{Surely} you remember me! We were in the same class.|Chắc hẳn bạn phải nhớ mình chứ! Bọn mình học cùng lớp mà.|of course
+absolute|There was {absolute} silence. No one said a word.|Im lặng tuyệt đối. Không ai nói một lời.|complete, total
+calm|Stay {calm}. Don't be afraid.|Bình tĩnh nào. Đừng sợ.
+empire|The {empire} was so big that it included thirty countries.|Đế chế đó rộng đến mức gồm cả ba mươi nước.
+incident|Police are asking about an {incident} outside the bank last night.|Cảnh sát đang hỏi về vụ việc xảy ra ngoài ngân hàng tối qua.|accident
+weapon|The police found the {weapon}, a long knife, under the bed.|Cảnh sát tìm thấy hung khí, một con dao dài, dưới gầm giường.
+broad|He is a big man with {broad} shoulders.|Anh ấy to cao, vai rộng.|wide
+closely|The two teams work {closely} and talk every day.|Hai nhóm phối hợp chặt chẽ và trao đổi hằng ngày.
+constantly|The baby cries {constantly}. She never stops.|Em bé khóc liên tục. Chẳng lúc nào nín.|all the time
+height|What's your {height}? You look very tall!|Chiều cao của bạn là bao nhiêu? Trông bạn cao thật!
+hidden|They found gold {hidden} under the floor.|Họ tìm thấy vàng giấu dưới sàn nhà.
+loud|The music is too {loud}. Turn it down.|Nhạc to quá. Vặn nhỏ lại đi.|noisy
+marine|The museum shows {marine} animals from all over the world.|Bảo tàng trưng bày động vật biển từ khắp thế giới.|sea
+motor|The boat has a small {motor}, so we don't have to row.|Thuyền có động cơ nhỏ nên bọn mình không phải chèo.|engine
+officially|They are {officially} married now. They have the papers.|Giờ họ chính thức là vợ chồng rồi. Có giấy tờ hẳn hoi.
+respond|She didn't {respond} when he called her name.|Anh ấy gọi tên mà cô ấy không đáp lại.|answer, reply
+somehow|The door was closed, but the cat {somehow} got in.|Cửa đóng mà bằng cách nào đó con mèo vẫn vào được.
+blind|The {blind} man uses a dog to find his way.|Người đàn ông mù nhờ chú chó dẫn đường.
+breath|Take a deep {breath} before you go under the water.|Hít một hơi thật sâu trước khi lặn xuống nước.
+brief|The meeting was {brief}. It only took ten minutes.|Cuộc họp ngắn gọn. Chỉ mất mười phút.|short, quick
+conduct|The student was sent home for bad {conduct} in class.|Học sinh đó bị cho về nhà vì cư xử tệ trong lớp.|behavior
+fantasy|He lives in a {fantasy} world and forgets about real life.|Anh ấy sống trong thế giới tưởng tượng mà quên mất đời thật.|dream
+grab|{Grab} your coat! We have to go now!|Vớ lấy áo khoác đi! Mình phải đi ngay!|get, take
+immediate|We can't wait until tomorrow. We need an {immediate} answer.|Bọn mình không đợi đến mai được. Cần câu trả lời ngay lập tức.|instant
+introduction|Read the {introduction} at the beginning of the book first.|Hãy đọc phần giới thiệu ở đầu sách trước.
+recognize|He had a new haircut, so I didn't {recognize} him.|Anh ấy cắt tóc mới nên mình không nhận ra.
+steam|When water boils, it becomes {steam}.|Nước sôi thì biến thành hơi nước.|gas
+aim|The {aim} of this course is to help you speak well.|Mục tiêu của khóa học này là giúp bạn nói tốt.|goal, purpose, target
+comedy|Let's watch a {comedy}. I want to laugh tonight.|Xem phim hài đi. Tối nay mình muốn cười.
+comparison|In {comparison} with London, Hanoi is much hotter.|So với London thì Hà Nội nóng hơn nhiều.
+democracy|In a {democracy}, every adult can vote.|Trong một nền dân chủ, mọi người lớn đều được bầu cử.
+exact|I need the {exact} number, not just "about fifty".|Mình cần con số chính xác, chứ không phải "khoảng năm mươi".
+recording|She listened to a {recording} of her own voice.|Cô ấy nghe bản ghi âm giọng của chính mình.
+swear|I {swear} I'm telling the truth!|Mình thề là mình nói thật!|promise
+trend|The latest {trend} among teenagers is wearing old clothes.|Xu hướng mới nhất của tuổi teen là mặc quần áo cũ.|fashion
+valuable|This old painting is very {valuable}. It costs millions.|Bức tranh cổ này rất có giá trị. Giá cả triệu đô.|expensive
+approval|You need your boss's {approval} before you take a day off.|Muốn nghỉ một ngày, bạn phải được sếp đồng ý.|permission
+contain|Does this cake {contain} milk? I can't have any.|Bánh này có chứa sữa không? Mình không ăn được.|have, include
+graduate|She's a {graduate} of Hanoi University and has a good job.|Cô ấy tốt nghiệp Đại học Hà Nội và có việc làm tốt.
+identity card|Please show your {identity card} with your photo and birthday.|Vui lòng cho xem thẻ căn cước có ảnh và ngày sinh.|ID card
+lift|This box is too heavy. I can't {lift} it.|Cái thùng này nặng quá. Mình không nhấc lên nổi.|carry, move
+monthly|Her {monthly} pay is 1,000 dollars.|Lương hằng tháng của cô ấy là 1.000 đô.
+outstanding|She got 100 in every subject. She's an {outstanding} student.|Môn nào cô ấy cũng được 100 điểm. Cô ấy là học sinh xuất sắc.|excellent
+secondary school|In Britain, children go to {secondary school} at eleven.|Ở Anh, trẻ em vào trường trung học lúc mười một tuổi.
+visual|A film uses {visual} language: colors, light and faces.|Phim dùng ngôn ngữ hình ảnh: màu sắc, ánh sáng, gương mặt.
+barely|It was so dark that we could {barely} see.|Trời tối đến mức bọn mình hầu như không thấy gì.|hardly
+coal|They burn {coal} to make electric power.|Người ta đốt than để làm ra điện.
+historic|It was a {historic} day when people first walked on the moon.|Ngày con người lần đầu đi trên mặt trăng là một ngày lịch sử.|great, famous
+hunt|Cats {hunt} mice at night.|Ban đêm mèo đi săn chuột.|catch
+improvement|There has been a big {improvement} in her English this year.|Năm nay tiếng Anh của cô ấy cải thiện rõ rệt.
+initially|{Initially}, he hated the city, but later he loved it.|Ban đầu anh ấy ghét thành phố này, nhưng sau lại mê.|at first, first
+monster|The child thinks there is a {monster} under his bed.|Đứa bé nghĩ có quái vật dưới gầm giường.
+philosophy|{Philosophy} asks big questions about life, truth and death.|Triết học đặt ra những câu hỏi lớn về sự sống, sự thật và cái chết.
+rough|His hands are {rough} from years of farm work.|Tay ông ấy thô ráp vì nhiều năm làm nông.|hard
+settlement|After months of fighting in court, they reached a {settlement}.|Sau nhiều tháng kiện tụng, họ đã đi đến dàn xếp.|agreement, deal
+surrounding|The fire moved from the house to the {surrounding} trees.|Lửa lan từ ngôi nhà ra những cái cây xung quanh.|nearby
+vast|The desert is {vast}. You can drive for days without seeing anyone.|Sa mạc rộng mênh mông. Lái xe mấy ngày cũng không gặp ai.|huge, enormous
+finger|She wears a ring on her {finger}.|Cô ấy đeo nhẫn trên ngón tay.
+ignore|Just {ignore} him. Don't listen to what he says.|Cứ lờ anh ta đi. Đừng nghe anh ta nói gì.
+meanwhile|She cooked dinner. {Meanwhile}, he cleaned the house.|Cô ấy nấu bữa tối. Trong khi đó, anh ấy dọn nhà.
+naturally|Her hair is {naturally} red. She doesn't color it.|Tóc cô ấy đỏ tự nhiên. Cô ấy không nhuộm.
+practical|A warm coat is a {practical} gift because he'll use it daily.|Áo ấm là món quà thiết thực vì ngày nào anh ấy cũng dùng.|useful
+primarily|This book is {primarily} for children, but adults like it too.|Sách này chủ yếu dành cho trẻ em, nhưng người lớn cũng thích.|mainly, mostly
+relative|He's enjoying {relative} success, but he isn't a star yet.|Anh ấy khá thành công, nhưng vẫn chưa phải ngôi sao.|some
+rescue|A man jumped into the river to {rescue} the child.|Một người đàn ông nhảy xuống sông để giải cứu đứa trẻ.|save, help
+sharp|Be careful with that knife. It's very {sharp}.|Cẩn thận con dao đó. Nó sắc lắm.
+stable|Don't stand on that chair. It isn't {stable}.|Đừng đứng lên cái ghế đó. Nó không vững đâu.|safe
+temporary|It's only a {temporary} job. It ends in August.|Đó chỉ là việc tạm thời. Tháng Tám là hết.|short-term
+complicated|The rules are too {complicated}. Can you explain them again?|Luật chơi phức tạp quá. Bạn giải thích lại được không?|complex, difficult
+defend|The soldiers fought hard to {defend} their city.|Binh lính chiến đấu hết mình để bảo vệ thành phố.|protect, save
+extent|He agrees with you to some {extent}, but not on everything.|Anh ấy đồng ý với bạn ở mức độ nào đó, nhưng không phải mọi chuyện.|degree
+format|Save the file in a different {format} so I can open it.|Bạn lưu tập tin ở định dạng khác để mình mở được.
+gap|There's a {gap} between his two front teeth.|Giữa hai răng cửa của cậu ấy có một kẽ hở.|space, hole
+household|Every {household} on this street has a car.|Hộ gia đình nào trên phố này cũng có ô tô.|family, home, house
+immigration|{Immigration} to this country has gone up this year.|Năm nay, số người nhập cư vào nước này tăng lên.
+impressive|He speaks six languages. That's very {impressive}!|Anh ấy nói được sáu thứ tiếng. Ấn tượng thật!|amazing
+membership|{Membership} of the sports club costs thirty dollars a month.|Phí thành viên câu lạc bộ thể thao là ba mươi đô một tháng.
+occur|Many car accidents {occur} at night.|Nhiều vụ tai nạn ô tô xảy ra vào ban đêm.|happen
+parking|There is free {parking} for cars behind the hotel.|Phía sau khách sạn có chỗ đỗ xe miễn phí.
+proposal|She sent the boss a {proposal} for a new product.|Cô ấy gửi sếp đề xuất về một sản phẩm mới.|plan, suggestion
+reputation|This restaurant has a good {reputation}. Everyone says nice things about it.|Nhà hàng này có tiếng tốt. Ai cũng khen.|name
+shortly|Please wait here. The doctor will see you {shortly}.|Vui lòng đợi ở đây. Bác sĩ sẽ gặp bạn ngay thôi.|soon
+technique|The coach taught her a new swimming {technique}.|Huấn luyện viên dạy cô ấy một kỹ thuật bơi mới.|method, style
+atmosphere|The restaurant has a warm and quiet {atmosphere}.|Nhà hàng có không khí ấm cúng và yên tĩnh.|feeling
+belief|She has a strong {belief} that all people are good.|Cô ấy có niềm tin mạnh mẽ rằng ai cũng tốt.|feeling
+bound|You studied so hard that you're {bound} to pass.|Bạn học chăm thế thì chắc chắn sẽ đậu.|sure, certain
+element|Trust is an important {element} in any friendship.|Lòng tin là yếu tố quan trọng trong mọi tình bạn.|part, factor
+hip|She stood with one hand on her {hip}.|Cô ấy đứng, một tay chống hông.|waist
+offensive|His joke about her weight was {offensive}. She was very angry.|Câu đùa của anh ta về cân nặng thật xúc phạm. Cô ấy rất giận.|rude
+package|Someone left a big {package} at the door for you.|Có người để lại một gói hàng to ở cửa cho bạn.|parcel, box
+qualified|She is a {qualified} teacher. She has the right degree.|Cô ấy là giáo viên đủ trình độ. Cô ấy có bằng phù hợp.|trained
+railway|Trains can't run because there's snow on the {railway}.|Tàu không chạy được vì tuyết phủ đường sắt.|railroad
+ridiculous|Ten dollars for a glass of water? That's {ridiculous}!|Mười đô một cốc nước á? Thật vô lý!|crazy, silly
+server|The website is down because the {server} stopped working.|Trang web sập vì máy chủ ngừng chạy.|computer
+superior|Their new phone is {superior} to the old one in every way.|Điện thoại mới của họ vượt trội so với máy cũ về mọi mặt.
+actress|She is an {actress} and has been in ten films.|Cô ấy là diễn viên, đã đóng mười bộ phim.|actor
+anxiety|He felt a lot of {anxiety} before the exam and couldn't sleep.|Trước kỳ thi, anh ấy lo âu đến mất ngủ.|stress, worry
+curious|Children are {curious} and ask questions all day.|Trẻ con tò mò, hỏi suốt ngày.
 `;
