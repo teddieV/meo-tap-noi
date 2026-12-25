@@ -73,7 +73,7 @@ function play(name, words, onDone) {
   const draw = () => {
     const { vi: text, parts, board } = lines[k];
     line.replaceChildren(...parts.flatMap((x, i) => i ? [' ', h('span', {}, x)] : [h('span', {}, x)])); vi.textContent = text; vi.hidden = false; if (more) more.hidden = true;
-    hang.querySelector('.doc-bang')?.remove(); hang.prepend(board); marks(k); mute.hidden = !noEnglishVoice();
+    hang.querySelector('.doc-bang')?.remove(); hang.prepend(board); marks(k); next.setAttribute('aria-disabled', k === last); mute.hidden = !noEnglishVoice();
   };
   const here = () => root.isConnected, alive = id => id === run && here() && !document.hidden;
   const awake = async () => { try { lock ??= await navigator.wakeLock?.request('screen'); if (!on) { lock?.release(); lock = null; } } catch { /* máy không cho giữ màn hình sáng thì thôi */ } };
@@ -116,10 +116,13 @@ function play(name, words, onDone) {
   }
   const toggle = (label, key, after) => { const b = button(label, () => { opt()[key] = !opt()[key]; b.setAttribute('aria-pressed', opt()[key]); persist(); after?.(); }); b.setAttribute('aria-pressed', opt()[key]); return b; };
   const big = button('', () => { if (on) { stop(); say('Đang dừng'); } else { if (ended) k = 0; start(); } }, '.doc-choi');
+  /** Sang câu khác: đang đọc thì đọc luôn câu đó, đang dừng thì chỉ đổi câu. */
+  const move = to => { const go_ = on || ended; stop(); k = to; ended = false; if (go_) start(); else { draw(); light(-1); say(`Câu ${k + 1}`); } };
+  const next = button('Câu sau', () => { if (k < last) move(k + 1); });
   const mean = () => vi.classList.toggle('an', !opt().vi);
   const root = h('div.doc-phat', {}, h('div.doc-nen'), h('header.doc-dau', {}, h('a.back', { href: HOME, 'aria-label': 'Quay lại', html: ICON.back }), title(`Đọc theo: ${name}`, '.sr'), h('div.doc-vach', { 'aria-hidden': 'true' }, bars)), hang,
     h('section.doc-the', {}, tag, line, vi, more, mute, h('div.doc-nut', {},
-      button('Câu trước', () => { const go_ = on || ended; stop(); if (!ended) k = Math.max(0, k - 1); ended = false; if (go_) start(); else { draw(); light(-1); say(`Câu ${k + 1}`); } }), toggle('Đọc chậm', 'slow'), big, toggle('Hiện nghĩa', 'vi', mean), toggle('Chờ\u00a0mình đọc', 'wait'))));
+      button('Câu trước', () => move(ended ? k : Math.max(0, k - 1))), big, next, toggle('Đọc chậm', 'slow'), toggle('Hiện nghĩa', 'vi', mean), toggle('Chờ\u00a0mình đọc', 'wait'))));
   show(root); mean(); face('meo-xuong'); new Image().src = 'hinh/meo-nham.webp';
   // Tắt màn hình, sang tab khác hay rời màn thì dừng hẳn, quay lại phải tự bấm phát.
   const hide = () => { if (!here()) return document.removeEventListener('visibilitychange', hide); if (document.hidden && on) { stop(); say('Đang dừng'); } };
