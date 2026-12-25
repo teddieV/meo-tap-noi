@@ -62,3 +62,6 @@ oak = oak tree
 ice = ice cube, ice cubes
 slice = slice of cake, cake slice
 percent = percent sign, percentage
+mill = windmill
+whirlwind = tornado
+nut = nuts
