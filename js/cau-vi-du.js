@@ -1827,4 +1827,105 @@ textbook|Open your {textbook} to page ten.|Các em mở sách giáo khoa trang m
 gram|A {gram} is a very small weight.|Một gam là khối lượng rất nhỏ.
 insect|A fly is an {insect} with six legs.|Ruồi là côn trùng có sáu chân.
 greedy|Don't be {greedy}. Leave some cake for others.|Đừng tham lam. Để phần bánh cho người khác nữa.
+# A2 10
+perfume|She put some {perfume} on her neck.|Cô ấy xức ít nước hoa lên cổ.
+pleasing|The soft colors are {pleasing} to the eye.|Màu sắc nhẹ nhàng, nhìn dễ chịu.
+amusement|We spent the day at an {amusement} park.|Bọn mình chơi cả ngày ở công viên giải trí.
+cereal|He eats {cereal} with milk every morning.|Sáng nào anh ấy cũng ăn ngũ cốc với sữa.
+cola|There is a lot of sugar in {cola}.|Nước ngọt có ga màu nâu có rất nhiều đường.
+folder|Save all the photos in one {folder}.|Bạn lưu hết ảnh vào một thư mục nhé.
+overweight|He is {overweight}, so he must eat less.|Anh ấy thừa cân nên phải ăn ít lại.
+policeman|The {policeman} stopped our car. He was very polite.|Anh cảnh sát chặn xe bọn mình. Anh ấy rất lịch sự.
+singular|The word "cat" is {singular}, but "cats" isn't.|Từ "cat" là số ít, còn "cats" thì không.
+supper|We had a light {supper} before bed.|Bọn mình ăn bữa tối nhẹ trước khi ngủ.
+thirsty|I'm {thirsty}. Can I have some water?|Mình khát nước. Cho mình ít nước được không?
+violin|She plays the {violin}, and he plays the piano.|Cô ấy chơi vĩ cầm, còn anh ấy chơi đàn dương cầm.
+chili|This red {chili} is too hot for me.|Quả ớt đỏ này cay quá với mình.
+glove|He lost one {glove}, so his hand is cold.|Anh ấy mất một chiếc găng tay nên lạnh tay.
+aisle|Is your seat by the window or the {aisle}?|Chỗ của bạn cạnh cửa sổ hay cạnh lối đi?
+atom|An {atom} is too small to see.|Nguyên tử nhỏ quá, không nhìn thấy được.
+petrol|British drivers put {petrol} in their cars.|Tài xế người Anh đổ xăng cho xe.
+sunglasses|Wear {sunglasses} on the beach.|Ra biển thì bạn nên đeo kính râm.
+surfing|The waves are big today. Let's go {surfing}!|Hôm nay sóng to. Mình đi lướt sóng đi!
+unhealthy|Eating too much sugar is {unhealthy}.|Ăn quá nhiều đường không tốt cho sức khỏe.
+verb|Every sentence needs a {verb}, like "go" or "eat".|Câu nào cũng cần có động từ, như "go" hay "eat".
+disadvantage|One {disadvantage} of this house is the noise.|Một điểm bất lợi của căn nhà này là tiếng ồn.
+driver's license|You can't drive here without a {driver's license}.|Không có bằng lái xe thì không được lái ở đây.
+energetic|The kids are {energetic} and run around all day.|Bọn trẻ tràn đầy năng lượng, chạy nhảy cả ngày.
+grilled|We had {grilled} fish on the beach.|Bọn mình ăn cá nướng trên bãi biển.
+mug|She drinks coffee from a big {mug}.|Cô ấy uống cà phê bằng cái cốc to có quai.
+stove|The soup is cooking on the {stove}.|Món súp đang nấu trên bếp.
+petrol station|British drivers fill their cars at a {petrol station}.|Tài xế người Anh đổ xăng ở trạm xăng.
+feather|A bird dropped a white {feather}.|Một con chim làm rơi chiếc lông trắng.
+footballer|The British {footballer} kicked the ball very hard.|Cầu thủ bóng đá người Anh sút quả bóng rất mạnh.
+boiled|He had a {boiled} egg for breakfast.|Bữa sáng anh ấy ăn một quả trứng luộc.
+scarf|She wore a {scarf} around her neck.|Cô ấy quàng khăn quanh cổ.
+scenery|They stopped to enjoy the mountain {scenery}.|Họ dừng lại ngắm phong cảnh núi non.
+sleepy|He was {sleepy}, so he went to bed.|Anh ấy buồn ngủ nên đi ngủ.
+smoothly|The meeting went {smoothly}. There were no problems.|Cuộc họp diễn ra trôi chảy, không có vấn đề gì.
+confuse|Too many rules will {confuse} the students.|Quá nhiều quy tắc sẽ làm học sinh bối rối.
+frightening|Walking alone at night can be {frightening}.|Đi một mình ban đêm có thể rất đáng sợ.
+noisy|My neighbors are {noisy}. I can't sleep.|Hàng xóm nhà mình ồn ào lắm. Mình không ngủ được.
+wander|We like to {wander} around the old streets.|Bọn mình thích đi lang thang quanh phố cổ.
+bulb|This lamp needs a new {bulb}.|Cái đèn này cần thay bóng đèn mới.
+forbid|My parents {forbid} me to go out at night.|Bố mẹ cấm mình ra ngoài buổi tối.
+pronounce|How do you {pronounce} this word?|Từ này phát âm thế nào?
+seafood|They sell fish and other {seafood} by the beach.|Người ta bán cá và các loại hải sản khác bên bãi biển.
+spaghetti|He cooked {spaghetti} with tomato sauce.|Anh ấy nấu mì Ý sợi dài sốt cà chua.
+criticize|Don't {criticize} him. He's doing his best.|Đừng chỉ trích cậu ấy. Cậu ấy đang cố hết sức.
+mushroom|Don't eat that wild {mushroom}!|Đừng ăn cây nấm dại đó!
+barbecue|We're having a {barbecue} in the garden tonight.|Tối nay bọn mình mở tiệc nướng ngoài trời trong vườn.
+carrot|The rabbit is eating a big {carrot}.|Con thỏ đang ăn một củ cà rốt to.
+invade|The soldiers tried to {invade} the country.|Quân lính tìm cách xâm lược đất nước đó.
+noun|The word "table" is a {noun}, not a verb.|Từ "table" là danh từ, không phải động từ.
+refrigerator|The {refrigerator} keeps our food cold.|Tủ lạnh giữ lạnh thức ăn cho nhà mình.
+sock|There's a hole in my left {sock}.|Chiếc tất bên trái của mình bị thủng một lỗ.
+astronaut|The {astronaut} walked on the moon.|Phi hành gia đi bộ trên mặt trăng.
+granddaughter|Grandpa and his {granddaughter} are feeding the birds.|Ông và cháu gái đang cho chim ăn.
+orphan|The {orphan} lost his parents in the war.|Cậu bé mồ côi này mất bố mẹ trong chiến tranh.
+scissors|Cut the paper with these {scissors}.|Bạn cắt giấy bằng cái kéo này nhé.
+seaside|We spent a week at the {seaside}.|Bọn mình ở vùng ven biển một tuần.
+shampoo|Wash your hair with this {shampoo}.|Bạn gội đầu bằng dầu gội này nhé.
+silently|The cat walked {silently} across the room.|Con mèo lặng lẽ đi ngang căn phòng.
+inexpensive|The food is good and {inexpensive}.|Đồ ăn ngon mà không đắt.
+invent|Who {invented} the telephone?|Ai phát minh ra điện thoại?
+traveler|The {traveler} has been to fifty countries.|Người đi du lịch này đã đến năm mươi nước.
+windy|It's too {windy} for an umbrella today.|Hôm nay nhiều gió quá, không che ô được.
+disturb|Don't {disturb} your father. He's working.|Đừng làm phiền bố. Bố đang làm việc.
+impatient|He's {impatient} and hates waiting.|Anh ấy thiếu kiên nhẫn và ghét chờ đợi.
+plural|The {plural} of "child" is "children".|Số nhiều của "child" là "children".
+suitcase|She put her clothes in a {suitcase}.|Cô ấy xếp quần áo vào va li.
+pea|A {pea} is a small, round, green vegetable.|Đậu Hà Lan là loại rau nhỏ, tròn, màu xanh.
+amused|She wasn't {amused} by his silly joke.|Cô ấy không thấy buồn cười vì câu đùa ngớ ngẩn của anh ấy.
+playful|The young cat is {playful} and loves this toy.|Chú mèo con tinh nghịch và mê món đồ chơi này.
+tidy|Her room is always clean and {tidy}.|Phòng cô ấy lúc nào cũng sạch sẽ, gọn gàng.
+beginner|I'm a {beginner}, so please speak slowly.|Mình là người mới bắt đầu, nên bạn nói chậm thôi nhé.
+comb|He keeps a small {comb} for his hair.|Anh ấy mang theo cái lược nhỏ để chải tóc.
+dishonest|He lies a lot. He's {dishonest}.|Anh ta nói dối nhiều. Anh ta không trung thực.
+pronunciation|Her English {pronunciation} is very clear.|Cách phát âm tiếng Anh của cô ấy rất rõ.
+surname|His first name is Nam. What's his {surname}?|Tên anh ấy là Nam. Còn họ là gì?
+ancestor|His {ancestors} came from China 200 years ago.|Tổ tiên của anh ấy đến từ Trung Quốc 200 năm trước.
+cheque|British people don't often pay by {cheque} now.|Giờ người Anh không hay trả tiền bằng tờ séc nữa.
+fisherman|The {fisherman} goes out to sea at night.|Ngư dân ra khơi vào ban đêm.
+unforgettable|Our trip to Paris was {unforgettable}.|Chuyến đi Paris của bọn mình không thể quên được.
+pear|Do you want an apple or a {pear}?|Bạn muốn ăn táo hay lê?
+annoy|His bad jokes {annoy} everyone.|Mấy câu đùa vô duyên của anh ấy làm ai cũng bực.
+liter|She drinks a {liter} of water every morning.|Sáng nào cô ấy cũng uống một lít nước.
+motorway|British cars go very fast on the {motorway}.|Xe ở Anh chạy rất nhanh trên đường cao tốc.
+tram|The old {tram} runs through the city streets.|Chiếc tàu điện cũ chạy qua các con phố.
+sew|Can you {sew} this button on my shirt?|Bạn khâu cái cúc này vào áo cho mình được không?
+uneasy|She feels {uneasy} when she's alone at night.|Cô ấy thấy bất an khi ở một mình ban đêm.
+cafeteria|The students eat lunch in the school {cafeteria}.|Học sinh ăn trưa ở nhà ăn của trường.
+cupboard|The cups are in the kitchen {cupboard}.|Mấy cái cốc ở trong tủ bếp.
+lemonade|A glass of cold {lemonade} is great in summer.|Mùa hè uống một ly nước chanh lạnh thì tuyệt.
+timetable|Look at the {timetable}. We have English at ten.|Xem thời khóa biểu đi. Mười giờ mình có môn tiếng Anh.
+dizzy|Boats make me feel {dizzy}.|Đi thuyền làm mình chóng mặt.
+handbag|She keeps her phone in her {handbag}.|Cô ấy để điện thoại trong túi xách tay.
+toothbrush|You need a new {toothbrush} every three months.|Ba tháng một lần, bạn cần bàn chải đánh răng mới.
+midday|The sun is strongest at {midday}.|Mặt trời gay gắt nhất vào giữa trưa.
+spaceship|The {spaceship} is flying to the moon.|Con tàu vũ trụ đang bay đến mặt trăng.
+sunflower|A {sunflower} is tall and yellow.|Hoa hướng dương cao và có màu vàng.
+learner|A good language {learner} practices every day.|Người học ngoại ngữ giỏi luyện tập mỗi ngày.
+adjective|The word "beautiful" is an {adjective}.|Từ "beautiful" là tính từ.
+angrily|He shouted {angrily} at the dog.|Anh ấy tức giận quát con chó.
 `;
