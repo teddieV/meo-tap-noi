@@ -1019,4 +1019,105 @@ common|Colds are very {common} in winter.|Cảm lạnh rất phổ biến vào m
 film|We saw a good {film} at the cinema.|Bọn mình xem một bộ phim hay ở rạp.
 left-hand|People in London drive on the {left-hand} side.|Người ở London lái xe ở bên trái.
 likely|Look at those clouds! Rain is {likely} today.|Nhìn đám mây kia! Hôm nay nhiều khả năng sẽ mưa.
+# A2 2
+military|He wore a {military} uniform and carried a gun.|Anh ấy mặc quân phục và mang súng.
+perfect|Nobody is {perfect}. We all make mistakes.|Không ai hoàn hảo cả. Ai cũng có lúc sai.
+center|There's a big lake in the {center} of town.|Ở trung tâm thị trấn có một cái hồ lớn.
+couple|Can you wait a {couple} of minutes?|Bạn đợi một vài phút được không?
+dead|These flowers need water. They're almost {dead}.|Mấy bông hoa này cần nước. Chúng gần chết rồi.
+online|She buys her clothes {online}, not in stores.|Cô ấy mua quần áo trực tuyến, không mua ở cửa hàng.
+private|Don't read her letters. They're {private}.|Đừng đọc thư của cô ấy. Đó là chuyện riêng tư.
+return|He left in May and will {return} in June.|Anh ấy đi hồi tháng Năm và sẽ trở về vào tháng Sáu.
+sense|Dogs have a great {sense} of smell.|Chó có khứu giác rất tốt.
+view|Our room has a beautiful {view} of the sea.|Phòng của mình nhìn ra quang cảnh biển rất đẹp.
+break|You look tired. Let's take a {break}.|Trông bạn mệt rồi. Nghỉ giải lao chút đi.
+member|Every {member} of the club has a card.|Thành viên nào của câu lạc bộ cũng có thẻ.
+training|New workers get two weeks of {training}.|Nhân viên mới được đào tạo hai tuần.
+finally|After three hours, the bus {finally} came.|Sau ba tiếng, cuối cùng xe buýt cũng đến.
+interest|He shows no {interest} in sports.|Anh ấy chẳng tỏ ra quan tâm gì đến thể thao.
+society|Teachers are important in our {society}.|Giáo viên rất quan trọng trong xã hội chúng ta.
+average|The {average} age of the players is twenty.|Tuổi trung bình của các cầu thủ là hai mươi.
+certain|It is almost {certain} that it will rain.|Gần như chắc chắn là trời sẽ mưa.
+east|The sun comes up in the {east}.|Mặt trời mọc ở phía đông.
+medical|She needs {medical} help. Call a doctor!|Cô ấy cần trợ giúp y tế. Gọi bác sĩ đi!
+original|This is a copy. Where is the {original} painting?|Đây là bản sao. Bức tranh gốc ở đâu?
+themselves|They painted the whole house {themselves}.|Chính họ tự sơn cả căn nhà.
+director|The {director} of the company retired last month.|Giám đốc công ty nghỉ hưu tháng trước.
+exactly|It's {exactly} twelve o'clock.|Bây giờ chính xác là mười hai giờ.
+provide|The hotel will {provide} towels and soap.|Khách sạn sẽ cung cấp khăn tắm và xà phòng.
+value|The {value} of this house is going up.|Giá trị của căn nhà này đang tăng.
+follow|{Follow} me. I know the way.|Đi theo mình. Mình biết đường.
+official|English is the {official} language of many countries.|Tiếng Anh là ngôn ngữ chính thức của nhiều nước.
+production|Car {production} went down last year.|Năm ngoái việc sản xuất ô tô giảm.
+rate|The birth {rate} in Japan is very low.|Tỉ lệ sinh ở Nhật rất thấp.
+stuff|Whose {stuff} is all over the floor?|Đồ đạc của ai mà vứt đầy sàn thế này?
+whatever|It's your birthday. Order {whatever} you want.|Hôm nay sinh nhật bạn. Bạn cứ gọi bất cứ thứ gì bạn thích.
+forward|Take one step {forward}, please.|Bạn bước lên phía trước một bước nhé.
+hey|{Hey}, Nam! Over here!|Này, Nam! Ở đây này!
+range|These shoes are not in our price {range}.|Đôi giày này không nằm trong phạm vi giá của bọn mình.
+trade|{Trade} between the two countries is growing.|Thương mại giữa hai nước đang phát triển.
+attention|Please pay {attention} to the teacher.|Các bạn chú ý nghe thầy cô nhé.
+natural|This juice is {natural}. There's no added sugar.|Nước ép này tự nhiên, không thêm đường.
+post office|She went to the {post office} to buy stamps.|Cô ấy ra bưu điện mua tem.
+send|Can you {send} me the photos by email?|Bạn gửi ảnh cho mình qua email được không?
+style|I like her {style}. She always looks great.|Mình thích phong cách của cô ấy. Lúc nào cô ấy cũng đẹp.
+blood|There's {blood} on your hand! Are you OK?|Tay bạn có máu kìa! Bạn có sao không?
+complete|The list isn't {complete}. One name is missing.|Danh sách chưa đầy đủ. Còn thiếu một cái tên.
+itself|The door closed by {itself}.|Cánh cửa tự nó đóng lại.
+oil|Put a little {oil} in the pan first.|Cho một chút dầu vào chảo trước.
+title|Write the {title} at the top of the page.|Bạn viết tiêu đề ở đầu trang nhé.
+attack|Lions usually {attack} weak animals.|Sư tử thường tấn công những con vật yếu.
+perhaps|She isn't answering. {Perhaps} she's busy.|Cô ấy không trả lời. Có lẽ cô ấy đang bận.
+release|The band will {release} a new song soon.|Ban nhạc sắp phát hành bài hát mới.
+situation|What would you do in this {situation}?|Trong tình huống này bạn sẽ làm gì?
+website|The museum's {website} has a list of prices.|Trang mạng của bảo tàng có bảng giá.
+continue|The rain will {continue} until tomorrow.|Mưa sẽ tiếp tục đến ngày mai.
+lose|Don't {lose} your keys again!|Đừng làm mất chìa khóa nữa đấy!
+seem|You {seem} a little worried today.|Hôm nay trông bạn có vẻ hơi lo.
+simple|The answer is {simple}: sleep more.|Câu trả lời rất đơn giản: ngủ nhiều hơn.
+simply|It's not a bad book. It's {simply} too long.|Sách không dở. Đơn giản là nó quá dài.
+staff|All the {staff} at this hotel speak English.|Toàn bộ nhân viên khách sạn này nói được tiếng Anh.
+crazy|Swimming in this cold weather? That's {crazy}!|Trời lạnh thế này mà đi bơi? Điên rồ thật!
+daily|A {daily} walk is good for old people.|Đi bộ hằng ngày tốt cho người già.
+die|Plants {die} without water.|Không có nước thì cây chết.
+figure|The sales {figure} for May is very good.|Con số doanh thu của tháng Năm rất tốt.
+modern|The old town has some {modern} buildings now.|Khu phố cổ giờ có vài tòa nhà hiện đại.
+popular|Soccer is the most {popular} sport in Vietnam.|Bóng đá là môn thể thao phổ biến nhất ở Việt Nam.
+safe|Is it {safe} to swim here?|Bơi ở đây có an toàn không?
+voice|He has a deep, warm {voice} on the phone.|Trên điện thoại, giọng nói của anh ấy trầm ấm.
+writing|{Writing} is harder than reading for many students.|Với nhiều học sinh, việc viết khó hơn đọc.
+earth|The {earth} moves around the sun.|Trái đất quay quanh mặt trời.
+success|Hard work is the key to {success}.|Chăm chỉ là chìa khóa của sự thành công.
+base|These classes give students a strong {base} in math.|Các lớp này cho học sinh nền tảng toán vững chắc.
+mark|She got the highest {mark} on the test.|Cô ấy được điểm số cao nhất trong bài kiểm tra.
+missing|One page of this book is {missing}.|Cuốn sách này bị mất một trang.
+pass|We {pass} a big church on the way home.|Trên đường về nhà, mình đi qua một nhà thờ lớn.
+professional|He is a {professional} tennis player.|Anh ấy là tay vợt chuyên nghiệp.
+truth|Are you lying? Tell me the {truth}.|Bạn đang nói dối à? Nói thật cho mình biết đi.
+recent|This is a {recent} photo. We took it yesterday.|Đây là ảnh gần đây. Bọn mình mới chụp hôm qua.
+main course|After the soup, our {main course} was fish.|Sau món súp, món chính của bọn mình là cá.
+married|They got {married} in a small church.|Họ kết hôn ở một nhà thờ nhỏ.
+response|I sent three emails but got no {response}.|Mình gửi ba email mà không nhận được phản hồi nào.
+rock|He sat on a big {rock} by the river.|Anh ấy ngồi trên tảng đá lớn bên sông.
+shall|I {shall} always remember this day.|Mình sẽ luôn nhớ ngày này.
+specific|Can you be more {specific}? Which day?|Bạn nói cụ thể hơn được không? Ngày nào?
+century|One {century} is a hundred years.|Một thế kỷ là một trăm năm.
+create|The new factory will {create} many jobs.|Nhà máy mới sẽ tạo ra nhiều việc làm.
+except|The museum is open every day {except} Monday.|Bảo tàng mở cửa mọi ngày ngoại trừ thứ Hai.
+recently|She {recently} moved to a new apartment.|Gần đây cô ấy chuyển đến một căn hộ mới.
+track|Don't walk on the train {track}!|Đừng đi trên đường ray!
+weight|He lost {weight} because he ran every day.|Anh ấy giảm cân nhờ chạy bộ mỗi ngày.
+addition|This room is a new {addition} to the house.|Phòng này là phần mới xây thêm vào ngôi nhà.
+ahead|Go straight {ahead}, then turn left.|Đi thẳng về phía trước rồi rẽ trái.
+allow|Does your boss {allow} you to work at home?|Sếp có cho phép bạn làm việc ở nhà không?
+association|She works for an {association} of writers.|Cô ấy làm việc cho một hiệp hội nhà văn.
+capital|Hanoi is the {capital} of Vietnam.|Hà Nội là thủ đô của Việt Nam.
+committee|There are seven people on the school {committee}.|Ủy ban của trường có bảy người.
+double|The price is now {double} what it was.|Giá bây giờ gấp đôi trước đây.
+expect|Don't {expect} too much from him.|Đừng mong đợi quá nhiều ở anh ấy.
+gas|We need to stop. The car needs {gas}.|Mình phải dừng lại. Xe cần đổ xăng.
+half-price|Tickets for children are {half-price}: five dollars, not ten.|Vé trẻ em giảm nửa giá: năm đô, không phải mười đô.
+normal|It's {normal} to feel nervous before a test.|Lo lắng trước khi thi là chuyện bình thường.
+population|This town has a {population} of ten thousand.|Thị trấn này có dân số mười nghìn người.
+pressure|He is under a lot of {pressure} at work.|Anh ấy đang chịu nhiều áp lực công việc.
 `;
