@@ -22,3 +22,4 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | 2 | 56 | bag, ice, camp, restaurant, spring, summer, magazine | đúng; camp đoán là campsite, cùng nghĩa nên giữ |
 | 3 | 51 | dollar, palace, temple, meat, bath | đúng; bath đoán là bathtub, cùng nghĩa nên giữ |
 | 4 | 68 | dish, ribbon, tube, shoe | tube bỏ (luôn đoán ra toothpaste), còn lại đúng |
+| 5 | 59 | digital camera, string, kit, market, car park | đúng; car park đoán là parking lot (Anh-Mỹ, cùng nghĩa) nên giữ |
