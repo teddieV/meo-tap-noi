@@ -3159,4 +3159,105 @@ pension|After he stopped working at sixty, he lived on his {pension}.|Nghỉ là
 slight|I have a {slight} headache, but it's nothing serious.|Mình hơi đau đầu, nhưng không có gì nghiêm trọng.|small, little, minor
 sue|She will {sue} the hospital for giving her the wrong medicine.|Cô ấy sẽ kiện bệnh viện vì cho nhầm thuốc.
 virtual reality|Put on these {virtual reality} glasses and walk on the moon!|Đeo kính thực tế ảo này vào rồi đi dạo trên mặt trăng!|VR
+# B2 5
+backup|Always keep a {backup} of your files in another place.|Luôn giữ một bản sao lưu tập tin ở nơi khác.|copy
+evaluation|After the {evaluation}, the teacher told each student their weak points.|Sau khi đánh giá, giáo viên chỉ ra điểm yếu cho từng học sinh.|assessment, test
+holder|The ticket {holder} can enter by the side door.|Người giữ vé có thể vào bằng cửa bên.|owner
+hood|It started raining, so she put up her jacket {hood}.|Trời bắt đầu mưa nên cô ấy kéo mũ áo khoác lên.
+identical|The twins are {identical}. Even their mother mixes them up.|Hai đứa sinh đôi giống hệt nhau. Đến mẹ còn nhầm.|the same
+manufacturer|If the machine breaks, send it back to the {manufacturer}.|Nếu máy hỏng, hãy gửi trả nhà sản xuất.|maker, factory, producer
+skip|Don't {skip} breakfast. You need to eat in the morning.|Đừng bỏ bữa sáng. Buổi sáng cần phải ăn.|miss
+snap|The branch will {snap} if you climb on it.|Bạn trèo lên là cành cây gãy đấy.|break
+veteran|He is a {veteran} of the war and still has old injuries.|Ông ấy là cựu chiến binh, trên người vẫn còn thương tích cũ.|soldier
+wealthy|He comes from a {wealthy} family with houses in three countries.|Anh ấy xuất thân từ gia đình giàu có, có nhà ở ba nước.|rich
+additionally|The job pays well. {Additionally}, you get a free car.|Việc này lương cao. Ngoài ra, bạn còn được cấp xe.|also, in addition
+caring|She's a {caring} nurse who always listens to her patients.|Cô ấy là y tá chu đáo, luôn lắng nghe bệnh nhân.|kind, good
+distinguished|Our guest tonight is a {distinguished} professor with many awards.|Khách mời tối nay là một giáo sư lỗi lạc với nhiều giải thưởng.|famous, respected
+dose|Take one {dose} of this medicine every six hours.|Uống một liều thuốc này sáu tiếng một lần.|spoon
+flesh|The {flesh} of this fruit is sweet, but don't eat the skin.|Thịt quả này ngọt, nhưng đừng ăn vỏ.|inside, meat
+flip|{Flip} the egg over and cook the other side.|Bạn lật trứng lại rồi rán mặt kia.|turn
+implement|The school will {implement} the new rules next month.|Tháng sau nhà trường sẽ thực hiện nội quy mới.|introduce, use
+laser|The doctor used a {laser} to fix my eyes.|~Bác sĩ dùng tia laser để chữa mắt cho mình.
+patch|She sewed a {patch} over the hole in his jeans.|Cô ấy khâu miếng vá lên lỗ thủng trên quần bò của anh ấy.
+precisely|The train left at {precisely} 8:02, not a minute late.|Tàu rời ga chính xác lúc 8 giờ 02, không trễ một phút.|exactly
+privilege|Education was once a {privilege} of the rich.|Việc học từng là đặc quyền của người giàu.|right
+radar|The ship disappeared from the {radar} in the storm.|~Trong cơn bão, con tàu biến mất khỏi màn hình radar.|screen
+striking|She has {striking} green eyes. Everyone notices them.|Cô ấy có đôi mắt xanh lá nổi bật. Ai cũng để ý.|beautiful, stunning
+villa|They rented a {villa} by the sea with its own pool.|~Họ thuê một căn villa bên biển có hồ bơi riêng.|house
+blade|Don't touch the {blade} of the knife. It's sharp.|Đừng chạm vào lưỡi dao. Sắc lắm.|edge
+destiny|He believed it was his {destiny} to become king.|Anh ấy tin rằng làm vua là định mệnh của mình.|fate
+electronics|This shop sells {electronics}, like cameras and phones.|Tiệm này bán đồ điện tử như máy ảnh, điện thoại.
+nerve|The dentist touched a {nerve}, and it really hurt.|Nha sĩ chạm vào dây thần kinh nên đau điếng.
+nightmare|She woke up screaming from a {nightmare} about monsters.|Cô ấy hét lên tỉnh dậy sau cơn ác mộng về quái vật.|dream
+practically|The bus was {practically} empty, with just two passengers.|Xe buýt gần như trống không, chỉ có hai hành khách.|almost, nearly, virtually
+balanced|Eat a {balanced} diet with fruit, vegetables, meat and rice.|Hãy ăn uống cân bằng, đủ trái cây, rau, thịt và cơm.|healthy, good
+ceiling|He's so tall that his head almost touches the {ceiling}.|Anh ấy cao đến mức đầu gần chạm trần nhà.|roof
+cherry|There is a small red {cherry} on top of the cake.|Trên cùng cái bánh có một quả anh đào nhỏ màu đỏ.
+classification|The {classification} of books by subject makes them easy to find.|Việc phân loại sách theo chủ đề giúp dễ tìm.|organization
+costume|He wore a monster {costume} to the Halloween party.|Cậu ấy mặc đồ hóa trang quái vật đi tiệc Halloween.|outfit
+devoted|He is a {devoted} father who never misses a school event.|Anh ấy là người cha tận tụy, không bỏ lỡ sự kiện nào ở trường con.|loving, caring, good
+grain|Rice is the most important {grain} in Asia.|Gạo là loại ngũ cốc quan trọng nhất ở châu Á.|food, crop
+identification|The {identification} of the body took the police three days.|Cảnh sát mất ba ngày để nhận dạng thi thể.
+lap|The cat loves to sleep in my {lap} when I sit down.|Mỗi khi mình ngồi, con mèo thích ngủ trong lòng mình.
+mixture|Pour the {mixture} of eggs, milk and flour into a pan.|Bạn đổ hỗn hợp trứng, sữa và bột vào chảo.|mix
+perception|Drugs can change your {perception} of time and color.|Ma túy có thể làm thay đổi nhận thức của bạn về thời gian và màu sắc.|sense, view, idea
+physician|You should see a {physician} about that pain in your chest.|Bạn nên đi khám bác sĩ vì cơn đau ngực đó.|doctor
+rival|The two companies have been {rivals} for years.|Hai công ty là đối thủ của nhau đã nhiều năm.|enemies, competitors
+spray|Use this {spray} to kill the insects in the kitchen.|Bạn dùng bình xịt này để diệt côn trùng trong bếp.
+verse|Let's sing the first {verse} of the song again.|Mình hát lại khổ đầu của bài nhé.|line, part
+adoption|They could not have a baby, so they chose {adoption}.|Họ không thể có con nên chọn nhận con nuôi.
+anonymous|The letter was {anonymous}, so nobody knows who wrote it.|Lá thư ẩn danh nên không ai biết người viết là ai.
+attendance|{Attendance} is required. You can't miss any classes.|Bắt buộc phải có mặt. Bạn không được nghỉ buổi nào.
+colonial|This house was built in {colonial} times, when the French were here.|Ngôi nhà này xây từ thời thuộc địa, khi người Pháp còn ở đây.
+genre|Which {genre} do you prefer, comedy or horror?|Bạn thích thể loại nào hơn, hài hay kinh dị?|type, kind, sort
+lease|We signed a two-year {lease} on this apartment.|Bọn mình đã ký hợp đồng thuê căn hộ này hai năm.|contract, agreement
+revolutionary|The internet was a {revolutionary} invention that changed everything.|Internet là phát minh mang tính cách mạng, thay đổi mọi thứ.|great, new, important
+scandal|The mayor lost his job after a {scandal} about stolen money.|Thị trưởng mất chức sau vụ bê bối về tiền bị đánh cắp.|story
+surveillance|The building is under 24-hour camera {surveillance}.|Tòa nhà được camera giám sát 24 giờ.|security
+testimony|The judge listened to the {testimony} of three witnesses.|Thẩm phán nghe lời khai của ba nhân chứng.|evidence, statements
+trophy|The captain lifted the golden {trophy} after the final.|Sau trận chung kết, đội trưởng nâng cao chiếc cúp vàng.|cup
+ash|After the fire, the house was just a pile of {ash}.|Sau vụ cháy, ngôi nhà chỉ còn là đống tro.|dust
+embrace|They {embrace} every time they meet at the airport.|Lần nào gặp nhau ở sân bay họ cũng ôm nhau.|hug, kiss
+exhibit|The museum will {exhibit} her paintings for two months.|Bảo tàng sẽ trưng bày tranh của cô ấy trong hai tháng.|show, display
+icon|Click on the printer {icon} to print the page.|Bấm vào biểu tượng máy in để in trang này.|symbol, picture
+marathon|She ran a {marathon} in under four hours.|~Cô ấy chạy marathon chưa đến bốn tiếng.|race
+parade|Soldiers marched through the streets in the national day {parade}.|Binh lính đi qua các con phố trong cuộc diễu hành ngày quốc khánh.
+preliminary|These are only {preliminary} results. The final report comes in May.|Đây mới là kết quả sơ bộ. Báo cáo cuối cùng có vào tháng Năm.|early, first
+rocky|It's a {rocky} beach, so wear shoes when you walk there.|Bãi biển nhiều đá, nên bạn mang giày khi đi nhé.
+strictly|Children under eighteen are {strictly} not allowed in this bar.|Quán bar này nghiêm cấm trẻ dưới mười tám tuổi.|absolutely
+yield|These trees {yield} a lot of fruit every summer.|Hè nào những cây này cũng cho rất nhiều quả.|give, produce
+barrier|Language can be a {barrier} when you live in a foreign country.|Khi sống ở nước ngoài, ngôn ngữ có thể là rào cản.|problem, difficulty
+medication|He takes {medication} for his heart every day.|Ngày nào ông ấy cũng uống thuốc tim.|medicine, pills
+stake|She owns a thirty percent {stake} in the company.|Cô ấy nắm ba mươi phần trăm cổ phần công ty.|share
+swift|Thank you for your {swift} reply. I didn't expect it today.|Cảm ơn bạn đã trả lời nhanh chóng. Mình không nghĩ là có ngay hôm nay.|quick, fast, rapid
+torture|The soldiers {tortured} him, but he told them nothing.|Bọn lính tra tấn anh ấy, nhưng anh ấy không khai gì.|hurt
+addiction|His {addiction} to drugs cost him his family.|Chứng nghiện ma túy khiến anh ấy mất cả gia đình.
+beam|A {beam} of light came through the hole in the roof.|Một tia sáng chiếu qua lỗ thủng trên mái nhà.|ray, line
+corrupt|The {corrupt} police officer took money from thieves.|Viên cảnh sát tham nhũng nhận tiền của bọn trộm.|bad
+justify|How can you {justify} spending so much on one shirt?|Sao bạn có thể biện minh cho việc tiêu nhiều tiền thế vào một cái áo?|explain, defend
+migration|The {migration} of birds to the south begins in autumn.|Mùa thu là lúc chim bắt đầu di cư về phương nam.|movement
+missile|The army fired a {missile} at the enemy ship.|Quân đội bắn một quả tên lửa vào tàu địch.|rocket
+motivated|She is highly {motivated}. She studies four hours every night.|Cô ấy rất có động lực. Tối nào cô ấy cũng học bốn tiếng.
+pearl|He found a white {pearl} inside the shell.|Anh ấy tìm thấy một viên ngọc trai trắng trong vỏ sò.
+peer|Teenagers want to be like their {peers}.|Tuổi teen muốn giống bạn bè đồng lứa.|friends, classmates
+provision|The city is responsible for the {provision} of clean water.|Thành phố chịu trách nhiệm cung cấp nước sạch.|supply
+tattoo|He has a {tattoo} of a snake on his arm.|Anh ấy có hình xăm con rắn trên cánh tay.|picture
+availability|Check the {availability} of rooms before you book your flight.|Bạn xem còn phòng trống không rồi hãy đặt vé máy bay.
+consciousness|She hit her head and lost {consciousness} for a minute.|Cô ấy bị đập đầu và mất ý thức một phút.
+consultant|They paid a {consultant} to tell them how to save money.|Họ thuê một nhà tư vấn chỉ cách tiết kiệm tiền.|expert, specialist
+corresponding|Match each word with the {corresponding} picture.|Ghép mỗi từ với bức tranh tương ứng.|right, correct
+courtesy|It is common {courtesy} to say "please" and "thank you".|Nói "làm ơn" và "cảm ơn" là phép lịch sự thông thường.|politeness
+demanding|Nursing is a {demanding} job, with long hours and little sleep.|Y tá là nghề vất vả, làm nhiều giờ mà ngủ ít.|hard, tough, difficult
+eagle|The {eagle} is a big bird that catches fish and rabbits.|Đại bàng là loài chim lớn chuyên bắt cá và thỏ.
+embassy|The French {embassy} in Hanoi can help you travel to Paris.|Đại sứ quán Pháp ở Hà Nội có thể giúp bạn làm thủ tục sang Paris.
+flexible|My hours are {flexible}. I can start at eight or ten.|Giờ làm của mình linh hoạt. Bắt đầu lúc tám hay mười giờ đều được.|free
+helicopter|The {helicopter} landed on the roof of the hospital.|Chiếc trực thăng đáp xuống nóc bệnh viện.|plane
+infected|The cut on his hand became {infected}, red and painful.|Vết cắt trên tay anh ấy bị nhiễm trùng, đỏ và đau.
+keen|She is {keen} on tennis and plays every weekend.|Cô ấy rất mê quần vợt, cuối tuần nào cũng chơi.
+prospect|He is excited about the {prospect} of working in Japan.|Anh ấy háo hức trước triển vọng sang Nhật làm việc.|idea, possibility, chance
+retreat|The army had to {retreat} because the enemy was too strong.|Đội quân phải rút lui vì quân địch quá mạnh.|go back, run
+skilled|It takes a {skilled} worker to make this chair by hand.|Phải là thợ lành nghề mới làm tay được cái ghế này.|experienced, trained, good
+deer|A beautiful {deer} ran out of the forest and across the road.|Một con hươu xinh đẹp chạy từ rừng ra, băng qua đường.
+excessive|{Excessive} drinking is bad for your heart.|Uống rượu quá mức có hại cho tim.|heavy, too much
+journalism|She studied {journalism} and now writes for a newspaper.|Cô ấy học ngành báo chí, giờ viết cho một tờ báo.
 `;
