@@ -107,3 +107,8 @@ Chưa sửa, cần bạn quyết:
 - Số cần ôn từng lệch ở ba chỗ, đều có test: từ gộp “hurt” trả lời sai thì bị đếm lại dưới khóa kia (giờ câu trả lời ghi vào cả hai thẻ, không sửa dữ liệu cũ); khóa không còn trong danh sách vẫn bị đếm; trang chính để mở qua đêm không đếm lại.
 - Tên nhóm ở A1: Nền tảng 1–7, Hay dùng 1–5, Bộ 1 trở đi. Khóa của bộ và của từ giữ nguyên.
 - Câu ví dụ nằm ở `js/cau-vi-du.js`. Bản 43 có 50 câu A1 đầu tiên, đã duyệt giọng văn.
+
+## Câu ví dụ A1 và A2 (chờ duyệt, bản 44, chưa merge)
+- 856 câu A1 và 1.057 câu A2, trong đó 4 câu A1 và 11 câu A2 viết thay câu dùng lại vì có chữ khó hơn bậc. Bảng đủ câu, câu chưa chắc ở đầu: `thiet-ke/cau-vi-du-A1-A2.md`.
+- Bản dịch không để nguyên chữ tiếng Anh đang hỏi, vì sẽ lộ đáp án.
+- Năm thẻ B1, B2 còn dùng lại câu có chữ khó hơn bậc: afford (laptop), connect (Wi-Fi), reliable (motorbike), welfare (state), global warming (melting). Đề xuất: để tới lúc viết câu cho B1.
