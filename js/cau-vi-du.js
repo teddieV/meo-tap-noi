@@ -1726,4 +1726,105 @@ pill|Take one {pill} after breakfast.|Uống một viên thuốc sau bữa sáng
 semester|The first {semester} ends in January.|Học kỳ một kết thúc vào tháng Một.
 convenience|Many people shop online for {convenience}.|Nhiều người mua sắm qua mạng vì sự tiện lợi.
 disappointing|The movie was {disappointing}. We left early.|Bộ phim gây thất vọng. Bọn mình về sớm.
+# A2 9
+fridge|Put the milk back in the {fridge}.|Bạn cất sữa lại vào tủ lạnh đi.
+mineral water|He ordered a bottle of {mineral water}.|Anh ấy gọi một chai nước khoáng.
+creativity|A good writer needs a lot of {creativity}.|Nhà văn giỏi cần nhiều óc sáng tạo.
+grocery store|He bought rice and eggs at the {grocery store}.|Anh ấy mua gạo và trứng ở cửa hàng tạp hóa.
+relaxed|After the holiday, he looks {relaxed}.|Sau kỳ nghỉ, trông anh ấy thư giãn hẳn.
+visitor|Each {visitor} to the museum gets a map.|Mỗi khách tham quan bảo tàng được một tấm bản đồ.
+camping|They go {camping} and sleep in the forest.|Họ đi cắm trại và ngủ trong rừng.
+chin|She has a small cut on her {chin}.|Cô ấy có một vết đứt nhỏ ở cằm.
+clerk|The office {clerk} typed the letter for him.|Nhân viên văn phòng đánh máy lá thư cho ông ấy.
+flour|You need {flour}, eggs, and milk to make cakes.|Làm bánh ngọt cần bột mì, trứng và sữa.
+slice|Would you like a {slice} of cake?|Bạn ăn một lát bánh ngọt không?
+dancer|The {dancer} moves her body to the music.|Vũ công chuyển động theo nhạc.
+pal|He is my old {pal} from school.|Cậu ấy là bạn thân của mình từ hồi đi học.
+sailing|{Sailing} is hard when there's no wind.|Môn chèo thuyền buồm rất khó khi không có gió.
+uncertain|The future of the company is {uncertain}.|Tương lai của công ty không chắc chắn.
+weigh|How much does this bag {weigh}?|Cái túi này nặng bao nhiêu?
+organize|She will {organize} the school party.|Cô ấy sẽ tổ chức buổi tiệc của trường.
+pity|You can't come? What a {pity}!|Bạn không đến được à? Tiếc quá!
+satisfy|It's hard to {satisfy} every customer.|Làm hài lòng mọi khách hàng rất khó.
+admire|I {admire} my mother because she is so strong.|Mình ngưỡng mộ mẹ vì mẹ rất mạnh mẽ.
+ankle|He hurt his {ankle} and can't walk.|Anh ấy đau mắt cá chân nên không đi được.
+fortunately|{Fortunately}, no one was hurt in the accident.|May mắn thay, không ai bị thương trong vụ tai nạn.
+harmful|Smoking is {harmful} to your health.|Hút thuốc có hại cho sức khỏe.
+robbery|There was a bank {robbery} yesterday.|Hôm qua có một vụ cướp ngân hàng.
+steak|He ordered a {steak} with potatoes.|Anh ấy gọi món bít tết kèm khoai tây.
+cheek|She kissed the baby on the {cheek}.|Cô ấy hôn lên má em bé.
+curry|This chicken {curry} is too hot for me.|Với mình thì món cà ri gà này cay quá.
+prediction|Her {prediction} came true. It rained all day.|Lời dự đoán của cô ấy thành sự thật. Trời mưa cả ngày.
+theirs|Our car is red. {Theirs} is blue.|Xe của bọn mình màu đỏ. Xe của họ màu xanh.
+toast|He has {toast} with butter for breakfast.|Bữa sáng anh ấy ăn bánh mì nướng với bơ.
+brake|The back {brake} on my bike is broken.|Cái phanh sau xe đạp của mình bị hỏng.
+businessman|The {businessman} owns three companies.|Doanh nhân này sở hữu ba công ty.
+cab|It's late. Let's take a {cab} home.|Muộn rồi. Mình bắt taxi về nhà đi.
+elevator|Take the {elevator} to the top floor.|Bạn đi thang máy lên tầng trên cùng nhé.
+hike|The {hike} up the mountain took six hours.|Chuyến đi bộ đường dài lên núi mất sáu tiếng.
+chess|Do you want to play {chess} or cards?|Bạn muốn chơi cờ vua hay chơi bài?
+consist|All our meals {consist} of rice and vegetables.|Bữa nào của bọn mình cũng gồm có cơm và rau.
+oppose|Many people {oppose} the new law.|Nhiều người phản đối luật mới.
+clown|The {clown} has a big red nose.|Chú hề có cái mũi đỏ to tướng.
+impress|He wore a suit to {impress} her parents.|Anh ấy mặc bộ com-lê để gây ấn tượng với bố mẹ cô ấy.
+painter|This {painter} sells his pictures on the street.|Họa sĩ này bán tranh trên phố.
+printer|The {printer} is out of paper.|Máy in hết giấy rồi.
+reunion|We have a family {reunion} every summer.|Hè nào nhà mình cũng có buổi đoàn tụ.
+countryside|She enjoys the quiet life in the {countryside}.|Cô ấy thích cuộc sống yên tĩnh ở vùng nông thôn.
+garlic|This bread smells of butter and {garlic}.|Bánh mì này có mùi bơ và tỏi.
+leisure|People need both work and {leisure}.|Con người cần cả công việc lẫn thời gian rảnh.
+lend|Can you {lend} me your umbrella?|Bạn cho mình mượn ô được không?
+luckily|It rained, but {luckily} I had an umbrella.|Trời mưa, nhưng may mắn thay mình có ô.
+pasta|Italian people love {pasta} with tomato sauce.|Người Ý mê mì với sốt cà chua.
+polite|It's {polite} to say "please" and "thank you".|Nói "làm ơn" và "cảm ơn" là lịch sự.
+underwater|He can stay {underwater} for two minutes.|Anh ấy ở dưới nước được hai phút.
+ambition|His {ambition} is to become a famous actor.|Tham vọng của anh ấy là trở thành diễn viên nổi tiếng.
+bake|She will {bake} a cake for his birthday.|Cô ấy sẽ nướng bánh mừng sinh nhật anh ấy.
+wool|This sweater is made of {wool}.|Cái áo này làm bằng len.
+balloon|The red {balloon} flew up into the sky.|Quả bóng bay đỏ bay lên trời.
+champagne|They drank {champagne} at their wedding.|Họ uống rượu sâm panh trong đám cưới.
+cleaner|The {cleaner} washes the office floors at night.|Buổi tối, người dọn dẹp lau sàn văn phòng.
+fog|We can't see the road in this thick {fog}.|Sương mù dày thế này, bọn mình không thấy đường.
+bury|Dogs often {bury} bones in the garden.|Chó hay chôn xương trong vườn.
+mosque|People take off their shoes in the {mosque}.|Trong nhà thờ Hồi giáo, mọi người cởi giày ra.
+onion|Cutting an {onion} always makes me cry.|Cứ cắt củ hành tây là mình chảy nước mắt.
+spoon|You eat soup with a {spoon}.|Ăn súp thì dùng thìa.
+thief|A {thief} took my bike last night.|Đêm qua một tên trộm đã lấy mất xe đạp của mình.
+hiking|Wear good shoes when you go {hiking}.|Khi đi bộ đường dài, bạn nên mang giày tốt.
+swallow|Take the pill with water and {swallow} it.|Bạn uống viên thuốc với nước rồi nuốt.
+breeze|A cool {breeze} is blowing from the sea.|Một làn gió nhẹ mát rượi thổi vào từ biển.
+dentist|The {dentist} looked at my teeth.|Nha sĩ khám răng cho mình.
+endangered|Tigers are {endangered}. Only a few thousand are left.|Loài hổ có nguy cơ tuyệt chủng. Chỉ còn vài nghìn con.
+envelope|Put the letter in the {envelope}.|Bạn bỏ thư vào phong bì đi.
+lively|The night market is noisy and {lively}.|Chợ đêm ồn ào và sôi động.
+sunlight|Plants need water and {sunlight}.|Cây cần nước và ánh sáng mặt trời.
+wheelchair|She can't walk, so she uses a {wheelchair}.|Cô ấy không đi được nên dùng xe lăn.
+composer|Mozart was a famous {composer}.|Mozart là một nhà soạn nhạc nổi tiếng.
+grandson|Grandma teaches her {grandson} to cook.|Bà dạy cháu trai nấu ăn.
+daylight|Drive in {daylight}, not at night.|Nên lái xe khi còn ánh sáng ban ngày, đừng đi đêm.
+envy|He looked at my new car with {envy}.|Anh ấy nhìn chiếc xe mới của mình đầy ghen tị.
+skating|The lake is ice now. Let's go {skating}!|Hồ đóng băng rồi. Mình đi trượt băng đi!
+skiing|They go {skiing} in the mountains every winter.|Mùa đông nào họ cũng lên núi trượt tuyết.
+spill|Be careful! Don't {spill} your coffee.|Cẩn thận! Đừng làm đổ cà phê.
+dessert|We had ice cream for {dessert}.|Bọn mình ăn kem làm món tráng miệng.
+superstar|One song made her a {superstar}.|Một bài hát đã biến cô ấy thành siêu sao.
+quiz|The teacher gave us a short {quiz} today.|Hôm nay cô giáo cho bọn mình làm bài kiểm tra ngắn.
+vocabulary|Reading helps you build your {vocabulary}.|Đọc sách giúp bạn tăng vốn từ vựng.
+barber|The {barber} cut his hair very short.|Thợ cắt tóc cắt cho anh ấy rất ngắn.
+colorful|The garden is {colorful} in spring.|Mùa xuân khu vườn có nhiều màu sắc.
+psychologist|She talks to a {psychologist} about her problems.|Cô ấy kể các vấn đề của mình với nhà tâm lý học.
+sausage|He put a {sausage} in the bread.|Anh ấy kẹp một cây xúc xích vào bánh mì.
+unpleasant|There's an {unpleasant} smell in the bathroom.|Trong phòng tắm có mùi khó chịu.
+loudly|He was talking {loudly} on the phone.|Anh ấy nói điện thoại ồn ào.
+playground|The children are at the {playground} after school.|Sau giờ học, bọn trẻ ở sân chơi.
+drawer|The socks are in the top {drawer}.|Tất ở ngăn kéo trên cùng.
+sweater|It's cold. Put on your {sweater}.|Trời lạnh. Bạn mặc áo len vào đi.
+dinosaur|This {dinosaur} lived 70 million years ago.|Con khủng long này sống cách đây 70 triệu năm.
+jelly|Kids love orange {jelly} because it moves.|Trẻ con mê thạch cam vì nó rung rinh.
+softly|She sang {softly} to the baby.|Cô ấy hát nhẹ nhàng cho em bé nghe.
+symphony|They played a {symphony} by Mozart last night.|Tối qua họ chơi một bản giao hưởng của Mozart.
+textbook|Open your {textbook} to page ten.|Các em mở sách giáo khoa trang mười.
+gram|A {gram} is a very small weight.|Một gam là khối lượng rất nhỏ.
+insect|A fly is an {insect} with six legs.|Ruồi là côn trùng có sáu chân.
+greedy|Don't be {greedy}. Leave some cake for others.|Đừng tham lam. Để phần bánh cho người khác nữa.
 `;
