@@ -2755,4 +2755,105 @@ advertise|They {advertise} their new car on TV.|Họ quảng cáo xe mới trên
 afford|The house is too expensive. We can't {afford} it.|Ngôi nhà đắt quá. Bọn mình không đủ tiền mua.|buy
 connect|A new bridge will {connect} the two sides of the river.|Cây cầu mới sẽ nối hai bờ sông.|join, link
 reliable|She is very {reliable}. She always does what she says.|Cô ấy rất đáng tin. Đã nói là làm.
+# B2 1
+found|They {found} the lost child in the park this morning.|Sáng nay họ đã tìm thấy đứa trẻ bị lạc trong công viên.
+god|In this old story, the {god} of the sea is angry.|Trong câu chuyện cổ này, vị thần biển nổi giận.
+so-called|His {so-called} friends left him when he had no money.|Những người tự xưng là bạn đã bỏ anh ấy khi anh ấy hết tiền.
+united|The family stayed {united} and helped each other after the fire.|Sau vụ cháy, cả nhà đoàn kết và giúp đỡ lẫn nhau.|together
+means|For many people here, a bike is the only {means} of transport.|Với nhiều người ở đây, xe đạp là phương tiện đi lại duy nhất.|form
+known|She is {known} for her beautiful voice.|Cô ấy được biết đến nhờ giọng hát đẹp.|famous
+data|The scientists collected {data} on rain over ten years.|Các nhà khoa học thu thập dữ liệu về lượng mưa suốt mười năm.|information
+media|The {media} followed the actor everywhere: newspapers, TV, websites.|Truyền thông theo chân nam diễn viên khắp nơi: báo, tivi, trang web.|press
+energy|Turn off the lights to save {energy}.|Tắt đèn đi để tiết kiệm năng lượng.|electricity, power
+project|Our science {project} is about water and plants.|Dự án khoa học của bọn mình nói về nước và cây cối.
+health care|In this country, {health care} is free, even for operations.|Ở nước này, chăm sóc sức khỏe miễn phí, kể cả phẫu thuật.
+sound|My uncle gave me some {sound} advice about buying a house.|Chú mình cho vài lời khuyên hợp lý về chuyện mua nhà.|good, useful
+federal|This is a {federal} law, not just a law for one city.|Đây là luật liên bang, không phải luật riêng của một thành phố.|national
+long-term|Learning English is a {long-term} goal. It takes years.|Học tiếng Anh là mục tiêu dài hạn. Phải mất nhiều năm.
+lower|Please {lower} your voice. The baby is asleep.|Bạn nói nhỏ lại nhé. Em bé đang ngủ.
+hell|Some people believe that bad people go to {hell}.|Có người tin rằng kẻ xấu sẽ xuống địa ngục.
+related|These two languages are closely {related}.|Hai ngôn ngữ này có liên quan mật thiết với nhau.|connected, linked
+version|The film {version} is not as good as the book.|Phiên bản phim không hay bằng sách.
+well-paid|It's a {well-paid} job, over 5,000 dollars a month.|Đó là công việc lương cao, hơn 5.000 đô một tháng.
+first language|Her {first language} is Vietnamese, but she speaks English at work.|Tiếng mẹ đẻ của cô ấy là tiếng Việt, nhưng đi làm thì nói tiếng Anh.|native language, mother tongue
+son-in-law|Her daughter's husband is a kind man. She loves her {son-in-law}.|Chồng của con gái bà rất tử tế. Bà quý con rể lắm.
+father-in-law|His wife's father cooks well. He often eats at his {father-in-law's} house.|Bố vợ anh ấy nấu ăn giỏi. Anh ấy hay sang nhà ông ăn cơm.
+mine|The men work deep under the ground in a coal {mine}.|Những người thợ làm việc sâu dưới lòng đất trong mỏ than.
+minister|The {minister} of education spoke about schools on TV.|Bộ trưởng giáo dục nói về trường học trên tivi.|secretary
+mother-in-law|My husband's mother lives with us. My {mother-in-law} helps with the baby.|Mẹ chồng mình sống cùng bọn mình. Bà phụ trông em bé.
+point of view|Try to see the problem from her {point of view}.|Hãy thử nhìn vấn đề từ quan điểm của cô ấy.|perspective, viewpoint, side
+moving|The film was so {moving} that everyone cried.|Phim cảm động đến mức ai cũng khóc.|emotional, touching
+conference|Doctors from forty countries attended the medical {conference}.|Bác sĩ từ bốn mươi nước đến dự hội nghị y khoa.|meeting
+western|He prefers {western} food, like burgers, to Vietnamese food.|Anh ấy thích đồ ăn phương Tây như burger hơn đồ ăn Việt.
+campaign|The city started a {campaign} to stop people smoking.|Thành phố mở chiến dịch vận động mọi người bỏ thuốc lá.
+content|He is {content} with his simple life and wants nothing more.|Anh ấy hài lòng với cuộc sống giản dị, không mong gì hơn.|happy, satisfied, pleased
+particular|Is there any {particular} dish you want to try?|Có món cụ thể nào bạn muốn thử không?|special, specific
+hard drive|My computer is slow because the {hard drive} is full.|Máy tính của mình chậm vì ổ cứng đầy.|disk
+short-term|This is only a {short-term} solution. It won't last.|Đây chỉ là giải pháp ngắn hạn. Không bền đâu.|temporary
+expected|The {expected} arrival time is six, but trains are often late.|Giờ đến dự kiến là sáu giờ, nhưng tàu hay trễ lắm.|estimated
+brother-in-law|My sister's husband is a teacher. My {brother-in-law} is very patient.|Chồng của chị mình là giáo viên. Anh rể mình rất kiên nhẫn.
+growing|A {growing} number of people work from home.|Ngày càng có nhiều người làm việc ở nhà.|increasing
+last-minute|He made a {last-minute} change just before the meeting began.|Anh ấy sửa vào phút chót, ngay trước khi cuộc họp bắt đầu.
+master|He is a {master} of Japanese cooking after forty years of practice.|Sau bốn mươi năm rèn luyện, ông ấy là bậc thầy món Nhật.
+stock|Sorry, that size is out of {stock}. More will come on Friday.|Rất tiếc, cỡ đó hết hàng rồi. Thứ Sáu mới có thêm.
+daughter-in-law|Their son's wife is a nurse. They're proud of their {daughter-in-law}.|Vợ của con trai họ là y tá. Họ rất tự hào về con dâu.
+fighting|The {fighting} between the two armies has stopped for now.|Cuộc giao tranh giữa hai đội quân đã tạm ngừng.|war
+learning|Games can make {learning} more fun for children.|Trò chơi có thể khiến việc học vui hơn với trẻ em.|education
+multiple|She has {multiple} jobs: teacher, writer and driver.|Cô ấy làm nhiều nghề: giáo viên, nhà văn, tài xế.|many, several, various
+commission|The seller gets a {commission} of five percent on every car.|Người bán được hưởng hoa hồng năm phần trăm trên mỗi chiếc xe.
+grand|The king lived in a {grand} palace with golden doors.|Nhà vua sống trong cung điện hoành tráng có cửa bằng vàng.|big, large, huge, great
+literally|Your house is {literally} next door. I can see your bed!|Nhà bạn ở sát vách theo đúng nghĩa đen. Mình thấy cả giường bạn!|really
+overall|The food was a bit cold, but my {overall} impression was good.|Đồ ăn hơi nguội, nhưng ấn tượng tổng thể của mình là tốt.|general
+planning|A big wedding needs months of {planning}.|Một đám cưới lớn cần nhiều tháng lên kế hoạch.|preparation
+primary|The {primary} cause of the accident was speed.|Nguyên nhân chính của vụ tai nạn là chạy quá tốc độ.|main, chief, principal
+environment|Plastic bags are bad for the {environment}.|Túi ni-lông có hại cho môi trường.|earth
+executive|She has an {executive} position and runs three departments.|Cô ấy giữ vị trí điều hành, quản lý ba phòng ban.
+trial|The {trial} lasted two weeks before the judge made a decision.|Phiên tòa kéo dài hai tuần trước khi thẩm phán ra quyết định.
+division|She works in the sales {division} of a large company.|Cô ấy làm ở bộ phận kinh doanh của một công ty lớn.|department
+actual|He looks thirty, but his {actual} age is forty-five.|Trông anh ấy ba mươi, nhưng tuổi thật là bốn mươi lăm.|real, true
+prior|No {prior} experience is needed for this job. We'll teach you.|Việc này không cần kinh nghiệm trước đó. Chúng tôi sẽ đào tạo bạn.|previous, past
+species|This {species} of bird lives only on one small island.|Loài chim này chỉ sống trên một hòn đảo nhỏ.|kind, type
+investment|Buying that land was a good {investment}. Its price has doubled.|Mua mảnh đất đó là khoản đầu tư tốt. Giá đã tăng gấp đôi.
+previously|She {previously} worked in a bank, but now she teaches.|Trước đây cô ấy làm ở ngân hàng, giờ thì đi dạy.|once
+sister-in-law|My brother got married last year. His wife, my {sister-in-law}, is lovely.|Anh mình cưới vợ năm ngoái. Chị dâu mình dễ thương lắm.
+estate|The rich family owns a large {estate} with farms and forests.|Gia đình giàu có đó sở hữu khu đất rộng có cả nông trại và rừng.|property
+faith|I have complete {faith} in you. I know you can do it.|Mình hoàn toàn tin ở bạn. Mình biết bạn làm được.|confidence, trust
+profile|She put a new photo on her online {profile}.|Cô ấy đăng ảnh mới lên trang cá nhân trên mạng.|page
+understanding|My boss was very {understanding} when my son was ill.|Sếp mình rất thông cảm khi con trai mình ốm.|kind
+prime|Fresh fish is the {prime} reason people come to this restaurant.|Cá tươi là lý do hàng đầu khiến người ta đến quán này.|main, primary, chief, top
+long-distance|She made a {long-distance} call to her family in America.|Cô ấy gọi điện đường dài cho gia đình ở Mỹ.
+cast|The film has a great {cast}, with three famous actors.|Phim có dàn diễn viên tuyệt vời, với ba ngôi sao nổi tiếng.
+marketing|The {marketing} team is making ads for the new drink.|Nhóm tiếp thị đang làm quảng cáo cho loại nước uống mới.|advertising
+shooting|Two people were killed in a {shooting} at the bar.|Hai người thiệt mạng trong vụ nổ súng ở quán rượu.
+stock market|He lost all his money when the {stock market} crashed.|Anh ấy trắng tay khi thị trường chứng khoán lao dốc.
+tough|It was a {tough} decision, but we had to close the shop.|Đó là quyết định khó khăn, nhưng bọn mình phải đóng cửa tiệm.|hard, difficult
+stick|The dog ran after the {stick} and brought it back.|Con chó chạy theo cái que rồi tha về.
+billion|There are about eight {billion} people in the world.|Trên thế giới có khoảng tám tỷ người.
+existing|We don't need a new road. Let's fix the {existing} one.|Mình không cần đường mới. Sửa con đường hiện có đi.|old, current, present
+real estate|He sells houses and land. He works in {real estate}.|Anh ấy bán nhà đất. Anh ấy làm trong ngành bất động sản.|property
+technical|The show stopped because of a {technical} problem with the sound.|Buổi diễn phải dừng vì trục trặc kỹ thuật ở phần âm thanh.
+evil|In the story, an {evil} queen tries to kill the princess.|Trong truyện, hoàng hậu độc ác tìm cách giết công chúa.|cruel, wicked
+parliament|{Parliament} will vote on the new law tomorrow.|Ngày mai quốc hội sẽ bỏ phiếu về luật mới.|congress
+reference|The library keeps {reference} books, like dictionaries, on this shelf.|Thư viện để sách tham khảo như từ điển ở kệ này.
+core|Being honest is one of our {core} values.|Trung thực là một trong những giá trị cốt lõi của chúng tôi.|basic, main, key
+reaction|What was her {reaction} when you told her the news?|Cô ấy phản ứng thế nào khi bạn báo tin?|response, answer
+initial|My {initial} plan was to stay two days, but I stayed ten.|Kế hoạch ban đầu của mình là ở hai ngày, vậy mà ở tới mười.|first, original
+willing|Are you {willing} to work on weekends?|Bạn có sẵn lòng làm việc cuối tuần không?|ready, prepared, happy
+proposed|People are protesting against the {proposed} airport near their village.|Người dân phản đối sân bay được đề xuất xây gần làng họ.|planned
+purchase|You can {purchase} tickets online or at the station.|Bạn có thể mua vé trên mạng hoặc tại nhà ga.|buy, get
+crew|The ship's {crew} worked all night during the storm.|Thủy thủ đoàn làm việc suốt đêm trong cơn bão.|team
+fixed|The price is {fixed}. We can't change it.|Giá này cố định. Chúng tôi không đổi được.|set
+domestic|This airport is for {domestic} flights only, such as Hanoi to Hue.|Sân bay này chỉ có chuyến bay trong nước, như Hà Nội đi Huế.|local
+originally|This hotel was {originally} a school.|Khách sạn này ban đầu là một trường học.|once, first
+user|Each {user} of this website needs a different name.|Mỗi người dùng trang web này cần một tên khác nhau.|person, visitor
+factor|Price is an important {factor} when people choose a phone.|Giá là yếu tố quan trọng khi người ta chọn điện thoại.|thing
+route|This is the shortest {route} to the airport.|Đây là tuyến đường ngắn nhất ra sân bay.|way, road
+squad|The coach chose twenty players for the {squad}.|Huấn luyện viên chọn hai mươi cầu thủ vào đội.|team
+abuse|The police took the child away because of {abuse} at home.|Cảnh sát đưa đứa trẻ đi vì bị ngược đãi ở nhà.
+candidate|Which {candidate} will you vote for in the election?|Bạn sẽ bỏ phiếu cho ứng viên nào trong cuộc bầu cử?|person
+developing|Many {developing} countries need better roads and schools.|Nhiều nước đang phát triển cần đường sá và trường học tốt hơn.
+fox|The {fox} got into the garden and killed three chickens.|Con cáo lẻn vào vườn, giết mất ba con gà.
+grown-up|They have two {grown-up} children who live in London.|Họ có hai người con đã trưởng thành sống ở London.|adult
+liberal|Her parents are quite {liberal} and let her make her own choices.|Bố mẹ cô ấy khá cởi mở, để cô ấy tự lựa chọn.|open
+payment|The first {payment} is due at the beginning of May.|Khoản thanh toán đầu tiên đến hạn vào đầu tháng Năm.
 `;
