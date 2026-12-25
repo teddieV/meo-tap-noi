@@ -25,9 +25,7 @@ Cả hai thẻ đều là "nhựa cây". Câu tả khác nhau (đặc như mật
 | spontaneous | tự phát, ngẫu hứng | It was a **spontaneous** decision. We packed and left within an hour. | Đó là quyết định ngẫu hứng. Bọn mình xếp đồ rồi đi trong vòng một tiếng. |
 | vitality | sức sống | At eighty, she is still full of energy and **vitality**. | Ở tuổi tám mươi, bà vẫn tràn đầy năng lượng và sức sống. |
 
-### Nghĩa trên thẻ mình cũng đang hỏi bạn
-
-Bốn từ này nằm trong phần rà nghĩa C1.
+### Từng chưa chắc về nghĩa trên thẻ, đã duyệt
 
 | từ | nghĩa | câu | dịch |
 |---|---|---|---|

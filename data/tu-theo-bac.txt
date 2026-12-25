@@ -3002,7 +3002,7 @@ B2	investment	ɪnˈvestmənt	n	sự đầu tư
 B2	previously	ˈpriviəsli	r	trước đây
 B2	sister-in-law	ˈsɪstər ɪn lɔ	n	chị dâu, em dâu; chị chồng, chị vợ
 B2	budget	ˈbʌdʒɪt	a	ngân sách; giá rẻ
-B2	estate	ɪˈsteɪt	n	bất động sản; tài sản	real estate: bất động sản
+B2	estate	ɪˈsteɪt	n	khu đất rộng; tài sản, di sản	real estate: bất động sản
 B2	faith	feɪθ	n	niềm tin
 B2	profile	ˈproʊfaɪl	n	hồ sơ, trang cá nhân
 B2	understanding	əndərˈstændɪŋ	a	thông cảm, biết điều

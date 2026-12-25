@@ -10,7 +10,6 @@ Nếu bạn muốn khớp hẳn thì nên sửa nghĩa trên thẻ, không phả
 
 | từ | nghĩa | câu | dịch |
 |---|---|---|---|
-| estate | bất động sản; tài sản | The rich family owns a large **estate** with farms and forests. | Gia đình giàu có đó sở hữu khu đất rộng có cả nông trại và rừng. |
 | dated | lỗi thời | The kitchen looks **dated**. Nobody uses orange walls now. | Căn bếp trông lỗi thời. Giờ chẳng ai sơn tường cam nữa. |
 | junk food | đồ ăn vặt không lành mạnh | Burgers are **junk food**. Don't eat them every day. | Burger là đồ ăn vặt không lành mạnh. Đừng ăn mỗi ngày. |
 | utility | dịch vụ tiện ích (điện, nước) | Electricity and water are **utilities** that every home needs. | Điện và nước là những dịch vụ tiện ích nhà nào cũng cần. |
@@ -131,7 +130,7 @@ App giấu bản dịch tới lúc bạn trả lời xong.
 | investment | sự đầu tư | Buying that land was a good **investment**. Its price has doubled. | Mua mảnh đất đó là khoản đầu tư tốt. Giá đã tăng gấp đôi. |
 | previously | trước đây | She **previously** worked in a bank, but now she teaches. | Trước đây cô ấy làm ở ngân hàng, giờ thì đi dạy. |
 | sister-in-law | chị dâu, em dâu; chị chồng, chị vợ | My brother got married last year. His wife, my **sister-in-law**, is lovely. | Anh mình cưới vợ năm ngoái. Chị dâu mình dễ thương lắm. |
-| estate | bất động sản; tài sản | The rich family owns a large **estate** with farms and forests. | Gia đình giàu có đó sở hữu khu đất rộng có cả nông trại và rừng. |
+| estate | khu đất rộng; tài sản, di sản | The rich family owns a large **estate** with farms and forests. | Gia đình giàu có đó sở hữu khu đất rộng có cả nông trại và rừng. |
 | faith | niềm tin | I have complete **faith** in you. I know you can do it. | Mình hoàn toàn tin ở bạn. Mình biết bạn làm được. |
 | profile | hồ sơ, trang cá nhân | She put a new photo on her online **profile**. | Cô ấy đăng ảnh mới lên trang cá nhân trên mạng. |
 | understanding | thông cảm, biết điều | My boss was very **understanding** when my son was ill. | Sếp mình rất thông cảm khi con trai mình ốm. |

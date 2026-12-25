@@ -4,9 +4,7 @@
 
 ## Câu mình chưa chắc
 
-### Nghĩa trên thẻ mình cũng đang hỏi bạn
-
-Ba từ này nằm trong phần rà nghĩa C2.
+### Từng chưa chắc về nghĩa trên thẻ, đã duyệt
 
 | từ | nghĩa | câu | dịch |
 |---|---|---|---|
