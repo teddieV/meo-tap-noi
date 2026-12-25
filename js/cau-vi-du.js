@@ -3361,4 +3361,84 @@ mobility|After the operation, she lost some {mobility} in her leg.|Sau ca mổ, 
 sophisticated|The bank uses a {sophisticated} system that is hard to break into.|Ngân hàng dùng hệ thống tinh vi, khó đột nhập.|complex, advanced, complicated
 stack|There's a {stack} of old newspapers beside the door.|Có một chồng báo cũ cạnh cửa.|pile
 thesis|She spent a year writing her {thesis} to finish her degree.|Cô ấy mất một năm viết luận văn để lấy bằng.|paper, essay
+# B2 7
+withdraw|I need to {withdraw} some cash from the bank.|Mình cần rút ít tiền mặt ở ngân hàng.|take out, get
+withdrawal|You can make a cash {withdrawal} at this machine.|Bạn có thể rút tiền mặt ở máy này.
+audit|The annual {audit} found mistakes in the company's accounts.|Cuộc kiểm toán hằng năm phát hiện sai sót trong sổ sách công ty.|check
+bolt|Slide the {bolt} across to lock the door at night.|Tối bạn kéo chốt để khóa cửa lại nhé.|lock
+cope|It's hard to {cope} with two jobs and a baby.|Thật khó xoay xở với hai công việc và một em bé.|deal, manage
+creepy|This old house is {creepy} at night. I hear strange noises.|Ban đêm ngôi nhà cũ này rùng rợn lắm. Mình nghe tiếng động lạ.|scary
+donate|Many people {donate} blood to help hospital patients.|Nhiều người hiến máu để giúp bệnh nhân.|give
+enhance|A little salt can {enhance} the taste of the soup.|Một chút muối có thể làm món súp đậm đà hơn.|improve
+ignorance|{Ignorance} of the law is no excuse. You still have to pay.|Không biết luật không phải là cái cớ. Bạn vẫn phải nộp phạt.
+immigrant|She came here as an {immigrant} from Vietnam in 1990.|Cô ấy đến đây với tư cách người nhập cư từ Việt Nam năm 1990.
+likewise|He stood up, and his friends did {likewise}.|Anh ấy đứng dậy, và bạn bè cũng làm tương tự.|the same
+mathematical|Adding numbers is the simplest {mathematical} skill.|Cộng số là kỹ năng toán học đơn giản nhất.|math
+nut|Break the {nut} open and eat the inside.|Bạn đập quả hạch ra rồi ăn phần bên trong.
+recreation|The park is used for {recreation}: walking, games and picnics.|Công viên dùng để giải trí: đi dạo, chơi trò chơi, dã ngoại.|fun
+sketch|He likes to {sketch} people in the park with a pencil.|Anh ấy thích phác họa người trong công viên bằng bút chì.|draw
+spite|He broke her phone out of {spite}. He wanted to hurt her.|Anh ta đập điện thoại của cô ấy vì ác ý. Anh ta muốn làm cô ấy tổn thương.|anger
+analyst|The company's {analyst} studies the numbers and writes reports.|Nhà phân tích của công ty nghiên cứu số liệu rồi viết báo cáo.|expert
+arctic|{Arctic} winters are long, dark and very cold.|Mùa đông ở Bắc Cực dài, tối và rất lạnh.
+cease|The two sides agreed to {cease} fighting at midnight.|Hai bên đồng ý ngừng giao tranh lúc nửa đêm.|stop
+elect|The people will {elect} a new president in November.|Tháng Mười Một người dân sẽ bầu tổng thống mới.|choose
+lobby|Let's meet in the hotel {lobby}, near the front door.|Mình gặp nhau ở sảnh khách sạn, gần cửa chính nhé.|hall, reception
+martial art|Karate is a Japanese {martial art}.|Karate là một môn võ thuật Nhật Bản.|sport
+modest|She won ten prizes but never talks about it. She's so {modest}.|Cô ấy đoạt mười giải mà không bao giờ kể. Khiêm tốn ghê.|humble, shy
+navigation|Sailors once used the stars for {navigation} at sea.|Ngày xưa thủy thủ dựa vào sao để định hướng trên biển.
+profitable|The shop is {profitable} now. It makes 5,000 dollars a month.|Giờ cửa hàng đã có lãi. Mỗi tháng lời 5.000 đô.|successful
+reasonably|He speaks French {reasonably} well, but he makes some mistakes.|Anh ấy nói tiếng Pháp khá tốt, nhưng còn vài lỗi.|quite, fairly, pretty
+supplement|She takes an iron {supplement} because she doesn't eat meat.|Cô ấy uống viên bổ sung sắt vì không ăn thịt.|pill
+trunk|The {trunk} of this old tree is two meters wide.|Thân cái cây cổ thụ này rộng hai mét.
+varied|The menu is {varied}. There's something for everyone.|Thực đơn đa dạng. Ai cũng có món hợp.|diverse, good
+accordingly|It may be cold, so dress {accordingly}.|Trời có thể lạnh, nên bạn mặc cho phù hợp nhé.
+anchor|The ship dropped its {anchor} near the island.|Con tàu thả neo gần hòn đảo.
+arch|You walk through a stone {arch} to enter the old city.|Bạn đi qua một cổng vòm bằng đá để vào phố cổ.|gate, door
+axis|The Earth turns on its {axis} once a day.|Trái Đất quay quanh trục của nó mỗi ngày một vòng.
+badge|The police officer showed me his {badge}.|Viên cảnh sát cho mình xem phù hiệu.|card, ID
+bizarre|It was a {bizarre} dream about dancing fish.|Đó là giấc mơ kỳ quái về mấy con cá nhảy múa.|strange, weird, odd, crazy
+complexity|The {complexity} of the problem surprised us. It had fifty parts.|Độ phức tạp của vấn đề làm bọn mình bất ngờ. Nó có tới năm mươi phần.|difficulty, size
+deliberately|It wasn't an accident. He broke the window {deliberately}.|Không phải tai nạn đâu. Anh ta cố ý làm vỡ cửa sổ.|on purpose
+dignity|Even poor people deserve to be treated with {dignity}.|Người nghèo cũng xứng đáng được tôn trọng phẩm giá.|respect
+dimension|What are the {dimensions} of the room? Is it big enough?|Kích thước căn phòng là bao nhiêu? Có đủ rộng không?|measurements
+equation|In math class, we solved a difficult {equation}.|Trong giờ toán, bọn mình giải một phương trình khó.|problem
+extract|We read a short {extract} from the novel in class.|Trên lớp bọn mình đọc một đoạn trích ngắn từ cuốn tiểu thuyết.|passage, part
+flexibility|Working from home gives her more {flexibility} with her hours.|Làm ở nhà giúp cô ấy linh hoạt giờ giấc hơn.|freedom
+goat|They make cheese from the milk of this {goat}.|Họ làm phô mai từ sữa của con dê này.
+ideology|The two parties have different political {ideologies}.|Hai đảng có hệ tư tưởng chính trị khác nhau.|beliefs, ideas
+mansion|The film star lives in a {mansion} with thirty rooms.|Ngôi sao điện ảnh sống trong một dinh thự ba mươi phòng.|house, palace
+resignation|The president's {resignation} surprised the whole country.|Việc tổng thống từ chức làm cả nước bất ngờ.
+rider|The horse threw its {rider} to the ground.|Con ngựa hất người cưỡi xuống đất.
+ritual|Drinking tea together is a morning {ritual} in their family.|Cùng nhau uống trà là nghi thức buổi sáng của gia đình họ.|habit, tradition
+slam|Please don't {slam} the door. Close it quietly.|Đừng đóng sầm cửa. Khép nhẹ thôi.|bang
+utterly|The movie was {utterly} boring. I fell asleep.|Bộ phim chán hết chỗ nói, chán hoàn toàn. Mình ngủ gật luôn.|completely, totally, absolutely, so
+width|The {width} of the road is only three meters.|Chiều rộng con đường chỉ có ba mét.|size
+aluminum|Drink cans are made of {aluminum} because it's light.|Lon nước làm bằng nhôm vì nó nhẹ.|metal
+evaluate|Teachers {evaluate} each student's work at the end of term.|Cuối kỳ, giáo viên đánh giá bài làm của từng học sinh.|assess, check, mark
+junk food|Burgers are {junk food}. Don't eat them every day.|Burger là đồ ăn vặt không lành mạnh. Đừng ăn mỗi ngày.|fast food
+massage|My back hurts. Could you give me a {massage}?|~Lưng mình đau quá. Bạn mát-xa giúp mình được không?
+pad|She wears a {pad} on each knee when she plays volleyball.|Cô ấy đeo một miếng đệm ở mỗi đầu gối khi chơi bóng chuyền.
+privately|Can I speak to you {privately}, without the others?|Mình nói chuyện riêng với bạn được không, không có người khác?|alone, in private
+sail|They {sail} their boat to the island every summer.|Hè nào họ cũng giong buồm ra đảo.|take, drive
+seller|The {seller} wants 200 dollars for the bike.|Người bán đòi 200 đô cho chiếc xe đạp.|owner
+tan|She got a nice {tan} after a week at the beach.|Sau một tuần ở biển, cô ấy có làn da rám nắng đẹp.
+transparent|Glass is {transparent}, so you can see through it.|Kính trong suốt nên nhìn xuyên qua được.|clear
+vitamin|Fruit is full of {vitamins}, so eat some every day.|~Trái cây có nhiều vitamin, nên ngày nào bạn cũng ăn một ít nhé.
+wheat|Bread is made from {wheat}.|Bánh mì làm từ lúa mì.|flour, grain
+whip|{Whip} the cream until it is thick.|Bạn đánh kem cho đến khi đặc lại.|beat, mix
+wipe|Please {wipe} the table with a wet cloth.|Bạn lau bàn bằng khăn ướt giúp mình.|clean, wash
+acute|She was taken to the hospital with {acute} stomach pain.|Cô ấy được đưa vào viện vì đau bụng cấp.|severe, bad, terrible
+considerably|It's {considerably} colder today. Yesterday I didn't need a coat.|Hôm nay lạnh hơn đáng kể, hôm qua mình còn chẳng cần áo khoác.|much, a lot, significantly
+cottage|They have a small stone {cottage} in the countryside.|Họ có một ngôi nhà đá nhỏ ở nông thôn.|house
+dash|Use a {dash} between the two numbers, like 10–20.|Bạn dùng dấu gạch ngang giữa hai số, như 10–20.|line
+disposal|The city has rules for the {disposal} of old batteries.|Thành phố có quy định về việc xử lý pin cũ.
+donation|She made a {donation} of 100 dollars to the hospital.|Cô ấy quyên góp 100 đô cho bệnh viện.|gift, payment
+outlet|Is there an {outlet} near the bed? My phone needs power.|Gần giường có ổ cắm điện không? Điện thoại mình cần sạc.|socket
+publicity|The film got a lot of free {publicity} on TV.|Bộ phim được quảng bá miễn phí nhiều trên tivi.|advertising, attention
+upside down|The picture is {upside down}. The man's feet are at the top!|Bức tranh bị lộn ngược. Chân người đàn ông ở trên cùng kìa!|the wrong way
+barn|The farmer keeps his cows in the {barn} at night.|Ban đêm bác nông dân nhốt bò trong nhà kho.
+cathedral|The {cathedral} is the biggest church in the city.|Nhà thờ lớn này là nhà thờ to nhất thành phố.
+clause|There is a {clause} in the agreement about working at night.|Trong thỏa thuận có một điều khoản về làm đêm.|rule, section
+welfare|The government spends a lot on {welfare} for poor families.|Chính phủ chi nhiều tiền phúc lợi cho các gia đình nghèo.|benefits, support, help
+global warming|{Global warming} makes the sea level rise every year.|Trái đất nóng lên làm mực nước biển dâng mỗi năm.|climate change
 `;
