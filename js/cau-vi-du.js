@@ -3968,4 +3968,30 @@ attrition|It became a war of {attrition}, with each side slowly losing its stren
 autopilot|The captain switched to {autopilot} and left the controls for a moment.|Cơ trưởng bật chế độ lái tự động rồi rời bàn điều khiển một lát.
 exalted|He rose from poverty to the {exalted} position of prime minister.|Ông đi lên từ nghèo khó tới địa vị cao quý của một thủ tướng.|high, lofty
 grievance|Any employee with a {grievance} can speak to the union.|Nhân viên nào có khiếu nại, bất bình đều có thể nói với công đoàn.|complaint
+# C2 3
+hitherto|The scientists discovered a {hitherto} unknown species of frog.|Các nhà khoa học phát hiện một loài ếch cho đến nay chưa ai biết.|previously
+rife|The city was {rife} with crime, and nobody felt safe at night.|Thành phố đầy rẫy tội phạm, đêm đến chẳng ai thấy an toàn.|filled
+adhesion|The oil on the wall reduces the {adhesion} of the paint.|Dầu trên tường làm giảm độ bám dính của sơn.|grip
+avian|{Avian} diseases can pass from wild birds to farm chickens.|Bệnh ở loài chim có thể lây từ chim hoang sang gà nuôi.|bird
+dispersal|Wind helps the {dispersal} of seeds over a wide area.|Gió giúp phân tán hạt giống trên một vùng rộng.|spread, distribution
+instantaneous|Death was {instantaneous}. He didn't feel any pain.|Cái chết đến tức thời. Ông ấy không thấy đau đớn gì.|immediate, instant
+allotment|Each family received an equal {allotment} of rice during the war.|Thời chiến, mỗi gia đình nhận phần gạo được chia bằng nhau.|share, portion, ration
+diligently|She studied {diligently} for months and never missed a lesson.|Cô ấy học siêng năng suốt nhiều tháng, không bỏ buổi nào.|hard
+mediate|The United Nations offered to {mediate} between the two sides.|Liên Hợp Quốc đề nghị làm trung gian hòa giải giữa hai bên.|negotiate
+modernism|{Modernism} broke with traditional styles in art and literature a century ago.|Một thế kỷ trước, chủ nghĩa hiện đại đoạn tuyệt với phong cách truyền thống trong nghệ thuật và văn học.
+proverbial|His laziness is {proverbial} in our village. Everyone has a story about it.|Tính lười của ông ấy nổi tiếng, cả làng ai cũng biết và có chuyện để kể.|famous, legendary, well-known
+treachery|The king was killed through the {treachery} of his own brother.|Nhà vua bị giết vì sự phản bội của chính em trai mình.|betrayal
+vis-a-vis|Our currency is weak {vis-a-vis} the dollar, so imports cost more.|Tiền của ta yếu so với đô la nên hàng nhập đắt hơn.|against, compared to
+burgeoning|The {burgeoning} population needs more homes, schools and hospitals.|Dân số đang tăng nhanh cần thêm nhà ở, trường học và bệnh viện.|growing, booming
+condensation|Clouds form through the {condensation} of water in cool air.|Mây hình thành nhờ sự ngưng tụ của hơi nước trong không khí lạnh.
+hoist|The workers used a machine to {hoist} the piano up to the roof.|Công nhân dùng máy để kéo cây đàn piano lên tận mái nhà.|lift, raise, pull
+mediocrity|The team finished in the middle again, after another season of {mediocrity}.|Đội lại về giữa bảng, thêm một mùa giải tầm thường.
+philanthropist|The {philanthropist} gave half of his fortune to poor schools.|Nhà từ thiện đã tặng nửa tài sản cho các trường nghèo.|donor
+snippet|I only heard a {snippet} of their conversation as I walked past.|Mình chỉ nghe được một mẩu nhỏ cuộc trò chuyện khi đi ngang qua.|bit, piece, part
+abundantly|Fruit grows {abundantly} here, so nobody ever goes hungry.|Trái cây ở đây ra dồi dào nên chẳng ai phải đói.|plentifully
+spire|You can see the tall {spire} of the cathedral from ten miles away.|Cách mười dặm vẫn thấy ngọn tháp cao của nhà thờ lớn.|tower, steeple
+subsistence|These families depend on {subsistence} farming and grow just enough to eat.|Các gia đình này làm nông đủ sống qua ngày, chỉ trồng vừa đủ ăn.
+tenacity|Her {tenacity} was amazing. She failed nine times but never gave up.|Sự kiên trì của cô ấy thật đáng nể. Trượt chín lần mà không bỏ cuộc.|determination, persistence, resilience, perseverance
+derelict|The {derelict} factory has been empty for thirty years.|Nhà máy bị bỏ hoang này trống không đã ba mươi năm.|abandoned
+parable|Jesus told a {parable} about a lost son to teach people about mercy.|Chúa Giêsu kể một truyện ngụ ngôn về đứa con lạc lối để dạy về lòng thương xót.|story
 `;
