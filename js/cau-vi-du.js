@@ -1928,4 +1928,62 @@ sunflower|A {sunflower} is tall and yellow.|Hoa hướng dương cao và có mà
 learner|A good language {learner} practices every day.|Người học ngoại ngữ giỏi luyện tập mỗi ngày.
 adjective|The word "beautiful" is an {adjective}.|Từ "beautiful" là tính từ.
 angrily|He shouted {angrily} at the dog.|Anh ấy tức giận quát con chó.
+# A2 11
+cooker|In British homes, the {cooker} is in the kitchen.|Trong nhà người Anh, bếp nấu nằm ở phòng bếp.
+lunchtime|The restaurant is always full at {lunchtime}.|Nhà hàng lúc nào cũng đông vào giờ ăn trưa.
+racket|You need a {racket} to play tennis.|Chơi quần vợt thì cần có cây vợt.
+roundabout|Turn left at the next {roundabout}.|Đến vòng xoay tiếp theo thì rẽ trái.
+melon|This {melon} is sweet and orange inside.|Quả dưa lưới này ngọt, ruột màu cam.
+weekday|Monday is a {weekday}, but Sunday isn't.|Thứ Hai là ngày trong tuần, còn Chủ nhật thì không.
+headphone|He listens to music with his {headphones}.|Anh ấy nghe nhạc bằng tai nghe.
+punctuation|This sentence has no {punctuation}. Add a question mark.|Câu này không có dấu câu. Thêm dấu hỏi vào đi.
+badminton|They play {badminton} in the park every evening.|Tối nào họ cũng chơi cầu lông trong công viên.
+swimsuit|Bring your {swimsuit}. The hotel has a pool.|Mang đồ bơi theo nhé. Khách sạn có hồ bơi.
+injure|Don't run on the ice. You could {injure} yourself.|Đừng chạy trên băng, kẻo tự làm bị thương.
+receptionist|The {receptionist} gave us our room keys.|Nhân viên lễ tân đưa chìa khóa phòng cho bọn mình.
+stair|The bottom {stair} is broken. Watch your step.|Bậc cầu thang dưới cùng bị hỏng. Bước cẩn thận nhé.
+thunderstorm|The dog is afraid of the {thunderstorm}.|Con chó sợ cơn dông.
+unimportant|Forget it. It's a small, {unimportant} thing.|Quên đi. Chuyện nhỏ, không quan trọng.
+armchair|Grandpa fell asleep in his {armchair}.|Ông ngủ quên trên ghế bành.
+kilometer|The bank is one {kilometer} from here.|Ngân hàng cách đây một ki-lô-mét.
+sleepless|He had a {sleepless} night before the exam.|Đêm trước kỳ thi, anh ấy mất ngủ.
+laziness|He lost his job because of his {laziness}.|Anh ấy mất việc vì sự lười biếng.
+napkin|Clean your mouth with a {napkin}.|Bạn lau miệng bằng khăn ăn đi.
+skateboarding|{Skateboarding} is popular with city kids.|Trẻ con thành phố rất thích môn trượt ván.
+snowboarding|They go {snowboarding} in the mountains.|Họ lên núi trượt ván tuyết.
+tablespoon|Add one {tablespoon} of oil to the pan.|Cho một thìa canh dầu vào chảo.
+grandchild|This baby is her first {grandchild}.|Em bé này là đứa cháu đầu tiên của bà.
+bookshop|This London {bookshop} sells old books.|Hiệu sách ở London này bán sách cũ.
+earring|She lost an {earring}. Now she has only one.|Cô ấy mất một chiếc khuyên tai. Giờ chỉ còn một chiếc.
+frighten|The storm will {frighten} the children.|Cơn bão sẽ làm bọn trẻ hoảng sợ.
+drugstore|Americans buy medicine at a {drugstore}.|Người Mỹ mua thuốc ở hiệu thuốc.
+blackboard|The teacher is writing on the {blackboard}.|Cô giáo đang viết lên bảng đen.
+escalator|Hold the child's hand on the {escalator}.|Khi đi thang cuốn, nhớ nắm tay trẻ nhỏ.
+kilogram|This bag of rice weighs one {kilogram}.|Túi gạo này nặng một ki-lô-gam.
+businesswoman|She is a rich {businesswoman} with five shops.|Bà ấy là một nữ doanh nhân giàu có với năm cửa hàng.
+guidebook|This {guidebook} lists the best hotels in Hanoi.|Sách hướng dẫn du lịch này liệt kê khách sạn tốt nhất Hà Nội.
+bookshelf|Put the book back on the {bookshelf}.|Bạn để sách lại lên giá sách nhé.
+centimeter|One {centimeter} is much shorter than a meter.|Một xăng-ti-mét ngắn hơn một mét rất nhiều.
+pollute|Factories {pollute} the air and rivers.|Nhà máy làm ô nhiễm không khí và sông ngòi.
+terrify|Snakes {terrify} my sister. She runs away.|Rắn làm chị mình khiếp sợ. Chị ấy chạy mất.
+bookcase|This {bookcase} has glass doors.|Tủ sách này có cửa kính.
+toothache|She has a {toothache} and must see the dentist.|Cô ấy bị đau răng, phải đi khám nha sĩ.
+schoolwork|Too much TV is bad for his {schoolwork}.|Xem tivi nhiều quá không tốt cho bài vở ở trường của cậu ấy.
+granddad|My {granddad} is eighty, and he still drives.|Ông mình tám mươi tuổi mà vẫn lái xe.
+headteacher|The {headteacher} of this British school is strict.|Hiệu trưởng của ngôi trường Anh này rất nghiêm.
+raincoat|It's raining. Wear your {raincoat}.|Trời đang mưa. Bạn mặc áo mưa vào đi.
+omelet|He used three eggs to make an {omelet}.|Anh ấy dùng ba quả trứng để làm món trứng tráng.
+policewoman|A {policewoman} helped the lost child. She was kind.|Một nữ cảnh sát giúp đứa trẻ bị lạc. Cô ấy tốt bụng.
+stomachache|He ate too much candy and got a {stomachache}.|Cậu bé ăn nhiều kẹo quá nên bị đau bụng.
+brand|Which {brand} of coffee do you buy?|Bạn mua cà phê của thương hiệu nào?
+influence|Parents have a strong {influence} on their children.|Bố mẹ có sự ảnh hưởng lớn đến con cái.
+appreciate|Thank you. We really {appreciate} your help.|Cảm ơn bạn. Bọn mình rất trân trọng sự giúp đỡ này.
+pack|{Pack} your bags. We leave in an hour.|Xếp đồ vào túi đi. Một tiếng nữa mình đi.
+creative|She is {creative} and always has new ideas.|Cô ấy sáng tạo, lúc nào cũng có ý tưởng mới.
+attitude|He's rude and has a bad {attitude}.|Anh ta thô lỗ và có thái độ tệ.
+replace|We need to {replace} this broken TV.|Bọn mình cần thay thế chiếc tivi hỏng này.
+discover|You will {discover} many new things in this book.|Bạn sẽ khám phá nhiều điều mới trong cuốn sách này.
+flood|After three days of rain, there was a {flood}.|Sau ba ngày mưa, lũ lụt xảy ra.
+advertisement|There's an {advertisement} for shoes on this page.|Trang này có một mẩu quảng cáo giày.
+balcony|She has flowers on the {balcony} of her apartment.|Cô ấy trồng hoa ở ban công căn hộ.
 `;
