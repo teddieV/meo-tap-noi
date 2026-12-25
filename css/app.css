@@ -100,7 +100,6 @@ label{display:grid;gap:6px;font-weight:700}
 
 /* Cảnh động */
 @keyframes wag{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
-@keyframes drift{to{transform:translateX(26px)}}
 @keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}
 @keyframes perk{to{transform:rotate(5deg) scaleY(1.150)}}
 @keyframes nod{to{transform:translateY(5px)}}
@@ -302,8 +301,6 @@ section.gap{display:grid;gap:12px}
 .panel .options{gap:9px}
 .found{padding-left:20px;display:grid;gap:6px}
 .story-top :focus-visible{outline-color:#F2B84B}
-.lamp{animation:lamp 6s ease-in-out infinite alternate}.steam{animation:steam 3s ease-in-out infinite alternate}.ripple{animation:drift 6s ease-in-out infinite alternate}
-@keyframes lamp{from{opacity:.75}}@keyframes steam{to{opacity:.2;transform:translateY(-8px)}}
 @media(min-width:900px),(orientation:landscape) and (min-width:700px){
  .stage{position:absolute;inset:0}
  .panel{width:min(760px,calc(100% - 48px));margin:auto auto 28px;padding:24px 30px 28px;border-radius:5px;box-shadow:inset 0 1px 0 #fff,0 6px 10px #0004,0 24px 40px #0007}

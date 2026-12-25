@@ -400,10 +400,33 @@ const undoSift = async () => {
     }
     await p.goto(url + '#/bac'); await p.waitForFunction(() => document.querySelector('.meo img')?.getAttribute('src') === 'hinh/meo-tamthe-nham.webp', null, { timeout: 10000, polling: 30 }); await p.context().close();
   };
-  const parts = { course, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull };
+  // Truyện: đi hết mọi câu, ảnh nào cũng tải được, vẫn cảnh cũ thì nền không bị vẽ lại
+  const story = async () => {
+    const p = await open('ok', phone, '#/hoc/mot-ngay/truyen'), seen = new Set(), panel = p.locator('.panel'); await panel.locator('.btn.main').waitFor();
+    await p.evaluate(() => { window.__base = document.querySelector('.stage image'); });
+    for (let n = 0; n < 80 && !(await panel.getByText('Hết truyện').count()); n++) {
+      for (const x of await p.locator('.stage image').evaluateAll(l => l.map(i => i.getAttribute('href')))) seen.add(x);
+      if (n === 3) assert.ok(await p.evaluate(() => window.__base === document.querySelector('.stage image')), 'nền bị vẽ lại');
+      const option = panel.locator('.option'), next = panel.locator('.btn.main'); if (await option.count()) await option.first().click(); else await next.click();
+    }
+    assert.ok(await panel.getByText('Hết truyện').count()); for (const x of ['sang', 'ngay', 'ho', 'cho', 'toi', 'ngay-may']) assert.ok(seen.has(`hinh/truyen/${x}.webp`), x);
+    assert.deepEqual(await p.evaluate(l => Promise.all(l.map(async x => { const i = new Image(); i.src = x; await i.decode().catch(() => {}); return i.naturalWidth ? '' : x; })).then(r => r.filter(Boolean)), [...seen]), []); await p.context().close();
+  };
+  // Nhạc nền: tắt thì không tải, bật thì kêu, đang đọc thì im, sang màn học từ thì ngừng
+  const tune = async () => {
+    const p = await open('ok', phone), got = []; p.on('request', q => q.url().includes('/nhac/') && got.push(q.url()));
+    await p.evaluate(() => { const old = AudioNode.prototype.connect; AudioNode.prototype.connect = function (to, ...a) { if (to instanceof AudioDestinationNode && this.context.sampleRate === 24000) window.__out = this; return old.call(this, to, ...a); }; });
+    const loud = want => p.waitForFunction(w => (window.__out?.gain.value > .3) === w && window.__out, want, { polling: 50 });
+    await p.goto(url + '#/caidat'); await p.getByRole('heading', { name: 'Tiếng động' }).click(); await p.waitForTimeout(200); assert.equal(got.length, 0, 'tắt sẵn');
+    await p.getByLabel('Nhạc nền').selectOption('true'); await loud(true); assert.equal(got.length, 1); assert.equal((await st(p)).settings.music, true);
+    await p.evaluate(() => import('./js/speech.js').then(m => { speechSynthesis.speak = () => {}; m.speak('hello'); })); await p.waitForFunction(() => window.__out.gain.value < .02, null, { timeout: 1500 }); await p.evaluate(() => import('./js/speech.js').then(m => m.stopAll())); await loud(true);
+    await p.goto(url + '#/ipa'); await p.waitForFunction(() => window.__out.context.state === 'suspended'); await p.goto(url + '#/'); await loud(true); assert.equal(got.length, 1, 'chỉ tải một lần');
+    await p.goto(url + '#/caidat'); await p.getByLabel('Nhạc nền').selectOption('false'); await p.waitForFunction(() => window.__out.context.state === 'suspended'); await p.context().close();
+  };
+  const parts = { course, story, tune, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' '), /e2e.cjs:\d+:\d+/.exec(e.stack)?.[0]); process.exitCode = 1; }); await b.close(); return server.close(); }
   // Mỗi lúc chỉ chạy vài phần, chạy hết cùng lúc thì trình duyệt tải trang quá chậm và báo hỏng oan
-  const queue = [course, crew, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
+  const queue = [course, story, crew, tune, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
   await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await queue.shift()(); }));
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại
   const p = await open('ok', phone); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();

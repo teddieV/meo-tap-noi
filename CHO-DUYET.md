@@ -124,3 +124,9 @@ Chưa sửa, cần bạn quyết:
 - Bản thử, chưa gắn vào app: cảnh giấy của Mai ở `thiet-ke/ban-thu/truyen`, ba bản nhạc ở `thiet-ke/ban-thu/nhac`. Mã tạo ra chúng nằm trong `thiet-ke/nguon`.
 - Bản main ngay trước lần merge này (bản 44): commit `c13a87f51a9c96e7bad17966a8fe7f10a9d9c378`. Muốn quay lại thì hoàn tác (revert) commit merge.
 - Dòng "Sách khác ghi là iː" ở bảng IPA: giữ.
+
+## Truyện giấy và nhạc nền (bản 47, chờ duyệt)
+- Bản main ngay trước đó (bản 46): commit `56d16da`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- Truyện của Mai: đủ 5 cảnh giấy, áo xanh. Dựng bằng `thiet-ke/nguon/truyen-mai.py`, cắt bằng `truyen-ghep.py`, ảnh ở `hinh/truyen` (khoảng 530 KB).
+- Nhạc nền bản C, tắt sẵn, bật trong Cài đặt. Chỉ có ở trang chính, truyện và Cài đặt, tự im khi app đọc hay nghe.
+- Ảnh truyện và nhạc chỉ tải khi dùng tới, tải rồi thì giữ trên máy. Chưa mở truyện lần nào mà mất mạng thì truyện chỉ có chữ.

@@ -2,10 +2,12 @@
 const synth = globalThis.speechSynthesis;
 const Rec = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
 export const canListen = () => Boolean(Rec());
-let current = null, playing = 0, talking = false, warn = () => {};
+let current = null, playing = 0, talking = false;
+const waiting = [], warn = () => waiting.forEach(fn => fn());
 /** Đang đọc hoặc đang nghe micro. */
 export const busy = () => talking || Boolean(current);
-export const beforeTalk = fn => { warn = fn; };
+/** Gọi fn ngay trước khi đọc hoặc nghe micro. */
+export const beforeTalk = fn => { waiting.push(fn); };
 
 export const voices = () => (synth?.getVoices() ?? []).filter(v => /^en\b/i.test(v.lang.replace('_', '-')));
 export const onVoices = fn => synth?.addEventListener?.('voiceschanged', fn);
