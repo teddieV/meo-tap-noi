@@ -18,6 +18,15 @@ export function dueNow(cards, today = dayKey()) {
   const ids = Object.entries(reviewable(cards)).filter(([, c]) => c.due <= today).map(([id]) => id), questions = ids.filter(isQuestion).length;
   return { words: ids.length - questions, questions, total: ids.length };
 }
+/** Mức nhớ của một từ: 'biet' chỉ bấm “Biết rồi”, 'lau' đã qua mốc 14 ngày, còn lại 'dang'. */
+export const memory = card => card.due === KNOWN ? 'biet' : card.step >= 3 ? 'lau' : 'dang';
+/** Hay quên: đang học mà đã sai từ hai lần. */
+export const slippery = card => memory(card) === 'dang' && card.lapses > 1;
+/** Số từ đang học và số từ nhớ lâu. Không tính câu ngữ pháp và từ chỉ bấm “Biết rồi”. */
+export function wordCounts(cards) {
+  const marks = Object.entries(reviewable(cards)).filter(([id]) => isWord(id)).map(([, c]) => memory(c));
+  return { learning: marks.filter(m => m === 'dang').length, long: marks.filter(m => m === 'lau').length };
+}
 /** Trang chính nên mời gì: có mục đến hạn thì 'on', đã ôn hết thì 'xong', chưa học gì thì 'moi'. Từ chỉ bấm “Biết rồi” không tính là đã học. */
 export const homeState = (cards, today = dayKey()) => dueNow(cards, today).total ? 'on' : Object.values(reviewable(cards)).some(c => c.due !== KNOWN) ? 'xong' : 'moi';
 /** Ngày gần nhất phải ôn lại một trong các mục vừa ôn, viết thành chữ. */

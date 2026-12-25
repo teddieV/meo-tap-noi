@@ -37,6 +37,8 @@ const LOANS = new Set('café cafés cliché clichés fiancé fiancée résumé r
 /** Gõ có dấu tiếng Việt: chạy, bàn, đi. Không dấu thì không đoán được. */
 export const isVietnamese = text => (text.normalize('NFC').toLowerCase().match(/[\p{L}-]+/gu) ?? []).some(w => !LOANS.has(w) && /[àáâãèéêìíòóôõùúýăđĩũơưạ-ỹ]/.test(w));
 const read = e => ({ word: e.word, ipa: e.ipa, senses: e.raw.split('|').map(s => { const [pos, vi] = s.split('~'); return { pos: POS[pos] ?? '', vi }; }) });
+/** Bỏ dấu câu và khoảng trắng thừa ở hai đầu: “order!” → order. */
+export const trimQuery = text => text.normalize('NFC').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '').replace(/\s+/g, ' ');
 /** Tra một từ hoặc cụm từ. Dạng chia được đưa về dạng gốc nếu có. */
 export function lookup(text) {
   const key = text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim();
@@ -63,4 +65,28 @@ export function suggest(prefix, max = 8) {
   if (!entries || !q) return [];
   const hits = names.filter(n => n.startsWith(q));
   return hits.sort((a, b) => (a !== q) - (b !== q) || a.length - b.length || (a < b ? -1 : 1)).slice(0, max);
+}
+/** Số lần sửa để a thành b: thêm, bớt, đổi một chữ, hoặc đảo hai chữ cạnh nhau. Quá max thì thôi. */
+function distance(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let old = [], row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i]; let least = i;
+    for (let j = 1; j <= b.length; j++) {
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] !== b[j - 1]));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) next[j] = Math.min(next[j], old[j - 2] + 1);
+      least = Math.min(least, next[j]);
+    }
+    if (least > max) return max + 1;
+    old = row; row = next;
+  }
+  return row[b.length];
+}
+/** Từ gần giống nhất khi gõ sai chính tả: recieve → receive. rank(từ): số nhỏ là hay gặp, Infinity là hiếm. */
+export function nearest(text, rank, max = 3) {
+  const q = text.toLowerCase().trim();
+  if (!entries || q.length < 3 || q.includes(' ')) return [];
+  const far = q.length < 6 ? 1 : 2, scan = list => { const out = []; for (const n of list) if (!n.includes(' ') && n.length > 2) { const d = distance(q, n, far); if (d && d <= far) out.push({ n, d: d + (n[0] !== q[0]), at: rank(n) }); } return out; };
+  const known = scan(names.filter(n => rank(n) < Infinity)), list = known.length ? known : scan(names), best = Math.min(...list.map(x => x.d)); // có từ hay gặp thì không đưa từ hiếm
+  return list.filter(x => x.d === best).sort((a, b) => (a.at === b.at ? 0 : a.at - b.at) || (a.n < b.n ? -1 : 1)).slice(0, max).map(x => x.n);
 }

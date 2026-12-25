@@ -1623,3 +1623,4 @@ exclusive a độc quyền
 excuse n lý do, cái cớ
 excuse v tha lỗi, thứ lỗi
 expert n chuyên gia
+definitely r chắc chắn, nhất định
