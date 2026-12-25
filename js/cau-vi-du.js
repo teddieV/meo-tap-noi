@@ -10,9 +10,9 @@ this|I like {this} song very much.|Mình rất thích bài hát này.
 at|She is {at} home now.|Bây giờ cô ấy đang ở nhà.
 he|{He} is my best friend.|Anh ấy là bạn thân nhất của mình.
 not|It is {not} cold today.|Hôm nay trời không lạnh.
-by|This cake was made {by} my mom.|Cái bánh này do mẹ mình làm.
+by|This book is {by} my teacher.|Cuốn sách này do thầy mình viết.
 but|The room is small {but} clean.|Căn phòng nhỏ nhưng sạch.
-from|This letter is {from} my friend.|Lá thư này từ bạn mình gửi đến.
+from|This letter is {from} my friend.|Lá thư này là của bạn mình gửi.
 have to|I {have to} get up early tomorrow.|Ngày mai mình phải dậy sớm.
 my|{My} cat is under the bed.|Con mèo của mình đang ở dưới gầm giường.
 or|You can pay today {or} tomorrow.|Bạn có thể trả tiền hôm nay hoặc ngày mai.
@@ -20,14 +20,14 @@ we|{We} eat dinner at seven.|Chúng tôi ăn tối lúc bảy giờ.
 your|Is this {your} umbrella?|Cái ô này của bạn à?
 his|{His} house is near the park.|Nhà của anh ấy ở gần công viên.
 they|{They} are in the same class.|Họ học cùng một lớp.
-me|Can you help {me}, please?|Bạn giúp tôi được không?
+me|Can you help {me}, please?|Bạn giúp mình được không?
 if|Call me {if} you need help.|Nếu cần giúp thì gọi mình nhé.
 can|You {can} sit here.|Bạn có thể ngồi đây.
 will|I {will} call you tonight.|Tối nay mình sẽ gọi cho bạn.
 just|It is {just} a small problem.|Đó chỉ là một vấn đề nhỏ thôi.
 out|Let's go {out} for dinner tonight.|Tối nay mình ra ngoài ăn đi.
 what|{What} is in this box?|Trong hộp này có cái gì?
-when|{When} is your birthday?|Khi nào đến sinh nhật bạn?
+when|{When} is your birthday?|Sinh nhật bạn là khi nào?
 no|{No}, I don't like fish.|Không, mình không thích cá.
 who|{Who} is that girl?|Cô gái kia là ai?
 their|{Their} garden is very beautiful.|Khu vườn của họ rất đẹp.

@@ -3,7 +3,7 @@ import { useLevels, byLevel, levelWord, wordsOf } from '../js/bac.js'; import { 
 const file = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), 'utf8'), rows = SENTENCES.trim().split('\n').map(r => r.split('|'));
 useLevels(file, SENTENCES);
 /** Dạng chia bất quy tắc đang dùng trong câu. Viết thêm câu thì bổ sung ở đây. */
-const IRREGULAR = { made: 'make', bought: 'buy', children: 'child', "don't": 'do' };
+const IRREGULAR = { bought: 'buy', children: 'child', "don't": 'do' };
 /** Các dạng gốc có thể có của một chữ. */
 export const roots = x => { const w = x.toLowerCase(), out = [w, IRREGULAR[w]]; for (const [end, back] of [['s', ''], ['es', ''], ['ies', 'y'], ['ed', ''], ['ed', 'e'], ['ied', 'y'], ['ing', ''], ['ing', 'e'], ['er', ''], ['er', 'e'], ['est', ''], ['est', 'e'], ['ier', 'y'], ['iest', 'y'], ["'s", '']]) if (w.endsWith(end) && w.length > end.length + 1) { const stem = w.slice(0, -end.length) + back; out.push(stem); if (/(.)\1$/.test(stem)) out.push(stem.slice(0, -1)); } return out.filter(Boolean); };
 test('câu ví dụ: đúng một dòng cho một từ có thật, 4 tới 9 chữ, có bản dịch', () => {
