@@ -509,7 +509,7 @@ evening|We watch TV in the {evening} after dinner.|Buổi tối, ăn cơm xong n
 interview|He has a job {interview} at two today.|Hai giờ chiều nay anh ấy có buổi phỏng vấn xin việc.
 library|You can borrow books from the {library}.|Bạn có thể mượn sách ở thư viện.
 fat|That cat eats too much. It's {fat}.|Con mèo đó ăn nhiều quá. Nó béo ú.
-glass|The table is made of {glass}. Be careful!|Cái bàn làm bằng thủy tinh. Cẩn thận nhé!
+glass|Can I have a {glass} of water?|Cho mình xin một ly nước được không?
 ride|She can {ride} a horse.|Cô ấy biết cưỡi ngựa.
 slow|This bus is so {slow}! Let's walk.|Xe buýt này chậm quá! Mình đi bộ đi.
 speech|The king gave a long {speech}.|Nhà vua đọc một bài phát biểu dài.

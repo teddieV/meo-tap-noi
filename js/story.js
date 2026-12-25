@@ -4,7 +4,7 @@
 import { UNITS, PARTS } from './course.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { plain } from './text.js';
-import { picture } from './story-art.js';
+import { paint, preload } from './story-art.js';
 import { app, h, button, iconButton, link, persist, go, say, show, title, slots, finished } from './ui.js';
 import { ICON } from './art.js';
 import { record, shuffle } from './study.js';
@@ -23,7 +23,7 @@ export const STORIES = {
       { ...L(BOSS, 'Good morning, Mai. The office is closed for repairs. Please work from home this month.', 'Chào Mai. Văn phòng đóng cửa để sửa. Tháng này em làm ở nhà nhé.'), mood: 'hoang', phone: true },
       { ask: 'Mai nhắn ngay cho Nam, bạn cùng phòng làm việc.', who: MAI, gap: 'Good news! I ___ from home this month.', vi: 'Tin vui! Tháng này mình làm ở nhà.', options: ['am working', 'work', 'working'], card: 'np-mot-ngay-4', why: 'Chỉ tháng này thôi, không phải mãi mãi. Việc tạm thời thì dùng am/is/are + V-ing.' },
     ] },
-    { at: 'phong', time: 'ngay', laptop: true, when: '9 giờ sáng', beats: [
+    { at: 'phong', time: 'ngay', when: '9 giờ sáng', beats: [
       L(NAM, 'Lucky you! No bus today.', 'Sướng nhé! Hôm nay khỏi đi xe buýt.'),
       { ...L(MAI, 'I know! I {commute} for forty minutes every day.', 'Ừ! Ngày nào mình cũng mất bốn mươi phút đi làm.'), mood: 'cuoi' },
       { ask: 'Commute là làm gì?', options: ['đi lại giữa nhà và chỗ làm', 'ngồi họp', 'chờ tin nhắn'], card: 'tu-mot-ngay-2', why: 'Nhà đến chỗ làm rồi về, ngày nào cũng vậy: đó là commute.' },
@@ -48,7 +48,7 @@ export const STORIES = {
       { ask: 'Currently gần nghĩa với từ nào?', options: ['right now', 'usually', 'never'], card: 'tu-mot-ngay-8', en: true, why: 'Currently là hiện giờ, hay đi cùng am/is/are + V-ing.' },
       { ask: 'Bạn là Mai. Bạn trả lời mẹ thế nào? Chọn câu nào cũng được.', who: MAI, free: [['Okay, Mom. I need some fish for Mực, too.', 'Good. He hardly ever says no to fish.', 'Vâng. Con cũng cần mua cá cho Mực. / Tốt. Nó có bao giờ chê cá đâu.'], ['Can I go after work?', 'The bank closes at five, dear.', 'Con đi sau giờ làm được không? / Ngân hàng đóng cửa lúc năm giờ con ạ.'], ['Mực can go. He is not busy.', 'Very funny. Buy some eggs, too.', 'Để Mực đi. Nó đang rảnh mà. / Vui quá nhỉ. Mua thêm trứng nữa.']], reply: MOM, mood: 'cuoi' },
     ] },
-    { at: 'phong', time: 'toi', laptop: true, when: '9 giờ tối', beats: [
+    { at: 'phong', time: 'toi', when: '9 giờ tối', beats: [
       { ...L(BOSS, 'Hi Mai, are you still there?', 'Mai ơi, em còn đó không?'), mood: 'met', phone: true },
       { ...L(MAI, 'No bus, no traffic, and I am still {exhausted}.', 'Không xe buýt, không kẹt xe, mà mình vẫn kiệt sức.'), mood: 'met' },
       { ask: 'Mai đang thấy thế nào?', options: ['kiệt sức', 'chán', 'thoải mái'], card: 'tu-mot-ngay-6', why: 'Exhausted mạnh hơn tired nhiều: mệt tới mức hết hơi.', mood: 'met' },
@@ -68,8 +68,9 @@ export function storyScreen(id) {
   const stage = h('div.stage'), when = h('p.when'), bar = h('i'), panel = h('div.panel', { 'aria-live': 'polite' });
   show(h('div.story', {}, title(s.title, '.sr'), stage,
     h('div.story-top', {}, h('a.back', { href: `#/hoc/${id}`, 'aria-label': 'Thoát truyện', html: ICON.back }), h('div.track', { 'aria-hidden': 'true' }, bar), when), panel));
-  let drawn = '', timer;
-  const draw = b => { const sig = JSON.stringify([b.at, b.time, b.laptop, b.mood, b.meoAt, b.meoMood]); if (sig !== drawn) { drawn = sig; stage.innerHTML = picture(b); } };
+  let timer;
+  preload();
+  const draw = b => paint(stage, b);
   const voice = text => { if (!noEnglishVoice()) say(plain(text)); };
   const next = (label = 'Tiếp') => button(label, () => { i++; step(); }, '.btn.main');
   /** Một câu thoại: tên người nói, câu tiếng Anh, nút nghe và bản dịch ẩn. */

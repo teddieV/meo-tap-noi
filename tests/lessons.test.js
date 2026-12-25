@@ -15,8 +15,9 @@ test('mỗi cụm có chỗ trống, đủ từ để chấm, đủ nghĩa và g
 });
 test('service worker lưu đủ mọi file', () => {
   const sw = readFileSync('sw.js', 'utf8');
-  for (const d of ['js', 'css', 'icons', 'fonts', 'hinh']) for (const f of readdirSync(d)) if (!f.endsWith('.txt') && !['tall.webp', 'wide.webp', 'dong'].includes(f)) assert.ok(sw.includes(`${d}/${f}`), f);
+  for (const d of ['js', 'css', 'icons', 'fonts', 'hinh']) for (const f of readdirSync(d)) if (!f.endsWith('.txt') && !['tall.webp', 'wide.webp', 'dong', 'tu'].includes(f)) assert.ok(sw.includes(`${d}/${f}`), f);
   assert.doesNotMatch(sw, /tall\.webp|wide\.webp/, 'mỗi máy chỉ lưu tấm cảnh nó dùng, trang chính tự lo');
+  assert.doesNotMatch(sw, /hinh\/tu\/[\w-]+\/[\w-]+\.webp/, 'hình từng từ tải khi mở, không tải sẵn');
   const layers = readdirSync('hinh/dong'); assert.equal(layers.length, 26); for (const set of ['tall', 'wide']) assert.equal(layers.filter(f => f.startsWith(set)).length, 13);
   assert.ok(layers.reduce((n, f) => n + statSync(`hinh/dong/${f}`).size, 0) < 250 * 1024, 'các lớp động dưới 250 KB');
 });

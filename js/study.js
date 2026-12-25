@@ -12,6 +12,7 @@ import { pick, dayKey } from './srs.js';
 import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { picture } from './story-art.js';
+import { followButton } from './doc-theo.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
 import { ipaLine, tappable, tapTip, aloud } from './look.js';
 import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead, scenePage, paperImage, sheet } from './ui.js';
@@ -80,7 +81,7 @@ export function partScreen(id, part) {
       return finished(`Xong bài “${u.title}”`, 'Mèo đi tiếp một chặng rồi. Từ và câu hay sai sẽ quay lại trong lượt ôn.', '#/bando', 'Về bản đồ', link('Luyện nói (tùy chọn)', `#/bai/${u.talk}`, '.btn'));
     }
     const next = nextPart(id);
-    finished(`Xong phần ${info[1].toLowerCase()}`, text ?? 'Nghỉ ở đây cũng được, lần sau học tiếp.', next ? `#/hoc/${id}/${next[0]}` : `#/hoc/${id}`, next ? `Học tiếp: ${next[1]}` : 'Về bài học', link('Về bản đồ', '#/bando', '.btn'));
+    finished(`Xong phần ${info[1].toLowerCase()}`, text ?? 'Nghỉ ở đây cũng được, lần sau học tiếp.', next ? `#/hoc/${id}/${next[0]}` : `#/hoc/${id}`, next ? `Học tiếp: ${next[1]}` : 'Về bài học', link('Về bản đồ', '#/bando', '.btn'), false, part === 'tu' && followButton(u.words.map((_, i) => `tu-${id}-${i + 1}`)));
   };
   ({ tu: wordsPart, 'ngu-phap': grammarPart, doc: readingPart, nghe: dictationPart, viet: writingPart })[part](u, done);
 }
@@ -309,7 +310,7 @@ export const quickScreen = async (more = false) => {
     if (!queue.length) {
       const left = dueNow(usable()).total, low = right * 2 < ids.length, stuck = dueNow(app.state.cards).total - left;
       const text = `Bạn nhớ ${right}/${ids.length} mục. ${low ? 'Mục nào quên thì mai sẽ quay lại.' : `Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`}${stuck ? ` Còn ${stuck} từ chưa tải được, có mạng thì ôn tiếp.` : ''}`;
-      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0, undefined, low ? 'nghieng' : 'gio');
+      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0, followButton(ids.filter(id => !bank[id])), low ? 'nghieng' : 'gio');
     }
     const { id, first } = queue.shift(), done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok && !bank[id]) queue.push({ id, first: false }); step(); };
     if (first) i++;

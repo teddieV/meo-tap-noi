@@ -12864,7 +12864,7 @@ glancing	ˈglænsɪŋ	a~sượt qua, sớt qua
 gland	glænd	n~tuyến|n~nắp đệm, miếng đệm
 glare	gler	n~ánh sáng, ánh chói|n~vẻ hào nhoáng loè loẹt|n~cái nhìn trừng trừng; cái nhìn giận dữ|v~chiếu sáng, chói loà (mặt trời...)|v~nhìn trừng trừng; nhìn giận dữ|v~tỏ vẻ (giận dữ...) bằng cái nhìn trừng trừng
 glaring	ˈglerɪŋ	a~sáng chói, chói loà|a~hào phóng, loè loẹt|a~trừng trừng giận dữ|a~rõ ràng, rành rành, hiển nhiên
-glass	glæs	n~thủy tinh; cái ly|n~kính thuỷ tinh|n~đồ dùng bằng thuỷ tinh (nói chung)|n~cái cốc; (một) cốc|n~cái phong vũ biểu ((cũng) weather glass)
+glass	glæs	n~cái ly; thủy tinh|n~kính thuỷ tinh|n~đồ dùng bằng thuỷ tinh (nói chung)|n~cái cốc; (một) cốc|n~cái phong vũ biểu ((cũng) weather glass)
 glass block	glæs blɑk	n~khối thủy tinh
 glass-blower	glæs bloʊər	n~thợ thổi thuỷ tinh
 glass-blowing	glæs bloʊɪŋ	n~nghề thổi thuỷ tinh; sự thổi thuỷ tinh

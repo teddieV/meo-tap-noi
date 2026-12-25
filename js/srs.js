@@ -5,6 +5,8 @@ const pad = n => String(n).padStart(2, '0');
 export const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 export function addDays(key, n) { const [y, m, d] = key.split('-').map(Number); return dayKey(new Date(y, m - 1, d + n)); }
 
+/** Ngày học hoặc ôn gần nhất, tính ngược từ hạn ôn. Đúng sớm hơn hạn thì lịch không đổi nên không thấy ở đây. */
+export const lastDay = card => addDays(card.due, -GAPS[Math.min(card.step, GAPS.length - 1)]);
 export function review(card, ok, today = dayKey()) {
   if (!ok) return { step: 0, due: addDays(today, 1), lapses: (card?.lapses ?? 0) + 1 };
   if (!card) return { step: 0, due: addDays(today, 1), lapses: 0 };

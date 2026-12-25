@@ -504,7 +504,7 @@ A1	evening	ˈivnɪŋ	n	buổi tối
 A1	interview	ˈɪntərvju	n	buổi phỏng vấn; phỏng vấn
 A1	library	ˈlaɪbreri	n	thư viện
 A1	fat	fæt	a	béo
-A1	glass	glæs	n	thủy tinh; cái ly
+A1	glass	glæs	n	cái ly; thủy tinh
 A1	ride	raɪd	v	đi, cưỡi (xe, ngựa); chuyến đi
 A1	slow	sloʊ	a	chậm
 A1	speech	spitʃ	n	bài phát biểu; lời nói

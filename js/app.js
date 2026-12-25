@@ -3,6 +3,7 @@ import { PHRASES } from './lessons.js';
 import { KEY, load, exportText, parseImport } from './store.js';
 import { stopAll, voices, onVoices, noEnglishVoice } from './speech.js';
 import { startSounds, sound } from './tieng.js';
+import { startMusic, music } from './nhac.js';
 import { app, h, button, link, toast, persist, say, show, top, scenePage } from './ui.js';
 import { nextUnit, unitDone, unitNo, unitImage, unitScreen, partScreen, quickScreen, bankScreen, sourcesScreen } from './study.js';
 import { storyScreen } from './story.js';
@@ -13,6 +14,7 @@ import { dayKey } from './srs.js';
 import { homeScreen, moreScreen, levelsScreen, keepVillage } from './home.js';
 import { grammarScreen } from './grammar-screens.js';
 import { ipaScreen, formulaScreen } from './reference.js';
+import { followScreen } from './doc-theo.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 
 const main = document.querySelector('main');
@@ -64,7 +66,9 @@ function settingsScreen() {
           h('p.small', {}, 'Giọng trực tuyến gửi chữ cần đọc lên máy chủ, kể cả chi tiết bạn tự điền. Giọng cài trong máy thì không.'),
           h('div.row', {}, button('Nghe thử', () => say('Hi, nice to meet you.'), '.btn', 'play'))]),
     h('section', {}, h('h2', {}, 'Tiếng động'), select('Tiếng khi lật thẻ, trả lời, bấm nút', app.state.settings.sound, [['false', 'Tắt'], ['true', 'Bật']], v => { app.state.settings.sound = v === 'true'; sound('dung'); }),
-      h('p.small', {}, 'Nhỏ hơn giọng đọc. Đang đọc từ thì tiếng này tự im.')),
+      h('p.small', {}, 'Nhỏ hơn giọng đọc. Đang đọc từ thì tiếng này tự im.'),
+      select('Nhạc nền', app.state.settings.music, [['false', 'Tắt'], ['true', 'Bật']], v => { app.state.settings.music = v === 'true'; music(); }),
+      h('p.small', {}, 'Chỉ có ở trang chính và trong truyện. Đang đọc câu thì nhạc tự im. Bật ở đây là nghe thử luôn.')),
     h('section', {}, h('h2', {}, 'Nhắc học'), h('label', {}, 'Giờ nhắc mỗi ngày', time), h('div.row', {}, button('Thêm vào Google Calendar', calendar, '.btn')),
       h('p.small', {}, 'Kiểm tra lại giờ và lịch lặp rồi bấm Lưu bên Google Calendar.')),
     h('section', {}, h('h2', {}, 'Khi luyện nói'),
@@ -89,6 +93,7 @@ app.route = () => {
     case 'hoc': return part === 'truyen' ? storyScreen(id) : part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen(id === 'them');
     case 'tuvung': return vocabScreen(id, part);
+    case 'doctheo': return followScreen(id);
     case 'tra': return lookupScreen(id);
     case 'docbai': return pasteScreen();
     case 'kho': return bankScreen();
@@ -109,6 +114,7 @@ app.route = () => {
   }
 };
 startSounds(() => app.state.settings.sound);
+startMusic(() => app.state.settings.music);
 addEventListener('hashchange', app.route);
 addEventListener('pagehide', stopAll);
 // App mở ở hai nơi: luôn làm việc trên bản lưu mới nhất để không ghi đè nhau.

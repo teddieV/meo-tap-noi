@@ -124,3 +124,16 @@ Chưa sửa, cần bạn quyết:
 - Bản thử, chưa gắn vào app: cảnh giấy của Mai ở `thiet-ke/ban-thu/truyen`, ba bản nhạc ở `thiet-ke/ban-thu/nhac`. Mã tạo ra chúng nằm trong `thiet-ke/nguon`.
 - Bản main ngay trước lần merge này (bản 44): commit `c13a87f51a9c96e7bad17966a8fe7f10a9d9c378`. Muốn quay lại thì hoàn tác (revert) commit merge.
 - Dòng "Sách khác ghi là iː" ở bảng IPA: giữ.
+
+## Truyện giấy và nhạc nền (bản 47, chờ duyệt)
+- Bản main ngay trước đó (bản 46): commit `56d16da`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- Truyện của Mai: đủ 5 cảnh giấy, áo xanh. Dựng bằng `thiet-ke/nguon/truyen-mai.py`, cắt bằng `truyen-ghep.py`, ảnh ở `hinh/truyen` (khoảng 530 KB).
+- Nhạc nền bản C, tắt sẵn, bật trong Cài đặt. Chỉ có ở trang chính, truyện và Cài đặt, tự im khi app đọc hay nghe.
+- Ảnh truyện và nhạc chỉ tải khi dùng tới, tải rồi thì giữ trên máy. Chưa mở truyện lần nào mà mất mạng thì truyện chỉ có chữ.
+
+## Đọc theo (bản 48, đã duyệt)
+- Màn `#/doctheo`: Từ hôm nay, 20 chủ đề, 6 bậc, mỗi lượt 5 câu, lần sau đọc tiếp 5 câu kế. Mã ở `js/doc-theo.js`, nhịp chữ ở `js/nhip.js`.
+- "Từ hôm nay" suy ra từ lịch ôn sẵn có, không lưu thêm gì vào tiến độ. Lựa chọn, tốc độ giọng và lượt kế tiếp nằm trong `settings.follow`.
+- Đọc theo không đổi lịch ôn, không tính là đã học từ. Có test.
+- Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì ghi tên vào `DRAWN` trong `js/hinh-tu.js`, test in sẵn dòng cần chép. Chưa có hình thì bảng chỉ có chữ. Đã có đủ 15 hình Ăn uống.
+- Từ "glass" (A1): nghĩa đứng đầu là cái ly, câu ví dụ mới. Vì đổi file trong `data/` nên từ điển (3,5 MB) phải tải lại một lần.

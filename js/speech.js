@@ -2,17 +2,20 @@
 const synth = globalThis.speechSynthesis;
 const Rec = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
 export const canListen = () => Boolean(Rec());
-let current = null, playing = 0, talking = false, warn = () => {};
+let current = null, playing = 0, talking = false;
+const waiting = [], warn = () => waiting.forEach(fn => fn());
 /** Đang đọc hoặc đang nghe micro. */
 export const busy = () => talking || Boolean(current);
-export const beforeTalk = fn => { warn = fn; };
+/** Gọi fn ngay trước khi đọc hoặc nghe micro. */
+export const beforeTalk = fn => { waiting.push(fn); };
 
 export const voices = () => (synth?.getVoices() ?? []).filter(v => /^en\b/i.test(v.lang.replace('_', '-')));
 export const onVoices = fn => synth?.addEventListener?.('voiceschanged', fn);
 // Android có lúc trả danh sách rỗng dù vẫn đọc được, nên chỉ báo thiếu khi chắc chắn.
 export const noEnglishVoice = () => !synth || (synth.getVoices().length > 0 && voices().length === 0);
 
-export function speak(text, { rate = 1, voice = '' } = {}) {
+/** onStart: giọng bắt đầu. onWord(vị trí ký tự): giọng báo tới từ nào, có máy không báo. */
+export function speak(text, { rate = 1, voice = '', onStart, onWord } = {}) {
   stopAll();
   if (noEnglishVoice()) return Promise.resolve(false);
   const id = ++playing; talking = true; warn();
@@ -27,6 +30,8 @@ export function speak(text, { rate = 1, voice = '' } = {}) {
     // Có trình duyệt không báo khi đọc xong: tự kết thúc sau thời gian ước lượng.
     const timer = setTimeout(() => done(false), 4000 + text.length * 150 / rate);
     const done = ok => { clearTimeout(timer); if (id === playing) talking = false; resolve(ok && id === playing); };
+    if (onStart) u.onstart = onStart;
+    if (onWord) u.onboundary = e => { if (e.name !== 'sentence') onWord(e.charIndex); };
     u.onend = () => done(true);
     u.onerror = () => done(false);
     synth.speak(u);
