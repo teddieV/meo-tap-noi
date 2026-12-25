@@ -5,9 +5,9 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 | nhóm | A1 | A2 | B1 | B2 | C1 | C2 | cộng | số hình |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | VẬT | 256 | 199 | 60 | 65 | 12 | 2 | 594 | 533 |
-| MÈO DIỄN | 133 | 160 | 49 | 29 | 7 | 3 | 381 | 320 |
+| MÈO DIỄN | 95 | 130 | 36 | 16 | 4 | 2 | 283 | 222 |
 | SO SÁNH | 57 | 49 | 32 | 12 | 3 | 0 | 153 | 131 |
-| CHỮ | 475 | 741 | 718 | 643 | 299 | 221 | 3097 |  |
+| CHỮ | 513 | 771 | 731 | 656 | 302 | 222 | 3195 |  |
 | Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
@@ -94,38 +94,37 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 
 - A1: summer, spring, winter, autumn
 
-## MÈO DIỄN: 381 từ
+## MÈO DIỄN: 283 từ
 
 ### Hành động, hoạt động
 
-- A1: see, think, work, look, come, find, give, put, play, read, tell, call, order, party, open, thank, pay, ask, watch, buy, turn, bring, meet, fight, hear, answer, learn, meeting, reading, eat, football, vote, walk, listen, build, visit, speak, write, join, sell, wear, choose, touch, drink, grow, sit, carry, interview, ride, birth, fly, shopping, teach, discuss, holiday, cook, fill, smile, kiss, basketball, concert, baseball, hide, sing, contest, paint, dancing, celebrate, smell, soccer, fishing, swimming, pray, vacation, arrive, collect, introduce, tennis, breathe, awake, hurry, homework, borrow, volleyball, picnic, greet, haircut
-- A2: study, video game, running, performance, follow, board game, send, writing, travel, search, walking, serve, wedding, pull, enter, raise, roll, exercise, pack, perform, strike, escape, singing, drawing, golf, prepare, burn, lock, rush, argue, cooking, photography, repair, marry, rugby, asleep, knock, bite, explore, invite, slide, relax, table tennis, shine, scream, ski, climbing, freeze, cycling, pour, cheer, shout, beg, camping, sailing, weigh, hike, chess, lend, bake, bury, hiking, swallow, skating, skiing, spill, boil, surfing, wander, sew, recycle, badminton, skateboarding, snowboarding, sightseeing
-- B1: cut, race, sleep, count, click, push, taste, laugh, measure, chat, attend, deliver, print, grab, graduate, lift, hunt, rescue, protest, chase, prayer, broadcast, stretch, ice hockey, praise, presentation, drag, slip
-- B2: jump, swing, punch, polish, worship, volunteer, embrace, marathon, parade, pose, hug, donate, sketch, martial art, massage, sail, whip, wipe
+- A1: think, give, read, call, order, party, open, thank, pay, ask, watch, buy, turn, meeting, reading, eat, football, vote, walk, listen, build, write, sell, choose, touch, drink, grow, sit, carry, interview, ride, shopping, teach, holiday, cook, fill, smile, basketball, concert, baseball, hide, sing, paint, dancing, smell, soccer, fishing, swimming, pray, vacation, tennis, awake, hurry, volleyball, picnic, haircut
+- A2: study, video game, running, performance, board game, writing, travel, search, walking, wedding, pull, enter, raise, roll, exercise, pack, perform, escape, singing, drawing, golf, burn, lock, rush, argue, cooking, photography, repair, marry, rugby, asleep, knock, bite, explore, slide, relax, table tennis, shine, scream, ski, climbing, freeze, cycling, pour, cheer, shout, camping, sailing, weigh, hike, chess, bake, bury, hiking, skating, skiing, spill, boil, surfing, sew, recycle, badminton, skateboarding, snowboarding, sightseeing
+- B1: cut, race, sleep, count, click, push, taste, laugh, measure, chat, deliver, graduate, lift, rescue, protest, chase, prayer, stretch, ice hockey, presentation, drag, slip
+- B2: jump, swing, polish, embrace, parade, hug, donate, sketch, martial art, massage, sail, whip, wipe
 - C1: recharge
 - C2: scroll, perch
 
 ### Cảm xúc, cảm giác
 
-- A1: love, happy, sorry, interested, glad, sick, sad, worry, surprise, excited, tired, afraid, angry, hungry, lonely, lazy, fever, shy, headache, merry
-- A2: crazy, fear, mad, ill, surprised, worried, joy, pride, confused, happiness, pleased, confident, disappointed, nervous, grateful, panic, bored, embarrassing, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, impatient, amused, playful, uneasy, dizzy, toothache, stomachache
-- B1: pain, proud, scared, calm, curious, anger, satisfied, shocked
-- B2: relief, regret, impressed, grief
+- A1: love, happy, sorry, glad, sick, sad, worry, surprise, excited, tired, afraid, angry, hungry, lonely, lazy, fever, shy, headache
+- A2: fear, mad, ill, surprised, worried, joy, pride, confused, happiness, pleased, confident, disappointed, nervous, grateful, panic, bored, embarrassing, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, impatient, uneasy, dizzy, toothache, stomachache
+- B1: pain, proud, scared, curious, anger, shocked
+- B2: relief
 - C1: fatigue
 
 ### Nghề nghiệp
 
-- A1: player, officer, coach, doctor, teacher, driver, writer, actor, singer, engineer, worker, nurse, reporter, spy, scientist, farmer, musician, sailor, waiter, waitress
-- A2: police, director, manager, author, secretary, captain, police officer, agent, boss, guard, assistant, lawyer, editor, tour guide, pilot, shop assistant, soldier, hunter, photographer, chef, athlete, clerk, dancer, businessman, clown, painter, cleaner, dentist, composer, barber, psychologist, policeman, footballer, astronaut, fisherman, receptionist, businesswoman, headteacher, policewoman
+- A1: coach, doctor, teacher, writer, actor, singer, engineer, nurse, reporter, scientist, farmer, musician, sailor, waiter, waitress
+- A2: police, manager, author, police officer, boss, tour guide, pilot, soldier, photographer, chef, dancer, businessman, clown, painter, cleaner, dentist, composer, barber, policeman, footballer, astronaut, fisherman, receptionist, businesswoman, policewoman
 
 ### Nghề nghiệp, nhân vật
 
 - A1: baby, king, student, prince, princess, fairy
-- A2: queen, winner, magic, audience, crowd, angel, passenger, tourist, runner, teenager, bride, visitor, orphan, traveler
-- B1: president, judge, professor, artist, champion, mayor, travel agent, actress, producer, journalist, twin, priest, emperor
-- B2: witness, commander, inspector, physician, servant, trainer, rider
-- C1: prophet, carpenter, preacher, peasant, tailor
-- C2: hermit
+- A2: queen, winner, magic, audience, crowd, angel, passenger, tourist, runner, bride, traveler
+- B1: judge, professor, artist, champion, actress, journalist, twin, priest
+- B2: physician, rider
+- C1: carpenter, tailor
 
 ## SO SÁNH: 153 từ
 
@@ -144,6 +143,6 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - B1: more, through, near, above, face to face, next door, onto, nearby
 - B2: outside, inside, alongside, rear, underneath
 
-## CHỮ: 3097 từ
+## CHỮ: 3195 từ
 
 Danh sách đủ nằm trong `danh-sach.tsv`.

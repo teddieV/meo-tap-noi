@@ -52,7 +52,7 @@ A1	first	SO SÁNH	Tính từ	đầu tiên, thứ nhất
 A1	him	CHỮ		anh ấy (tân ngữ)
 A1	into	SO SÁNH	Giới từ, vị trí	vào trong
 A1	know	CHỮ		biết
-A1	see	MÈO DIỄN	Hành động, hoạt động	nhìn thấy; gặp; hiểu
+A1	see	CHỮ		nhìn thấy; gặp; hiểu
 A1	two	CHỮ		số hai
 A1	think	MÈO DIỄN	Hành động, hoạt động	nghĩ
 A1	any	CHỮ		bất kỳ; chút nào (câu hỏi, phủ định)
@@ -71,7 +71,7 @@ A1	here	CHỮ		ở đây
 A1	need	CHỮ		cần
 A1	really	CHỮ		thật sự, rất
 A1	right	CHỮ		đúng; bên phải; quyền
-A1	work	MÈO DIỄN	Hành động, hoạt động	làm việc; công việc; hoạt động (máy)
+A1	work	CHỮ		làm việc; công việc; hoạt động (máy)
 A1	year	CHỮ		năm
 A1	day	CHỮ		ngày
 A1	too	CHỮ		cũng; quá
@@ -89,17 +89,17 @@ A1	best	CHỮ		tốt nhất
 A1	love	MÈO DIỄN	Cảm xúc, cảm giác	yêu, rất thích; tình yêu
 A1	man	CHỮ		người đàn ông
 A1	long	SO SÁNH	Tính từ	dài; lâu
-A1	look	MÈO DIỄN	Hành động, hoạt động	nhìn; trông có vẻ; vẻ ngoài
+A1	look	CHỮ		nhìn; trông có vẻ; vẻ ngoài
 A1	something	CHỮ		điều gì đó, thứ gì đó
 A1	same	SO SÁNH	Tính từ	giống nhau, cùng
 A1	both	CHỮ		cả hai
 A1	every	CHỮ		mỗi, mọi
-A1	come	MÈO DIỄN	Hành động, hoạt động	đến, tới
+A1	come	CHỮ		đến, tới
 A1	three	CHỮ		số ba
 A1	between	SO SÁNH	Giới từ, vị trí	giữa (hai thứ)
 A1	always	CHỮ		luôn luôn
 A1	better	CHỮ		tốt hơn
-A1	find	MÈO DIỄN	Hành động, hoạt động	tìm thấy
+A1	find	CHỮ		tìm thấy
 A1	high	SO SÁNH	Tính từ	cao
 A1	little	SO SÁNH	Tính từ	nhỏ; ít
 A1	old	SO SÁNH	Tính từ	già, cũ
@@ -123,7 +123,7 @@ A1	team	CHỮ		đội, nhóm
 A1	family	CHỮ		gia đình
 A1	keep	CHỮ		giữ; tiếp tục
 A1	please	CHỮ		làm ơn
-A1	put	MÈO DIỄN	Hành động, hoạt động	đặt, để
+A1	put	CHỮ		đặt, để
 A1	money	VẬT	Đồ vật	tiền
 A1	free	CHỮ		miễn phí; rảnh; tự do
 A1	second	SO SÁNH	Tính từ	thứ hai; giây
@@ -134,7 +134,7 @@ A1	number	CHỮ		số, con số
 A1	city	VẬT	Nơi chốn, cảnh vật	thành phố
 A1	name	CHỮ		tên
 A1	night	CHỮ		ban đêm
-A1	play	MÈO DIỄN	Hành động, hoạt động	chơi; bật (nhạc); vở kịch
+A1	play	CHỮ		chơi; bật (nhạc); vở kịch
 A1	let	CHỮ		để, cho phép
 A1	real	CHỮ		thật
 A1	different	SO SÁNH	Tính từ	khác
@@ -159,7 +159,7 @@ A1	bad	CHỮ		xấu, tệ, dở
 A1	four	CHỮ		số bốn
 A1	hard	CHỮ		khó; cứng; chăm chỉ
 A1	once	CHỮ		một lần; đã từng; một khi
-A1	tell	MÈO DIỄN	Hành động, hoạt động	kể, bảo
+A1	tell	CHỮ		kể, bảo
 A1	music	VẬT	Đồ vật	âm nhạc
 A1	water	VẬT	Món ăn, đồ uống	nước
 A1	believe	CHỮ		tin; cho rằng
@@ -265,10 +265,10 @@ A1	list	CHỮ		danh sách
 A1	ready	CHỮ		sẵn sàng
 A1	son	CHỮ		con trai (của ai)
 A1	street	VẬT	Nơi chốn, cảnh vật	đường phố
-A1	bring	MÈO DIỄN	Hành động, hoạt động	mang đến
+A1	bring	CHỮ		mang đến
 A1	college	CHỮ		trường cao đẳng, đại học
 A1	example	CHỮ		ví dụ
-A1	meet	MÈO DIỄN	Hành động, hoạt động	gặp
+A1	meet	CHỮ		gặp
 A1	program	CHỮ		chương trình
 A1	type	CHỮ		loại, kiểu; gõ phím
 A1	baby	MÈO DIỄN	Nghề nghiệp, nhân vật	em bé
@@ -285,9 +285,9 @@ A1	field	VẬT	Nơi chốn, cảnh vật	cánh đồng; lĩnh vực
 A1	moment	CHỮ		lúc, khoảnh khắc
 A1	mother	CHỮ		mẹ
 A1	town	CHỮ		thị trấn
-A1	fight	MÈO DIỄN	Hành động, hoạt động	đánh nhau, chiến đấu; trận đánh, cuộc cãi nhau
+A1	fight	CHỮ		đánh nhau, chiến đấu; trận đánh, cuộc cãi nhau
 A1	fine	CHỮ		ổn, tốt
-A1	hear	MÈO DIỄN	Hành động, hoạt động	nghe thấy
+A1	hear	CHỮ		nghe thấy
 A1	price	CHỮ		giá
 A1	summer	VẬT	Bốn mùa	mùa hè
 A1	wife	CHỮ		vợ
@@ -303,7 +303,7 @@ A1	personal	CHỮ		cá nhân, riêng tư
 A1	TV	VẬT	Đồ vật	máy truyền hình (viết tắt)
 A1	April	CHỮ		tháng Tư
 A1	happen	CHỮ		xảy ra
-A1	player	MÈO DIỄN	Nghề nghiệp	người chơi, cầu thủ
+A1	player	CHỮ		người chơi, cầu thủ
 A1	star	VẬT	Nơi chốn, cảnh vật	ngôi sao
 A1	test	CHỮ		bài kiểm tra
 A1	event	CHỮ		sự kiện
@@ -312,13 +312,13 @@ A1	middle	SO SÁNH	Tính từ	ở giữa
 A1	result	CHỮ		kết quả
 A1	sorry	MÈO DIỄN	Cảm xúc, cảm giác	xin lỗi; lấy làm tiếc
 A1	wish	CHỮ		ước, mong; điều ước
-A1	answer	MÈO DIỄN	Hành động, hoạt động	trả lời; câu trả lời
+A1	answer	CHỮ		trả lời; câu trả lời
 A1	boy	CHỮ		cậu bé, con trai
 A1	design	CHỮ		thiết kế
 A1	gold	VẬT	Đồ vật	vàng (kim loại); bằng vàng
 A1	July	CHỮ		tháng Bảy
 A1	king	MÈO DIỄN	Nghề nghiệp, nhân vật	vua
-A1	learn	MÈO DIỄN	Hành động, hoạt động	học
+A1	learn	CHỮ		học
 A1	bank	VẬT	Nơi chốn, cảnh vật	ngân hàng; bờ sông
 A1	church	VẬT	Nơi chốn, cảnh vật	nhà thờ
 A1	hot	SO SÁNH	Tính từ	nóng; cay
@@ -396,13 +396,13 @@ A1	dark	SO SÁNH	Tính từ	tối; sẫm màu
 A1	living room	VẬT	Nơi chốn, cảnh vật	phòng khách
 A1	note	VẬT	Đồ vật	ghi chú
 A1	piece	CHỮ		mảnh, miếng
-A1	visit	MÈO DIỄN	Hành động, hoạt động	thăm, ghé thăm; chuyến thăm
+A1	visit	CHỮ		thăm, ghé thăm; chuyến thăm
 A1	wall	VẬT	Đồ vật	bức tường
 A1	culture	CHỮ		văn hóa
 A1	February	CHỮ		tháng Hai
-A1	officer	MÈO DIỄN	Nghề nghiệp	sĩ quan; cán bộ
+A1	officer	CHỮ		sĩ quan; cán bộ
 A1	river	VẬT	Nơi chốn, cảnh vật	dòng sông
-A1	speak	MÈO DIỄN	Hành động, hoạt động	nói
+A1	speak	CHỮ		nói
 A1	tonight	CHỮ		tối nay
 A1	write	MÈO DIỄN	Hành động, hoạt động	viết
 A1	album	CHỮ		tập nhạc; tập ảnh
@@ -422,7 +422,7 @@ A1	station	VẬT	Nơi chốn, cảnh vật	nhà ga, trạm
 A1	husband	CHỮ		chồng
 A1	ice	VẬT	Món ăn, đồ uống	đá, băng
 A1	interesting	CHỮ		thú vị
-A1	join	MÈO DIỄN	Hành động, hoạt động	tham gia; nối
+A1	join	CHỮ		tham gia; nối
 A1	message	CHỮ		tin nhắn, lời nhắn
 A1	quickly	CHỮ		một cách nhanh chóng
 A1	section	CHỮ		phần, mục
@@ -446,7 +446,7 @@ A1	subject	CHỮ		môn học; chủ đề
 A1	train	VẬT	Phương tiện	tàu hỏa; luyện tập, đào tạo
 A1	dad	CHỮ		bố
 A1	hotel	VẬT	Nơi chốn, cảnh vật	khách sạn
-A1	interested	MÈO DIỄN	Cảm xúc, cảm giác	quan tâm, thích
+A1	interested	CHỮ		quan tâm, thích
 A1	lady	CHỮ		quý bà, phụ nữ
 A1	leader	CHỮ		nhà lãnh đạo
 A1	letter	VẬT	Đồ vật	lá thư; chữ cái
@@ -464,7 +464,7 @@ A1	fan	CHỮ		người hâm mộ; cái quạt
 A1	imagine	CHỮ		tưởng tượng
 A1	spring	VẬT	Bốn mùa	mùa xuân
 A1	Sunday	CHỮ		Chủ nhật
-A1	wear	MÈO DIỄN	Hành động, hoạt động	mặc, đeo, mang
+A1	wear	CHỮ		mặc, đeo, mang
 A1	address	CHỮ		địa chỉ
 A1	choose	MÈO DIỄN	Hành động, hoạt động	chọn
 A1	color	CHỮ		màu sắc
@@ -540,7 +540,7 @@ A1	television	VẬT	Đồ vật	máy truyền hình
 A1	cat	VẬT	Con vật	con mèo
 A1	dinner	CHỮ		bữa tối
 A1	gift	VẬT	Đồ vật	món quà
-A1	birth	MÈO DIỄN	Hành động, hoạt động	sự ra đời
+A1	birth	CHỮ		sự ra đời
 A1	bridge	VẬT	Nơi chốn, cảnh vật	cây cầu
 A1	copy	CHỮ		sao chép; bản sao
 A1	dear	CHỮ		thân mến
@@ -554,10 +554,10 @@ A1	map	VẬT	Đồ vật	bản đồ
 A1	busy	CHỮ		bận
 A1	conversation	CHỮ		cuộc trò chuyện
 A1	corner	CHỮ		góc
-A1	driver	MÈO DIỄN	Nghề nghiệp	tài xế
+A1	driver	CHỮ		tài xế
 A1	farm	VẬT	Nơi chốn, cảnh vật	trang trại
 A1	file	CHỮ		tập tin, hồ sơ
-A1	fly	MÈO DIỄN	Hành động, hoạt động	bay; con ruồi
+A1	fly	CHỮ		bay; con ruồi
 A1	surprise	MÈO DIỄN	Cảm xúc, cảm giác	sự ngạc nhiên; làm ngạc nhiên
 A1	yours	CHỮ		cái của bạn
 A1	dry	SO SÁNH	Tính từ	khô
@@ -604,7 +604,7 @@ A1	pool	VẬT	Nơi chốn, cảnh vật	hồ bơi; bi-a
 A1	smoke	VẬT	Nơi chốn, cảnh vật	khói; hút thuốc
 A1	teach	MÈO DIỄN	Hành động, hoạt động	dạy
 A1	angry	MÈO DIỄN	Cảm xúc, cảm giác	tức giận
-A1	discuss	MÈO DIỄN	Hành động, hoạt động	thảo luận
+A1	discuss	CHỮ		thảo luận
 A1	everywhere	SO SÁNH	Giới từ, vị trí	khắp nơi
 A1	hole	VẬT	Nơi chốn, cảnh vật	cái lỗ
 A1	holiday	MÈO DIỄN	Hành động, hoạt động	kỳ nghỉ; ngày lễ
@@ -645,7 +645,7 @@ A1	dollar	VẬT	Đồ vật	đồng tiền của Mỹ
 A1	Wednesday	CHỮ		thứ Tư
 A1	flag	VẬT	Đồ vật	lá cờ
 A1	guest	CHỮ		khách
-A1	kiss	MÈO DIỄN	Hành động, hoạt động	hôn; nụ hôn
+A1	kiss	CHỮ		hôn; nụ hôn
 A1	sentence	CHỮ		câu
 A1	bottle	VẬT	Đồ vật	cái chai
 A1	cheese	VẬT	Món ăn, đồ uống	phô mai
@@ -677,7 +677,7 @@ A1	sight	CHỮ		thị lực; cảnh tượng
 A1	sing	MÈO DIỄN	Hành động, hoạt động	hát
 A1	bike	VẬT	Phương tiện	xe đạp
 A1	cake	VẬT	Món ăn, đồ uống	bánh ngọt
-A1	contest	MÈO DIỄN	Hành động, hoạt động	cuộc thi
+A1	contest	CHỮ		cuộc thi
 A1	hat	VẬT	Quần áo	cái mũ
 A1	princess	MÈO DIỄN	Nghề nghiệp, nhân vật	công chúa
 A1	paint	MÈO DIỄN	Hành động, hoạt động	sơn, vẽ; nước sơn, màu vẽ
@@ -694,7 +694,7 @@ A1	shoulder	CHỮ		vai
 A1	shower	VẬT	Đồ vật	vòi sen, việc tắm vòi sen; mưa rào
 A1	tower	VẬT	Nơi chốn, cảnh vật	tòa tháp
 A1	wheel	VẬT	Đồ vật	bánh xe
-A1	celebrate	MÈO DIỄN	Hành động, hoạt động	ăn mừng, tổ chức
+A1	celebrate	CHỮ		ăn mừng, tổ chức
 A1	chocolate	VẬT	Món ăn, đồ uống	sô cô la
 A1	repeat	CHỮ		lặp lại, nhắc lại
 A1	smell	MÈO DIỄN	Hành động, hoạt động	mùi; có mùi; ngửi
@@ -732,7 +732,7 @@ A1	desk	VẬT	Đồ vật	bàn làm việc, bàn học
 A1	ear	VẬT	Bộ phận cơ thể	tai
 A1	pizza	VẬT	Món ăn, đồ uống	bánh Ý nướng, mặt phủ phô mai
 A1	swimming	MÈO DIỄN	Hành động, hoạt động	môn bơi
-A1	worker	MÈO DIỄN	Nghề nghiệp	người lao động, công nhân
+A1	worker	CHỮ		người lao động, công nhân
 A1	flower	VẬT	Cây cối	bông hoa
 A1	ghost	VẬT	Con vật	con ma
 A1	skill	CHỮ		kỹ năng
@@ -746,12 +746,12 @@ A1	butter	VẬT	Món ăn, đồ uống	bơ
 A1	nurse	MÈO DIỄN	Nghề nghiệp	y tá
 A1	pray	MÈO DIỄN	Hành động, hoạt động	cầu nguyện
 A1	vacation	MÈO DIỄN	Hành động, hoạt động	kỳ nghỉ
-A1	arrive	MÈO DIỄN	Hành động, hoạt động	đến nơi
+A1	arrive	CHỮ		đến nơi
 A1	grass	VẬT	Cây cối	cỏ
 A1	pen	VẬT	Đồ vật	bút mực, bút bi
 A1	thirty	CHỮ		ba mươi
-A1	collect	MÈO DIỄN	Hành động, hoạt động	thu thập, sưu tầm
-A1	introduce	MÈO DIỄN	Hành động, hoạt động	giới thiệu
+A1	collect	CHỮ		thu thập, sưu tầm
+A1	introduce	CHỮ		giới thiệu
 A1	spell	CHỮ		đánh vần
 A1	coat	VẬT	Quần áo	áo khoác dài
 A1	juice	VẬT	Món ăn, đồ uống	nước ép
@@ -781,7 +781,7 @@ A1	fifty	CHỮ		năm mươi
 A1	jet	VẬT	Phương tiện	máy bay phản lực
 A1	opera	CHỮ		nhạc kịch
 A1	autumn	VẬT	Bốn mùa	mùa thu
-A1	breathe	MÈO DIỄN	Hành động, hoạt động	thở
+A1	breathe	CHỮ		thở
 A1	lion	VẬT	Con vật	sư tử
 A1	lonely	MÈO DIỄN	Cảm xúc, cảm giác	cô đơn
 A1	poem	CHỮ		bài thơ
@@ -790,7 +790,7 @@ A1	grandfather	CHỮ		ông
 A1	habit	CHỮ		thói quen
 A1	lazy	MÈO DIỄN	Cảm xúc, cảm giác	lười biếng
 A1	shoe	VẬT	Quần áo	chiếc giày
-A1	spy	MÈO DIỄN	Nghề nghiệp	điệp viên
+A1	spy	CHỮ		điệp viên
 A1	brush	VẬT	Đồ vật	bàn chải; chải, đánh (răng)
 A1	snake	VẬT	Con vật	con rắn
 A1	strict	CHỮ		nghiêm khắc
@@ -830,7 +830,7 @@ A1	grandmother	CHỮ		bà
 A1	hurry	MÈO DIỄN	Hành động, hoạt động	vội, nhanh lên; sự vội vàng
 A1	pig	VẬT	Con vật	con lợn
 A1	zoo	VẬT	Nơi chốn, cảnh vật	sở thú
-A1	homework	MÈO DIỄN	Hành động, hoạt động	bài tập về nhà
+A1	homework	CHỮ		bài tập về nhà
 A1	sandwich	VẬT	Món ăn, đồ uống	bánh mì kẹp
 A1	dining room	VẬT	Nơi chốn, cảnh vật	phòng ăn
 A1	eleven	CHỮ		mười một
@@ -860,7 +860,7 @@ A1	dictionary	VẬT	Đồ vật	từ điển
 A1	shelf	VẬT	Đồ vật	cái kệ
 A1	musician	MÈO DIỄN	Nghề nghiệp	nhạc sĩ, nhạc công
 A1	banana	VẬT	Món ăn, đồ uống	quả chuối
-A1	borrow	MÈO DIỄN	Hành động, hoạt động	mượn
+A1	borrow	CHỮ		mượn
 A1	bean	VẬT	Món ăn, đồ uống	hạt đậu
 A1	bicycle	VẬT	Phương tiện	xe đạp
 A1	headache	MÈO DIỄN	Cảm xúc, cảm giác	cơn đau đầu
@@ -884,7 +884,7 @@ A1	seventeen	CHỮ		mười bảy
 A1	tomato	VẬT	Món ăn, đồ uống	cà chua
 A1	volleyball	MÈO DIỄN	Hành động, hoạt động	bóng chuyền
 A1	ruler	VẬT	Đồ vật	thước kẻ
-A1	merry	MÈO DIỄN	Cảm xúc, cảm giác	vui vẻ
+A1	merry	CHỮ		vui vẻ
 A1	eighteen	CHỮ		mười tám
 A1	ribbon	VẬT	Đồ vật	dải ruy băng
 A1	sofa	VẬT	Đồ vật	ghế dài có đệm
@@ -896,7 +896,7 @@ A1	supermarket	VẬT	Nơi chốn, cảnh vật	siêu thị
 A1	eighty	CHỮ		tám mươi
 A1	notebook	VẬT	Đồ vật	vở, sổ ghi chép
 A1	rainy	VẬT	Thời tiết	có mưa
-A1	greet	MÈO DIỄN	Hành động, hoạt động	chào hỏi
+A1	greet	CHỮ		chào hỏi
 A1	nationality	CHỮ		quốc tịch
 A1	ninety	CHỮ		chín mươi
 A1	grape	VẬT	Món ăn, đồ uống	quả nho
@@ -1057,13 +1057,13 @@ A2	original	CHỮ		ban đầu, gốc; độc đáo
 A2	performance	MÈO DIỄN	Hành động, hoạt động	buổi biểu diễn; hiệu suất, thành tích
 A2	themselves	CHỮ		chính họ
 A2	bill	VẬT	Đồ vật	hóa đơn; dự luật
-A2	director	MÈO DIỄN	Nghề nghiệp	giám đốc; đạo diễn
+A2	director	CHỮ		giám đốc; đạo diễn
 A2	exactly	CHỮ		chính xác
 A2	provide	CHỮ		cung cấp
 A2	source	CHỮ		nguồn
 A2	value	CHỮ		giá trị
 A2	evidence	CHỮ		bằng chứng
-A2	follow	MÈO DIỄN	Hành động, hoạt động	đi theo; làm theo; theo dõi
+A2	follow	CHỮ		đi theo; làm theo; theo dõi
 A2	official	CHỮ		chính thức
 A2	production	CHỮ		sự sản xuất
 A2	rate	CHỮ		tỉ lệ; mức giá
@@ -1078,7 +1078,7 @@ A2	trade	CHỮ		thương mại, buôn bán
 A2	attention	CHỮ		sự chú ý
 A2	natural	CHỮ		tự nhiên
 A2	post office	VẬT	Nơi chốn, cảnh vật	bưu điện
-A2	send	MÈO DIỄN	Hành động, hoạt động	gửi
+A2	send	CHỮ		gửi
 A2	style	CHỮ		phong cách, kiểu
 A2	blood	VẬT	Bộ phận cơ thể	máu
 A2	complete	CHỮ		đầy đủ, hoàn chỉnh; hoàn thành
@@ -1097,7 +1097,7 @@ A2	seem	CHỮ		có vẻ, dường như
 A2	simple	CHỮ		đơn giản
 A2	simply	CHỮ		đơn giản là
 A2	staff	CHỮ		nhân viên
-A2	crazy	MÈO DIỄN	Cảm xúc, cảm giác	điên rồ
+A2	crazy	CHỮ		điên rồ
 A2	daily	CHỮ		hằng ngày
 A2	die	CHỮ		chết
 A2	figure	CHỮ		con số; hình dáng; nhân vật
@@ -1180,7 +1180,7 @@ A2	nobody	CHỮ		không ai
 A2	opportunity	CHỮ		cơ hội
 A2	product	CHỮ		sản phẩm
 A2	regular	CHỮ		thường xuyên, đều đặn
-A2	secretary	MÈO DIỄN	Nghề nghiệp	thư ký
+A2	secretary	CHỮ		thư ký
 A2	unit	CHỮ		đơn vị; bài (trong sách học)
 A2	anymore	CHỮ		nữa (không … nữa)
 A2	degree	CHỮ		bằng cấp; độ
@@ -1206,7 +1206,7 @@ A2	necessary	CHỮ		cần thiết
 A2	doubt	CHỮ		sự nghi ngờ
 A2	notice	CHỮ		để ý, nhận thấy; thông báo
 A2	basic	CHỮ		cơ bản
-A2	captain	MÈO DIỄN	Nghề nghiệp	đội trưởng; thuyền trưởng
+A2	captain	CHỮ		đội trưởng; thuyền trưởng
 A2	crime	CHỮ		tội ác, hành vi phạm tội
 A2	explain	CHỮ		giải thích
 A2	fully	CHỮ		hoàn toàn, đầy đủ
@@ -1241,7 +1241,7 @@ A2	powerful	CHỮ		mạnh mẽ, quyền lực
 A2	receive	CHỮ		nhận
 A2	royal	CHỮ		thuộc hoàng gia
 A2	screen	VẬT	Đồ vật	màn hình
-A2	serve	MÈO DIỄN	Hành động, hoạt động	phục vụ
+A2	serve	CHỮ		phục vụ
 A2	traffic	CHỮ		giao thông
 A2	whom	CHỮ		ai (tân ngữ)
 A2	police station	VẬT	Nơi chốn, cảnh vật	đồn cảnh sát
@@ -1267,7 +1267,7 @@ A2	metal	CHỮ		kim loại
 A2	pull	MÈO DIỄN	Hành động, hoạt động	kéo
 A2	target	CHỮ		mục tiêu
 A2	village	VẬT	Nơi chốn, cảnh vật	ngôi làng
-A2	agent	MÈO DIỄN	Nghề nghiệp	người đại diện, nhân viên đại lý
+A2	agent	CHỮ		người đại diện, nhân viên đại lý
 A2	apply	CHỮ		nộp đơn; áp dụng
 A2	department store	CHỮ		cửa hàng bách hóa
 A2	draw	CHỮ		trận hòa
@@ -1327,10 +1327,10 @@ A2	audience	MÈO DIỄN	Nghề nghiệp, nhân vật	khán giả
 A2	bay	CHỮ		vịnh
 A2	description	CHỮ		sự mô tả
 A2	exist	CHỮ		tồn tại
-A2	guard	MÈO DIỄN	Nghề nghiệp	bảo vệ, lính gác; canh gác
+A2	guard	CHỮ		bảo vệ, lính gác; canh gác
 A2	shoot	CHỮ		bắn; quay phim
 A2	traffic light	VẬT	Nơi chốn, cảnh vật	đèn giao thông
-A2	assistant	MÈO DIỄN	Nghề nghiệp	trợ lý, người phụ tá
+A2	assistant	CHỮ		trợ lý, người phụ tá
 A2	classic	CHỮ		kinh điển
 A2	electric	CHỮ		chạy bằng điện
 A2	emergency	CHỮ		tình huống khẩn cấp
@@ -1378,7 +1378,7 @@ A2	soft	SO SÁNH	Tính từ	mềm
 A2	surprised	MÈO DIỄN	Cảm xúc, cảm giác	ngạc nhiên
 A2	appropriate	CHỮ		phù hợp, thích hợp
 A2	golden	CHỮ		bằng vàng; vàng óng
-A2	lawyer	MÈO DIỄN	Nghề nghiệp	luật sư
+A2	lawyer	CHỮ		luật sư
 A2	mistake	CHỮ		lỗi, sai lầm
 A2	schedule	CHỮ		lịch trình
 A2	scientific	CHỮ		thuộc khoa học
@@ -1387,7 +1387,7 @@ A2	concern	CHỮ		mối lo, mối quan tâm
 A2	pack	MÈO DIỄN	Hành động, hoạt động	đóng gói, xếp đồ; gói, bộ
 A2	perform	MÈO DIỄN	Hành động, hoạt động	biểu diễn; thực hiện
 A2	storm	VẬT	Thời tiết	cơn bão
-A2	strike	MÈO DIỄN	Hành động, hoạt động	cuộc đình công; đánh, đập
+A2	strike	CHỮ		cuộc đình công; đánh, đập
 A2	weak	SO SÁNH	Tính từ	yếu
 A2	apartment	CHỮ		căn hộ
 A2	chain	VẬT	Đồ vật	dây xích; chuỗi
@@ -1409,7 +1409,7 @@ A2	novel	CHỮ		tiểu thuyết
 A2	slowly	CHỮ		một cách chậm rãi
 A2	stadium	VẬT	Nơi chốn, cảnh vật	sân vận động
 A2	worried	MÈO DIỄN	Cảm xúc, cảm giác	lo lắng
-A2	editor	MÈO DIỄN	Nghề nghiệp	biên tập viên
+A2	editor	CHỮ		biên tập viên
 A2	kingdom	CHỮ		vương quốc
 A2	opposite	SO SÁNH	Tính từ	đối diện, ngược lại
 A2	ourselves	CHỮ		chính chúng tôi, tự chúng tôi
@@ -1465,7 +1465,7 @@ A2	joy	MÈO DIỄN	Cảm xúc, cảm giác	niềm vui
 A2	manner	CHỮ		cách thức; thái độ
 A2	personality	CHỮ		tính cách
 A2	plate	VẬT	Đồ vật	cái đĩa
-A2	prepare	MÈO DIỄN	Hành động, hoạt động	chuẩn bị
+A2	prepare	CHỮ		chuẩn bị
 A2	roof	VẬT	Đồ vật	mái nhà
 A2	tip	CHỮ		tiền boa; mẹo
 A2	tour guide	MÈO DIỄN	Nghề nghiệp	hướng dẫn viên du lịch
@@ -1516,7 +1516,7 @@ A2	highway	VẬT	Nơi chốn, cảnh vật	đường cao tốc, quốc lộ (M�
 A2	inch	CHỮ		đơn vị khoảng 2,54 cm
 A2	junior	CHỮ		cấp dưới; ít tuổi hơn
 A2	pride	MÈO DIỄN	Cảm xúc, cảm giác	niềm tự hào
-A2	shop assistant	MÈO DIỄN	Nghề nghiệp	nhân viên bán hàng (Anh-Anh)
+A2	shop assistant	CHỮ		nhân viên bán hàng (Anh-Anh)
 A2	speaker	CHỮ		người nói; cái loa
 A2	tone	CHỮ		giọng điệu
 A2	earn	CHỮ		kiếm (tiền)
@@ -1612,7 +1612,7 @@ A2	passenger	MÈO DIỄN	Nghề nghiệp, nhân vật	hành khách
 A2	suitable	CHỮ		phù hợp
 A2	exhibition	CHỮ		cuộc triển lãm
 A2	honey	VẬT	Món ăn, đồ uống	mật ong
-A2	hunter	MÈO DIỄN	Nghề nghiệp	thợ săn
+A2	hunter	CHỮ		thợ săn
 A2	remind	CHỮ		nhắc nhở
 A2	seed	VẬT	Cây cối	hạt giống
 A2	summary	CHỮ		bản tóm tắt
@@ -1654,7 +1654,7 @@ A2	symbol	CHỮ		biểu tượng
 A2	affair	CHỮ		việc, vụ việc; chuyện ngoại tình
 A2	calendar	VẬT	Đồ vật	cuốn lịch
 A2	fortune	CHỮ		vận may; gia tài
-A2	invite	MÈO DIỄN	Hành động, hoạt động	mời
+A2	invite	CHỮ		mời
 A2	partly	CHỮ		một phần
 A2	physically	CHỮ		về mặt thể chất
 A2	sauce	VẬT	Món ăn, đồ uống	nước sốt
@@ -1749,7 +1749,7 @@ A2	ski	MÈO DIỄN	Hành động, hoạt động	trượt tuyết; ván trượt
 A2	climbing	MÈO DIỄN	Hành động, hoạt động	môn leo núi
 A2	ham	VẬT	Món ăn, đồ uống	giăm bông
 A2	rap	CHỮ		nhạc nói nhanh theo nhịp
-A2	athlete	MÈO DIỄN	Nghề nghiệp	vận động viên
+A2	athlete	CHỮ		vận động viên
 A2	freeze	MÈO DIỄN	Hành động, hoạt động	đóng băng
 A2	happily	CHỮ		một cách vui vẻ
 A2	harmony	CHỮ		sự hòa hợp
@@ -1771,7 +1771,7 @@ A2	euro	VẬT	Đồ vật	đồng tiền chung châu Âu
 A2	indoor	SO SÁNH	Tính từ	trong nhà
 A2	meter	CHỮ		mét; đồng hồ đo
 A2	statue	VẬT	Đồ vật	bức tượng
-A2	teenager	MÈO DIỄN	Nghề nghiệp, nhân vật	thiếu niên
+A2	teenager	CHỮ		thiếu niên
 A2	bride	MÈO DIỄN	Nghề nghiệp, nhân vật	cô dâu
 A2	elephant	VẬT	Con vật	con voi
 A2	predict	CHỮ		dự đoán
@@ -1791,7 +1791,7 @@ A2	shout	MÈO DIỄN	Hành động, hoạt động	hét, la; tiếng la
 A2	unhappy	MÈO DIỄN	Cảm xúc, cảm giác	không vui
 A2	washing machine	VẬT	Đồ vật	máy giặt
 A2	alarm clock	VẬT	Đồ vật	đồng hồ báo thức
-A2	beg	MÈO DIỄN	Hành động, hoạt động	cầu xin
+A2	beg	CHỮ		cầu xin
 A2	lamp	VẬT	Đồ vật	cái đèn
 A2	olive oil	VẬT	Món ăn, đồ uống	dầu ô liu
 A2	oven	VẬT	Đồ vật	lò nướng
@@ -1815,10 +1815,10 @@ A2	mineral water	VẬT	Món ăn, đồ uống	nước khoáng
 A2	creativity	CHỮ		óc sáng tạo
 A2	grocery store	CHỮ		cửa hàng tạp hóa
 A2	relaxed	MÈO DIỄN	Cảm xúc, cảm giác	thư giãn, thoải mái
-A2	visitor	MÈO DIỄN	Nghề nghiệp, nhân vật	khách tham quan
+A2	visitor	CHỮ		khách tham quan
 A2	camping	MÈO DIỄN	Hành động, hoạt động	việc cắm trại
 A2	chin	CHỮ		cằm
-A2	clerk	MÈO DIỄN	Nghề nghiệp	nhân viên văn phòng; nhân viên bán hàng (Mỹ)
+A2	clerk	CHỮ		nhân viên văn phòng; nhân viên bán hàng (Mỹ)
 A2	flour	VẬT	Món ăn, đồ uống	bột mì
 A2	slice	VẬT	Món ăn, đồ uống	lát, miếng mỏng
 A2	dancer	MÈO DIỄN	Nghề nghiệp	vũ công
@@ -1859,7 +1859,7 @@ A2	reunion	CHỮ		buổi đoàn tụ, họp mặt
 A2	countryside	CHỮ		vùng nông thôn
 A2	garlic	VẬT	Món ăn, đồ uống	tỏi
 A2	leisure	CHỮ		thời gian rảnh
-A2	lend	MÈO DIỄN	Hành động, hoạt động	cho mượn
+A2	lend	CHỮ		cho mượn
 A2	luckily	CHỮ		may mắn thay
 A2	pasta	VẬT	Món ăn, đồ uống	mì Ý
 A2	polite	CHỮ		lịch sự
@@ -1879,7 +1879,7 @@ A2	onion	VẬT	Món ăn, đồ uống	củ hành tây
 A2	spoon	VẬT	Đồ vật	cái thìa
 A2	thief	CHỮ		tên trộm
 A2	hiking	MÈO DIỄN	Hành động, hoạt động	môn đi bộ đường dài
-A2	swallow	MÈO DIỄN	Hành động, hoạt động	nuốt
+A2	swallow	CHỮ		nuốt
 A2	breeze	CHỮ		làn gió nhẹ
 A2	dentist	MÈO DIỄN	Nghề nghiệp	nha sĩ
 A2	endangered	CHỮ		có nguy cơ tuyệt chủng
@@ -1902,7 +1902,7 @@ A2	quiz	CHỮ		bài đố, bài kiểm tra ngắn
 A2	vocabulary	CHỮ		vốn từ vựng
 A2	barber	MÈO DIỄN	Nghề nghiệp	thợ cắt tóc nam
 A2	colorful	SO SÁNH	Tính từ	nhiều màu sắc
-A2	psychologist	MÈO DIỄN	Nghề nghiệp	nhà tâm lý học
+A2	psychologist	CHỮ		nhà tâm lý học
 A2	sausage	VẬT	Món ăn, đồ uống	xúc xích
 A2	unpleasant	CHỮ		khó chịu
 A2	loudly	CHỮ		một cách ồn ào
@@ -1958,7 +1958,7 @@ A2	smoothly	CHỮ		một cách trôi chảy
 A2	confuse	CHỮ		làm bối rối
 A2	frightening	CHỮ		đáng sợ
 A2	noisy	SO SÁNH	Tính từ	ồn ào
-A2	wander	MÈO DIỄN	Hành động, hoạt động	đi lang thang
+A2	wander	CHỮ		đi lang thang
 A2	bulb	VẬT	Đồ vật	bóng đèn
 A2	forbid	CHỮ		cấm
 A2	pronounce	CHỮ		phát âm
@@ -1974,7 +1974,7 @@ A2	refrigerator	VẬT	Đồ vật	tủ lạnh
 A2	sock	VẬT	Quần áo	chiếc tất
 A2	astronaut	MÈO DIỄN	Nghề nghiệp	phi hành gia
 A2	granddaughter	CHỮ		cháu gái (của ông bà)
-A2	orphan	MÈO DIỄN	Nghề nghiệp, nhân vật	trẻ mồ côi
+A2	orphan	CHỮ		trẻ mồ côi
 A2	scissors	VẬT	Đồ vật	cái kéo
 A2	seaside	VẬT	Nơi chốn, cảnh vật	vùng ven biển
 A2	shampoo	VẬT	Đồ vật	dầu gội
@@ -1988,8 +1988,8 @@ A2	impatient	MÈO DIỄN	Cảm xúc, cảm giác	thiếu kiên nhẫn
 A2	plural	CHỮ		số nhiều
 A2	suitcase	VẬT	Đồ vật	va li
 A2	pea	VẬT	Món ăn, đồ uống	đậu Hà Lan
-A2	amused	MÈO DIỄN	Cảm xúc, cảm giác	thấy buồn cười
-A2	playful	MÈO DIỄN	Cảm xúc, cảm giác	hay đùa, tinh nghịch
+A2	amused	CHỮ		thấy buồn cười
+A2	playful	CHỮ		hay đùa, tinh nghịch
 A2	tidy	SO SÁNH	Tính từ	gọn gàng
 A2	beginner	CHỮ		người mới bắt đầu
 A2	comb	VẬT	Đồ vật	cái lược
@@ -2063,7 +2063,7 @@ A2	bookcase	VẬT	Đồ vật	tủ sách
 A2	toothache	MÈO DIỄN	Cảm xúc, cảm giác	cơn đau răng
 A2	schoolwork	CHỮ		bài vở ở trường
 A2	granddad	CHỮ		ông
-A2	headteacher	MÈO DIỄN	Nghề nghiệp	hiệu trưởng (Anh-Anh)
+A2	headteacher	CHỮ		hiệu trưởng (Anh-Anh)
 A2	raincoat	VẬT	Quần áo	áo mưa
 A2	omelet	VẬT	Món ăn, đồ uống	trứng tráng
 A2	policewoman	MÈO DIỄN	Nghề nghiệp	nữ cảnh sát
@@ -2085,7 +2085,7 @@ B1	season	CHỮ		mùa
 B1	full-time	CHỮ		toàn thời gian
 B1	general	CHỮ		chung, tổng quát
 B1	per	CHỮ		mỗi
-B1	president	MÈO DIỄN	Nghề nghiệp, nhân vật	tổng thống; chủ tịch
+B1	president	CHỮ		tổng thống; chủ tịch
 B1	working	CHỮ		đang làm việc; hoạt động được
 B1	least	CHỮ		ít nhất
 B1	able	CHỮ		có thể, có khả năng
@@ -2443,7 +2443,7 @@ B1	crisis	CHỮ		cuộc khủng hoảng
 B1	giant	SO SÁNH	Tính từ	khổng lồ
 B1	jail	VẬT	Nơi chốn, cảnh vật	nhà tù
 B1	literature	CHỮ		văn học
-B1	mayor	MÈO DIỄN	Nghề nghiệp, nhân vật	thị trưởng
+B1	mayor	CHỮ		thị trưởng
 B1	minor	CHỮ		nhỏ, không quan trọng
 B1	selection	CHỮ		sự lựa chọn, tuyển chọn
 B1	signal	CHỮ		tín hiệu
@@ -2486,7 +2486,7 @@ B1	mile	CHỮ		dặm (khoảng 1,6 km)
 B1	prize	CHỮ		giải thưởng
 B1	reasonable	CHỮ		hợp lý
 B1	register	CHỮ		đăng ký; sổ đăng ký
-B1	travel agent	MÈO DIỄN	Nghề nghiệp, nhân vật	nhân viên đại lý du lịch
+B1	travel agent	CHỮ		nhân viên đại lý du lịch
 B1	typical	CHỮ		điển hình
 B1	universe	VẬT	Nơi chốn, cảnh vật	vũ trụ
 B1	warning	CHỮ		lời cảnh báo
@@ -2529,7 +2529,7 @@ B1	suppose	CHỮ		cho là, giả sử
 B1	tournament	CHỮ		giải đấu
 B1	victim	CHỮ		nạn nhân
 B1	arrest	CHỮ		bắt giữ; sự bắt giữ
-B1	attend	MÈO DIỄN	Hành động, hoạt động	tham dự
+B1	attend	CHỮ		tham dự
 B1	crash	CHỮ		vụ va chạm, tai nạn; đâm vào
 B1	deliver	MÈO DIỄN	Hành động, hoạt động	giao hàng
 B1	depth	CHỮ		độ sâu
@@ -2542,10 +2542,10 @@ B1	retail	CHỮ		bán lẻ
 B1	shame	CHỮ		sự xấu hổ; điều đáng tiếc
 B1	surely	CHỮ		chắc hẳn
 B1	absolute	CHỮ		tuyệt đối
-B1	calm	MÈO DIỄN	Cảm xúc, cảm giác	bình tĩnh
+B1	calm	CHỮ		bình tĩnh
 B1	empire	CHỮ		đế chế
 B1	incident	CHỮ		sự cố, vụ việc
-B1	print	MÈO DIỄN	Hành động, hoạt động	in; bản in; chữ in
+B1	print	CHỮ		in; bản in; chữ in
 B1	weapon	CHỮ		vũ khí
 B1	broad	CHỮ		rộng
 B1	closely	CHỮ		một cách chặt chẽ
@@ -2564,7 +2564,7 @@ B1	brief	CHỮ		ngắn gọn
 B1	conduct	CHỮ		cách cư xử
 B1	engaged	CHỮ		đã đính hôn; đang bận
 B1	fantasy	CHỮ		sự tưởng tượng
-B1	grab	MÈO DIỄN	Hành động, hoạt động	chộp lấy
+B1	grab	CHỮ		chộp lấy
 B1	immediate	CHỮ		ngay lập tức
 B1	introduction	CHỮ		phần giới thiệu
 B1	recognize	CHỮ		nhận ra; công nhận
@@ -2593,7 +2593,7 @@ B1	visual	CHỮ		thuộc thị giác
 B1	barely	CHỮ		vừa đủ, hầu như không
 B1	coal	VẬT	Đồ vật	than đá
 B1	historic	CHỮ		có ý nghĩa lịch sử
-B1	hunt	MÈO DIỄN	Hành động, hoạt động	săn; cuộc săn
+B1	hunt	CHỮ		săn; cuộc săn
 B1	improvement	CHỮ		sự cải thiện
 B1	initially	CHỮ		ban đầu
 B1	monster	VẬT	Con vật	quái vật
@@ -2661,7 +2661,7 @@ B1	guarantee	CHỮ		bảo đảm; sự bảo đảm
 B1	horrible	CHỮ		kinh khủng
 B1	muscle	VẬT	Bộ phận cơ thể	cơ bắp
 B1	passion	CHỮ		niềm đam mê
-B1	producer	MÈO DIỄN	Nghề nghiệp, nhân vật	nhà sản xuất
+B1	producer	CHỮ		nhà sản xuất
 B1	rank	CHỮ		cấp bậc, thứ hạng
 B1	sand	VẬT	Nơi chốn, cảnh vật	cát
 B1	avenue	CHỮ		đại lộ
@@ -2716,7 +2716,7 @@ B1	recall	CHỮ		nhớ lại
 B1	sheet	VẬT	Đồ vật	tờ giấy; ga trải giường
 B1	spiritual	CHỮ		thuộc tinh thần, tâm linh
 B1	associate	CHỮ		liên tưởng, liên kết
-B1	broadcast	MÈO DIỄN	Hành động, hoạt động	buổi phát sóng
+B1	broadcast	CHỮ		buổi phát sóng
 B1	compete	CHỮ		cạnh tranh, thi đấu
 B1	damaged	SO SÁNH	Tính từ	bị hư hỏng
 B1	disaster	CHỮ		thảm họa
@@ -2838,7 +2838,7 @@ B1	grave	VẬT	Nơi chốn, cảnh vật	ngôi mộ
 B1	jazz	CHỮ		nhạc ngẫu hứng, hay có kèn
 B1	laboratory	VẬT	Nơi chốn, cảnh vật	phòng thí nghiệm
 B1	literary	CHỮ		thuộc văn học
-B1	praise	MÈO DIỄN	Hành động, hoạt động	khen ngợi; lời khen
+B1	praise	CHỮ		khen ngợi; lời khen
 B1	presentation	MÈO DIỄN	Hành động, hoạt động	bài thuyết trình
 B1	relation	CHỮ		mối quan hệ
 B1	ruin	CHỮ		phá hỏng, làm hỏng; tàn tích
@@ -2876,7 +2876,7 @@ B1	judgment	CHỮ		sự phán xét; óc phán đoán
 B1	logo	CHỮ		biểu trưng
 B1	publicly	CHỮ		công khai
 B1	pump	VẬT	Đồ vật	máy bơm
-B1	satisfied	MÈO DIỄN	Cảm xúc, cảm giác	hài lòng
+B1	satisfied	CHỮ		hài lòng
 B1	slip	MÈO DIỄN	Hành động, hoạt động	trượt chân; sự sơ suất; mẩu giấy
 B1	specialist	CHỮ		chuyên gia
 B1	tourism	CHỮ		ngành du lịch
@@ -2910,7 +2910,7 @@ B1	worn	SO SÁNH	Tính từ	sờn, mòn
 B1	arrangement	CHỮ		sự sắp xếp
 B1	brick	VẬT	Đồ vật	viên gạch
 B1	considerable	CHỮ		đáng kể
-B1	emperor	MÈO DIỄN	Nghề nghiệp, nhân vật	hoàng đế
+B1	emperor	CHỮ		hoàng đế
 B1	forgive	CHỮ		tha thứ
 B1	inquiry	CHỮ		câu hỏi; cuộc điều tra
 B1	nevertheless	CHỮ		tuy nhiên
@@ -3130,9 +3130,9 @@ B2	external	CHỮ		bên ngoài
 B2	presidential	CHỮ		thuộc tổng thống
 B2	shipping	CHỮ		việc vận chuyển hàng
 B2	therapy	CHỮ		liệu pháp
-B2	witness	MÈO DIỄN	Nghề nghiệp, nhân vật	chứng kiến; nhân chứng
+B2	witness	CHỮ		chứng kiến; nhân chứng
 B2	adopted	CHỮ		được nhận nuôi
-B2	commander	MÈO DIỄN	Nghề nghiệp, nhân vật	chỉ huy
+B2	commander	CHỮ		chỉ huy
 B2	defeat	CHỮ		đánh bại; thất bại
 B2	detailed	CHỮ		chi tiết
 B2	injured	CHỮ		bị thương
@@ -3226,7 +3226,7 @@ B2	fraud	CHỮ		sự gian lận, lừa đảo
 B2	genuine	CHỮ		thật; chân thành
 B2	hook	VẬT	Đồ vật	cái móc
 B2	programming	CHỮ		lập trình
-B2	regret	MÈO DIỄN	Cảm xúc, cảm giác	hối tiếc; sự hối tiếc
+B2	regret	CHỮ		hối tiếc; sự hối tiếc
 B2	reverse	CHỮ		đảo ngược; lùi xe
 B2	self-confident	CHỮ		tự tin
 B2	comprehensive	CHỮ		toàn diện
@@ -3251,7 +3251,7 @@ B2	wolf	VẬT	Con vật	con sói
 B2	commonwealth	CHỮ		khối thịnh vượng chung
 B2	ease	CHỮ		sự dễ dàng
 B2	fame	CHỮ		sự nổi tiếng
-B2	impressed	MÈO DIỄN	Cảm xúc, cảm giác	thấy ấn tượng
+B2	impressed	CHỮ		thấy ấn tượng
 B2	rally	CHỮ		cuộc mít tinh
 B2	swing	MÈO DIỄN	Hành động, hoạt động	đu đưa, vung; xích đu; sự dao động
 B2	tail	VẬT	Con vật	cái đuôi
@@ -3274,7 +3274,7 @@ B2	innovation	CHỮ		sự đổi mới
 B2	legislative	CHỮ		thuộc lập pháp
 B2	manual	CHỮ		thủ công, bằng tay
 B2	operator	CHỮ		người vận hành; tổng đài viên
-B2	punch	MÈO DIỄN	Hành động, hoạt động	đấm; cú đấm
+B2	punch	CHỮ		đấm; cú đấm
 B2	trailer	VẬT	Đồ vật	xe moóc; đoạn giới thiệu phim
 B2	underground	CHỮ		dưới lòng đất
 B2	versus	CHỮ		đấu với, so với
@@ -3316,7 +3316,7 @@ B2	overseas	CHỮ		ở nước ngoài
 B2	polish	MÈO DIỄN	Hành động, hoạt động	đánh bóng; chất đánh bóng
 B2	timing	CHỮ		sự chọn thời điểm
 B2	ton	CHỮ		tấn
-B2	worship	MÈO DIỄN	Hành động, hoạt động	sự thờ phụng
+B2	worship	CHỮ		sự thờ phụng
 B2	bloody	CHỮ		đẫm máu
 B2	crucial	CHỮ		then chốt
 B2	mature	CHỮ		trưởng thành, chín chắn
@@ -3326,7 +3326,7 @@ B2	prevention	CHỮ		sự phòng ngừa
 B2	revenge	CHỮ		sự trả thù
 B2	spare	CHỮ		dự phòng; rảnh
 B2	submit	CHỮ		nộp
-B2	volunteer	MÈO DIỄN	Hành động, hoạt động	tình nguyện viên; tình nguyện làm
+B2	volunteer	CHỮ		tình nguyện viên; tình nguyện làm
 B2	copper	CHỮ		đồng (kim loại)
 B2	dawn	VẬT	Nơi chốn, cảnh vật	bình minh
 B2	dispute	CHỮ		sự tranh chấp
@@ -3346,7 +3346,7 @@ B2	segment	CHỮ		phần, phân khúc
 B2	venture	CHỮ		dự án kinh doanh mạo hiểm
 B2	virtually	CHỮ		gần như
 B2	conventional	CHỮ		thông thường, truyền thống
-B2	inspector	MÈO DIỄN	Nghề nghiệp, nhân vật	thanh tra viên
+B2	inspector	CHỮ		thanh tra viên
 B2	mercy	CHỮ		lòng thương xót
 B2	racism	CHỮ		nạn phân biệt chủng tộc
 B2	venue	CHỮ		địa điểm tổ chức
@@ -3444,7 +3444,7 @@ B2	ash	CHỮ		tro
 B2	embrace	MÈO DIỄN	Hành động, hoạt động	ôm; đón nhận; cái ôm
 B2	exhibit	CHỮ		trưng bày; thể hiện
 B2	icon	CHỮ		biểu tượng
-B2	marathon	MÈO DIỄN	Hành động, hoạt động	cuộc chạy đường dài 42 km
+B2	marathon	CHỮ		cuộc chạy đường dài 42 km
 B2	parade	MÈO DIỄN	Hành động, hoạt động	cuộc diễu hành
 B2	preliminary	CHỮ		sơ bộ
 B2	rocky	SO SÁNH	Tính từ	nhiều đá
@@ -3515,7 +3515,7 @@ B2	import	CHỮ		nhập khẩu
 B2	innovative	CHỮ		có tính đổi mới
 B2	mighty	CHỮ		hùng mạnh
 B2	pine	VẬT	Cây cối	cây thông
-B2	pose	MÈO DIỄN	Hành động, hoạt động	tạo dáng; tư thế
+B2	pose	CHỮ		tạo dáng; tư thế
 B2	rental	CHỮ		việc cho thuê; tiền thuê
 B2	technically	CHỮ		về mặt kỹ thuật
 B2	unlimited	CHỮ		không giới hạn
@@ -3528,7 +3528,7 @@ B2	leak	CHỮ		rò rỉ; chỗ rò rỉ
 B2	olive	VẬT	Món ăn, đồ uống	quả ô liu
 B2	passionate	CHỮ		đam mê
 B2	recommendation	CHỮ		sự giới thiệu, lời khuyên
-B2	servant	MÈO DIỄN	Nghề nghiệp, nhân vật	người hầu
+B2	servant	CHỮ		người hầu
 B2	smash	CHỮ		đập vỡ
 B2	surrender	CHỮ		đầu hàng
 B2	suspicious	CHỮ		đáng ngờ; nghi ngờ
@@ -3542,12 +3542,12 @@ B2	fabric	VẬT	Đồ vật	vải
 B2	fabulous	CHỮ		tuyệt vời
 B2	gambling	CHỮ		cờ bạc
 B2	gently	CHỮ		một cách nhẹ nhàng
-B2	grief	MÈO DIỄN	Cảm xúc, cảm giác	nỗi đau buồn
+B2	grief	CHỮ		nỗi đau buồn
 B2	rebel	CHỮ		người nổi loạn
 B2	separately	CHỮ		riêng rẽ
 B2	subtle	CHỮ		tinh tế, khó nhận ra
 B2	toll	CHỮ		phí cầu đường; con số thương vong
-B2	trainer	MÈO DIỄN	Nghề nghiệp, nhân vật	huấn luyện viên
+B2	trainer	CHỮ		huấn luyện viên
 B2	underneath	SO SÁNH	Giới từ, vị trí	bên dưới
 B2	variation	CHỮ		sự biến đổi
 B2	widow	CHỮ		góa phụ
@@ -3746,7 +3746,7 @@ C1	speculation	CHỮ		sự suy đoán
 C1	wicked	CHỮ		xấu xa
 C1	acoustic	CHỮ		thuộc âm thanh; mộc (đàn)
 C1	gig	CHỮ		buổi diễn; việc làm thời vụ
-C1	prophet	MÈO DIỄN	Nghề nghiệp, nhân vật	nhà tiên tri
+C1	prophet	CHỮ		nhà tiên tri
 C1	sequel	CHỮ		phần tiếp theo
 C1	inclusive	CHỮ		đón nhận mọi người; trọn gói
 C1	portable	CHỮ		xách tay, dễ mang theo
@@ -3852,7 +3852,7 @@ C1	purity	CHỮ		sự tinh khiết
 C1	realism	CHỮ		chủ nghĩa hiện thực
 C1	durable	CHỮ		bền
 C1	mutually	CHỮ		lẫn nhau
-C1	preacher	MÈO DIỄN	Nghề nghiệp, nhân vật	người giảng đạo
+C1	preacher	CHỮ		người giảng đạo
 C1	staple	CHỮ		món ăn chính hằng ngày; ghim giấy
 C1	cite	CHỮ		trích dẫn
 C1	commercially	CHỮ		về mặt thương mại
@@ -3879,7 +3879,7 @@ C1	beforehand	CHỮ		từ trước
 C1	comprise	CHỮ		bao gồm
 C1	demolition	CHỮ		sự phá dỡ
 C1	fuse	CHỮ		kết hợp, nung chảy
-C1	peasant	MÈO DIỄN	Nghề nghiệp, nhân vật	nông dân (thời xưa)
+C1	peasant	CHỮ		nông dân (thời xưa)
 C1	sarcasm	CHỮ		sự mỉa mai
 C1	cavity	VẬT	Bộ phận cơ thể	lỗ sâu răng; khoang
 C1	hostility	CHỮ		sự thù địch
@@ -4171,7 +4171,7 @@ C2	chronology	CHỮ		trình tự thời gian
 C2	fruition	CHỮ		sự thành hiện thực
 C2	meteorology	CHỮ		khí tượng học
 C2	fallacy	CHỮ		sự ngụy biện, quan niệm sai
-C2	hermit	MÈO DIỄN	Nghề nghiệp, nhân vật	ẩn sĩ
+C2	hermit	CHỮ		ẩn sĩ
 C2	mercantile	CHỮ		thuộc buôn bán
 C2	philanthropic	CHỮ		từ thiện
 C2	prolong	CHỮ		kéo dài
