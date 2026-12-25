@@ -1987,4 +1987,105 @@ discover|You will {discover} many new things in this book.|Bạn sẽ khám phá
 flood|After three days of rain, there was a {flood}.|Sau ba ngày mưa, lũ lụt xảy ra.
 advertisement|There's an {advertisement} for shoes on this page.|Trang này có một mẩu quảng cáo giày.
 balcony|She has flowers on the {balcony} of her apartment.|~Cô ấy trồng hoa ở ban công căn hộ.
+# B1 1
+because of|We couldn't play tennis {because of} the heavy rain.|Bọn mình không chơi quần vợt được do mưa to.|due to
+even|Two, four and six are {even} numbers.|Hai, bốn, sáu là các số chẵn.
+used to|He {used to} smoke, but he stopped last year.|Trước đây anh ấy hay hút thuốc, nhưng năm ngoái bỏ rồi.
+part-time|She studies in the morning and has a {part-time} job at night.|Cô ấy sáng đi học, tối làm việc bán thời gian.
+top|He is one of the {top} players in the world.|Anh ấy là một trong những cầu thủ hàng đầu thế giới.|best, leading
+live|The match will be {live} on TV tonight, not recorded.|Trận đấu sẽ chiếu trực tiếp trên tivi tối nay, không phải ghi hình lại.
+including|Ten people came, {including} two children.|Có mười người đến, trong đó có hai trẻ em.
+service|The food was good, but the {service} was very slow.|Đồ ăn ngon nhưng phục vụ chậm quá.
+full-time|After college, she got a {full-time} job, eight hours a day.|Học xong đại học, cô ấy có việc toàn thời gian, tám tiếng một ngày.
+general|This book gives a {general} idea of world history.|Cuốn sách này cho cái nhìn chung về lịch sử thế giới.
+per|The room costs fifty dollars {per} night.|Phòng này giá năm mươi đô một đêm.|a, each
+president|The {president} of the country lives in a big white house.|Tổng thống nước đó sống trong một ngôi nhà lớn màu trắng.
+working|He is {working} at the office today, not at home.|Hôm nay anh ấy làm việc ở văn phòng, không phải ở nhà.
+able|After six lessons, she was {able} to swim.|Sau sáu buổi học, cô ấy đã có thể bơi.
+level|Put up the picture so the two sides are {level}.|Bạn treo tranh sao cho hai bên cao ngang nhau nhé.|even
+hit|Her new song is a big {hit}. Everybody is singing it.|Bài mới của cô ấy rất ăn khách. Ai cũng hát theo.|success
+past|She has been ill for the {past} two weeks.|Hai tuần vừa qua cô ấy bị ốm.|last
+series|There are seven books in this {series}.|Bộ truyện này có bảy cuốn.
+leave|She is on {leave} this week, so call her on Monday.|Tuần này cô ấy nghỉ phép, thứ Hai bạn hãy gọi nhé.|holiday, vacation
+whether|I don't know {whether} to stay or go.|Mình không biết nên ở lại hay đi.
+development|Good food is important for a child's {development}.|Ăn uống tốt rất quan trọng cho sự phát triển của trẻ.|growth
+available|Sorry, there are no rooms {available} tonight.|Rất tiếc, tối nay không còn phòng trống.|free, left
+former|The {former} teacher of this class now works at a bank.|Cô giáo cũ của lớp này giờ làm ở ngân hàng.|old, previous
+sometimes|She usually walks to school, but {sometimes} she takes the bus.|Cô ấy thường đi bộ tới trường, nhưng thỉnh thoảng đi xe buýt.|occasionally
+current|Her {current} job is better than her last one.|Công việc hiện tại của cô ấy tốt hơn việc trước.|present
+process|Learning a language is a long {process}.|Học một ngôn ngữ là cả một quá trình dài.
+instead of|He drank tea {instead of} coffee this morning.|Sáng nay anh ấy uống trà thay vì cà phê.
+main|The {main} reason for his success is hard work.|Lý do chính giúp anh ấy thành công là chăm chỉ.|principal, chief, primary
+department|She works in the sales {department} of a big company.|Cô ấy làm ở phòng kinh doanh của một công ty lớn.
+full stop|In British English, a sentence ends with a {full stop}.|Trong tiếng Anh ở Anh, câu kết thúc bằng dấu chấm.|period
+rest|You look tired. Sit down and {rest} for a while.|Trông bạn mệt đấy. Ngồi xuống nghỉ một lát đi.|relax
+term|This medical {term} is hard for most people to understand.|Thuật ngữ y khoa này khó hiểu với hầu hết mọi người.|word
+land|After weeks at sea, the men finally saw {land}.|Sau nhiều tuần trên biển, cuối cùng họ cũng thấy đất liền.
+record|Keep a {record} of the money you spend.|Bạn hãy ghi chép lại số tiền mình tiêu.|note
+total|The {total} cost of the trip was 300 dollars.|Tổng chi phí chuyến đi là 300 đô.
+second-hand|A new car costs too much. Let's buy a {second-hand} one.|Xe mới đắt quá. Mình mua xe đã qua sử dụng đi.|used
+security|You must go through {security} before you get on the plane.|Bạn phải qua cửa an ninh trước khi lên máy bay.
+county|This {county} in England has twenty small towns.|Hạt này ở nước Anh có hai mươi thị trấn nhỏ.
+hard-working|She is a {hard-working} student who studies every night.|Cô ấy là học sinh chăm chỉ, tối nào cũng học bài.
+industry|Many people in this city work in the car {industry}.|Nhiều người ở thành phố này làm trong ngành sản xuất ô tô.
+out-of-date|This is an {out-of-date} map. The new road isn't on it.|Bản đồ này lỗi thời rồi. Con đường mới không có trên đó.|old
+up-to-date|Check the website for {up-to-date} information about the weather.|Bạn xem trang web để có thông tin thời tiết mới nhất nhé.|current
+present|The {present} manager started last year.|Quản lý hiện tại bắt đầu làm từ năm ngoái.|current
+press|To start the machine, {press} the green button.|Muốn bật máy thì bạn nhấn nút xanh.|push, hit
+face to face|They wrote emails for years before they met {face to face}.|Họ viết email cho nhau nhiều năm rồi mới gặp trực tiếp.|in person
+relationship|She has a close {relationship} with her sister.|Cô ấy và em gái rất thân thiết với nhau.
+amount|He spends a large {amount} of money on clothes.|Anh ấy tiêu một khoản tiền lớn vào quần áo.|sum
+fall|In the {fall}, American children jump in the dry leaves.|Mùa thu, trẻ em Mỹ hay nhảy vào đống lá khô.|autumn
+league|Our football team finished first in the {league} this year.|Năm nay đội bóng của mình đứng đầu giải.
+management|The hotel is under new {management}, and everything has changed.|Khách sạn đã có ban quản lý mới, mọi thứ đều thay đổi.
+central|The hotel is in {central} London, near all the shops.|Khách sạn nằm ở trung tâm London, gần mọi cửa hàng.
+paid|She gets four weeks of {paid} holiday every year.|Mỗi năm cô ấy được nghỉ bốn tuần có lương.
+various|The shirt comes in {various} colors: red, blue, green and white.|Áo này có nhiều màu khác nhau: đỏ, xanh dương, xanh lá, trắng.|different, several
+chief|The {chief} cause of the fire was an old heater.|Nguyên nhân chính của vụ cháy là cái máy sưởi cũ.|main, principal
+property|Don't walk here. This land is private {property}.|Đừng đi vào đây. Đất này là tài sản riêng.
+amazing|What an {amazing} trick! How did he do that?|Trò ảo thuật tuyệt vời quá! Anh ấy làm kiểu gì vậy?|incredible, wonderful, fantastic
+economic|People lost their jobs during the country's {economic} problems.|Khi kinh tế đất nước gặp khó khăn, nhiều người mất việc.
+involved|Three cars were {involved} in the accident.|Có ba chiếc xe liên quan đến vụ tai nạn.
+serious|It's not a {serious} problem. We can fix it quickly.|Không phải vấn đề nghiêm trọng đâu. Bọn mình sửa nhanh thôi.|big
+decision|Think carefully before you make a {decision}.|Hãy nghĩ kỹ trước khi đưa ra quyết định.
+entire|She read the {entire} book in one day.|Cô ấy đọc hết cả cuốn sách trong một ngày.|whole
+written|You need to pass both a {written} test and a speaking test.|Bạn phải đậu cả bài thi viết lẫn bài thi nói.
+council|The city {council} decided to build a new park.|Hội đồng thành phố quyết định xây công viên mới.
+increase|There was a big {increase} in the price of rice this year.|Năm nay giá gạo tăng mạnh.|rise
+legal|It is not {legal} to drive without a license.|Lái xe không có bằng là không hợp pháp.
+race|Ten runners started the {race}, but only six finished.|Mười người bắt đầu cuộc đua, nhưng chỉ sáu người về đích.
+union|The workers joined a {union} to ask for better pay.|Công nhân tham gia công đoàn để đòi lương cao hơn.
+career|He began his {career} as a singer at sixteen.|Anh ấy bắt đầu sự nghiệp ca hát năm mười sáu tuổi.
+loss|The {loss} of his wife made him very sad.|Mất vợ, ông ấy rất đau buồn.|death
+army|Her brother is a soldier in the {army}.|Anh trai cô ấy là lính trong quân đội.|military
+huge|The elephant was {huge}, as big as a house!|Con voi khổng lồ, to bằng cả ngôi nhà!|enormous, giant, massive
+risk|There is a {risk} of fire when the forest is dry.|Khi rừng khô thì có nguy cơ cháy.|danger
+self-service|It's a {self-service} restaurant, so take a plate and choose your food.|Đây là quán tự phục vụ nên bạn cứ lấy đĩa rồi chọn món.
+district|The hotel is in the business {district} of the city.|Khách sạn nằm ở khu kinh doanh của thành phố.|area, part
+percent|Fifty {percent} is the same as half.|Năm mươi phần trăm cũng là một nửa.
+growth|Sun and water are important for the {growth} of plants.|Nắng và nước rất quan trọng cho sự phát triển của cây.|development
+charge|There is no extra {charge} for breakfast. It's free.|Bữa sáng không tính thêm phí. Miễn phí nhé.|cost, fee
+limited|We have a {limited} number of tickets, so book early.|Số vé có giới hạn nên bạn hãy đặt sớm.|small
+network|All the computers in the office are on the same {network}.|Mọi máy tính trong văn phòng đều dùng chung một mạng.
+provided|You can go out, {provided} you finish your homework first.|Con được đi chơi, với điều kiện làm xong bài tập trước.|if, as long as
+via|We flew to London {via} Paris and changed planes there.|Bọn mình bay đến London qua Paris và đổi máy bay ở đó.|through
+treatment|The doctor said the {treatment} would take six weeks.|Bác sĩ nói đợt điều trị sẽ kéo dài sáu tuần.
+completely|The glass is {completely} empty. There's nothing left.|Cái ly hoàn toàn trống không. Không còn gì cả.|totally, entirely
+despite|They played outside {despite} the cold weather.|Bất chấp trời lạnh, họ vẫn chơi ngoài trời.|in spite of
+individual|Each {individual} learns in a different way.|Mỗi cá nhân có một cách học khác nhau.|person
+leading|She is one of the {leading} doctors in the country.|Cô ấy là một trong những bác sĩ hàng đầu cả nước.|top, best
+previous|He liked his {previous} school more than this one.|Cậu ấy thích trường trước hơn trường này.|old, last, former
+region|This {region} in the north gets a lot of snow.|Vùng này ở phía bắc có nhiều tuyết.|area
+sort|What {sort} of music do you listen to?|Bạn nghe thể loại nhạc nào?|kind, type
+air force|She flies planes for the {air force}.|Cô ấy lái máy bay cho không quân.
+link|Click on this {link} to open the page.|Bạn bấm vào đường dẫn này để mở trang.
+next door|Our neighbors {next door} have three noisy dogs.|Hàng xóm sát vách nhà mình có ba con chó ồn ào.
+positive|Try to stay {positive}. Things will get better.|Cố gắng lạc quan lên. Mọi chuyện sẽ khá hơn thôi.
+throughout|The museum is open {throughout} the year, even on holidays.|Bảo tàng mở cửa suốt cả năm, kể cả ngày lễ.
+absolutely|You are {absolutely} right! I agree with every word.|Bạn hoàn toàn đúng! Mình đồng ý từng chữ.|completely, totally
+immediately|Call me {immediately} when you hear any news.|Có tin gì thì gọi mình ngay lập tức nhé.|right away, at once
+unless|You will be late {unless} you leave now.|Bạn sẽ trễ, trừ khi đi ngay bây giờ.
+construction|The {construction} of the new bridge took five years.|Việc xây cây cầu mới mất năm năm.|building
+justice|The family wants {justice} for the death of their son.|Gia đình muốn đòi công lý cho cái chết của con trai.
+movement|The cat watched every {movement} of the bird.|Con mèo quan sát từng cử động của con chim.|move
 `;
