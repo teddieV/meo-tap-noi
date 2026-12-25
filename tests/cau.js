@@ -13,7 +13,7 @@ export const roots = x => { const w = x.toLowerCase().replace(/^(children|men|wo
 export const isForm = (text, word) => { const a = text.toLowerCase().split(' '), b = word.toLowerCase().split(' '); return a.length === b.length && a.every((x, i) => roots(x).includes(b[i])); };
 /** Số đổi thành # để bắt cả khung kiểu “Ten and three is…”. */
 const NUMBER = /^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven|eigh|nine)teen|(twen|thir|for|fif|six|seven|eigh|nine)ty|\d+)$/;
-const NAMES = new Set('vietnam vietnamese hanoi hue mai nam lan minh london paris japan japanese america american english french france chinese china british york christmas americans asia italy italian mozart europe european england britain africa germany german korea korean spain spanish russia india chi dong tet california singapore lang son ho saigon canada thailand einstein halloween karate zeus greek roman muslims norway muhammad world cup'.split(' '));
+const NAMES = new Set('vietnam vietnamese hanoi hue mai nam lan minh london paris japan japanese america american english french france chinese china british york christmas americans asia italy italian mozart europe european england britain africa germany german korea korean spain spanish russia india chi dong tet california singapore lang son ho saigon canada thailand einstein halloween karate zeus greek roman muslims norway muhammad world cup venice jesus egyptian united nations'.split(' '));
 /** Giống nhau do ngẫu nhiên: trên/tree, sáng/sing, đừng/during, đang/danger, làn/lane. */
 const CHANCE = new Set('tree sing during danger lane'.split(' '));
 /** Số chữ ít nhất, nhiều nhất, và bậc cao nhất của các chữ khác trong câu. */

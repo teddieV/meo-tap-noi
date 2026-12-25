@@ -3441,4 +3441,105 @@ cathedral|The {cathedral} is the biggest church in the city.|Nhà thờ lớn n�
 clause|There is a {clause} in the agreement about working at night.|Trong thỏa thuận có một điều khoản về làm đêm.|rule, section
 welfare|The government spends a lot on {welfare} for poor families.|Chính phủ chi nhiều tiền phúc lợi cho các gia đình nghèo.|benefits, support, help
 global warming|{Global warming} makes the sea level rise every year.|Trái đất nóng lên làm mực nước biển dâng mỗi năm.|climate change
+# C1 1
+trying|It was a {trying} year for the family, with illness and no money.|Đó là một năm khó khăn với gia đình họ, vừa bệnh tật vừa hết tiền.|difficult, hard, tough
+cost-effective|Repairing the old machine is more {cost-effective} than buying a new one.|Sửa máy cũ tiết kiệm mà hiệu quả hơn mua máy mới.|economical
+coverage|The election received wide media {coverage} on every TV channel.|Cuộc bầu cử được truyền thông đưa tin rộng rãi trên mọi kênh truyền hình.
+premier|The hospital is the country's {premier} center for cancer research.|Bệnh viện này là trung tâm nghiên cứu ung thư hàng đầu cả nước.|leading, top
+debut|She made her film {debut} at the age of nine.|Cô ấy lần đầu ra mắt màn ảnh năm chín tuổi.
+clinical|The new drug must pass {clinical} trials before doctors can use it.|Thuốc mới phải qua thử nghiệm lâm sàng thì bác sĩ mới được dùng.|medical
+grounds|She was allowed to leave work early on medical {grounds}.|Cô ấy được về sớm vì lý do sức khỏe.
+hence|The factory closed, {hence} the high number of people without work.|Nhà máy đóng cửa, do đó có rất nhiều người thất nghiệp.
+whilst|Please do not use your phone {whilst} driving.|Vui lòng không dùng điện thoại trong khi lái xe.|while, when
+legacy|He left behind a {legacy} of great music that people still love.|Ông để lại một di sản âm nhạc tuyệt vời mà người ta vẫn yêu thích.
+diversity|The city is famous for its cultural {diversity}, with people from ninety countries.|Thành phố nổi tiếng vì sự đa dạng văn hóa, có người từ chín mươi nước.|variety, mix
+carrier|The national {carrier} flies to forty cities in Asia.|Hãng hàng không quốc gia bay đến bốn mươi thành phố ở châu Á.|airline
+sacrifice|His parents made many {sacrifices} so that he could study abroad.|Bố mẹ đã hy sinh rất nhiều để anh ấy được du học.
+collaboration|The two artists wrote this song in close {collaboration}.|Hai nghệ sĩ cộng tác chặt chẽ để viết bài hát này.|cooperation, partnership
+con|He tried to {con} an old woman out of her savings.|Hắn tìm cách lừa lấy tiền tiết kiệm của một bà cụ.|trick, cheat
+mechanism|The lock has a simple {mechanism} that anyone can repair.|Ổ khóa có cơ chế đơn giản, ai cũng sửa được.|system
+quest|Scientists continue their {quest} for a cure for cancer.|Các nhà khoa học tiếp tục cuộc tìm kiếm cách chữa ung thư.|search, hunt
+isolated|After the storm cut the roads, the village was completely {isolated}.|Sau khi bão làm đứt đường, ngôi làng bị cô lập hoàn toàn.|cut off
+suspension|He received a one-week {suspension} from school for fighting.|Cậu ta bị đình chỉ học một tuần vì đánh nhau.|ban
+charter|A group of fans {chartered} a plane to watch the final abroad.|Một nhóm cổ động viên thuê trọn máy bay ra nước ngoài xem chung kết.|hired, rented
+dominant|The company has a {dominant} position, with eighty percent of the market.|Công ty chiếm vị trí áp đảo với tám mươi phần trăm thị trường.|leading, strong
+amateur|He plays golf only as an {amateur}, not for money.|Anh ấy chỉ chơi golf nghiệp dư, không phải để kiếm tiền.
+criteria|Price and quality are the main {criteria} when we choose a supplier.|Giá cả và chất lượng là các tiêu chí chính khi chúng tôi chọn nhà cung cấp.|standards, factors
+transit|The city needs better public {transit}, such as trains and buses.|Thành phố cần giao thông công cộng tốt hơn, như tàu và xe buýt.|transport, transportation
+bulk|It's cheaper to buy rice in {bulk} than in small bags.|Mua gạo số lượng lớn rẻ hơn mua từng túi nhỏ.
+scenario|In the worst-case {scenario}, we lose the money but keep the house.|Trong tình huống xấu nhất, mình mất tiền nhưng vẫn giữ được nhà.|situation
+sustainable|Solar power is a more {sustainable} source of energy than coal.|Điện mặt trời là nguồn năng lượng bền vững hơn than đá.
+advisory|The committee has only an {advisory} role. It cannot make decisions.|Ủy ban chỉ có vai trò tư vấn, không được ra quyết định.|consulting
+chill|I just want to {chill} at home and watch a movie tonight.|Tối nay mình chỉ muốn ở nhà thư giãn xem phim.|relax, rest
+structural|The earthquake caused serious {structural} damage to the bridge.|Trận động đất làm hư hại nặng kết cấu cây cầu.
+compliance|All restaurants are checked for {compliance} with food safety rules.|Mọi nhà hàng đều được kiểm tra việc tuân thủ quy định an toàn thực phẩm.
+magnetic|These letters are {magnetic}, so they stay on the refrigerator door.|Mấy chữ cái này có từ tính nên bám được vào cửa tủ lạnh.
+marvel|Visitors {marvel} at the size of the ancient temple.|Du khách kinh ngạc trước độ lớn của ngôi đền cổ.|wonder
+vertical|The path ends at a {vertical} wall of rock, fifty meters high.|Con đường mòn kết thúc ở một vách đá thẳng đứng cao năm mươi mét.
+conviction|She spoke with real {conviction}, and everyone believed her.|Cô ấy nói với niềm tin chắc chắn, và ai cũng tin cô ấy.|confidence, belief
+duration|Please turn off your phones for the {duration} of the flight.|Vui lòng tắt điện thoại trong suốt thời gian bay.|length
+self-conscious|He is {self-conscious} about his teeth, so he rarely smiles.|Anh ấy ngượng vì hàm răng của mình nên hiếm khi cười.|embarrassed, shy
+trauma|Many soldiers still suffer from the {trauma} of war.|Nhiều người lính vẫn mang chấn thương tâm lý của chiến tranh.|shock
+linear|The story isn't {linear}. It jumps between the past and the present.|Câu chuyện không theo đường thẳng mà nhảy qua lại giữa quá khứ và hiện tại.
+restoration|The {restoration} of the old palace took six years.|Việc khôi phục cung điện cổ mất sáu năm.|repair
+facial|You could tell from his {facial} expression that he was angry.|Nhìn nét mặt anh ấy là biết đang giận.
+jurisdiction|This crime happened abroad, so it is outside the court's {jurisdiction}.|Tội này xảy ra ở nước ngoài nên nằm ngoài quyền tài phán của tòa.|authority, power
+contractor|We hired a building {contractor} to put in a new kitchen.|Bọn mình thuê một nhà thầu xây dựng làm căn bếp mới.
+ethical|Is it {ethical} to test medicine on animals?|Thử thuốc trên động vật có hợp đạo đức không?|right, moral
+hostile|The new neighbors were {hostile} and shouted at us from their window.|Hàng xóm mới có thái độ thù địch, đứng từ cửa sổ quát bọn mình.|unfriendly, aggressive
+notable|With a few {notable} exceptions, everyone in the office supported the plan.|Trừ vài ngoại lệ đáng chú ý, cả văn phòng đều ủng hộ kế hoạch.|important
+testament|The bridge still stands after 500 years, a {testament} to its quality.|Cây cầu vẫn đứng vững sau 500 năm, một minh chứng cho chất lượng của nó.
+demo|The band sent a {demo} of their new song to the studio.|Ban nhạc gửi bản mẫu bài hát mới cho phòng thu.|sample
+elaborate|She wore an {elaborate} dress covered with thousands of tiny pearls.|Cô ấy mặc chiếc váy công phu đính hàng nghìn viên ngọc trai nhỏ xíu.|detailed, fancy
+hack|Someone managed to {hack} into the bank's computer system.|Có kẻ đã xâm nhập được vào hệ thống máy tính của ngân hàng.|break, get
+comply|Drivers who fail to {comply} with the speed limit must pay a fine.|Tài xế không tuân thủ giới hạn tốc độ sẽ phải nộp phạt.
+peninsula|Italy is a {peninsula}, with sea on three sides.|Ý là một bán đảo, ba mặt giáp biển.
+sentiment|Public {sentiment} turned against the war after so many deaths.|Sau khi quá nhiều người chết, tình cảm, thái độ của dân chúng ngả sang chống chiến tranh.|opinion, feeling
+thereby|He stopped smoking, {thereby} reducing his risk of cancer.|Ông ấy bỏ thuốc lá, nhờ đó giảm nguy cơ ung thư.|thus
+verdict|The jury reached a {verdict} of guilty after two days.|Sau hai ngày, bồi thẩm đoàn đưa ra phán quyết có tội.|decision
+aesthetic|The new building has little {aesthetic} value. It's just a gray box.|Tòa nhà mới ít giá trị thẩm mỹ. Nó chỉ là một cái hộp xám.|artistic
+consultation|The first {consultation} with the lawyer is free and lasts thirty minutes.|Buổi tư vấn đầu tiên với luật sư miễn phí và kéo dài ba mươi phút.|meeting, appointment
+ego|His {ego} is so big that he can't accept any criticism.|Cái tôi của anh ta lớn đến mức không chịu được lời chê nào.|pride
+fusion|The restaurant serves a {fusion} of French and Vietnamese cooking.|Nhà hàng phục vụ món ăn kết hợp giữa ẩm thực Pháp và Việt.|mix, mixture, combination
+inclusion|The {inclusion} of two young players in the team surprised the fans.|Việc hai cầu thủ trẻ được đưa vào đội làm người hâm mộ bất ngờ.|addition
+premises|Smoking is not allowed anywhere on the school {premises}.|Không được hút thuốc ở bất cứ đâu trong khuôn viên trường.|property, grounds
+harassment|She left the company after months of {harassment} by her boss.|Cô ấy nghỉ việc sau nhiều tháng bị sếp quấy rối.|abuse
+precision|The watch parts are cut with great {precision} by a computer.|Các linh kiện đồng hồ được máy tính cắt với độ chính xác cao.|accuracy
+voluntary|She does {voluntary} work at the hospital and receives no pay.|Cô ấy làm việc tự nguyện ở bệnh viện, không nhận lương.|unpaid, volunteer
+crude|They made a {crude} shelter out of branches and leaves.|Họ dựng một chỗ trú thô sơ bằng cành và lá cây.|simple, basic, rough
+fossil|The children found the {fossil} of a fish inside a rock.|Bọn trẻ tìm thấy hóa thạch một con cá trong tảng đá.
+speculation|There is a lot of {speculation} in the media about why she resigned.|Báo chí có nhiều suy đoán về lý do bà ấy từ chức.
+wicked|In the story, a {wicked} queen tries to kill the princess.|Trong truyện, một bà hoàng hậu xấu xa tìm cách giết công chúa.|evil, cruel
+acoustic|The hall has excellent {acoustic} quality, so singers love it.|Hội trường có chất lượng âm thanh tuyệt vời nên ca sĩ rất thích.|sound
+gig|The band played its first {gig} in a small bar downtown.|Ban nhạc có buổi diễn đầu tiên ở một quán rượu nhỏ dưới phố.|concert, show
+prophet|Muslims believe that Muhammad was the last {prophet} sent by God.|Người Hồi giáo tin Muhammad là nhà tiên tri cuối cùng được Thượng đế cử xuống.
+sequel|The {sequel} continues the story, but the first film was better.|Phần tiếp theo nối tiếp câu chuyện, nhưng phim đầu hay hơn.|second film
+inclusive|We want an {inclusive} school where every child feels welcome.|Chúng tôi muốn một ngôi trường đón nhận mọi người, nơi em nào cũng thấy được chào đón.|open, welcoming
+portable|This {portable} speaker is small enough to fit in your bag.|Chiếc loa xách tay này nhỏ gọn, bỏ vừa túi bạn.
+revealing|Her answer was very {revealing}. Now we know what she really thinks.|Câu trả lời của cô ấy hé lộ nhiều điều. Giờ mình biết cô ấy thật sự nghĩ gì.
+succession|The team won five games in {succession}.|Đội thắng năm trận liên tiếp.|a row
+circulation|Regular exercise improves the {circulation} of blood in your body.|Tập thể dục đều đặn giúp máu lưu thông tốt hơn.|flow, movement
+fraction|Only a small {fraction} of the money, about two percent, reaches the poor.|Chỉ một phần nhỏ số tiền, khoảng hai phần trăm, đến tay người nghèo.|part, portion, amount, percentage, proportion
+integral|Music is an {integral} part of every wedding here.|Âm nhạc là phần không thể thiếu trong mọi đám cưới ở đây.|essential, important
+substantially|The new road has {substantially} reduced travel time, from three hours to one.|Con đường mới giảm đáng kể thời gian đi lại, từ ba tiếng còn một tiếng.|significantly, greatly, considerably
+amid|The minister resigned {amid} growing criticism of his policies.|Bộ trưởng từ chức giữa lúc các chính sách của ông bị chỉ trích ngày càng nhiều.|during
+salvation|Christians believe that {salvation} comes through faith in God.|Người theo đạo Cơ Đốc tin rằng sự cứu rỗi đến nhờ đức tin vào Chúa.
+synthetic|This jacket is made from {synthetic} materials, not real leather.|Áo khoác này làm từ chất liệu nhân tạo, không phải da thật.|artificial, man-made
+profound|Her father's death had a {profound} effect on her life.|Cái chết của bố ảnh hưởng sâu sắc đến cuộc đời cô ấy.|deep, great, huge
+robust|The economy is {robust} enough to survive another crisis.|Nền kinh tế đủ vững chắc để vượt qua thêm một cuộc khủng hoảng.|strong
+swap|Can we {swap} seats? I'd like to sit by the window.|Mình đổi chỗ được không? Mình muốn ngồi cạnh cửa sổ.|change, switch, exchange
+terrain|The army trucks can drive over rough mountain {terrain}.|Xe tải quân đội chạy được trên địa hình núi gồ ghề.|land, ground
+acre|The family farm has one {acre} of apple trees, about 4,000 square meters.|Trang trại gia đình có một mẫu Anh trồng táo, khoảng 4.000 mét vuông.
+descent|The plane began its {descent} toward Hanoi, and the city lights appeared.|Máy bay bắt đầu hạ độ cao xuống Hà Nội, ánh đèn thành phố hiện ra.
+demographic|The country faces {demographic} change as its population gets older.|Đất nước đối mặt với thay đổi về nhân khẩu khi dân số già đi.|population
+exterior|The {exterior} of the house needs painting, but inside it's beautiful.|Bên ngoài ngôi nhà cần sơn lại, còn bên trong thì đẹp.|outside
+likelihood|Wearing a seat belt reduces the {likelihood} of serious injury.|Thắt dây an toàn làm giảm khả năng bị thương nặng.|chance, risk, possibility
+pioneer|The company helped to {pioneer} the use of electric buses.|Công ty đã góp phần tiên phong đưa xe buýt điện vào sử dụng.|introduce
+suburban|They moved from the city center to a quiet {suburban} street.|Họ chuyển từ trung tâm ra một con phố ngoại ô yên tĩnh.
+elevation|The village lies at an {elevation} of 1,500 meters above sea level.|Ngôi làng nằm ở độ cao 1.500 mét so với mực nước biển.|height
+withdrawn|After his mother died, the boy became {withdrawn} and stopped talking to friends.|Sau khi mẹ mất, cậu bé trở nên khép kín, không nói chuyện với bạn bè nữa.|quiet
+clutch|I saw the child {clutch} her mother's hand in fear.|Mình thấy đứa bé sợ hãi nắm chặt tay mẹ.|hold, grip, grab
+credibility|The mayor lost all {credibility} after he was caught lying.|Thị trưởng mất hết uy tín sau khi bị phát hiện nói dối.|trust
+immense|The project was an {immense} success and made billions of dollars.|Dự án thành công to lớn, thu về hàng tỷ đô.|huge, enormous, great
+juvenile|The thief was a {juvenile} of fifteen, so his name was not published.|Tên trộm là trẻ vị thành niên mười lăm tuổi nên không bị nêu tên.|minor, teenager, child
 `;
