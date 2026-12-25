@@ -1,9 +1,0 @@
-Bản nháp smile cười hiền, chưa dùng vì đoán mù ra happy. Muốn dùng thì thay khối @ve('smile') trong vat-27.py bằng khối dưới.
-@ve('smile')
-def _():
-    # cười hiền: miệng khép, một nét cong lên, không răng
-    NET_t['cuoihien']=dict(e='cuoi',m=None)
-    def mieng(v):
-        for o in MIENG[-2:]:o.hide_render=True
-        v([ribbon(cr_([(-.31,1.86),(-.2,1.73),(0,1.67),(.2,1.73),(.31,1.86)],False),lambda u:.032*math.sin(math.pi*(.15+.7*u))+.008)],-.5,'#5A1E18',t=.02);[v([ell(q*.64,1.84,.13,.09,20)],-.46,HG,t=.02) for q in(-1,1)]
-    dau_t(0,.05,1.75,CAM_t,.0,'cuoihien',0,them=mieng)
