@@ -8,6 +8,8 @@ import { nextUnit, unitDone, unitNo, unitImage, unitScreen, partScreen, quickScr
 import { storyScreen } from './story.js';
 import { vocabScreen } from './words.js';
 import { lookupScreen, pasteScreen } from './look.js';
+import { dueNow } from './on-tap.js';
+import { dayKey } from './srs.js';
 import { homeScreen, moreScreen, levelsScreen, keepVillage } from './home.js';
 import { grammarScreen } from './grammar-screens.js';
 import { ipaScreen, formulaScreen } from './reference.js';
@@ -103,14 +105,17 @@ app.route = () => {
     case 'bac': return levelsScreen(id);
     case 'ipa': return ipaScreen(id);
     case 'congthuc': return formulaScreen(id);
-    default: homeScreen(); keepVillage();
+    default: homeScreen(); drawn = now(); keepVillage();
   }
 };
 startSounds(() => app.state.settings.sound);
 addEventListener('hashchange', app.route);
 addEventListener('pagehide', stopAll);
 // App mở ở hai nơi: luôn làm việc trên bản lưu mới nhất để không ghi đè nhau.
-const sync = () => { try { if (localStorage.getItem(KEY)) app.state = load(); } catch { /* không đọc được thì giữ bản đang có */ } };
+const sync = () => { try { if (localStorage.getItem(KEY)) app.state = load(); } catch { /* không đọc được thì giữ bản đang có */ } refresh(); };
+// Trang chính để mở qua đêm, hoặc vừa ôn ở cửa sổ khác: số cần ôn đổi thì vẽ lại.
+const now = () => `${dayKey()} ${dueNow(app.state.cards).total}`; let drawn = '';
+const refresh = () => { if (onHome() && drawn && drawn !== now()) app.route(); };
 addEventListener('storage', e => { if (e.key === KEY) sync(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
 onVoices(() => { if (location.hash === '#/caidat') settingsScreen(); });

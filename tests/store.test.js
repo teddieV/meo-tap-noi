@@ -18,3 +18,7 @@ test('dữ liệu trong máy bị hỏng thì mở app mới và giữ bản h�
 });
 test('không ghi được thì trả false', () => assert.equal(save(fresh(), { setItem() { throw new Error('đầy'); } }), false));
 test('tiếng động tắt sẵn, bật thì giữ, giá trị lạ coi như tắt', () => { assert.equal(fresh().settings.sound, false); for (const [x, want] of [[true, true], [false, false], ['true', false], [undefined, false]]) assert.equal(clean({ settings: { sound: x } }).settings.sound, want); });
+test('từ bấm “Chưa biết”: giữ khi tải lại, bỏ khóa lạ và từ đã học, không lẫn vào từ đã học', () => {
+  const s = clean({ chua: ['bac-time', 'bac-time', 'nen-go', 'x', 5, '__proto__', 'bac-talk'], cards: { 'bac-talk': { step: 0, due: '2026-12-24', lapses: 0 } } });
+  assert.deepEqual(s.chua, ['bac-time', 'nen-go']); assert.deepEqual(Object.keys(s.cards), ['bac-talk']); assert.deepEqual(clean({ chua: 'x' }).chua, []); assert.deepEqual(parseImport(exportText(s)), s);
+});
