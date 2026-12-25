@@ -2088,4 +2088,105 @@ unless|You will be late {unless} you leave now.|Bạn sẽ trễ, trừ khi đi 
 construction|The {construction} of the new bridge took five years.|Việc xây cây cầu mới mất năm năm.|building
 justice|The family wants {justice} for the death of their son.|Gia đình muốn đòi công lý cho cái chết của con trai.
 movement|The cat watched every {movement} of the bird.|Con mèo quan sát từng cử động của con chim.|move
+# B1 2
+safety|For your {safety}, please wear a seat belt.|Vì sự an toàn của bạn, hãy thắt dây an toàn.
+definitely|This is {definitely} my bag. It has my name on it.|Đây chắc chắn là túi của mình. Có tên mình trên đó.|certainly, clearly
+particularly|She loves fruit, {particularly} apples.|Cô ấy mê trái cây, đặc biệt là táo.|especially
+generally|Women {generally} live longer than men.|Nhìn chung phụ nữ sống thọ hơn đàn ông.|usually, normally
+global|Dirty air is a {global} problem. Every country has it.|Không khí bẩn là vấn đề toàn cầu. Nước nào cũng gặp.
+judge|The {judge} listened to both sides before he decided.|Thẩm phán nghe cả hai bên rồi mới quyết định.
+annual|The company's {annual} party is always in December.|Bữa tiệc hằng năm của công ty luôn vào tháng Mười Hai.|yearly
+battle|Many soldiers died in that {battle}.|Nhiều người lính đã chết trong trận đó.|fight
+insurance|The {insurance} paid for his car after the accident.|Sau tai nạn, bảo hiểm đã chi trả cho chiếc xe của anh ấy.
+majority|The {majority} of students walk to school. Only two drive.|Đa số học sinh đi bộ đến trường. Chỉ hai người lái xe.
+opening|Hundreds of people came to the {opening} of the new store.|Hàng trăm người đến dự buổi khai trương cửa hàng mới.
+stupid|That was a {stupid} mistake. I didn't think at all.|Lỗi đó thật ngu ngốc. Mình chẳng suy nghĩ gì cả.|silly, foolish
+active|Grandpa is still {active}. He swims every morning.|Ông vẫn rất năng động. Sáng nào ông cũng bơi.
+administration|She does the office {administration}: papers, emails and bills.|Cô ấy lo việc hành chính của văn phòng: giấy tờ, email, hóa đơn.
+approach|The old way didn't help. Let's try a new {approach}.|Cách cũ không ăn thua. Mình thử hướng tiếp cận mới đi.|method, way
+cancer|Smoking can cause many kinds of {cancer}.|Hút thuốc có thể gây nhiều loại ung thư.
+civil|This airport is for {civil} flights, not for soldiers.|Sân bay này dành cho các chuyến bay dân sự, không phục vụ quân đội.|civilian
+defense|The team has a strong {defense}. It's hard to get past them.|Đội này phòng thủ rất chắc. Khó mà vượt qua được họ.
+independent|She is {independent} now and pays for everything herself.|Giờ cô ấy tự lập rồi, tự trả tiền mọi thứ.
+none|He asked for some cake, but there was {none} left.|Anh ấy xin ít bánh, nhưng chẳng còn cái nào.
+wonder|The bridge is a {wonder} of the modern world.|Cây cầu là một kỳ quan của thế giới hiện đại.
+awesome|That concert was {awesome}! I want to go again.|Buổi hòa nhạc đó quá đỉnh! Mình muốn đi lần nữa.|amazing, great, wonderful, fantastic
+commercial|This is a {commercial} street with many shops and banks.|Đây là con phố buôn bán, có nhiều cửa hàng và ngân hàng.
+first lady|The country's leader and the {first lady} waved from the plane.|Nhà lãnh đạo và phu nhân vẫy tay từ máy bay.
+operation|He is in the hospital after an {operation} on his knee.|Anh ấy đang nằm viện sau ca mổ đầu gối.
+organization|This {organization} helps poor children go to school.|Tổ chức này giúp trẻ em nghèo được đi học.
+analysis|After a careful {analysis} of the numbers, they found the mistake.|Sau khi phân tích kỹ các con số, họ tìm ra lỗi sai.
+first floor|In the US, you enter a building on the {first floor}.|Ở Mỹ, vào tòa nhà là bạn đang ở tầng một.
+marriage|After forty years of {marriage}, they are still in love.|Sau bốn mươi năm chung sống, họ vẫn yêu nhau.
+skin|Too much sun is bad for your {skin}.|Nắng nhiều quá có hại cho da của bạn.
+thus|He didn't study, and {thus} he failed the exam.|Anh ấy không học bài, do đó thi trượt.|therefore, so
+damage|Be careful! Water will {damage} your phone.|Cẩn thận! Nước sẽ làm hỏng điện thoại của bạn đấy.
+directly|If you have a problem, speak to the manager {directly}.|Có vấn đề gì thì bạn cứ nói trực tiếp với quản lý.|in person, face to face
+disease|Dirty water can carry {disease}.|Nước bẩn có thể mang mầm bệnh.|illness
+gay|He told his parents that he is {gay} and has a boyfriend.|Anh ấy nói với bố mẹ rằng mình đồng tính và đã có bạn trai.
+professor|The {professor} teaches history at Hanoi University.|Vị giáo sư này dạy lịch sử ở Đại học Hà Nội.
+common sense|Use your {common sense}! Don't put your phone in water.|Cứ theo lẽ thường mà nghĩ chứ! Đừng nhúng điện thoại vào nước.
+effective|This medicine is very {effective}. My headache went away in minutes.|Thuốc này rất hiệu quả. Vài phút là mình hết đau đầu.
+heart attack|He had a {heart attack} and needed a doctor fast.|Ông ấy lên cơn đau tim và cần bác sĩ gấp.
+highly|It was a {highly} successful film. Millions of people saw it.|Đó là bộ phim cực kỳ thành công. Hàng triệu người đã xem.|very, extremely
+reality|Being famous looks easy, but the {reality} is different.|Nổi tiếng trông thì dễ, nhưng thực tế lại khác.|truth
+agreement|After hours of talking, the two sides reached an {agreement}.|Sau nhiều giờ bàn bạc, hai bên đã đi đến thỏa thuận.
+bank account|She puts money into her {bank account} every month.|Tháng nào cô ấy cũng gửi tiền vào tài khoản ngân hàng.
+Christian|They go to church every Sunday. They're a {Christian} family.|Chủ nhật nào họ cũng đi nhà thờ. Đó là một gia đình theo đạo Cơ Đốc.
+comment|She wrote a kind {comment} under my photo.|Cô ấy để lại một lời bình luận dễ thương dưới ảnh của mình.
+equipment|The shop sells sports {equipment}, like balls and shoes.|Cửa hàng bán dụng cụ thể thao như bóng và giày.
+eventually|We waited for two hours, and {eventually} the bus came.|Bọn mình đợi hai tiếng, cuối cùng xe buýt cũng đến.|finally
+holy|This temple is a {holy} place. Please take off your shoes.|Ngôi đền này là nơi linh thiêng. Bạn hãy cởi giày ra nhé.
+otherwise|Hurry up! {Otherwise}, we will miss the train.|Nhanh lên! Nếu không thì mình lỡ tàu mất.
+responsible|Parents are {responsible} for their children.|Cha mẹ có trách nhiệm với con cái.
+cell|Every living thing starts as one very small {cell}.|Mọi sinh vật đều bắt đầu từ một tế bào rất nhỏ.
+economy|Tourists bring money, which is good for the {economy}.|Khách du lịch mang tiền đến, có lợi cho nền kinh tế.
+foot|He hurt his left {foot} while playing football.|Anh ấy bị đau bàn chân trái khi đá bóng.
+mass|In that factory, {mass} production makes toys very cheap.|Ở nhà máy đó, nhờ sản xuất hàng loạt mà đồ chơi rất rẻ.
+mission|The soldiers' {mission} was to find the lost children.|Nhiệm vụ của những người lính là tìm bọn trẻ bị lạc.|job, task
+politics|She reads about the government because she's interested in {politics}.|Cô ấy đọc tin về chính phủ vì quan tâm đến chính trị.
+question mark|Every question in English ends with a {question mark}.|Câu hỏi nào trong tiếng Anh cũng kết thúc bằng dấu hỏi.
+status|You can check the {status} of your order online.|Bạn có thể xem tình trạng đơn hàng trên mạng.
+application|She sent her job {application} to ten companies.|Cô ấy gửi đơn xin việc tới mười công ty.
+complex|The human brain is very {complex}. It isn't simple at all.|Não người rất phức tạp. Chẳng đơn giản chút nào.|complicated
+location|The hotel is in a great {location}, right next to the beach.|Khách sạn ở vị trí tuyệt vời, ngay sát bãi biển.|place, position
+channel|This show is boring. Can you change the {channel}?|~Chương trình này chán quá. Bạn chuyển kênh được không?
+distance|The {distance} between the two cities is 100 kilometers.|Khoảng cách giữa hai thành phố là 100 cây số.
+finding|The scientist wrote about his latest {finding}.|Nhà khoa học viết về phát hiện mới nhất của mình.|discovery
+northern|It's colder in the {northern} part of the country.|Miền Bắc của đất nước lạnh hơn.
+protection|A hat gives you {protection} from the sun.|Đội mũ giúp bạn che chắn khỏi nắng.
+religious|Christmas is a {religious} holiday for many people.|Với nhiều người, Giáng sinh là ngày lễ tôn giáo.
+engine|The car won't start. There's a problem with the {engine}.|Xe không nổ máy. Động cơ bị trục trặc rồi.|motor
+southern|It's always hot in the {southern} part of Vietnam.|Miền Nam Việt Nam lúc nào cũng nóng.
+critical|The next few hours are {critical} for the sick child.|Vài giờ tới cực kỳ quan trọng với đứa trẻ đang ốm.|very important, important
+digital|This {digital} clock shows numbers. It has no hands.|Đồng hồ điện tử này hiện số. Nó không có kim.
+fire station|There are three red fire trucks at the {fire station}.|Ở trạm cứu hỏa có ba chiếc xe chữa cháy màu đỏ.
+mental|Sleep is important for your {mental} health, not just your body.|Giấc ngủ quan trọng cho sức khỏe tinh thần, không chỉ cho cơ thể.
+score|What's the {score}? Two to one, and we're winning!|Tỉ số bao nhiêu rồi? Hai một, bên mình đang thắng!
+surface|The {surface} of the lake is as smooth as glass.|Mặt hồ phẳng lặng như gương.
+totally|Sorry, I {totally} forgot about our lunch!|Xin lỗi, mình quên béng mất vụ hẹn ăn trưa!|completely
+benefit|One {benefit} of living here is the clean air.|Một cái lợi khi sống ở đây là không khí trong lành.|advantage
+fund|They started a {fund} to help sick children.|Họ lập một quỹ để giúp trẻ em bị bệnh.
+hearing|Speak up, please. Grandma's {hearing} isn't very good.|Bạn nói to lên nhé. Tai bà không thính lắm.
+primary school|British children start {primary school} when they are five.|Trẻ em Anh vào tiểu học khi năm tuổi.|elementary school
+authority|Only the manager has the {authority} to open this door.|Chỉ quản lý mới có quyền mở cánh cửa này.|power, right
+basis|Trust is the {basis} of a good friendship.|Lòng tin là nền tảng của một tình bạn tốt.|foundation
+brand-new|This isn't a used car. It's {brand-new}!|Đây không phải xe cũ đâu. Nó mới tinh!
+dude|Hey, {dude}! How have you been?|Này ông bạn! Dạo này thế nào?|man, buddy
+foundation|Good reading skills are the {foundation} of a good education.|Kỹ năng đọc tốt là nền tảng của việc học.|basis
+gain|If you eat too much cake, you will {gain} weight.|Ăn nhiều bánh quá thì bạn sẽ tăng cân đấy.|put on
+rise|Prices {rise} every year, but our pay stays the same.|Giá cả năm nào cũng tăng, mà lương mình vẫn thế.|increase, go up
+soul|Good music is food for the {soul}.|Nhạc hay là món ăn cho tâm hồn.|spirit, mind
+supply|These farms {supply} milk to the whole city.|Các nông trại này cung cấp sữa cho cả thành phố.|provide
+weird|What a {weird} dream! My cat was driving a bus.|Giấc mơ kỳ lạ thật! Con mèo của mình lái xe buýt.|strange, crazy, odd
+artist|The {artist} sold her painting for a lot of money.|Nữ họa sĩ bán bức tranh của mình được nhiều tiền.|painter
+edition|This is the first {edition} of the book, from 1950.|Đây là ấn bản đầu tiên của cuốn sách, từ năm 1950.
+engineering|He studies {engineering} because he wants to build bridges.|Anh ấy học ngành kỹ thuật vì muốn xây cầu.
+institute|She studies plants and animals at a science {institute}.|Cô ấy nghiên cứu cây cối và động vật ở một viện khoa học.
+obviously|He is crying, so {obviously} he is not happy.|Anh ấy đang khóc, rõ ràng là không vui rồi.|clearly
+option|You have two {options}: take the train or drive.|Bạn có hai lựa chọn: đi tàu hoặc lái xe.|choices
+bet|He {bet} ten dollars on the black horse and lost.|Anh ấy cá mười đô vào con ngựa đen và thua.
+firm|She is a lawyer at a big {firm} in the city.|Cô ấy là luật sư ở một hãng lớn trong thành phố.|company
+spirit|The team lost, but their {spirit} is still strong.|Đội thua rồi, nhưng tinh thần vẫn vững.
+aware|Are you {aware} of the dangers of smoking?|Bạn có biết hút thuốc nguy hiểm thế nào không?|conscious
 `;
