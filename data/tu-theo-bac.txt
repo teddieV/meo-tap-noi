@@ -2201,7 +2201,7 @@ B1	income	ˈɪnkəm	n	thu nhập
 B1	justice	ˈdʒʌstɪs	n	công lý
 B1	movement	ˈmuvmənt	n	sự chuyển động; phong trào
 B1	safety	ˈseɪfti	n	sự an toàn
-B1	definitely	ˈdefənətli	r	chắc chắn, dứt khoát
+B1	definitely	ˈdefənətli	r	chắc chắn, nhất định
 B1	particularly	pərˈtɪkjələrli	r	đặc biệt là
 B1	claim	kleɪm	n	khẳng định; yêu cầu bồi thường; lời khẳng định
 B1	generally	ˈdʒenrəli	r	nhìn chung

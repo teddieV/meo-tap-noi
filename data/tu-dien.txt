@@ -7410,7 +7410,7 @@ deficit	ˈdefəsət	n~số tiền thiếu hụt (do chi lớn hơn thu)
 define	dɪˈfaɪn	v~định nghĩa (một từ...)|v~định rõ, vạch rõ (hình dạng, ranh giới...)|v~xác định đặc điểm, chỉ rõ tính chất
 defining	dɪˈfaɪnɪŋ	a~hạn chế nội dung của từ hay ngữ
 definite	ˈdefənət	a~xác định, định rõ|a~rõ ràng|a~hạn định
-definitely	ˈdefənətli	r~rạch ròi, dứt khoát
+definitely	ˈdefənətli	r~chắc chắn, nhất định|r~rạch ròi, dứt khoát
 definition	defəˈnɪʃən	n~sự định nghĩa, lời định nghĩa|n~sự định, sự định rõ, sự xác định (quyền lợi, ranh giới...)|n~sự rõ nét (hình ảnh); độ rõ (âm thanh)
 definition of image	defəˈnɪʃən əv ˈɪmɪdʒ	n~độ phân tích của hình
 definitive	dɪˈfɪnɪtɪv	a~cuối cùng; dứt khoát

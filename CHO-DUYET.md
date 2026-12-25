@@ -1,6 +1,28 @@
-# Chờ duyệt
+# Hiện trạng và việc còn để ngỏ
 
-Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi mục có đề xuất, bạn chỉ cần gật hoặc sửa.
+## Hiện trạng
+- Trang thật và `main` đang ở bản 57. Đợt 1 và đợt 2 của việc nâng cách học đã duyệt, đã gộp. Không còn đợt nào đang làm dở.
+- `lang-giay` bằng `main`. Hai nhánh vẽ hình `hinh-tu-bac` và `hinh-tu-vung` đã gộp hết.
+- Bản `main` ngay trước bản 57 (bản 56): commit `e6526a8`. Trước bản 56 (bản 55): commit `1673336`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- Cách app hoạt động: đọc `README.md` trước.
+
+## Việc còn để ngỏ
+Cần người dùng thử:
+- Chưa thử trên điện thoại Android thật với đợt này: giọng đọc ở câu "nghe rồi gõ", bàn phím thật che màn, tốc độ gợi ý chính tả trên máy yếu. Micro với giọng người thật cũng chưa thử.
+
+Cần bạn quyết:
+- holiday đang dùng chung hình với vacation, fear dùng chung hình với afraid, nhưng hình chưa hợp câu ví dụ của hai từ này. Đề xuất: bỏ dùng chung ở `js/hinh-tu.js`, hai từ hiện bảng chữ tới khi có hình riêng.
+- Tag `truoc-dot-2` chưa có trên GitHub (xem Bước 2). Không gấp.
+
+Biết rồi, chưa sửa:
+- Chọn "Mới bắt đầu" hoặc "Khá rồi" rồi mất mạng ngay thì chưa học được, vì danh sách từ theo bậc phải tải một lần.
+- Tra từ lấy nghĩa đầu của từ điển mở, nên có từ nghĩa đầu lạ hoặc cổ, khác nghĩa trên thẻ (definitely từng bị vậy). Sửa từng từ thì thêm vào `scripts/nghia-thuong-gap.txt` và `data/tu-dien.txt`. Đề xuất nếu làm lớn: từ nào app có dạy theo bậc thì hiện nghĩa trên thẻ trước, như từ theo chủ đề đang làm.
+- Bốn từ dễ gõ nhầm chưa có nghĩa ngắn: tory, font, frost, harper. Gõ trúng thì vẫn tính sai, chỉ thiếu dòng giải nghĩa.
+- Màn rất nhỏ 320x568: 8 thẻ từ mới câu dài vẫn phải kéo nhẹ mới thấy hết.
+
+# Nhật ký các lần duyệt
+
+Phần dưới ghi theo thời gian, để tra lại vì sao chọn như vậy. Mục nào còn mở thì đã chép lên trên.
 
 ## Bước 2: tag "truoc-dot-2"
 - GitHub từ chối quyền đẩy tag từ máy đang chạy (lỗi 403), đẩy nhánh thì được. Tag chỉ có trên máy tạm, chưa có trên GitHub.
@@ -45,7 +67,7 @@ Những chỗ chưa chắc, đã chọn cách an toàn rồi làm tiếp. Mỗi 
 - "Học kiểu cũ" thành "Học từng phần", bỏ chữ "Bản thử mới", tên bộ không còn bị ngắt giữa chừng, màn "Từ đã học" lúc trống dùng thẻ giấy.
 - Tra tiếng Việt không còn lấy phần trong ngoặc kép làm nghĩa chính.
 
-Chưa sửa, cần bạn quyết:
+Lúc đó chưa sửa, nay đã xong cả bốn (đợt 3, truyện giấy, bản 57):
 - Màn còn kiểu cũ: Khóa 10 bài, trang bài học, Luyện nói, Cài đặt, Công thức, IPA, Ngữ pháp. Truyện của Mai còn vẽ người. Đề xuất: làm Khóa 10 bài và trang bài học trước.
 - Từ điển mở có nghĩa cổ hoặc thô: gõ "mèo" ra cả "puss", "mistress". Đề xuất: đẩy từ không có trong danh sách bậc xuống cuối, không xóa.
 - Gõ "bạn bè" chưa ra "friend". Đề xuất: thêm danh sách nhỏ các cách nói hay gặp.
@@ -125,7 +147,7 @@ Chưa sửa, cần bạn quyết:
 - Bản main ngay trước lần merge này (bản 44): commit `c13a87f51a9c96e7bad17966a8fe7f10a9d9c378`. Muốn quay lại thì hoàn tác (revert) commit merge.
 - Dòng "Sách khác ghi là iː" ở bảng IPA: giữ.
 
-## Truyện giấy và nhạc nền (bản 47, chờ duyệt)
+## Truyện giấy và nhạc nền (bản 47, đã duyệt)
 - Bản main ngay trước đó (bản 46): commit `56d16da`. Muốn quay lại thì hoàn tác (revert) commit merge.
 - Truyện của Mai: đủ 5 cảnh giấy, áo xanh. Dựng bằng `thiet-ke/nguon/truyen-mai.py`, cắt bằng `truyen-ghep.py`, ảnh ở `hinh/truyen` (khoảng 530 KB).
 - Nhạc nền bản C, tắt sẵn, bật trong Cài đặt. Chỉ có ở trang chính, truyện và Cài đặt, tự im khi app đọc hay nghe.
@@ -142,14 +164,19 @@ Chưa sửa, cần bạn quyết:
 - Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì chạy `npm run hinh`, script tự điền `DRAWN` và từ dùng chung hình. Hình chờ sửa ghi ở `scripts/hinh-cho-sua.txt`. Vẽ lại hình đã lên trang thì tăng `PICS` trong `sw.js`. Chưa có hình thì bảng chỉ có chữ. Bản 55 có đủ 20 chủ đề và 6 bậc, không còn hình nào chờ sửa.
 - Từ "glass" (A1): nghĩa đứng đầu là cái ly, câu ví dụ mới. Vì đổi file trong `data/` nên từ điển (3,5 MB) phải tải lại một lần.
 
-## Nâng cách học, đợt 1 (bản 56)
-- Danh sách từ dễ gõ nhầm có 1.885 từ, nghĩa ngắn tự soạn. Từ hiếm, tên riêng và cách viết của Anh (favourite) thì coi là sai chính tả nhẹ, được gõ lại. Đề xuất: giữ.
-- Câu nhìn hình vẫn gợi chữ cái đầu, vì nhiều câu điền từ khác vẫn hợp nghĩa. Đề xuất: giữ.
+## Nâng cách học, đợt 1 (đã duyệt, bản 56)
+- Cụm thiếu một từ (apply) hoặc sai giới từ (apply to) thì nhắc và cho gõ lại một lần, không lộ đáp án.
+- Thẻ từ mới câu dài tự thu hình, chữ giữ nguyên cỡ.
+- Danh sách từ dễ gõ nhầm có 1.885 từ, nghĩa ngắn tự soạn. Từ hiếm, tên riêng và cách viết của Anh (favourite) thì coi là sai chính tả nhẹ, được gõ lại. Đã duyệt.
+- Câu nhìn hình vẫn gợi chữ cái đầu, vì nhiều câu điền từ khác vẫn hợp nghĩa. Đã duyệt.
 - Gõ đúng từ gốc khi câu cần dạng khác (resign, resigned) vẫn tính là đúng như trước.
 - Gõ gần đúng áp dụng cả khi học từ mới và khi luyện, không riêng lượt ôn.
 - Chọn "Mới bắt đầu" hoặc "Khá rồi" rồi mất mạng ngay thì chưa học được, vì danh sách từ theo bậc phải tải một lần.
 
-## Nâng cách học, đợt 2 (bản 57)
+## Nâng cách học, đợt 2 (đã duyệt, bản 57)
+- Ôn hết mà quên quá nửa thì nút chính là "Về trang chính", "Học 5 từ mới" là nút phụ. Còn mục đến hạn thì vẫn là "Ôn tiếp".
+- Câu ví dụ đã đủ cho mọi từ của 6 bậc, nên bỏ dòng "đang được viết thêm dần". Có test canh.
+- definitely: nghĩa đầu là "chắc chắn, nhất định", cả trên thẻ lẫn lúc tra. Vì đổi file trong `data/` nên từ điển phải tải lại một lần.
 - Hay quên: từ đang học mà đã sai từ hai lần. Nhớ lại được tới mốc 14 ngày thì ra khỏi mục này.
 - "Tất cả" trong màn Từ đã học có cả từ bấm "Biết rồi" (ghi nhãn "Đã biết") và câu luyện nói, nên có thể nhiều hơn đang học cộng nhớ lâu.
 - Người chọn học theo bậc thì cuối lượt ôn nút ghi "Học từ mới" hoặc "Học tiếp … từ", vì phải lọc trước, chưa biết là mấy từ.

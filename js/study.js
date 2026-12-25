@@ -347,7 +347,8 @@ export const quickScreen = async (more = false) => {
     if (!queue.length) {
       const left = dueNow(usable()).total, low = right * 2 < ids.length, stuck = dueNow(app.state.cards).total - left;
       const text = `Bạn nhớ ${right}/${ids.length} mục. ${low ? 'Mục nào quên thì mai sẽ quay lại.' : `Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`}${stuck ? ` Còn ${stuck} từ chưa tải được, có mạng thì ôn tiếp.` : ''}`;
-      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', left ? button(`Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục`, () => quickScreen(true)) : nextLesson(), true, [!left && button('Ôn thêm', () => quickScreen(true)), followButton(ids.filter(id => !bank[id]))], low ? 'nghieng' : 'gio');
+      // Quên quá nửa thì nghỉ, không mời học thêm từ mới
+      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', left ? button(`Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục`, () => quickScreen(true)) : nextLesson(), left > 0 || !low, [!left && button('Ôn thêm', () => quickScreen(true)), followButton(ids.filter(id => !bank[id]))], low ? 'nghieng' : 'gio');
     }
     const { id, first } = queue.shift(), done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok && !bank[id]) queue.push({ id, first: false }); step(); };
     if (first) i++;

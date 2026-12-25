@@ -18,7 +18,7 @@ test('gõ sai chính tả thì gợi ý tối đa 3 từ gần nhất', () => {
 });
 test('bỏ dấu câu và khoảng trắng thừa ở hai đầu', () => {
   for (const [a, b] of [['order!', 'order'], ['  “bus   stop”, ', 'bus stop'], ["don't", "don't"], ['mè'.normalize('NFD'), 'mè'], ['?!', '']]) assert.equal(trimQuery(a), b);
-  assert.equal(lookup(trimQuery('order!')).word, 'order');
+  assert.equal(lookup(trimQuery('order!')).word, 'order'); assert.equal(lookup('definitely').senses[0].vi, 'chắc chắn, nhất định'); assert.equal(allWords().find(w => w.word === 'definitely').vi, 'chắc chắn, nhất định');
 });
 test('tra tiếng Việt: từ hay gặp trước, không đưa nghĩa lóng, nghĩa chửi', () => {
   const words = q => fromVietnamese(q, 60).map(x => x.word);
