@@ -1,6 +1,6 @@
-// Câu ví dụ tự viết cho từ theo bậc: từ|câu có {từ}|bản dịch. Mỗi câu 4 tới 9 chữ, đúng nghĩa đứng đầu, các chữ khác không khó hơn bậc của từ.
+// Câu ví dụ tự viết cho từ theo bậc: từ|câu có {từ}|bản dịch. Mỗi câu 4 tới 9 chữ ở A1, A2; 5 tới 12 ở B1, B2; 6 tới 14 ở C1, C2. Đúng nghĩa đứng đầu, các chữ khác không khó hơn từ đang học, và không quá B2.
 // Từ cùng nghĩa với chủ đề hay bài học thì bac.js dùng lại câu ở đó. Câu ở đó dài quá 12 chữ hoặc khó hơn bậc thì mới viết câu riêng ở đây.
-// Bản dịch bắt đầu bằng ~ là gần giống từ đang học (ki-lô-mét), app giấu tới lúc trả lời xong. Cột thứ tư, nếu có, là từ đồng nghĩa đặt vào câu vẫn đúng: gõ trúng thì được gõ lại.
+// Bản dịch bắt đầu bằng ~ là gần giống từ đang học (ki-lô-mét), app giấu tới lúc trả lời xong. Cột thứ tư, nếu có, là từ đồng nghĩa đặt vào câu vẫn đúng: gõ trúng thì được gõ lại. Từ đó lệch a/an với câu cũng vẫn nhận, vì chỉ để nhắc gõ từ khác.
 // Dòng bắt đầu bằng # mở đầu một đợt viết, để test soát từng đợt.
 export const SENTENCES = `
 # A1 0
@@ -2918,7 +2918,7 @@ retirement|He plans to travel a lot after his {retirement} at sixty.|Ông ấy �
 secondary|Money is {secondary}. Your health comes first.|Tiền bạc là thứ yếu. Sức khỏe của bạn là trên hết.
 solar|The {solar} lamp in our garden gets its power from sunlight.|Đèn năng lượng mặt trời trong vườn nhà mình lấy điện từ ánh nắng.
 suffering|The war caused terrible {suffering} for many families.|Chiến tranh gây ra đau khổ khủng khiếp cho nhiều gia đình.|pain
-ultimate|A gold medal is the {ultimate} goal of every runner.|Huy chương vàng là mục tiêu cao nhất, tột bậc của mọi vận động viên chạy.|greatest, final, main
+ultimate|A gold medal is the {ultimate} goal of every runner.|Huy chương vàng là mục tiêu cao nhất của mọi vận động viên chạy.|greatest, final, main
 attached|Please see the {attached} file for more details.|Vui lòng xem tập tin đính kèm để biết thêm chi tiết.
 decade|Ten years is a {decade}.|Mười năm là một thập kỷ.
 external|The {external} walls of the house need new paint.|Tường bên ngoài của ngôi nhà cần sơn lại.|outside, outer
@@ -3411,7 +3411,7 @@ resignation|The president's {resignation} surprised the whole country.|Việc t�
 rider|The horse threw its {rider} to the ground.|Con ngựa hất người cưỡi xuống đất.
 ritual|Drinking tea together is a morning {ritual} in their family.|Cùng nhau uống trà là nghi thức buổi sáng của gia đình họ.|habit, tradition
 slam|Please don't {slam} the door. Close it quietly.|Đừng đóng sầm cửa. Khép nhẹ thôi.|bang
-utterly|The movie was {utterly} boring. I fell asleep.|Bộ phim chán hết chỗ nói, chán hoàn toàn. Mình ngủ gật luôn.|completely, totally, absolutely, so
+utterly|The movie was {utterly} boring. I fell asleep.|Bộ phim chán hết chỗ nói. Mình ngủ gật luôn.|completely, totally, absolutely, so
 width|The {width} of the road is only three meters.|Chiều rộng con đường chỉ có ba mét.|size
 aluminum|Drink cans are made of {aluminum} because it's light.|Lon nước làm bằng nhôm vì nó nhẹ.|metal
 evaluate|Teachers {evaluate} each student's work at the end of term.|Cuối kỳ, giáo viên đánh giá bài làm của từng học sinh.|assess, check, mark
@@ -3494,7 +3494,7 @@ elaborate|She wore an {elaborate} dress covered with thousands of tiny pearls.|C
 hack|Someone managed to {hack} into the bank's computer system.|Có kẻ đã xâm nhập được vào hệ thống máy tính của ngân hàng.|break, get
 comply|Drivers who fail to {comply} with the speed limit must pay a fine.|Tài xế không tuân thủ giới hạn tốc độ sẽ phải nộp phạt.
 peninsula|Italy is a {peninsula}, with sea on three sides.|Ý là một bán đảo, ba mặt giáp biển.
-sentiment|Public {sentiment} turned against the war after so many deaths.|Sau khi quá nhiều người chết, tình cảm, thái độ của dân chúng ngả sang chống chiến tranh.|opinion, feeling
+sentiment|Public {sentiment} turned against the war after so many deaths.|Sau khi quá nhiều người chết, dư luận quay sang phản đối chiến tranh.|opinion, feeling
 thereby|He stopped smoking, {thereby} reducing his risk of cancer.|Ông ấy bỏ thuốc lá, nhờ đó giảm nguy cơ ung thư.|thus
 verdict|The jury reached a {verdict} of guilty after two days.|Sau hai ngày, bồi thẩm đoàn đưa ra phán quyết có tội.|decision
 aesthetic|The new building has little {aesthetic} value. It's just a gray box.|Tòa nhà mới ít giá trị thẩm mỹ. Nó chỉ là một cái hộp xám.|artistic
@@ -3584,7 +3584,7 @@ maternal|The baby's cries brought out her {maternal} feelings.|Tiếng khóc c�
 offspring|The female bear protects her {offspring} for two years.|Gấu cái bảo vệ con của mình suốt hai năm.|young, babies, children
 prop|He used a brick to {prop} the door open.|Anh ấy dùng viên gạch chống cho cửa mở.|keep, hold
 simplicity|I love the {simplicity} of this design, with only two colors.|Mình thích sự đơn giản của thiết kế này, chỉ có hai màu.
-vegetation|Little {vegetation} grows in the desert because it hardly ever rains.|Sa mạc có rất ít cây cỏ, thảm thực vật vì hầu như không bao giờ mưa.|plant life
+vegetation|Little {vegetation} grows in the desert because it hardly ever rains.|Thảm thực vật ở sa mạc rất thưa thớt vì hầu như không bao giờ mưa.|plant life
 bypass|Take this road to {bypass} the city center and avoid the traffic.|Bạn đi đường này để vòng qua trung tâm, tránh kẹt xe.|avoid, go around
 norms|In a new country, you have to learn different social {norms}.|Đến một đất nước mới, bạn phải học những chuẩn mực xã hội khác.|rules, customs
 phenomenal|The singer had {phenomenal} success, with fifty million records sold.|Ca sĩ đó thành công phi thường, bán được năm mươi triệu đĩa.|incredible, amazing, extraordinary
@@ -3620,7 +3620,7 @@ realism|In art, {realism} means showing life exactly as it is.|Trong hội họa
 durable|These shoes are {durable}. I've worn them for ten years.|Đôi giày này bền lắm. Mình đi mười năm rồi.|strong
 mutually|We found a {mutually} beneficial solution that helped both companies.|Chúng tôi tìm ra giải pháp hai bên cùng có lợi, giúp cả hai công ty.
 preacher|The {preacher} talked about love and faith in the village church.|Người giảng đạo nói về tình yêu và đức tin trong nhà thờ làng.|priest
-staple|Rice is a {staple} in Vietnam, eaten at almost every meal.|Gạo là món ăn chính ở Việt Nam, gần như bữa nào cũng có.|main food, basic food
+staple|Rice is a {staple} in Vietnam, eaten at almost every meal.|Cơm là món ăn chính ở Việt Nam, gần như bữa nào cũng có.|main food, basic food
 cite|In your essay, {cite} at least three books to support your argument.|Trong bài luận, hãy trích dẫn ít nhất ba cuốn sách để củng cố lập luận.|quote, mention
 commercially|The film won many prizes, but it failed {commercially}.|Phim đoạt nhiều giải nhưng thất bại về mặt thương mại.|financially
 fixture|The light {fixture} on the ceiling is broken and must be replaced.|Bộ đèn gắn cố định trên trần bị hỏng, phải thay.
@@ -3842,7 +3842,7 @@ profitability|The company cut costs to improve its {profitability}.|Công ty c�
 reconcile|A friend tried to {reconcile} the couple after their divorce.|Một người bạn cố hòa giải cho hai vợ chồng sau khi họ ly hôn.
 utilization|Better {utilization} of office space could save the firm millions.|Sử dụng không gian văn phòng tốt hơn có thể giúp công ty tiết kiệm hàng triệu.|use
 choreography|The dancers were brilliant, and the {choreography} was full of surprising moves.|Các vũ công rất giỏi, còn phần biên đạo múa thì đầy động tác bất ngờ.
-gravitational|The Earth's {gravitational} force pulls everything toward the ground.|Lực hấp dẫn, tức trọng lực của Trái Đất, kéo mọi vật về phía mặt đất.
+gravitational|The Earth's {gravitational} force pulls everything toward the ground.|Trọng lực của Trái Đất kéo mọi vật về phía mặt đất.
 myriad|The forest is home to a {myriad} of insects, birds and plants.|Khu rừng là nhà của vô số côn trùng, chim và cây cối.|multitude, host, lot
 slab|The statue stands on a heavy {slab} of stone.|Bức tượng đứng trên một phiến đá nặng.|block
 anthology|This {anthology} contains short stories by twenty young writers.|Tuyển tập này gồm truyện ngắn của hai mươi cây bút trẻ.|collection

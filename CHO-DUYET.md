@@ -116,3 +116,9 @@ Chưa sửa, cần bạn quyết:
 
 ## Rà nghĩa và phiên âm C1, C2 (lang-giay, bản 45)
 - Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/C1.md` và `C2.md`: obscure, stray, elastic, plaster (C1); scroll, counsel, splinter (C2). Đã chọn sẵn một cách, đang dùng trên lang-giay.
+
+## Câu ví dụ B1 tới C2 và bản thử (lang-giay, bản 46, chưa merge)
+- 760 câu B1, 679 câu B2, 321 câu C1, 225 câu C2. Bảng ở `thiet-ke/cau-vi-du-*.md`, câu chưa chắc nằm đầu bảng.
+- Dung lượng: tải lần đầu thêm 112 KB (1.814 lên 1.926 KB), mở lần đầu và mở lại không chậm hơn. Vì vậy không tách câu theo bậc.
+- ❓ estate: thẻ để nghĩa đầu là "bất động sản", nhưng nghĩa đó thuộc về real estate, đã có thẻ riêng. Câu ví dụ dùng nghĩa khu đất rộng. Chưa sửa thẻ, đề nghị đổi thành "khu đất rộng; tài sản, di sản".
+- Bản thử, chưa gắn vào app: cảnh giấy của Mai ở `thiet-ke/ban-thu/truyen`, ba bản nhạc ở `thiet-ke/ban-thu/nhac`. Mã tạo ra chúng nằm trong `thiet-ke/nguon`.
