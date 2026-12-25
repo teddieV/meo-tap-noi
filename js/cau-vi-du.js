@@ -255,4 +255,105 @@ turn|{Turn} left at the bank.|Đến ngân hàng thì rẽ trái.
 form|Please write your name on this {form}.|Bạn viết tên vào mẫu đơn này nhé.
 heart|He is a kind man with a good {heart}.|Chú ấy là người tốt bụng, có trái tim nhân hậu.
 yourself|Did you make this cake {yourself}?|Bạn tự làm cái bánh này à?
+# A1 3
+child|A {child} under six doesn't need a ticket.|Đứa trẻ dưới sáu tuổi thì không cần vé.
+fire|Stay away from the {fire}. It's hot.|Tránh xa ngọn lửa ra. Nóng đấy.
+fun|The party last night was really {fun}.|Bữa tiệc tối qua vui thật.
+living|All {living} things need water.|Mọi vật sống đều cần nước.
+phone|Your {phone} is ringing. Answer it!|Điện thoại của bạn đang reo kìa. Nghe đi!
+art|She paints because she loves {art}.|Cô ấy vẽ tranh vì yêu nghệ thuật.
+behind|The cat is hiding {behind} the door.|Con mèo đang trốn phía sau cánh cửa.
+building|Our office is in a tall {building}.|Văn phòng của mình nằm trong một tòa nhà cao.
+easy|This question is {easy}. Everyone can answer it.|Câu này dễ. Ai cũng trả lời được.
+plan|Do you have a {plan} for the weekend?|Bạn có kế hoạch gì cho cuối tuần chưa?
+six|Her son is {six} and can read.|Con trai cô ấy sáu tuổi và biết đọc rồi.
+front|He is sitting in the {front} row.|Anh ấy đang ngồi ở hàng phía trước.
+list|Write a shopping {list} before you go.|Trước khi đi, bạn viết danh sách mua đồ nhé.
+ready|Are you {ready}? The bus is here.|Bạn sẵn sàng chưa? Xe buýt đến rồi.
+son|They have a {son} and a daughter.|Họ có một con trai và một con gái.
+street|Children, don't play in the {street}.|Mấy đứa, đừng chơi ngoài đường.
+bring|Please {bring} me a glass of water.|Bạn mang đến cho mình một cốc nước nhé.
+college|After high school, he went to {college}.|Học xong cấp ba, anh ấy vào đại học.
+example|Can you give me an {example}?|Bạn cho mình một ví dụ được không?
+meet|Let's {meet} at the coffee shop at nine.|Chín giờ mình gặp nhau ở quán cà phê nhé.
+program|The school has a summer {program} for kids.|Trường có chương trình hè cho trẻ em.
+type|What {type} of music do you like?|Bạn thích loại nhạc nào?
+baby|Be quiet. The {baby} is sleeping.|Khẽ thôi. Em bé đang ngủ.
+father|Her {father} and mother are both teachers.|Bố và mẹ cô ấy đều là giáo viên.
+good morning|{Good morning}! Did you sleep well?|Chào buổi sáng! Bạn ngủ ngon không?
+March|{March} comes after February.|Tháng Ba đến sau tháng Hai.
+song|She is singing an old {song}.|Cô ấy đang hát một bài hát cũ.
+word|What does this {word} mean?|Từ này nghĩa là gì?
+action|We need {action}, not just words.|Chúng mình cần hành động, không chỉ lời nói.
+month|There are thirty days in this {month}.|Tháng này có ba mươi ngày.
+self|This photo shows his real {self}.|Bức ảnh này cho thấy con người thật của anh ấy.
+board|The teacher writes new words on the {board}.|Cô giáo viết từ mới lên bảng.
+field|The cows are eating grass in the {field}.|Mấy con bò đang ăn cỏ ngoài cánh đồng.
+moment|Please wait a {moment}.|Bạn đợi một lúc nhé.
+mother|His {mother} is a nurse.|Mẹ anh ấy là y tá.
+town|It's a small {town} with only one school.|Đó là một thị trấn nhỏ, chỉ có một trường học.
+fight|Boys, please don't {fight}!|Mấy đứa, đừng đánh nhau nữa!
+fine|Don't worry. I'm {fine}.|Đừng lo. Mình ổn mà.
+hear|Turn the music down. I can't {hear} you.|Vặn nhỏ nhạc đi. Mình không nghe thấy bạn nói.
+price|The {price} of this shirt is ten dollars.|Giá của chiếc áo này là mười đô la.
+summer|We go to the beach every {summer}.|Mùa hè nào nhà mình cũng đi biển.
+wife|He lives with his {wife} and two children.|Anh ấy sống cùng vợ và hai con.
+beautiful|What a {beautiful} flower!|Bông hoa đẹp quá!
+date|What's the {date} today? It's June 3.|Hôm nay là ngày mấy? Ngày 3 tháng 6.
+miss|I {miss} my family when I travel.|Đi xa mình nhớ nhà.
+site|This is the {site} of the new school.|Đây là địa điểm xây trường mới.
+strong|He is {strong} and can carry two bags.|Anh ấy khỏe, xách được hai túi.
+June|{June} is the month after May.|Tháng Sáu là tháng sau tháng Năm.
+period|We lived there for a short {period} of time.|Chúng mình sống ở đó một khoảng thời gian ngắn.
+club|She plays tennis at a sports {club}.|Cô ấy chơi quần vợt ở một câu lạc bộ thể thao.
+personal|That's a {personal} question. Don't ask him.|Đó là câu hỏi riêng tư. Đừng hỏi anh ấy.
+TV|Turn off the {TV} and go to bed.|Tắt tivi rồi đi ngủ đi.
+April|{April} is the month between March and May.|Tháng Tư nằm giữa tháng Ba và tháng Năm.
+happen|What will {happen} next?|Chuyện gì sẽ xảy ra tiếp theo?
+player|He is the best {player} on our team.|Cậu ấy là cầu thủ giỏi nhất đội mình.
+star|Look! There's a bright {star} in the sky.|Nhìn kìa! Có một ngôi sao sáng trên trời.
+test|We have a math {test} tomorrow.|Ngày mai lớp mình có bài kiểm tra toán.
+event|The concert is a big {event} in our town.|Buổi hòa nhạc là sự kiện lớn ở thị trấn mình.
+hour|There are sixty minutes in an {hour}.|Một giờ có sáu mươi phút.
+middle|The table is in the {middle} of the room.|Cái bàn nằm ở giữa phòng.
+result|When will you know the test {result}?|Khi nào bạn biết kết quả bài kiểm tra?
+sorry|{Sorry}, I am late again.|Xin lỗi, mình lại đến muộn rồi.
+wish|They {wish} they had more money.|Họ ước mình có nhiều tiền hơn.
+answer|Please {answer} my question.|Bạn trả lời câu hỏi của mình đi.
+boy|The {boy} and his sister go to school together.|Cậu bé và em gái cùng nhau đi học.
+design|He studies {design} and draws very well.|Anh ấy học thiết kế và vẽ rất đẹp.
+gold|Is this ring real {gold}?|Chiếc nhẫn này là vàng thật à?
+July|{July} is hot, and August is hot too.|Tháng Bảy nóng, tháng Tám cũng nóng.
+king|The {king} lives in a big palace.|Nhà vua sống trong một cung điện lớn.
+learn|Children {learn} new words very fast.|Trẻ con học từ mới rất nhanh.
+bank|He keeps his money in the {bank}.|Anh ấy gửi tiền ở ngân hàng.
+church|They go to {church} on Sunday morning.|Sáng Chủ nhật họ đi nhà thờ.
+hot|Be careful! The soup is very {hot}.|Cẩn thận! Súp nóng lắm.
+movie|Let's go see a {movie} at the theater.|Mình ra rạp xem phim đi.
+park|Children play under the trees in the {park}.|Bọn trẻ chơi dưới tán cây trong công viên.
+role|Her {role} at work is to help new people.|Vai trò của cô ấy ở chỗ làm là giúp người mới.
+cool|It's {cool} under this big tree.|Dưới gốc cây to này mát ghê.
+ground|Don't sit on the {ground}. It's dirty.|Đừng ngồi xuống mặt đất. Bẩn đấy.
+September|In Vietnam, school starts in {September}.|Ở Việt Nam, năm học bắt đầu vào tháng Chín.
+usually|He {usually} walks, but today he took a bus.|Anh ấy thường đi bộ, nhưng hôm nay đi xe buýt.
+reading|{Reading} helps you learn new words.|Việc đọc giúp bạn học thêm từ mới.
+save|Eat at home to {save} money.|Ăn ở nhà để tiết kiệm tiền.
+blue|The sky is {blue} on a sunny day.|Ngày nắng, bầu trời màu xanh.
+eat|Rabbits {eat} grass and vegetables.|Thỏ ăn cỏ và rau.
+fast|A plane is {fast}, but a bike is slow.|Máy bay thì nhanh, còn xe đạp thì chậm.
+feeling|Winning is a great {feeling}.|Chiến thắng là một cảm giác tuyệt vời.
+green|The grass is {green} after the rain.|Sau cơn mưa, cỏ xanh mướt.
+picture|She drew a {picture} of her cat.|Cô ấy vẽ một bức tranh con mèo của mình.
+size|These shoes are too big. What {size} are they?|Đôi giày này to quá. Kích cỡ bao nhiêu vậy?
+key|This {key} opens the front door.|Chìa khóa này mở cửa trước.
+mom|Her {mom} makes breakfast every day.|Ngày nào mẹ cô ấy cũng làm bữa sáng.
+page|Open your book to {page} ten.|Các bạn mở sách trang mười.
+review|Please {review} your notes before the test.|Trước khi kiểm tra, bạn xem lại ghi chú nhé.
+science|We learn about the stars in {science} class.|Trong giờ khoa học, chúng mình học về các ngôi sao.
+brother|Her {brother} is ten years old.|Em trai cô ấy mười tuổi.
+cup|Would you like a {cup} of tea?|Bạn uống một tách trà nhé?
+football|Our school has a {football} team.|Trường mình có một đội bóng đá.
+October|{October} comes just after September.|Tháng Mười đến ngay sau tháng Chín.
+vote|We {vote} for a new class leader today.|Hôm nay lớp mình bỏ phiếu bầu lớp trưởng mới.
+August|{August} comes between July and September.|Tháng Tám nằm giữa tháng Bảy và tháng Chín.
 `;
