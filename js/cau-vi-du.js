@@ -356,4 +356,105 @@ football|Our school has a {football} team.|Trường mình có một đội bón
 October|{October} comes just after September.|Tháng Mười đến ngay sau tháng Chín.
 vote|We {vote} for a new class leader today.|Hôm nay lớp mình bỏ phiếu bầu lớp trưởng mới.
 August|{August} comes between July and September.|Tháng Tám nằm giữa tháng Bảy và tháng Chín.
+# A1 4
+dog|The {dog} runs after the cat.|Con chó chạy đuổi theo con mèo.
+language|English is not an easy {language}.|Tiếng Anh không phải là một ngôn ngữ dễ.
+November|{November} is the month before December.|Tháng Mười Một là tháng trước tháng Mười Hai.
+add|Please {add} some milk to my tea.|Bạn thêm chút sữa vào trà cho mình nhé.
+article|Did you read the {article} in today's newspaper?|Bạn đọc bài báo trong tờ báo hôm nay chưa?
+enjoy|Sit down and {enjoy} the music.|Bạn ngồi xuống tận hưởng âm nhạc đi.
+January|New Year's Day is in {January}.|Ngày đầu năm mới là vào tháng Một.
+kill|Smoking can {kill} you.|Hút thuốc có thể giết chết bạn.
+poor|The family is {poor} and has no house.|Gia đình ấy nghèo và không có nhà.
+technology|New {technology} makes our phones faster.|Công nghệ mới giúp điện thoại chạy nhanh hơn.
+code|Type the {code} to open the door.|Gõ mã để mở cửa.
+cover|{Cover} the food with a dish, please.|Lấy đĩa che thức ăn lại giúp mình.
+door|Someone is at the {door}. Can you open it?|Có ai ở ngoài cửa. Bạn ra mở giúp mình nhé?
+foreign|She speaks two {foreign} languages.|Cô ấy nói được hai thứ tiếng nước ngoài.
+hair|He has short black {hair}.|Anh ấy có mái tóc đen ngắn.
+seven|A week has {seven} days.|Một tuần có bảy ngày.
+sign|The {sign} on the door says "Closed".|Tấm biển trên cửa ghi "Đóng cửa".
+walk|Let's {walk} to the park, not drive.|Mình đi bộ ra công viên đi, đừng lái xe.
+bed|It's late. The kids are in {bed}.|Muộn rồi. Bọn trẻ đã lên giường.
+daughter|Their {daughter} is a very smart girl.|Con gái họ là một cô bé rất thông minh.
+December|{December} is the last month of the year.|Tháng Mười Hai là tháng cuối cùng trong năm.
+difficult|English is more {difficult} than math for him.|Với cậu ấy, tiếng Anh khó hơn toán.
+hospital|She is very sick. Take her to the {hospital}.|Cô ấy ốm nặng. Đưa cô ấy đến bệnh viện đi.
+paper|Write your answer on this piece of {paper}.|Bạn viết câu trả lời lên tờ giấy này nhé.
+whose|{Whose} bag is this? Is it yours?|Cái túi này của ai? Của bạn à?
+forget|Don't {forget} your keys!|Đừng quên chìa khóa nhé!
+goal|Her {goal} is to speak English well.|Mục tiêu của cô ấy là nói tiếng Anh giỏi.
+Internet|You need the {Internet} to read this page.|Bạn cần có mạng để đọc trang này.
+listen|Do you {listen} to music on the bus?|Bạn có nghe nhạc trên xe buýt không?
+practice|Playing the piano takes a lot of {practice}.|Chơi đàn piano cần luyện tập rất nhiều.
+sea|There are many fish in the {sea}.|Có nhiều cá dưới biển.
+sir|Good morning, {sir}. May I help you?|Chào ông. Tôi giúp gì được cho ông ạ?
+below|Look at the picture {below} and answer.|Bạn nhìn bức tranh bên dưới rồi trả lời nhé.
+table|Put the dishes on the {table}, please.|Bạn đặt mấy cái đĩa lên bàn giúp mình.
+ten|We have {ten} minutes before class.|Còn mười phút nữa là vào lớp.
+ball|Throw the {ball} to me!|Ném quả bóng cho mình!
+box|What's inside this big {box}?|Trong cái hộp to này có gì vậy?
+build|They want to {build} a new house.|Họ muốn xây một căn nhà mới.
+card|She gave him a birthday {card}.|Cô ấy tặng anh ấy một tấm thiệp sinh nhật.
+dark|Turn on the light. It's too {dark}.|Bật đèn đi. Tối quá.
+living room|We watch TV in the {living room}.|Nhà mình xem tivi ở phòng khách.
+note|He left a {note} on my desk.|Anh ấy để lại một mẩu ghi chú trên bàn mình.
+piece|Can I have a {piece} of cake?|Cho mình một miếng bánh được không?
+visit|We {visit} our grandparents every Sunday.|Chủ nhật nào nhà mình cũng về thăm ông bà.
+wall|There's a clock on the {wall}.|Có một cái đồng hồ trên tường.
+culture|He loves the food and {culture} of Japan.|Anh ấy mê ẩm thực và văn hóa Nhật Bản.
+February|{February} is the shortest month of the year.|Tháng Hai là tháng ngắn nhất trong năm.
+officer|His father is an {officer} on a ship.|Bố anh ấy là sĩ quan trên tàu.
+river|This {river} runs down to the sea.|Dòng sông này chảy ra biển.
+speak|Do you {speak} English?|Bạn có nói tiếng Anh không?
+tonight|Let's have dinner out {tonight}.|Tối nay mình ăn ngoài đi.
+write|Please {write} your name here.|Bạn viết tên vào đây nhé.
+album|The band has a new {album} with ten songs.|Ban nhạc có tập nhạc mới gồm mười bài.
+cold|Wear a coat. It's {cold} outside.|Mặc áo khoác vào. Ngoài trời lạnh đấy.
+eight|School starts at {eight} in the morning.|Trường vào học lúc tám giờ sáng.
+eye|Close your left {eye} and read this.|Bạn nhắm mắt trái lại rồi đọc dòng này.
+funny|He is so {funny}. Everyone laughs at his stories.|Anh ấy hài hước lắm. Ai nghe chuyện anh ấy cũng cười.
+peace|After ten years of war, there is {peace}.|Sau mười năm chiến tranh, giờ đã có hòa bình.
+store|The big food {store} sells milk and eggs.|Cửa hàng thực phẩm lớn có bán sữa và trứng.
+student|There are thirty {students} in our class.|Lớp mình có ba mươi học sinh.
+tomorrow|Today is Monday, so {tomorrow} is Tuesday.|Hôm nay thứ Hai, vậy ngày mai là thứ Ba.
+brown|Coffee and chocolate are {brown}.|Cà phê và sô cô la có màu nâu.
+difference|What's the {difference} between a rat and a mouse?|Sự khác nhau giữa chuột lớn và chuột nhỏ là gì?
+island|We took a boat to the {island}.|Chúng mình đi thuyền ra hòn đảo.
+radio|Grandpa listens to the news on the {radio}.|Ông nghe tin tức trên đài.
+station|The train leaves the {station} at six.|Tàu rời nhà ga lúc sáu giờ.
+husband|Her {husband} cooks dinner for the family.|Chồng cô ấy nấu bữa tối cho cả nhà.
+ice|Would you like {ice} in your juice?|Bạn có muốn cho đá vào nước ép không?
+interesting|This book is so {interesting}! Read it.|Cuốn sách này thú vị lắm! Bạn đọc đi.
+join|Do you want to {join} our book club?|Bạn muốn tham gia câu lạc bộ sách của bọn mình không?
+message|Did you get my {message} last night?|Tối qua bạn có nhận được tin nhắn của mình không?
+quickly|Come {quickly}! The bus is leaving.|Đến nhanh lên! Xe buýt sắp chạy rồi.
+section|Read the sports {section} of the newspaper first.|Bạn đọc mục thể thao của tờ báo trước nhé.
+fair|She works more for less money. That's not {fair}!|Cô ấy làm nhiều hơn mà ít tiền hơn. Không công bằng!
+kid|The {kids} are playing in the yard.|Bọn trẻ đang chơi ngoài sân.
+sale|This house is not for {sale}.|Căn nhà này không bán.
+minute|There are sixty seconds in a {minute}.|Một phút có sáu mươi giây.
+sell|Do you {sell} umbrellas here?|Ở đây có bán ô không?
+agree|Yes, I {agree} with you.|Ừ, mình đồng ý với bạn.
+clean|Your hands are dirty, not {clean}.|Tay bạn bẩn kìa, chưa sạch đâu.
+computer|She is writing an email on her {computer}.|Cô ấy đang viết email trên máy tính.
+favorite|What's your {favorite} food?|Món yêu thích nhất của bạn là gì?
+photo|Can you take a {photo} of us?|Bạn chụp giúp bọn mình một bức ảnh được không?
+spend|Don't {spend} all your money on clothes.|Đừng tiêu hết tiền vào quần áo.
+sun|The {sun} is very hot today.|Hôm nay mặt trời nóng ghê.
+collection|He has a large {collection} of old toys.|Anh ấy có một bộ sưu tập đồ chơi cũ rất lớn.
+Friday|{Friday} comes before Saturday.|Thứ Sáu đến trước thứ Bảy.
+heavy|This box is too {heavy}. I can't carry it.|Cái hộp này nặng quá. Mình không bê nổi.
+subject|Math is his favorite {subject} at school.|Toán là môn học cậu ấy thích nhất ở trường.
+train|The {train} to Hue leaves at nine.|Tàu hỏa đi Huế chạy lúc chín giờ.
+dad|Her {dad} drives her to school.|Bố lái xe đưa cô bé đi học.
+hotel|We stayed at a {hotel} near the beach.|Chúng mình ở một khách sạn gần bãi biển.
+interested|Are you {interested} in art?|Bạn có quan tâm đến nghệ thuật không?
+lady|That {lady} is a famous singer.|Quý bà kia là một ca sĩ nổi tiếng.
+leader|A good {leader} listens to the team.|Nhà lãnh đạo giỏi biết lắng nghe cả đội.
+letter|Grandma wrote me a long {letter}.|Bà viết cho mình một lá thư dài.
+sister|She has one brother and one {sister}.|Cô ấy có một anh trai và một chị gái.
+bar|They had a beer at the {bar} after work.|Tan làm, họ uống bia ở quán rượu.
+brain|You think with your {brain}.|Bạn suy nghĩ bằng bộ não.
+floor|The baby is sitting on the {floor}.|Em bé đang ngồi trên sàn nhà.
 `;
