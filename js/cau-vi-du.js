@@ -3867,4 +3867,105 @@ turret|The castle has a small round {turret} on each corner.|Lâu đài có mộ
 agile|Monkeys are so {agile} that they can jump easily between trees.|Khỉ nhanh nhẹn đến mức nhảy dễ dàng từ cây này sang cây khác.|quick, nimble
 artifact|The museum displays a gold {artifact} from an ancient Egyptian temple.|Bảo tàng trưng bày một hiện vật khảo cổ bằng vàng lấy từ ngôi đền Ai Cập cổ.|relic
 austerity|During the years of {austerity}, the government cut spending on schools.|Trong những năm thắt lưng buộc bụng, chính phủ cắt giảm chi tiêu cho trường học.
+# C2 2
+constrained|Our choices are {constrained} by a very small budget.|Lựa chọn của chúng tôi bị hạn chế vì ngân sách rất nhỏ.|limited, restricted
+emulate|Young players try to {emulate} their heroes on the field.|Cầu thủ trẻ cố noi theo thần tượng của mình trên sân.|copy, imitate
+anonymity|The witness spoke to the press on condition of {anonymity}.|Nhân chứng nói chuyện với báo chí với điều kiện được ẩn danh.
+conglomerate|The {conglomerate} owns hotels, factories, banks and newspapers in thirty countries.|Tập đoàn đa ngành này sở hữu khách sạn, nhà máy, ngân hàng và báo ở ba mươi nước.|corporation
+hinder|Heavy snow will {hinder} the search for the missing plane.|Tuyết rơi dày sẽ cản trở việc tìm kiếm chiếc máy bay mất tích.|hamper, impede, obstruct
+melancholy|There is a quiet {melancholy} in her songs about lost love.|Những bài hát về tình yêu đã mất của cô ấy phảng phất nỗi buồn man mác.|sadness, sorrow
+meteorological|The {meteorological} office warns of strong storms this weekend.|Cơ quan khí tượng cảnh báo có bão lớn cuối tuần này.|weather
+pervasive|The influence of television is so {pervasive} that no home escapes it.|Ảnh hưởng của truyền hình lan tỏa khắp nơi, không nhà nào tránh được.|widespread
+punitive|The country faces {punitive} taxes on its exports after breaking the agreement.|Hàng xuất khẩu của nước này bị đánh thuế mang tính trừng phạt sau khi họ phá vỡ thỏa thuận.
+electrode|The doctor attached an {electrode} to his chest to test his heart.|Bác sĩ gắn một điện cực lên ngực anh ấy để kiểm tra tim.
+hysteria|News of the virus caused mass {hysteria}, and shops were emptied in hours.|Tin về virus gây ra cuộc cuồng loạn tập thể, vài tiếng là cửa hàng trống trơn.|panic
+misdemeanor|Stealing a candy bar is a {misdemeanor}, not a serious crime.|Trộm một thanh kẹo là tội nhẹ, không phải trọng tội.
+rhetorical|He uses {rhetorical} tricks, such as repeating key words, to move his audience.|Ông dùng thủ thuật tu từ, như lặp lại từ khóa, để lay động người nghe.
+beneficiary|His daughter is the only {beneficiary} of his life insurance.|Con gái là người thụ hưởng duy nhất của bảo hiểm nhân thọ của ông.
+notoriously|This road is {notoriously} dangerous. People die here every year.|Con đường này nổi tiếng nguy hiểm. Năm nào cũng có người chết ở đây.|famously
+opaque|The bathroom window is {opaque}, so nobody can see inside.|Cửa sổ phòng tắm làm bằng kính đục nên không ai nhìn vào được.|frosted
+crippling|The country has a {crippling} debt that it can never pay back.|Đất nước mang khoản nợ rất nặng nề, không bao giờ trả nổi.|heavy
+all-encompassing|Her work is {all-encompassing} and leaves no time for family or friends.|Công việc bao trùm tất cả, cô ấy chẳng còn thời gian cho gia đình hay bạn bè.|all-consuming
+conjecture|Without evidence, your theory is pure {conjecture}.|Không có bằng chứng thì giả thuyết của bạn chỉ là phỏng đoán.|speculation, guesswork
+ostensibly|He went to London {ostensibly} for business, but really to see his lover.|Bề ngoài là anh ta đi London công tác, nhưng thật ra là đi gặp người tình.|supposedly, apparently
+palate|The chef creates new dishes to please every {palate}.|Đầu bếp sáng tạo món mới để chiều lòng mọi khẩu vị.|taste
+pedestal|The statue of the general stands on a tall stone {pedestal}.|Tượng vị tướng đứng trên một bệ đá cao.|base
+hindsight|In {hindsight}, we should have sold the house before prices fell.|Giờ việc đã rồi, nhìn lại mới thấy đáng lẽ phải bán nhà trước khi giá giảm.|retrospect
+malice|She told the truth without {malice}. She didn't want to hurt anyone.|Cô ấy nói thật chứ không có ác tâm. Cô ấy không muốn làm ai tổn thương.|spite
+additive|This {additive} gives the candy its bright red color.|Chất phụ gia này tạo màu đỏ tươi cho kẹo.
+adept|She is {adept} at solving problems before they become serious.|Cô ấy thành thạo việc giải quyết vấn đề trước khi nó trở nên nghiêm trọng.|good, skilled, excellent
+agility|Football players need strength, balance and {agility} for quick turns.|Cầu thủ cần sức mạnh, thăng bằng và sự nhanh nhẹn để xoay người nhanh.
+deficient|A diet {deficient} in iron can make you feel tired.|Chế độ ăn thiếu hụt chất sắt có thể khiến bạn mệt mỏi.|low, lacking, poor
+deterrent|Security cameras act as a {deterrent} to thieves.|Camera an ninh là thứ răn đe kẻ trộm.
+informant|A secret {informant} told the police where the gang was hiding.|Một người cung cấp tin bí mật báo cảnh sát chỗ băng nhóm ẩn náu.|informer, source
+maverick|He's a political {maverick} who often votes against his own party.|Ông là chính trị gia khác người, độc lập, thường bỏ phiếu chống lại đảng mình.|rebel
+uncanny|She has an {uncanny} ability to guess what I'm thinking.|Cô ấy có khả năng đoán đúng đến kỳ lạ điều mình đang nghĩ.|strange
+baroque|This {baroque} church, built in 1680, is covered in gold angels.|Nhà thờ xây năm 1680 này cầu kỳ theo kiểu châu Âu thế kỷ 17, đầy thiên thần vàng.
+ethos|The school has a strong {ethos} of hard work and respect.|Trường rất đề cao tinh thần chăm chỉ và tôn trọng.|culture, spirit
+philanthropy|The businessman is famous for his {philanthropy} and has built twenty hospitals.|Vị doanh nhân nổi tiếng về hoạt động từ thiện, đã xây hai mươi bệnh viện.|charity, generosity
+redundancy|There is a lot of {redundancy} in this report. You repeat every point twice.|Báo cáo này có nhiều chỗ thừa, trùng lặp. Ý nào bạn cũng nói hai lần.|repetition
+treacherous|Ice made the mountain road {treacherous}, so we turned back.|Băng khiến đường núi nguy hiểm khó lường nên bọn mình quay về.|dangerous, unsafe
+embodiment|To her students, she was the {embodiment} of courage.|Với học trò, bà là hiện thân của lòng dũng cảm.|picture, epitome, personification
+depressive|He takes medication for a {depressive} illness that keeps him in bed.|Anh ấy uống thuốc trị bệnh trầm cảm khiến anh cứ nằm liệt trên giường.
+disperse|Police used gas to {disperse} the angry crowd.|Cảnh sát dùng hơi cay để làm đám đông giận dữ phân tán.|scatter, clear
+clinch|A late goal helped the team {clinch} the title.|Bàn thắng muộn giúp đội giành được dứt điểm chức vô địch.|win, secure
+collide|If the two ships don't change direction, they will {collide}.|Nếu hai con tàu không đổi hướng, chúng sẽ va chạm.|crash
+denote|On this map, red lines {denote} main roads.|Trên bản đồ này, đường đỏ biểu thị các trục đường chính.|represent, mean, indicate, show, mark
+perch|Birds often {perch} on the wires outside my window.|Chim thường đậu trên dây điện ngoài cửa sổ nhà mình.|sit, rest
+recourse|If the company will not pay, your only {recourse} is the court.|Nếu công ty không chịu trả tiền, cách giải quyết duy nhất của bạn là ra tòa.|option, choice, solution
+conduit|The wires run through a metal {conduit} under the floor.|Dây điện chạy trong một ống dẫn kim loại dưới sàn.|pipe, tube, channel
+diffuse|The clouds gave a soft, {diffuse} light with no shadows.|Mây tạo ra ánh sáng dịu, lan tỏa, không có bóng.|diffused
+splinter|He got a {splinter} in his finger from the old wooden table.|Anh ấy bị cái dằm từ chiếc bàn gỗ cũ đâm vào ngón tay.
+topography|The {topography} of the region is varied, with mountains, valleys and plains.|Địa hình của vùng rất đa dạng, có núi, thung lũng và đồng bằng.|geography, terrain, landscape
+encompass|The course will {encompass} everything from history to modern art.|Khóa học sẽ bao gồm mọi thứ, từ lịch sử đến nghệ thuật hiện đại.|include, cover
+parasitic|{Parasitic} insects live on other animals and drink their blood.|Côn trùng ký sinh sống bám trên loài vật khác và hút máu chúng.
+angst|The song is full of teenage {angst} about love and the future.|Bài hát đầy nỗi bất an tuổi thiếu niên về tình yêu và tương lai.|anxiety, fear, worry
+dissemination|The internet allows the rapid {dissemination} of information around the world.|Internet cho phép phổ biến thông tin nhanh chóng khắp thế giới.|spread, distribution
+hamper|Bad weather continues to {hamper} the rescue effort.|Thời tiết xấu tiếp tục cản trở nỗ lực cứu hộ.|hinder, delay, slow
+knack|He has a {knack} for fixing old radios. Nobody taught him.|Anh ấy khéo tay sửa đài cũ. Chẳng ai dạy cả.|talent, gift
+mercenary|The {mercenary} fought for any king who paid him enough.|Tên lính đánh thuê chiến đấu cho bất cứ vua nào trả đủ tiền.
+antidote|After the snake bit her, the doctor gave her an {antidote} just in time.|Sau khi cô ấy bị rắn cắn, bác sĩ cho dùng thuốc giải độc vừa kịp lúc.|antivenom
+brood|Don't sit alone and {brood} over your mistakes. Go out and see friends.|Đừng ngồi một mình nghiền ngẫm buồn bã về lỗi lầm. Ra ngoài gặp bạn bè đi.|worry
+extant|There are only three {extant} copies of this ancient book.|Cuốn sách cổ này chỉ có ba bản còn tồn tại.|surviving, existing, remaining
+impeccable|The service was {impeccable}. We had nothing to complain about.|Dịch vụ hoàn hảo, không chê được. Bọn mình chẳng có gì để phàn nàn.|perfect, excellent, faultless
+lament|Many older people {lament} the loss of traditional village life.|Nhiều người lớn tuổi than vãn vì nếp sống làng quê truyền thống mất đi.|regret, mourn
+blight|Drugs and crime are a {blight} on the lives of young people here.|Ma túy và tội phạm là tai họa cho cuộc sống người trẻ ở đây.|curse, plague
+cinematography|The film won an award for its {cinematography}. Every shot looks like a painting.|Phim đoạt giải về nghệ thuật quay phim. Cảnh nào cũng như tranh vẽ.
+denounce|World leaders were quick to {denounce} the attack.|Các nhà lãnh đạo thế giới nhanh chóng lên án vụ tấn công.|condemn, criticize
+euphoria|There was {euphoria} in the streets when the team won the World Cup.|Đường phố tràn ngập sự hưng phấn khi đội vô địch World Cup.|joy, excitement
+jargon|The contract is full of legal {jargon} that ordinary people can't understand.|Hợp đồng đầy thuật ngữ khó hiểu về luật mà người thường chịu thua.|language, terms
+meticulous|She keeps {meticulous} records and writes down every cent she spends.|Cô ấy ghi chép tỉ mỉ, tiêu từng xu cũng viết lại.|careful, detailed, precise
+whirlwind|A {whirlwind} lifted dust and leaves high into the air.|Một cơn lốc cuốn bụi và lá bay lên cao.|tornado
+calamity|The earthquake was a {calamity} that killed thousands of people.|Trận động đất là tai họa cướp đi hàng nghìn sinh mạng.|disaster, tragedy, catastrophe
+chronology|The book begins with a {chronology} of the main events of the war.|Cuốn sách mở đầu bằng trình tự thời gian các sự kiện chính của cuộc chiến.|timeline
+fruition|After ten years of planning, the bridge project finally came to {fruition}.|Sau mười năm lên kế hoạch, dự án cây cầu cuối cùng cũng thành hiện thực.|completion
+meteorology|She studied {meteorology} because storms and clouds have always interested her.|Cô ấy học khí tượng học vì từ nhỏ đã mê bão và mây.
+fallacy|It is a {fallacy} that bigger companies always offer better service.|Cho rằng công ty lớn luôn phục vụ tốt hơn là quan niệm sai.|myth, misconception
+hermit|The {hermit} lived alone in the forest for forty years.|Vị ẩn sĩ sống một mình trong rừng suốt bốn mươi năm.
+mercantile|Venice was a great {mercantile} power that grew rich from sea trade.|Venice từng là cường quốc buôn bán, giàu lên nhờ giao thương đường biển.|trading, commercial
+philanthropic|Her {philanthropic} work has helped thousands of children go to school.|Hoạt động từ thiện của bà đã giúp hàng nghìn trẻ em đến trường.|charity, charitable
+prolong|Doctors can {prolong} his life by a few months, but not cure him.|Bác sĩ có thể kéo dài sự sống của ông thêm vài tháng, nhưng không chữa khỏi.|extend, lengthen
+aptitude|She showed an early {aptitude} for math and started college at fourteen.|Cô bé sớm bộc lộ năng khiếu toán, mười bốn tuổi đã vào đại học.|talent, gift
+oblique|He made an {oblique} reference to her illness but didn't name it directly.|Anh ấy nhắc gián tiếp đến bệnh của cô chứ không gọi thẳng tên.|indirect
+assimilation|The {assimilation} of small tribes led to the loss of their languages.|Sự đồng hóa các bộ lạc nhỏ khiến ngôn ngữ của họ mất đi.|absorption
+imposition|Shop owners protested against the {imposition} of a new tax.|Các chủ cửa hàng phản đối việc áp đặt một loại thuế mới.
+indulgence|He became a difficult child because of his grandmother's constant {indulgence}.|Cậu bé thành đứa trẻ khó bảo vì sự nuông chiều suốt ngày của bà.|spoiling, pampering
+notoriety|The killer gained {notoriety} after newspapers published his letters.|Tên sát nhân mang tiếng xấu khắp nơi sau khi báo chí đăng thư của hắn.|infamy
+ornate|The palace has {ornate} doors covered with golden flowers and birds.|Cung điện có những cánh cửa trang trí cầu kỳ, phủ hoa và chim vàng.|elaborate, fancy, decorated
+perverse|He takes {perverse} pleasure in making other people wait.|Anh ta có niềm vui trái khoáy là bắt người khác chờ.
+plume|The queen wore a hat with a long white {plume}.|Hoàng hậu đội chiếc mũ có chùm lông trắng dài.|feather
+provocation|The soldiers stayed calm and did not respond to the {provocation}.|Binh lính giữ bình tĩnh, không đáp trả sự khiêu khích.|insult
+unravel|The police worked for years to {unravel} the mystery of her death.|Cảnh sát mất nhiều năm để làm sáng tỏ bí ẩn cái chết của bà.|solve
+zoology|He has a degree in {zoology} and studies lions in Africa.|Anh ấy có bằng động vật học và nghiên cứu sư tử ở châu Phi.
+arduous|It was an {arduous} journey across the desert, on foot and without shade.|Đó là hành trình gian khổ băng qua sa mạc, đi bộ và không bóng râm.|exhausting, hard, tough, difficult
+intermediary|A third country acted as an {intermediary} between the two enemies.|Một nước thứ ba làm người trung gian giữa hai kẻ thù.|go-between, mediator
+menacing|The dog gave a {menacing} look and showed its teeth.|Con chó nhìn đầy đe dọa và nhe răng.|threatening
+condone|The school does not {condone} violence of any kind.|Nhà trường không dung túng bất kỳ hình thức bạo lực nào.|accept, tolerate, excuse
+embody|The national heroes {embody} the courage of the whole country.|Các anh hùng dân tộc là hiện thân của lòng dũng cảm cả đất nước.|represent, symbolize
+promenade|In the evening, families walk along the {promenade} and watch the waves.|Buổi tối, các gia đình tản bộ trên đường dạo ven biển ngắm sóng.|seafront, boardwalk
+rapture|The audience listened in {rapture}, and nobody made a sound.|Khán giả lắng nghe trong sự ngây ngất, không ai gây tiếng động.|delight, joy
+attrition|It became a war of {attrition}, with each side slowly losing its strength.|Nó trở thành cuộc chiến hao mòn, hai bên dần cạn kiệt sức lực.
+autopilot|The captain switched to {autopilot} and left the controls for a moment.|Cơ trưởng bật chế độ lái tự động rồi rời bàn điều khiển một lát.
+exalted|He rose from poverty to the {exalted} position of prime minister.|Ông đi lên từ nghèo khó tới địa vị cao quý của một thủ tướng.|high, lofty
+grievance|Any employee with a {grievance} can speak to the union.|Nhân viên nào có khiếu nại, bất bình đều có thể nói với công đoàn.|complaint
 `;
