@@ -2492,4 +2492,105 @@ superior|Their new phone is {superior} to the old one in every way.|Điện tho�
 actress|She is an {actress} and has been in ten films.|Cô ấy là diễn viên, đã đóng mười bộ phim.|actor
 anxiety|He felt a lot of {anxiety} before the exam and couldn't sleep.|Trước kỳ thi, anh ấy lo âu đến mất ngủ.|stress, worry
 curious|Children are {curious} and ask questions all day.|Trẻ con tò mò, hỏi suốt ngày.
+# B1 6
+discovery|The {discovery} of new medicine can save many lives.|Việc khám phá ra thuốc mới có thể cứu nhiều mạng người.
+formal|You should wear a suit. It's a {formal} dinner.|Bạn nên mặc vest. Đó là bữa tối trang trọng.
+formula|Do you know the {formula} for the area of a circle?|Bạn có biết công thức tính diện tích hình tròn không?
+pocket money|His parents give him five dollars of {pocket money} every week.|Mỗi tuần bố mẹ cho cậu ấy năm đô tiền tiêu vặt.|allowance
+protest|Thousands of people joined a {protest} against the war.|Hàng nghìn người tham gia biểu tình phản đối chiến tranh.|demonstration
+silent|The whole class was {silent} during the exam.|Cả lớp im lặng trong giờ thi.|quiet
+suffer|Many children {suffer} because they don't have enough food.|Nhiều trẻ em phải chịu khổ vì không đủ ăn.
+trail|We walked along a {trail} through the forest.|Bọn mình đi dọc theo con đường mòn xuyên rừng.|path
+arrival|Everyone waited for the {arrival} of the train.|Mọi người ngóng giờ tàu đến.
+awareness|The class raises {awareness} of the dangers of drugs.|Lớp học nâng cao nhận thức về mối nguy của ma túy.
+chase|My dog loves to {chase} cats around the garden.|Con chó nhà mình thích rượt mèo khắp vườn.|follow
+guarantee|I {guarantee} that you will love this book.|Mình đảm bảo là bạn sẽ mê cuốn sách này.|promise
+horrible|What's that {horrible} smell? Is something dead in here?|Mùi kinh khủng gì vậy? Có con gì chết trong này à?|terrible, awful
+muscle|He exercises every day to build strong {muscles}.|Ngày nào anh ấy cũng tập để có cơ bắp khỏe.
+passion|Music is her {passion}. She plays for five hours every day.|Âm nhạc là niềm đam mê của cô ấy. Ngày nào cô ấy cũng chơi năm tiếng.|love
+producer|The film {producer} pays for everything and finds the director.|Nhà sản xuất phim chi tiền cho mọi thứ và tìm đạo diễn.
+rank|He started as a soldier and rose to a high {rank}.|Ông ấy bắt đầu là lính rồi lên tới cấp bậc cao.|position
+sand|The children are playing in the {sand} on the beach.|Bọn trẻ đang nghịch cát trên bãi biển.
+avenue|There are tall trees on both sides of the {avenue}.|Hai bên đại lộ có hàng cây cao.|street, road
+electricity|There was no {electricity} last night, so the TV didn't work.|Tối qua mất điện nên không xem được tivi.|power
+gym|She goes to the {gym} three times a week to exercise.|~Mỗi tuần cô ấy đi tập gym ba lần.
+plain|He wore a {plain} white shirt with no pictures on it.|Anh ấy mặc áo trắng trơn, không có hình gì.|simple
+strategic|This hill is a {strategic} place. You can see the whole city.|Ngọn đồi này là vị trí chiến lược. Từ đây thấy cả thành phố.
+wire|Don't touch that {wire}! It carries power.|Đừng chạm vào dây đó! Có điện đấy.|line, cable
+afterwards|We had dinner, and {afterwards} we went for a walk.|Bọn mình ăn tối, sau đó đi dạo.|then, later, after that, afterward
+anger|His face was red with {anger}.|Mặt anh ấy đỏ bừng vì tức giận.
+assist|The nurse will {assist} the doctor during the test.|Y tá sẽ hỗ trợ bác sĩ trong lúc xét nghiệm.|help
+behalf|He is ill, so I'm speaking on his {behalf}.|Anh ấy ốm nên mình phát biểu thay.
+ceremony|The wedding {ceremony} took place in a small church.|Lễ cưới diễn ra ở một nhà thờ nhỏ.
+economics|She studies {economics} to understand money and business.|Cô ấy học kinh tế học để hiểu về tiền bạc và kinh doanh.
+efficient|The new machine is {efficient}. It works fast and uses little power.|Máy mới rất hiệu quả. Nó chạy nhanh mà tốn ít điện.
+electrical|The fire started because of an {electrical} problem.|Đám cháy bùng lên do sự cố điện.
+establishment|The school has had 5,000 students since its {establishment} in 1990.|Từ khi thành lập năm 1990, trường đã có 5.000 học sinh.|beginning, opening
+lab|The science students are doing tests in the {lab}.|Sinh viên khoa học đang làm thí nghiệm trong phòng thí nghiệm.|laboratory
+middle-aged|He is {middle-aged}, about fifty, with gray hair.|Ông ấy tuổi trung niên, khoảng năm mươi, tóc hoa râm.
+newly|The {newly} married couple went to Paris.|Đôi vợ chồng mới cưới đi Paris.|just
+ordinary|They are just {ordinary} people, not rich or famous.|Họ chỉ là người bình thường, không giàu cũng chẳng nổi tiếng.|normal, regular
+participate|Twenty students will {participate} in the singing contest.|Hai mươi học sinh sẽ tham gia cuộc thi hát.|take part
+prayer|She closed her eyes in church and said a {prayer}.|Bà ấy nhắm mắt trong nhà thờ và đọc lời cầu nguyện.
+rarely|She {rarely} eats meat, maybe once a month.|Cô ấy hiếm khi ăn thịt, có lẽ mỗi tháng một lần.|seldom
+trash|Please take out the {trash}. The bag is full.|Bạn đem đổ rác giúp mình. Túi đầy rồi.|garbage, rubbish
+virus|A {virus} made half of the class ill.|~Một loại virus làm nửa lớp bị ốm.
+whoever|{Whoever} finishes first can go home early.|Ai xong trước thì được về sớm.
+aspect|We talked about every {aspect} of the plan.|Bọn mình bàn mọi khía cạnh của kế hoạch.|part, side
+bureau|Ask the travel {bureau} for a free map.|Bạn hỏi văn phòng du lịch để lấy bản đồ miễn phí.|office
+comfort|She enjoys the {comfort} of her own bed after a long trip.|Sau chuyến đi dài, cô ấy tận hưởng sự thoải mái trên giường mình.
+dramatic|There was a {dramatic} change in the weather, from sun to snow.|Thời tiết thay đổi đột ngột, từ nắng sang tuyết.|sudden, big
+illness|He was in the hospital for months with a terrible {illness}.|Ông ấy nằm viện nhiều tháng vì bệnh nặng.|disease
+lately|Have you seen any good films {lately}?|Gần đây bạn có xem phim nào hay không?|recently
+promotion|She worked hard and got a {promotion}. Now she's the manager.|Cô ấy làm việc chăm chỉ và được thăng chức. Giờ cô ấy là quản lý.
+rail|Don't walk on the {rails}! A train is coming.|Đừng đi trên đường ray! Tàu đang tới đấy.|tracks, track
+well-dressed|He's always {well-dressed}, in a clean suit and nice shoes.|Anh ấy luôn ăn mặc đẹp, vest sạch sẽ, giày đẹp.|elegant
+buddy|He's my best {buddy}. We do everything together.|Cậu ấy là bạn thân nhất của mình. Bọn mình làm gì cũng có nhau.|friend, pal, mate
+decline|There has been a {decline} in sales. We sell less every month.|Doanh số suy giảm. Tháng nào cũng bán ít đi.|drop, fall
+forth|He walked back and {forth} in front of the door.|Anh ấy đi đi lại lại trước cửa.
+insane|You want to jump off that bridge? Are you {insane}?|Bạn muốn nhảy khỏi cây cầu đó á? Bạn điên à?|crazy, mad
+layer|The cake has a {layer} of cream in the middle.|Bánh có một lớp kem ở giữa.
+nowhere|There is {nowhere} to sit. All the chairs are taken.|Chẳng có chỗ nào để ngồi. Ghế nào cũng có người rồi.
+obtain|You must {obtain} the owner's permission before you build here.|Bạn phải có được sự cho phép của chủ đất trước khi xây ở đây.|get, have
+organic|She only buys {organic} vegetables. They grow without chemicals.|Cô ấy chỉ mua rau hữu cơ. Rau trồng không dùng hóa chất.|natural
+poetry|She writes {poetry} about love and nature.|Cô ấy làm thơ về tình yêu và thiên nhiên.|poems
+pot|There is a big {pot} of soup on the stove.|Trên bếp có một nồi súp to.|pan
+recall|I know her face, but I can't {recall} her name.|Mình biết mặt cô ấy, nhưng không nhớ ra tên.|remember
+sheet|Take a {sheet} of paper and write your name on it.|Lấy một tờ giấy rồi viết tên bạn vào.|piece
+spiritual|The temple gives him {spiritual} peace.|Ngôi chùa cho ông ấy sự bình an về tinh thần.
+associate|Many people {associate} red with love.|Nhiều người liên tưởng màu đỏ với tình yêu.|connect
+compete|Ten teams will {compete} for the gold cup.|Mười đội sẽ tranh cúp vàng.|play, fight
+damaged|The box was {damaged}, and one glass was broken.|Cái hộp bị hư, một cái ly đã vỡ.|broken
+disaster|The flood was a terrible {disaster}. Thousands lost their homes.|Trận lụt là một thảm họa khủng khiếp. Hàng nghìn người mất nhà.
+equally|Both teams played {equally} well, so nobody won.|Hai đội chơi hay như nhau nên không ai thắng.
+fitness|He runs every day to improve his {fitness}.|Anh ấy chạy mỗi ngày để tăng thể lực.|health
+intense|The heat was so {intense} that we couldn't go outside.|Trời nóng dữ dội đến mức bọn mình không ra ngoài được.|strong
+liquid|Water is a {liquid}, but ice is not.|Nước là chất lỏng, còn đá thì không.
+narrow|The road is too {narrow} for two cars.|Đường hẹp quá, hai ô tô không đi lọt.
+occasionally|He doesn't drink much. He {occasionally} has a beer.|Anh ấy không uống nhiều. Thỉnh thoảng mới làm một cốc bia.|sometimes
+physics|In {physics}, we learn why things fall to the ground.|Môn vật lý dạy vì sao đồ vật rơi xuống đất.|science
+reduction|There was a {reduction} in the price, from ten dollars to eight.|Giá được giảm từ mười đô xuống tám đô.|drop, cut, decrease
+resource|Water is our most important natural {resource}.|Nước là nguồn tài nguyên thiên nhiên quan trọng nhất.
+visible|The moon is clearly {visible} tonight.|Tối nay nhìn thấy trăng rất rõ.
+angle|A square has four {angles}, all the same.|Hình vuông có bốn góc bằng nhau.|corners
+commonly|This plant is {commonly} found in hot countries.|Loài cây này thường thấy ở các nước nóng.|often, usually
+efficiency|New machines improved the {efficiency} of the factory.|Máy móc mới giúp tăng hiệu suất của nhà máy.|performance
+increasingly|It's becoming {increasingly} hard to find cheap houses.|Ngày càng khó tìm nhà giá rẻ.|more and more
+incredibly|The exam was {incredibly} difficult. No one passed.|Kỳ thi khó kinh khủng. Không ai đậu.|extremely, very
+occasion|She only wears that dress on special {occasions}.|Cô ấy chỉ mặc váy đó vào những dịp đặc biệt.|days
+pace|Slow down! I can't walk at this {pace}.|Chậm lại! Mình không đi nổi tốc độ này.|speed
+possession|The police found him in {possession} of a gun.|Cảnh sát phát hiện anh ta sở hữu một khẩu súng.
+rapid|There was a {rapid} change in the weather, in just minutes.|Thời tiết thay đổi nhanh chóng, chỉ trong vài phút.|fast, quick, sudden
+regulation|A new {regulation} says you can't smoke in restaurants.|Quy định mới cấm hút thuốc trong nhà hàng.|rule, law
+resident|She has been a {resident} of this town for forty years.|Bà ấy là cư dân thị trấn này đã bốn mươi năm.
+currency|The dong is the {currency} of Vietnam.|Đồng là đơn vị tiền tệ của Việt Nam.|money
+funeral|Everyone wore black at Grandpa's {funeral}.|Ai cũng mặc đồ đen trong đám tang ông.
+log|Put another {log} on the fire. It's getting cold.|Cho thêm khúc gỗ vào lửa đi. Trời lạnh rồi.|piece of wood
+merely|Don't be angry. It was {merely} a joke.|Đừng giận. Chỉ là câu nói đùa thôi mà.|only, just
+monitor|The computer is on, but the {monitor} is black.|Máy tính đang bật mà màn hình tối đen.|screen
+remote control|Where is the {remote control}? I want to turn off the TV.|Điều khiển từ xa đâu rồi? Mình muốn tắt tivi.|remote
+resort|We stayed at a beach {resort} with three pools.|Bọn mình ở khu nghỉ dưỡng bên bãi biển có ba hồ bơi.|hotel
+scary|The film was so {scary} that she couldn't sleep.|Phim đáng sợ đến mức cô ấy không ngủ được.|frightening
+settle|They moved to many cities and finally {settled} in Hue.|Họ chuyển qua nhiều thành phố rồi cuối cùng ổn định ở Huế.|lived, stayed
+survival|Food and water are necessary for {survival}.|Thức ăn và nước uống cần thiết để sống sót.|life
 `;
