@@ -21,8 +21,11 @@ def chay(ts):
 ANH={'theatre':'theater','grey':'gray','jewellery':'jewelry','yoghurt':'yogurt','tyre':'tire','omelette':'omelet','storey':'story','makeup':'make up'}  # cách viết Anh-Anh
 import unicodedata
 ch=lambda x:' '.join(ANH.get(w,w) for w in re.sub(r'[^a-z ]','',unicodedata.normalize('NFD',x.lower()).replace('-',' ')).split())
+CG={}
+for l in open(D+'/cach-goi.txt',encoding='utf-8'):
+    if l.strip() and l[0]!='#':k,v=l.strip().split(' = ');CG[k]=v.split(', ')  # cách gọi khác vẫn tính đúng
 def dung(t,a):
-    ds=[x for x in b.M if b.goc.get(x,x)==b.goc.get(t,t)]
+    ds=[x for x in b.M if b.goc.get(x,x)==b.goc.get(t,t)]+CG.get(t,[])
     for x in ds:
         x,a=ch(x),ch(a)
         if a==x or a==x+'s' or a==x+'es' or a+'s'==x or a.endswith(' '+x) or a.endswith(' '+x+'s') or len(x)>3 and a.endswith(x):  # campfire tính là fire, smartphone tính là phone

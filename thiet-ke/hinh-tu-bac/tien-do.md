@@ -23,6 +23,6 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | 3 | 51 | dollar, palace, temple, meat, bath | đúng; bath đoán là bathtub, cùng nghĩa nên giữ |
 | 4 | 68 | dish, ribbon, tube, shoe | tube bỏ (luôn đoán ra toothpaste), còn lại đúng |
 | 5 | 59 | digital camera, string, kit, market, car park | đúng; car park đoán là parking lot (Anh-Mỹ, cùng nghĩa) nên giữ |
-| 6 | 57 | pepper, oak, slice, bug, toast, treasure, sauce, wool, blanket | 9 từ sai, quá ngưỡng 8 nên DỪNG; chưa vẽ sửa, đã gỡ 9 ảnh này khỏi hinh/tu |
-
-Đợt 7 (59 từ A2) đã viết mã trong vat-07.py nhưng chưa vẽ ra ảnh và chưa đoán thử.
+| 6 | 57 | pepper, oak, slice, bug, toast, treasure, sauce, wool, blanket | 9 từ sai, quá ngưỡng 8 nên dừng hỏi; sửa ở đợt sửa |
+| 7 | 59 | spaceship, envelope | sửa 1 lần, đúng |
+| sửa | 28 | slice | sửa thêm 1 lần, đúng. Gồm 13 từ người dùng nêu và 15 hình A1 lệch câu ví dụ: button, brush, bag, ice, coat, hair; đổi màu cho khớp câu: apple, butterfly, jacket, leaf, skirt, shirt, pants, grape, cloth |
