@@ -641,7 +641,7 @@ folder|thư mục; bìa hồ sơ
 follow|đi theo; làm theo; theo dõi
 followed|=follow, đi theo; làm theo; theo dõi
 fond|yêu thích (fond of)
-font|
+font|phông chữ
 food|thức ăn
 foods|=food, thức ăn
 fore|phía trước
@@ -674,7 +674,7 @@ fried|chiên, rán
 friend|bạn
 fries|=fry, chiên, rán
 fringe|rìa; tóc mái
-frost|
+frost|sương giá
 froze|=freeze, đóng băng
 full|đầy; no
 fund|quỹ
@@ -748,7 +748,7 @@ handy|tiện tay
 harden|làm cứng
 hardy|khỏe, chịu được
 hare|thỏ rừng
-harper|
+harper|người chơi đàn hạc
 hart|hươu đực
 hatch|nở (trứng)
 hated|=hate, ghét; sự căm ghét
@@ -1723,7 +1723,7 @@ tooth|răng
 topic|chủ đề
 torch|đuốc; đèn pin
 tore|=tear, nước mắt
-tory|
+tory|đảng viên Bảo thủ (Anh)
 touch|chạm, sờ; sự tiếp xúc
 tough|khó khăn; dai
 tourism|ngành du lịch

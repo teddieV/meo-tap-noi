@@ -609,7 +609,7 @@ angry|He is {angry} because you broke his phone.|Anh ấy tức giận vì bạn
 discuss|Let's {discuss} this problem at the meeting.|Mình thảo luận vấn đề này trong cuộc họp nhé.
 everywhere|Her cat is always with her. It goes {everywhere}.|Con mèo luôn ở bên cô ấy, đi theo khắp nơi.
 hole|There's a {hole} in my pocket.|Túi quần mình bị thủng một lỗ.
-holiday|The winter {holidays} start in December.|Kỳ nghỉ đông bắt đầu vào tháng Mười Hai.|vacations
+holiday|We spent the {holiday} at the beach.|Nhà mình nghỉ lễ ở biển.|vacation
 leg|He hurt his {leg} and can't walk.|Anh ấy bị đau chân, không đi được.
 lunch|We eat {lunch} at twelve o'clock.|Chúng mình ăn bữa trưa lúc mười hai giờ.
 milk|Babies drink {milk}, not coffee.|Em bé uống sữa, không uống cà phê.
@@ -1151,7 +1151,7 @@ search|The police will {search} for the lost child.|Cảnh sát sẽ tìm kiếm
 wide|The river is {wide}. We need a boat.|Con sông rộng. Mình cần có thuyền.
 author|Who is the {author} of this book?|Tác giả của cuốn sách này là ai?
 developed|Japan is a {developed} country.|Nhật Bản là một nước phát triển.
-fear|She has a {fear} of flying.|Cô ấy có nỗi sợ đi máy bay.
+fear|She has a {fear} of snakes.|Cô ấy có nỗi sợ rắn.|phobia
 fit|He runs every day, so he is very {fit}.|Ngày nào anh ấy cũng chạy bộ nên rất khỏe mạnh, cân đối.
 material|Wood is a good {material} for making tables.|Gỗ là vật liệu tốt để làm bàn.
 nobody|The room was empty. {Nobody} was there.|Căn phòng trống trơn. Không ai ở đó cả.|no one

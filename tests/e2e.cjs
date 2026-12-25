@@ -4,7 +4,7 @@ const http = require('node:http'), fs = require('node:fs'), path = require('node
 const root = path.join(__dirname, '..'), types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json', '.bin': 'application/octet-stream' };
 const asked = []; // hình từ đã xin máy chủ
 let release = 0; // tăng lên để giả lập một bản mới
-const server = http.createServer((q, r) => { const f = path.join(root, q.url.split('?')[0].replace(/\/$/, '/index.html')); if (/\/hinh\/tu\/an-uong\//.test(f)) asked.push(path.basename(f)); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': types[path.extname(f)] || 'text/plain' }); if (!e && release && f.endsWith('sw.js')) d = d + '\n// ' + release; if (!e && release && f.endsWith('app.js')) d = d + `\nwindow.__release = ${release};`; r.end(e ? '' : d); }); });
+const server = http.createServer((q, r) => { const f = path.join(root, q.url.split('?')[0].replace(/\/$/, '/index.html')); if (/\/hinh\/tu\/an-uong\//.test(f)) asked.push(path.basename(f)); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': types[path.extname(f)] || 'text/plain' }); if (!e && release && f.endsWith('sw.js')) d = d + '\n// ' + release; if (!e && release && f.endsWith('app.js')) d = d + `\nwindow.__release = ${release};`; setTimeout(() => r.end(e ? '' : d), q.headers.host.startsWith('127.') && f.endsWith('sw.js') ? 2500 : 0); }); }); // vào bằng 127.0.0.1 thì service worker đến chậm
 const fake = mode => {
   window.__say = ''; window.__log = [];
   const voice = { lang: 'en-US', name: 'Thử', voiceURI: 'thu', localService: true }, online = { ...voice, name: 'Mạng', voiceURI: 'mang', localService: false };
@@ -531,6 +531,32 @@ const undoSift = async () => {
     await again({ cards: { 'cd-cong-viec-1': { step: 2, due: '2099-01-01', lapses: 0 } }, settings: { rate: 1 } }); await box.getByText('Hôm nay đã ôn xong').waitFor(); await box.getByText('Học tiếp chủ đề Công việc').waitFor(); await again({ chua: ['bac-cat'] }); assert.equal(await p.getByText('Bạn ở mức nào?').count(), 0);
     await p.context().close();
   };
+  // Người mới chọn trình độ ngay lần đầu vào rồi mất mạng: vẫn học được
+  const offlinePick = async () => {
+    for (const [name, then] of [[/^Mới bắt đầu/, '#/bac/B1'], [/^Khá rồi/, '#/bac/B1'], [/^Biết cơ bản/, '#/bac/B1']]) {
+      const p = await open('ok', phone); await p.getByRole('button', { name }).click();
+      const kept = () => p.evaluate(() => caches.match('data/tu-theo-bac.txt').then(Boolean)); for (let n = 0; !await kept(); n++) { assert.ok(n < 40, 'chưa giữ được danh sách bậc: ' + name); await p.waitForTimeout(150); }
+      await p.context().setOffline(true); await p.reload(); await p.goto(url + then); await p.locator('.packs li').first().waitFor(); await p.context().close();
+    }
+  };
+  // Bấm chọn khi service worker chưa kịp nhận trang: vẫn phải giữ được danh sách
+  const earlyPick = async () => {
+    const c = await b.newContext({ viewport: phone }), p = await c.newPage(), slow = url.replace('localhost', '127.0.0.1'); c.setDefaultTimeout(8000); p.on('pageerror', e => errors.push(e.message));
+    await p.goto(slow); await p.getByRole('button', { name: /^Mới bắt đầu/ }).click(); assert.equal(await p.evaluate(() => !!navigator.serviceWorker.controller), false, 'bấm trước khi service worker nhận trang');
+    const kept = () => p.evaluate(() => caches.match('data/tu-theo-bac.txt').then(Boolean)); for (let n = 0; !await kept(); n++) { assert.ok(n < 60, 'chưa giữ được danh sách bậc'); await p.waitForTimeout(150); }
+    await c.setOffline(true); await p.reload(); await p.goto(slow + '#/bac/A1'); await p.locator('.packs li').first().waitFor(); await c.close();
+  };
+  // Tra từ: nghĩa trên thẻ đứng đầu
+  const cardFirst = async () => {
+    const p = await open('ok', phone, '#/tra/holiday'); await p.locator('.senses li').first().waitFor(); assert.equal(await p.locator('.senses li p').first().innerText(), 'kỳ nghỉ; ngày lễ', 'nghĩa trên thẻ không có nhãn từ loại');
+    await p.getByRole('searchbox').fill('ngày nghỉ'); await p.locator('.viet button', { hasText: 'holiday' }).getByText('kỳ nghỉ; ngày lễ · ', { exact: false }).waitFor(); await p.context().close();
+  };
+  // Gợi ý nghĩa khi tự thêm từ: cùng quy tắc với Tra từ
+  const hints = async () => {
+    const p = await open('ok', phone, '#/tuvung/them'), word = p.getByLabel('Từ hoặc cụm từ'), chips = p.locator('.chips li');
+    for (const [w, first] of [['land', 'đất, đất liền; hạ cánh'], ['mean', 'có nghĩa là; muốn nói; xấu tính, keo kiệt'], ['who', 'ai']]) { await word.fill(w); await p.waitForFunction(t => document.querySelector('.chips li')?.innerText === t, first).catch(async () => assert.equal(await chips.first().innerText(), first, w)); }
+    await p.context().close();
+  };
   // “Biết rồi” khi học từ theo chủ đề
   const knowWord = async () => {
     const p = await open('ok', { width: 375, height: 667 }), word = () => p.locator('.the .en').first().innerText(), far = '9999-12-31', cards = async () => (await st(p)).cards; await seed(p, { path: 'sau' }); await p.goto(url + '#/tuvung/cong-viec/hoc'); await p.locator('.the .en').first().waitFor();
@@ -603,10 +629,10 @@ const undoSift = async () => {
       await find('con mèo'); await p.locator('.viet b').first().waitFor(); const cats = await p.locator('.viet b').allInnerTexts(); assert.equal(cats[0], 'cat'); assert.ok(!cats.includes('mistress')); await find('!!!'); await p.waitForFunction(() => !document.querySelector('.tra .viet')); await find('xqzwv'); await p.getByText('Không tìm thấy').waitFor(); await p.context().close();
     }
   };
-  const parts = { course, story, tune, along, pictures, cardPictures, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull, nearMiss, kinds, askPath, knowWord, afterReview };
+  const parts = { course, story, tune, along, pictures, cardPictures, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull, nearMiss, kinds, askPath, knowWord, afterReview, offlinePick, earlyPick, cardFirst, hints };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' '), /e2e.cjs:\d+:\d+/.exec(e.stack)?.[0]); process.exitCode = 1; }); if (errors.length) { console.log('LỖI TRANG', errors); process.exitCode = 1; } await b.close(); return server.close(); }
   // Mỗi lúc chỉ chạy vài phần, chạy hết cùng lúc thì trình duyệt tải trang quá chậm và báo hỏng oan
-  const queue = [course, along, kinds, nearMiss, askPath, knowWord, afterReview, cardPictures, story, crew, tune, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
+  const queue = [course, along, kinds, nearMiss, askPath, offlinePick, earlyPick, cardFirst, hints, knowWord, afterReview, cardPictures, story, crew, tune, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
   await pictures(); // đếm hình đã xin máy chủ nên phải chạy một mình
   await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await queue.shift()(); }));
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại

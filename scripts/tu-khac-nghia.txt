@@ -640,3 +640,7 @@ payable|phải trả
 neck|cổ
 sensors|cảm biến
 fake|giả
+tory|đảng viên Bảo thủ (Anh)
+font|phông chữ
+frost|sương giá
+harper|người chơi đàn hạc

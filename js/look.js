@@ -1,6 +1,5 @@
 // Tra từ: trang Tra từ, chạm vào từ trong bài đọc, và đọc bài người học tự dán.
 import { ICON } from './art.js';
-import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { IPA, FIXED } from './ipa.js';
 import { toCard } from './am.js';
@@ -12,13 +11,12 @@ import { stopAll } from './speech.js';
 import { app, h, button, link, iconButton, toast, persist, say, show, title, top, wordPicture } from './ui.js';
 import { wordImage } from './hinh-tu.js';
 import { peek } from './meo.js';
-import { loadLevels, levelWord } from './bac.js';
+import { loadLevels, levelWord, withCards } from './bac.js';
 import { fromVietnamese, frequency } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
 const FORMS = new Set(['nói nhanh', 'nhấn mạnh', 'trước nguyên âm']);
 const keyOf = w => tokens(w).join(' ');
-const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
 const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';
 /** Từ lưu từ trước có thể mang phiên âm cũ, nên bản sửa tay được ưu tiên. */
 export const ipaOf = w => ((w.id?.startsWith('toi-') && own(FIXED, w.word.toLowerCase())) || w.ipa || own(IPA, w.word))
@@ -43,8 +41,7 @@ export function addOwn({ word, vi, en = '', ipa = '' }) {
 const pictured = word => Object.values(TOPIC_WORDS).find(w => keyOf(w.word) === keyOf(word) && wordImage(w)) ?? levelWord(`bac-${word.toLowerCase()}`);
 /** Một mục từ điển: phiên âm, các nghĩa, nút lưu từng nghĩa. */
 function entry(hit, context = '') {
-  const taught = TAUGHT.get(keyOf(hit.word)), box = h('div.entry');
-  const senses = [...(taught ? [{ pos: '', vi: taught.vi }] : []), ...hit.senses.filter(s => s.vi !== taught?.vi)];
+  const box = h('div.entry'), senses = withCards(hit.word, hit.senses);
   const draw = all => {
     const mine = app.state.own.find(w => keyOf(w.word) === keyOf(hit.word));
     const save = s => {
@@ -121,7 +118,7 @@ export function lookupScreen(first = '') {
     if (viet || !hit && whole.length) return out.replaceChildren(found.length ? vietList(found) : h('p', {}, `Chưa có từ tiếng Anh nào khớp “${q}”. Thử cụm ngắn hơn.`));
     const others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
     if (!hit && !others.length) { // không có thì chỉ đường: từng từ trong cụm, hoặc từ gần giống
-      const row = x => { const e = lookup(x); return e && { word: e.word, vi: (TAUGHT.get(keyOf(e.word)) ?? e.senses[0]).vi }; }, often = frequency();
+      const row = x => { const e = lookup(x); return e && { word: e.word, vi: withCards(e.word, e.senses)[0].vi }; }, often = frequency();
       const each = q.includes(' ') ? [...new Map(tokens(q).map(t => row(t) ?? row(nearest(t, often, 1)[0] ?? '')).filter(Boolean).map(x => [x.word, x])).values()] : [], near = q.includes(' ') ? [] : nearest(q, often).map(row).filter(Boolean);
       if (each.length) return out.replaceChildren(h('p', {}, `Chưa có cả cụm “${q}”. Xem từng từ:`), wordList(`Các từ trong “${q}”`, each, open));
       if (near.length) return out.replaceChildren(h('p', {}, `Không tìm thấy “${q}”. Có phải bạn muốn tìm:`), wordList('Từ gần giống', near, open));
@@ -159,9 +156,9 @@ export function meaningHints(word, vi, en) {
   let t = 0;
   const draw = async () => {
     const q = word.value.trim(); if (!q) return box.replaceChildren();
-    try { await loadDict(); } catch { return; }
+    try { await Promise.all([loadDict(), loadLevels().catch(() => {})]); } catch { return; }
     if (q !== word.value.trim()) return;
-    const hit = lookup(q), taught = TAUGHT.get(keyOf(q)), list = [...new Set([...(taught ? [taught.vi] : []), ...(hit?.senses.map(s => s.vi) ?? [])])].slice(0, 5);
+    const hit = lookup(q), list = [...new Set(withCards(hit?.word ?? q, hit?.senses ?? []).map(s => s.vi))].slice(0, 5); // cùng quy tắc với Tra từ
     box.replaceChildren(...list.map(s => h('li', {}, button(s, () => { vi.value = s; en.focus(); }, '.chip'))));
   };
   word.addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 250); });
