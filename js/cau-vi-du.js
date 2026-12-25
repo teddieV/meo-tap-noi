@@ -3643,4 +3643,105 @@ assertion|He offered no evidence to support his {assertion} that the election wa
 flick|She {flicked} the insect off her arm with one finger.|Cô ấy lấy một ngón tay búng con côn trùng khỏi cánh tay.|knocked
 portray|The film {portrays} the king as a kind but weak man.|Bộ phim khắc họa nhà vua là người tốt bụng nhưng yếu đuối.|shows, describes, presents
 beforehand|If you plan to visit, please call us {beforehand}.|Nếu định ghé thăm, bạn vui lòng gọi trước cho bọn mình.|first, in advance
+# C1 3
+comprise|The committee {comprises} six teachers and four parents.|Ủy ban bao gồm sáu giáo viên và bốn phụ huynh.|includes, contains
+demolition|The old stadium is closed and waiting for {demolition}.|Sân vận động cũ đã đóng cửa, chờ phá dỡ.|destruction
+fuse|The composer {fuses} jazz with traditional Vietnamese music.|Nhà soạn nhạc kết hợp jazz với nhạc truyền thống Việt Nam.|combines, mixes
+peasant|In medieval times, a {peasant} worked on land that belonged to the king.|Thời trung cổ, nông dân làm việc trên đất của nhà vua.|farmer
+sarcasm|You could hear the {sarcasm} in his voice when he said "Great job".|Nghe rõ giọng mỉa mai của anh ấy khi nói câu "Giỏi quá".
+cavity|The dentist found a {cavity} in one of my back teeth.|Nha sĩ phát hiện một lỗ sâu ở răng hàm của mình.|hole
+hostility|There is still deep {hostility} between the two groups after the war.|Sau chiến tranh, giữa hai nhóm vẫn còn sự thù địch sâu sắc.|hatred
+pigeon|A gray {pigeon} was eating bread in the city square.|Một con bồ câu xám đang ăn vụn bánh mì ở quảng trường.
+reminiscent|The smell of this bread is {reminiscent} of my grandmother's kitchen.|Mùi bánh mì này gợi nhớ đến căn bếp của bà mình.
+resin|The {resin} from this pine tree is clear and thick, like honey.|Nhựa cây thông này trong và đặc như mật ong.|sap
+tailor|The {tailor} measured him for a new wedding suit.|Người thợ may đo cho anh ấy để may bộ vest cưới mới.
+adjustable|The chair is {adjustable}, so you can make it higher or lower.|Ghế này điều chỉnh được, bạn nâng lên hay hạ xuống tùy ý.
+climax|The movie reaches its {climax} when the hero faces his enemy.|Phim lên đến cao trào khi nhân vật chính đối mặt kẻ thù.|peak
+degradation|Cutting down forests leads to serious environmental {degradation}.|Chặt phá rừng dẫn đến suy thoái môi trường nghiêm trọng.|damage, destruction
+isolate|Doctors had to {isolate} the patient so that nobody else caught the virus.|Bác sĩ phải cách ly bệnh nhân để không ai khác nhiễm virus.|separate, quarantine
+prolific|She is a {prolific} writer who has published eighty novels.|Bà là nhà văn viết rất nhiều, đã xuất bản tám mươi cuốn tiểu thuyết.|productive
+quarry|The stone for the temple came from a {quarry} in the mountains.|Đá xây đền lấy từ một mỏ đá trên núi.|mine
+sap|They cut into the tree and collect the sweet {sap} that runs out.|Họ rạch thân cây rồi hứng dòng nhựa ngọt chảy ra.|liquid
+sarcastic|When he said "Nice hair," he was being {sarcastic}, and she was hurt.|Khi anh ta nói "Tóc đẹp đấy" là đang mỉa mai, và cô ấy bị tổn thương.|ironic
+ventilation|The room has poor {ventilation}, so open a window for fresh air.|Phòng thông gió kém, nên bạn mở cửa sổ cho thoáng nhé.|airflow
+calorie|An apple has about ninety {calories}, far fewer than a piece of cake.|~Một quả táo có khoảng chín mươi calo, ít hơn nhiều so với một miếng bánh.
+conditional|The job offer is {conditional} on passing a medical exam.|Lời mời làm việc có điều kiện: bạn phải đạt kỳ kiểm tra sức khỏe.|dependent
+cynical|He's {cynical} about elections. He thinks every candidate just wants money.|Anh ấy hay hoài nghi chuyện bầu cử. Anh ấy nghĩ ứng viên nào cũng chỉ muốn tiền.|suspicious, skeptical, pessimistic
+elastic|The skirt has an {elastic} top, so it fits women of any size.|Chân váy có cạp co giãn nên phụ nữ cỡ nào cũng mặc vừa.|stretchy, flexible
+inherently|Flying is not {inherently} dangerous. It's safer than driving.|Đi máy bay vốn dĩ không nguy hiểm. Nó an toàn hơn lái xe.|naturally
+plumbing|The {plumbing} is old, so water leaks from the bathroom pipes.|Hệ thống ống nước cũ rồi nên ống trong phòng tắm bị rò.
+eccentric|My {eccentric} uncle wears a wedding dress to go shopping.|Ông chú lập dị của mình mặc váy cưới đi mua sắm.|crazy, strange, odd
+liaison|She acts as a {liaison} between the school and the parents.|Cô ấy làm người liên lạc giữa nhà trường và phụ huynh.|link, contact, connection
+resilience|The people showed great {resilience} and quickly recovered after the flood.|Người dân có sức phục hồi đáng nể, nhanh chóng gượng dậy sau trận lũ.|strength
+rotate|The Earth {rotates} once every twenty-four hours.|Trái Đất tự quay một vòng mỗi hai mươi bốn giờ.|turns, spins
+cloak|The king wore a long black {cloak} that touched the floor.|Nhà vua khoác áo choàng đen dài chạm đất.|coat, robe
+immensely|We enjoyed the concert {immensely}. It was the best night of the year.|Bọn mình vô cùng thích buổi hòa nhạc. Đó là đêm vui nhất năm.|very much, a lot
+intuitive|The software is so {intuitive} that you don't need any training.|Phần mềm trực quan đến mức bạn không cần ai hướng dẫn.|simple, easy, user-friendly
+orchard|In autumn, we pick apples in my uncle's {orchard}.|Mùa thu, bọn mình hái táo trong vườn cây ăn quả của chú.|garden
+victorious|The {victorious} team carried the cup through the streets.|Đội chiến thắng rước cúp qua các con phố.|winning
+wary|Be {wary} of strangers who offer you easy money.|Hãy cảnh giác với người lạ hứa cho bạn tiền dễ dàng.|careful, cautious
+aquarium|We watched hundreds of colorful fish swim at the {aquarium}.|Bọn mình ngắm hàng trăm con cá đủ màu bơi lội ở thủy cung.
+batter|Strong waves {battered} the small boat all night.|Sóng lớn đánh liên tiếp vào con thuyền nhỏ suốt đêm.|hit, beat
+complementary|Their skills are {complementary}. She designs, and he builds.|Kỹ năng của họ bổ sung cho nhau. Cô ấy thiết kế, anh ấy chế tạo.
+convict|There wasn't enough evidence to {convict} him of murder.|Không đủ bằng chứng để kết án ông ta tội giết người.
+craving|When she was pregnant, she had a {craving} for chocolate every night.|Hồi mang thai, đêm nào cô ấy cũng lên cơn thèm sô-cô-la.|desire
+superficial|Their conversation was {superficial}. They only talked about the weather.|Cuộc nói chuyện hời hợt. Họ chỉ nói về thời tiết.|shallow
+waterfront|The hotel is on the {waterfront}, so you can watch the ships.|Khách sạn nằm ở khu ven biển nên bạn ngắm được tàu thuyền.|beach, coast, harbor
+detrimental|Smoking is {detrimental} to your health.|Hút thuốc có hại cho sức khỏe.|harmful, bad, dangerous
+portrayal|The audience loved the actor's {portrayal} of the young king.|Khán giả rất thích cách diễn viên khắc họa vị vua trẻ.|depiction, interpretation
+expire|My driver's license will {expire} in June, so I need a new one.|Bằng lái của mình tháng Sáu hết hạn nên mình cần làm cái mới.|run out
+intuition|She had no proof, but her {intuition} told her he was lying.|Cô ấy không có bằng chứng, nhưng trực giác mách rằng anh ta nói dối.|instinct, feeling
+screenplay|He wrote the {screenplay} for the movie in only three weeks.|Anh ấy viết kịch bản phim chỉ trong ba tuần.|script
+characterization|The plot is weak, but the {characterization} is excellent. Everyone feels real.|Cốt truyện yếu nhưng cách xây dựng nhân vật rất hay. Nhân vật nào cũng như thật.
+conform|Students must {conform} to the school's dress code.|Học sinh phải tuân theo quy định trang phục của trường.|adhere, stick
+customary|It is {customary} to take off your shoes before you enter a home here.|Ở đây, theo phong tục, người ta cởi giày trước khi vào nhà.|usual, normal, traditional
+heroine|The {heroine} of the film is a girl who saves her village.|Nữ chính của phim là cô gái cứu cả làng.|star, hero
+knowledgeable|Our guide was very {knowledgeable} and answered every question about the ruins.|Hướng dẫn viên rất am hiểu, trả lời được mọi câu hỏi về khu di tích.|well-informed
+maneuver|It was hard to {maneuver} the big truck through the narrow street.|Thật khó điều khiển chiếc xe tải to lách qua con phố hẹp.|drive, steer
+numb|My fingers were {numb} with cold, and I couldn't feel anything.|Ngón tay mình tê cóng vì lạnh, chẳng còn cảm giác gì.|frozen
+plaster|The workers covered the brick walls with white {plaster}.|Thợ xây trát vữa trắng lên tường gạch.
+quirky|She has a {quirky} style and always wears two different socks.|Cô ấy có phong cách kỳ quặc dễ thương, lúc nào cũng đi hai chiếc tất khác nhau.|strange, funny, unusual
+reap|You worked hard, and now you can {reap} the rewards.|Bạn đã làm việc chăm chỉ, giờ thì gặt hái thành quả thôi.|get
+recess|During {recess}, the kids run outside to play for fifteen minutes.|Giờ giải lao, bọn trẻ chạy ra ngoài chơi mười lăm phút.|break
+sentimental|This old ring isn't worth much, but it has {sentimental} value.|Chiếc nhẫn cũ này không đáng bao nhiêu nhưng có giá trị tình cảm.|emotional
+adrenaline|Before the jump, {adrenaline} rushed through my body and my heart raced.|~Trước cú nhảy, adrenaline chạy khắp người, tim mình đập loạn.
+alleviate|This medicine will {alleviate} the pain, but it won't cure the disease.|Thuốc này làm giảm bớt cơn đau nhưng không chữa được bệnh.|reduce, ease, relieve
+turmoil|The country was in political {turmoil} after the president was killed.|Sau khi tổng thống bị ám sát, đất nước rơi vào hỗn loạn chính trị.|chaos, crisis
+benign|The doctor said the growth was {benign}, so it isn't cancer.|Bác sĩ nói khối u lành tính, nên không phải ung thư.|harmless
+collaborate|Two universities will {collaborate} on the research project.|Hai trường đại học sẽ cộng tác trong dự án nghiên cứu.|cooperate, work together
+oversee|She was hired to {oversee} the construction of the new bridge.|Cô ấy được thuê để giám sát việc xây cây cầu mới.|manage, supervise, lead
+parasite|This {parasite} lives inside fish and feeds on their blood.|Loài ký sinh trùng này sống trong cá và hút máu chúng.
+profoundly|The war {profoundly} changed the way people saw their government.|Chiến tranh làm thay đổi sâu sắc cách người dân nhìn chính phủ.|deeply
+speculative|The report is highly {speculative}, with guesses instead of facts.|Bản báo cáo mang nặng tính suy đoán, toàn phỏng đoán thay vì sự thật.
+adjoining|We booked two {adjoining} rooms with a door between them.|Bọn mình đặt hai phòng liền kề có cửa thông nhau.|connecting, adjacent, neighboring
+avid|She is an {avid} reader who finishes two books a week.|Cô ấy là người mê đọc sách, mỗi tuần đọc xong hai cuốn.|keen, enthusiastic, passionate
+bribe|He tried to {bribe} the police officer with fifty dollars.|Anh ta định hối lộ viên cảnh sát năm mươi đô.
+canoe|We traveled down the river in a small wooden {canoe}.|Bọn mình xuôi dòng sông trên chiếc xuồng gỗ nhỏ chèo tay.|boat
+chilly|It's a bit {chilly} this morning, so take a light jacket.|Sáng nay trời hơi lành lạnh, bạn mang áo khoác mỏng nhé.|cold, cool
+provoke|Don't {provoke} the dog, or it will bite you.|Đừng trêu tức con chó, không là nó cắn đấy.|annoy, anger
+resilient|Children are {resilient} and often recover quickly from bad experiences.|Trẻ con kiên cường, thường hồi phục nhanh sau chuyện không vui.|strong, tough
+staggering|The final cost was a {staggering} ten billion dollars.|Chi phí cuối cùng lên tới con số choáng váng: mười tỷ đô.|shocking, huge, incredible, amazing
+tedious|Copying numbers all day is {tedious} work.|Chép số cả ngày là công việc tẻ nhạt.|boring, dull
+intellect|She is admired for her sharp {intellect} and quick mind.|Cô ấy được ngưỡng mộ vì trí tuệ sắc sảo và đầu óc nhanh nhạy.|intelligence, brain
+lapse|A brief {lapse} in concentration caused the crash.|Một lúc sơ suất, mất tập trung đã gây ra vụ va chạm.|break
+plunge|Temperatures will {plunge} tonight, from twenty degrees to five.|Đêm nay nhiệt độ sẽ giảm mạnh, từ hai mươi độ xuống còn năm độ.|drop, fall
+remorse|The killer showed no {remorse} for what he had done.|Kẻ giết người không hề tỏ ra hối hận về việc đã làm.|regret, guilt
+blockbuster|The summer {blockbuster} made 200 million dollars in its first weekend.|Phim bom tấn mùa hè thu 200 triệu đô ngay cuối tuần đầu tiên.|hit
+notwithstanding|{Notwithstanding} the bad weather, the match will take place as planned.|Bất chấp thời tiết xấu, trận đấu vẫn diễn ra như kế hoạch.|despite, in spite of
+speculate|We can only {speculate} about what really happened that night.|Ta chỉ có thể suy đoán chuyện gì thật sự xảy ra đêm đó.|guess
+apprenticeship|He did a three-year {apprenticeship} before becoming a chef.|Anh ấy học nghề ba năm rồi mới thành đầu bếp.|traineeship
+crave|People on diets often {crave} sugar and bread.|Người ăn kiêng thường thèm khát đường và bánh mì.|want
+elusive|The tiger is an {elusive} animal, rarely seen in the forest.|Hổ là loài khó bắt gặp, hiếm khi thấy trong rừng.
+flashback|The film uses a {flashback} to show us the hero's childhood.|Phim dùng một đoạn hồi tưởng để kể về tuổi thơ của nhân vật chính.
+appalling|The prison conditions were {appalling}, with rats and no clean water.|Điều kiện nhà tù thật kinh khủng, có chuột mà không có nước sạch.|terrible, awful, horrible
+confinement|After thirty days of {confinement} in a tiny cell, he was finally free.|Sau ba mươi ngày bị giam giữ trong phòng giam bé xíu, cuối cùng anh ấy được tự do.
+consultancy|She left the bank and set up her own financial {consultancy}.|Cô ấy rời ngân hàng và mở công ty tư vấn tài chính riêng.|consulting firm
+estimation|In my {estimation}, the repairs will take at least a month.|Theo đánh giá của mình, việc sửa chữa mất ít nhất một tháng.|opinion, view, judgment
+suffice|You don't need to write a long letter. A short note will {suffice}.|Bạn không cần viết thư dài. Một mẩu giấy ngắn là đủ.|do, be enough
+candid|To be {candid}, I think your business plan will fail.|Thẳng thắn mà nói, mình nghĩ kế hoạch kinh doanh của bạn sẽ thất bại.|honest, frank
+depiction|The painting is an accurate {depiction} of life on a farm.|Bức tranh miêu tả chính xác cuộc sống ở nông trại.|picture, description, image
+gadget|He bought a new kitchen {gadget} that opens bottles in one second.|Anh ấy mua một món đồ tiện ích nhà bếp mới, mở nắp chai trong một giây.|tool, device
+insensitive|Joking about death at a funeral is {insensitive}.|Đùa về cái chết trong đám tang thật vô tâm.|thoughtless
+pinnacle|Winning the World Cup was the {pinnacle} of his career.|Vô địch World Cup là đỉnh cao sự nghiệp của anh ấy.|peak, highlight, top
+recognizable|With her bright red hair, she is instantly {recognizable}.|Với mái tóc đỏ rực, cô ấy rất dễ nhận ra.|identifiable
 `;
