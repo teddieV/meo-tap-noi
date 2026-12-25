@@ -6,8 +6,8 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | VẬT | 256 | 199 | 60 | 65 | 12 | 2 | 594 | 533 |
 | MÈO DIỄN | 95 | 130 | 36 | 16 | 4 | 2 | 283 | 222 |
-| SO SÁNH | 54 | 47 | 30 | 12 | 3 | 0 | 146 | 129 |
-| CHỮ | 516 | 773 | 733 | 656 | 302 | 222 | 3202 |  |
+| SO SÁNH | 54 | 44 | 30 | 12 | 2 | 0 | 142 | 125 |
+| CHỮ | 516 | 776 | 733 | 656 | 303 | 222 | 3206 |  |
 | Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
@@ -126,23 +126,23 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - B2: physician, rider
 - C1: carpenter, tailor
 
-## SO SÁNH: 146 từ
+## SO SÁNH: 142 từ
 
 ### Tính từ
 
 - A1: new, first, long, same, high, little, old, big, second, left, different, full, small, young, large, short, front, strong, middle, hot, cool, fast, poor, dark, cold, clean, heavy, rich, sweet, closed, broken, fat, slow, healthy, dry, warm, expensive, quiet, bright, tight, dirty, tall, thin, thick, blank
-- A2: whole, lost, low, third, similar, alone, missing, straight, double, wide, fit, fresh, cheap, soft, weak, opposite, empty, wet, raw, inner, loose, dressed, smooth, wooden, enormous, sandy, elderly, indoor, fried, slim, crowded, underwater, colorful, overweight, grilled, noisy, tidy
+- A2: whole, lost, third, similar, alone, missing, straight, double, wide, fit, fresh, cheap, soft, weak, opposite, empty, wet, raw, inner, loose, dressed, smooth, wooden, enormous, sandy, elderly, indoor, fried, slim, crowded, underwater, colorful, overweight, grilled, noisy, tidy
 - B1: half, round, huge, solid, flat, massive, upper, equal, giant, tiny, pregnant, hidden, loud, blind, rough, sharp, plain, damaged, liquid, narrow, frozen, worn, outer
 - B2: deep, packed, identical, rocky, invisible, transparent, upside down
-- C1: vertical, elastic, spacious
+- C1: vertical, spacious
 
 ### Giới từ, vị trí
 
 - A1: into, many, between, under, together, along, behind, below, beside
-- A2: up, out of, around, next to, without, few, among, across, forward, toward
+- A2: up, out of, around, next to, few, among, across, toward
 - B1: more, through, near, above, face to face, onto, nearby
 - B2: outside, inside, alongside, rear, underneath
 
-## CHỮ: 3202 từ
+## CHỮ: 3206 từ
 
 Danh sách đủ nằm trong `danh-sach.tsv`.

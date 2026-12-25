@@ -42,4 +42,5 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | SO SÁNH 2 | 22 | frozen, grilled, fried | grilled, fried sửa 1 lần, frozen sửa 2 lần, đúng |
 | SO SÁNH 3 | 22 | underwater, indoor, alone | sửa 1 lần, đúng |
 | SO SÁNH 4 | 24 | pregnant, damaged, outer, inner, middle, next to, plain, upper | sửa 1 lần, đúng, riêng inner chưa đạt |
-| SO SÁNH 5 | 24 | liquid, forward, face to face, along, sandy, without, toward, together, more, elastic | sai 10, vượt mức 8 nên dừng. Mười từ này chưa sửa, chưa có hình. smooth chưa vẽ |
+| SO SÁNH 5 | 24 | liquid, forward, face to face, along, sandy, without, toward, together, more, elastic | sai 10, vượt mức 8 nên dừng. Xem đợt vét |
+| SO SÁNH vét | 13 | elastic, low, smooth, forward, sandy, without | 9 từ đúng, face to face vẽ lại cho hợp câu. low, forward, elastic, without sửa 2 lần không đạt, bỏ. Hết cả ba nhóm |

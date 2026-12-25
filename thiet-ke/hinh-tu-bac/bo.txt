@@ -105,3 +105,7 @@ visible	nghĩa nhìn thấy được không có dấu hiệu riêng, hình ra th
 everywhere	nghĩa quá rộng, không có một hình duy nhất
 apart	câu nói khoảng cách giữa hai nhà, không tách được khỏi distance
 next door	hình hai nhà cạnh nhau ra thành neighbor hoặc next to
+low	đã sửa 2 lần, hình ra thành cheapest
+forward	đã sửa 2 lần, hình ra thành above
+elastic	đã sửa 2 lần, hình ra thành wide hoặc stretch
+without	đã sửa 2 lần, hình ra thành black coffee

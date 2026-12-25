@@ -110,10 +110,6 @@ def vong_(trong):
 @ve('outer')
 def _():
     nhom_t(lambda:bap(1),0,-.25,1.2,0);[muiten_t([(q*1.05,1.75),(q*1.4,.85)] if 0 else [(q*.55,1.75),(q*1.45,.75)],.09,-.4,DO) for q in(-1,1)]
-@ve('inner')
-def _():
-    # quả bổ đôi: vỏ nhạt, ruột trắng rõ màu có mũi tên chỉ vào
-    nhat(lambda:(E(-.2,-.2,1.45,1.45,.1,'#C8405A',t=.2),[S([(-.2+1.4*math.cos(a)-.1,-.2+1.4*math.sin(a)-.1),(-.2+1.75*math.cos(a+.15),-.2+1.75*math.sin(a+.15)),(-.2+1.4*math.cos(a)+.12,-.2+1.4*math.sin(a)+.1)],.15,LA,.05) for a in(.4,1.4,2.4,3.5,4.6)]));E(-.2,-.2,1.12,1.12,-.05,TRG,t=.05);O([ell(-.2,-.2,1.16,1.16,50),ell(-.2,-.2,1.09,1.09,48)],-.07,'#E0607A',t=.03);random.seed(3);[E(-.2+r*math.cos(a),-.2+r*math.sin(a),.04,.055,-.1,DEN_,a,.02) for r,a in [(random.uniform(.1,.95),random.uniform(0,6.28)) for _ in range(38)]];muiten_t([(1.75,1.75),(.35,.35)],.11,-.3,DO)
 @ve('upper')
 def _():
     # sáu tầng, ba tầng trên rõ màu, ba tầng dưới nhạt, đường chia ngang
