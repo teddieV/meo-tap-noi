@@ -2593,4 +2593,105 @@ resort|We stayed at a beach {resort} with three pools.|Bọn mình ở khu ngh�
 scary|The film was so {scary} that she couldn't sleep.|Phim đáng sợ đến mức cô ấy không ngủ được.|frightening
 settle|They moved to many cities and finally {settled} in Hue.|Họ chuyển qua nhiều thành phố rồi cuối cùng ổn định ở Huế.|lived, stayed
 survival|Food and water are necessary for {survival}.|Thức ăn và nước uống cần thiết để sống sót.|life
+# B1 7
+sword|The king fought with a long {sword}.|Nhà vua chiến đấu bằng một thanh kiếm dài.
+tongue|Open your mouth and show me your {tongue}, please.|Bạn há miệng ra, cho tôi xem lưỡi nào.
+achievement|Winning the gold medal was her greatest {achievement}.|Giành huy chương vàng là thành tựu lớn nhất của cô ấy.|success
+destruction|The storm caused the {destruction} of a hundred houses.|Cơn bão tàn phá cả trăm ngôi nhà.
+engage|A good teacher can {engage} the whole class.|Giáo viên giỏi có thể thu hút cả lớp.|interest
+extraordinary|She has an {extraordinary} memory. She remembers everything she reads.|Cô ấy có trí nhớ phi thường. Đọc gì cũng nhớ.|amazing, incredible
+frequency|The {frequency} of buses is low, only one every hour.|Tần suất xe buýt thấp, mỗi tiếng chỉ có một chuyến.|number
+glory|The soldiers came home in {glory} after the war.|Sau chiến tranh, những người lính trở về trong vinh quang.
+logic|There is no {logic} in what he says. It doesn't make sense.|Lời anh ta nói chẳng có chút hợp lý nào. Nghe vô nghĩa.|sense
+science fiction|He loves {science fiction} films about life on other planets.|Anh ấy mê phim khoa học viễn tưởng về sự sống trên hành tinh khác.|sci-fi
+strip|Cut the paper into long, thin {strips}.|Bạn cắt giấy thành từng dải dài và mỏng.|pieces
+chemistry|In {chemistry} class, we mix things and watch them change color.|Trong giờ hóa học, bọn mình trộn các chất rồi xem chúng đổi màu.|science
+consumption|You should cut your {consumption} of sugar to lose weight.|Bạn nên giảm lượng đường tiêu thụ để giảm cân.
+cotton|This T-shirt is made of soft {cotton}.|Áo thun này làm bằng vải bông mềm.
+dozen|A {dozen} eggs means twelve eggs.|Một tá trứng tức là mười hai quả.
+exit|In a fire, leave by the nearest {exit}.|Khi có cháy, hãy ra bằng lối thoát gần nhất.|door, way out
+expand|The company wants to {expand} and open shops in Asia.|Công ty muốn mở rộng và mở cửa hàng ở châu Á.|grow
+gorgeous|You look {gorgeous} in that dress!|Bạn mặc váy đó đẹp tuyệt!|beautiful, wonderful, amazing
+impression|Wear a nice suit to make a good first {impression}.|Hãy mặc vest đẹp để tạo ấn tượng đầu tiên tốt.
+ought to|You look terrible. You {ought to} see a doctor.|Trông bạn tệ quá. Bạn nên đi khám bác sĩ.|should, must
+sequence|Put these pictures in the right {sequence} to tell a story.|Bạn xếp các bức tranh theo đúng trình tự để kể chuyện.|order
+stretch|Always {stretch} your legs before you run.|Trước khi chạy, bạn nhớ kéo giãn chân nhé.
+absence|The teacher asked about his {absence} from class.|Cô giáo hỏi vì sao cậu ấy vắng mặt trên lớp.
+agricultural|This is an {agricultural} area with many rice farms.|Đây là vùng nông nghiệp, có nhiều ruộng lúa.|farming
+bull|Be careful! That {bull} is big, and it looks angry.|Cẩn thận! Con bò đực đó to, trông lại đang tức giận.
+contribute|Everyone {contributed} ten dollars to buy her a present.|Mỗi người góp mười đô để mua quà cho cô ấy.|gave
+contribution|Thank you for your {contribution} of 100 dollars to the school.|Cảm ơn bạn đã đóng góp 100 đô cho trường.|gift, donation
+deny|The police say he stole the car, but he {denies} it.|Cảnh sát nói anh ta trộm xe, nhưng anh ta phủ nhận.
+extend|Can we {extend} our stay for two more nights?|Bọn mình ở thêm hai đêm nữa được không?
+genetic|His blue eyes are {genetic}. They come from his mother's family.|Mắt xanh của anh ấy là do di truyền. Bên nhà mẹ ai cũng vậy.
+principle|He never lies. It's a matter of {principle}.|Anh ấy không bao giờ nói dối. Đó là vấn đề nguyên tắc.
+rapidly|The fire moved {rapidly} through the dry forest.|Lửa lan nhanh chóng qua khu rừng khô.|quickly, fast
+twin|She and her sister are {twins}, and they look the same.|Cô ấy và em gái là chị em sinh đôi, trông giống hệt nhau.
+boom|There was a {boom} in business after the new airport opened.|Kinh doanh bùng nổ sau khi sân bay mới mở.
+commit|He won't {commit} to a date for the wedding.|Anh ấy không chịu cam kết ngày cưới.|agree
+composition|Scientists are studying the {composition} of the moon.|Các nhà khoa học đang nghiên cứu thành phần của mặt trăng.
+conservation|The park works for the {conservation} of wild animals.|Công viên này hoạt động để bảo tồn động vật hoang dã.|protection
+crossing|Cars must stop for people at the {crossing}.|Ô tô phải dừng cho người đi bộ ở chỗ sang đường.|crosswalk
+guidance|New workers need {guidance} from someone with more experience.|Nhân viên mới cần người có kinh nghiệm hướng dẫn.|help, advice
+infection|Wash the cut well, or you may get an {infection}.|Rửa sạch vết cắt, không thì có thể bị nhiễm trùng.
+intention|I'm sorry. It was not my {intention} to hurt you.|Mình xin lỗi. Mình không có ý định làm bạn buồn.|plan
+mechanical|The plane is late because of a {mechanical} problem.|Máy bay trễ vì trục trặc máy móc.|technical
+precious|Our time together is {precious}. Let's enjoy every minute.|Thời gian bên nhau rất quý giá. Mình hãy tận hưởng từng phút.|valuable, special
+priest|The {priest} married them in a small church.|Vị linh mục làm lễ cưới cho họ trong một nhà thờ nhỏ.
+prominent|She is a {prominent} lawyer. Everyone in the city knows her.|Bà ấy là luật sư nổi bật. Cả thành phố đều biết.|famous, leading, well-known
+residential|This is a quiet {residential} street with no shops or offices.|Đây là con phố dân cư yên tĩnh, không có cửa hàng hay văn phòng.
+reward|There is a {reward} of 100 dollars for finding the lost dog.|Ai tìm được con chó lạc sẽ được thưởng 100 đô.|prize
+satellite|The {satellite} goes around the Earth and sends back pictures.|Vệ tinh bay quanh Trái Đất và gửi hình ảnh về.
+substantial|He won a {substantial} sum of money, enough for a house.|Anh ấy trúng một khoản tiền đáng kể, đủ mua nhà.|large, big, huge, considerable
+teen|She started singing as a {teen}, at fifteen.|Cô ấy bắt đầu hát từ tuổi thiếu niên, lúc mười lăm.|teenager
+aggressive|Don't go near that dog. It's {aggressive} and may bite.|Đừng lại gần con chó đó. Nó hung hăng, có thể cắn đấy.|dangerous, angry
+apparent|He left the party for no {apparent} reason.|Anh ấy rời bữa tiệc mà chẳng có lý do gì rõ ràng.|clear, obvious
+bang|The door shut with a {bang}, and the baby woke up.|Cửa đóng sầm một tiếng làm em bé thức giấc.|noise
+courage|It takes {courage} to jump out of a plane.|Phải can đảm lắm mới dám nhảy khỏi máy bay.|bravery
+desperate|After a year without work, he felt {desperate}.|Sau một năm thất nghiệp, anh ấy thấy tuyệt vọng.|hopeless
+frozen|The lake is {frozen}, so we can walk on it.|Mặt hồ đóng băng nên bọn mình đi lên được.
+humanity|War is bad for all {humanity}, not just one country.|Chiến tranh có hại cho cả loài người, không riêng một nước nào.|people
+ice hockey|They play {ice hockey} on a frozen lake every winter.|Mùa đông nào họ cũng chơi khúc côn cầu trên mặt hồ đóng băng.|hockey
+invest|He wants to {invest} his money in a new company.|Anh ấy muốn đầu tư tiền vào một công ty mới.|put
+painful|My broken leg is still very {painful}.|Cái chân gãy của mình vẫn còn đau lắm.
+pound|In London, this book costs one {pound}.|Ở London, cuốn sách này giá một bảng.
+preparation|The party needs a lot of {preparation}: food, music and games.|Bữa tiệc cần chuẩn bị nhiều thứ: đồ ăn, nhạc, trò chơi.|planning, work
+railroad|American trains still use this old {railroad}.|Tàu hỏa Mỹ vẫn chạy trên tuyến đường sắt cũ này.|railway
+registration|{Registration} for the course ends on Friday.|Hạn đăng ký khóa học là thứ Sáu.
+sufficient|Two hours is {sufficient} time to finish the test.|Hai tiếng là đủ thời gian để làm xong bài thi.|enough
+tissue|Here's a {tissue} for your nose.|Khăn giấy đây, bạn lau mũi đi.
+virtual|You can take a {virtual} tour of the museum on your phone.|Bạn có thể tham quan bảo tàng ảo trên điện thoại.|online
+announcement|Quiet, please! The teacher has an important {announcement}.|Trật tự nào! Cô giáo có một thông báo quan trọng.|message
+dare|It's so high! I don't {dare} to look down.|Cao quá! Mình không dám nhìn xuống.
+define|How do you {define} success? What does it mean to you?|Bạn định nghĩa thành công thế nào? Nó có ý nghĩa gì với bạn?|explain, describe
+grave|They put flowers on their grandfather's {grave}.|Họ đặt hoa lên mộ ông.
+jazz|The band played {jazz} at the bar all night.|~Ban nhạc chơi jazz ở quán bar suốt đêm.|music
+literary|Poems and novels are two kinds of {literary} work.|Thơ và tiểu thuyết là hai loại tác phẩm văn học.
+praise|The teacher {praised} him for his excellent work.|Cô giáo khen cậu ấy vì làm bài xuất sắc.
+presentation|She gave a {presentation} with slides to the whole office.|Cô ấy thuyết trình kèm slide trước cả văn phòng.|talk
+relation|There is a close {relation} between sleep and good health.|Giấc ngủ và sức khỏe tốt có mối quan hệ chặt chẽ.|relationship, link, connection
+steady|She walks at a {steady} speed, not too fast or slow.|Cô ấy đi với tốc độ đều đặn, không quá nhanh hay chậm.|constant
+terminal|Our flight to Singapore leaves from {Terminal} 2.|Chuyến bay đi Singapore của bọn mình khởi hành ở nhà ga số 2.
+unlikely|It's {unlikely} to rain today. The sky is so blue.|Hôm nay khó mà mưa được. Trời xanh thế kia mà.
+agenda|The first item on the meeting's {agenda} is the new office.|Mục đầu tiên trong chương trình họp là văn phòng mới.|list, plan
+bow|Long ago, men used a {bow} to kill animals for food.|Ngày xưa, người ta dùng cung săn thú để lấy thức ăn.
+craft|He learned the {craft} of making furniture from his father.|Anh ấy học nghề thủ công làm đồ gỗ từ bố.|skill, art
+darkness|The lights went out, and the room was in complete {darkness}.|Đèn tắt, căn phòng chìm trong bóng tối.
+enable|This phone {enables} you to talk to people everywhere.|Chiếc điện thoại này giúp bạn nói chuyện được với người ở khắp nơi.|allows, helps
+phrase|This book teaches one useful English {phrase} a day.|Cuốn sách này mỗi ngày dạy một cụm từ tiếng Anh hữu ích.
+racial|People of every {racial} group live in this city.|Người thuộc mọi chủng tộc đều sống ở thành phố này.
+similarly|The two sisters dress {similarly}, in jeans and white shirts.|Hai chị em ăn mặc tương tự nhau, quần jean và áo trắng.|the same, alike
+stem|His problems {stem} from a lack of money.|Vấn đề của anh ấy bắt nguồn từ việc thiếu tiền.|come
+summit|After six hours of climbing, they reached the {summit}.|Leo sáu tiếng, họ đã lên tới đỉnh núi.|top, peak
+talented|She is a {talented} singer. Everyone loves her voice.|Cô ấy là ca sĩ tài năng. Ai cũng mê giọng cô ấy.|great, good, wonderful
+awkward|There was an {awkward} silence. No one knew what to say.|Một khoảng im lặng khó xử. Chẳng ai biết nói gì.|uncomfortable
+beast|In the story, the girl loves a big, ugly {beast}.|Trong truyện, cô gái yêu một con thú to lớn, xấu xí.|monster, animal
+celebrity|He became a {celebrity} after he was on TV.|Lên tivi xong, anh ấy thành người nổi tiếng.|star
+disabled|This parking space is for {disabled} drivers only.|Chỗ đỗ xe này chỉ dành cho tài xế khuyết tật.
+drag|The bag was too heavy to carry, so he {dragged} it.|Cái túi nặng quá không xách được nên anh ấy kéo lê nó đi.|pulled
+interaction|Children learn from {interaction} with other children.|Trẻ em học hỏi từ việc tương tác với các bạn khác.|contact
+rely|You can always {rely} on your best friend for help.|Khi cần giúp, bạn luôn có thể dựa vào bạn thân.|depend, count
+remarkable|She climbed the mountain at 80. That's {remarkable}!|Bà ấy leo núi ở tuổi 80. Đáng nể thật!|amazing, incredible
+tale|Grandma told us a {tale} about a princess and a frog.|Bà kể cho bọn mình câu chuyện về công chúa và chú ếch.|story
+worthy|He is a {worthy} winner. He played better than everyone.|Anh ấy chiến thắng xứng đáng. Anh ấy chơi hay hơn mọi người.
 `;
