@@ -918,4 +918,105 @@ character|This {character} in the story is a cat.|Nhân vật này trong truyệ
 coach|The soccer {coach} talks to his players.|Huấn luyện viên bóng đá nói chuyện với các cầu thủ.
 healthy|Eat vegetables and run every day to stay {healthy}.|Ăn rau và chạy bộ mỗi ngày để khỏe mạnh.
 pollution|Too many cars make a lot of {pollution}.|Quá nhiều ô tô gây ra nhiều ô nhiễm.
+# A2 1
+as|The bus left just {as} we got there.|Xe buýt chạy đúng khi bọn mình vừa đến nơi.
+so|It is {so} hot that nobody goes outside.|Trời nóng đến mức chẳng ai ra ngoài.
+out of|Take your hands {out of} your pockets.|Bỏ tay ra khỏi túi đi.
+no one|We knocked, but {no one} was home.|Chúng mình gõ cửa nhưng không ai ở nhà.
+over|The game is {over}. Let's go home.|Trận đấu kết thúc rồi. Mình về thôi.
+being|Every human {being} needs love.|Con người ai cũng cần tình yêu thương.
+make-up|She keeps her {make-up} in a small bag.|Cô ấy để đồ trang điểm trong một cái túi nhỏ.
+while|Someone called you {while} you were sleeping.|Có người gọi cho bạn trong khi bạn đang ngủ.
+such|Don't say {such} things to a child.|Đừng nói những điều như vậy với trẻ con.
+use|This old phone has only one {use}: making calls.|Cái điện thoại cũ này chỉ có một công dụng là gọi điện.
+used|A new car is expensive. Buy a {used} one.|Xe mới đắt lắm. Mua xe đã qua sử dụng đi.
+part|The best {part} of the trip was the food.|Phần hay nhất của chuyến đi là đồ ăn.
+during|Please don't use your phone {during} the movie.|Đừng dùng điện thoại trong lúc xem phim nhé.
+next to|The bank is right {next to} the post office.|Ngân hàng ở ngay bên cạnh bưu điện.
+without|He drinks his coffee {without} milk or sugar.|Anh ấy uống cà phê không có sữa, không đường.
+against|Many people are {against} the new law.|Nhiều người chống lại luật mới.
+show|Her favorite TV {show} is on at eight.|Chương trình cô ấy thích nhất chiếu lúc tám giờ.
+ever|Have you {ever} eaten snake meat?|Bạn đã từng ăn thịt rắn chưa?
+might|He said he {might} be late.|Anh ấy nói có thể sẽ đến muộn.
+company|The {company} has two hundred workers.|Công ty có hai trăm nhân viên.
+few|He is new here and has {few} friends.|Anh ấy mới đến nên có ít bạn.
+set|We bought a {set} of six glasses.|Nhà mình mua một bộ sáu cái ly.
+thought|She sat there, lost in {thought}.|Cô ấy ngồi đó, chìm trong suy nghĩ.
+however|The hotel is cheap. {However}, it is very clean.|Khách sạn rẻ. Tuy nhiên, nó rất sạch.
+system|The school has a new computer {system}.|Trường có một hệ thống máy tính mới.
+enough|Is there {enough} food for everyone?|Có đủ thức ăn cho mọi người không?
+mean|Don't be {mean} to your little brother.|Đừng xấu tính với em trai như thế.
+power|This small car has a lot of {power}.|Chiếc xe nhỏ này có sức mạnh đáng nể.
+national|He plays for the {national} soccer team.|Anh ấy chơi cho đội tuyển bóng đá quốc gia.
+actually|He looks young, but he's {actually} fifty.|Anh ấy trông trẻ, nhưng thật ra đã năm mươi.
+first name|Her {first name} is Lan. What's her last name?|Tên cô ấy là Lan. Còn họ là gì?
+less|Eat {less} sugar and more vegetables.|Ăn ít đường hơn và nhiều rau hơn nhé.
+country|Vietnam is a long, thin {country}.|Việt Nam là một đất nước dài và hẹp.
+area|There are many restaurants in this {area}.|Khu vực này có nhiều nhà hàng.
+good-looking|All the girls think he's {good-looking}.|Cô gái nào cũng thấy anh ấy ưa nhìn.
+law|Driving without a license is against the {law}.|Lái xe không có bằng là phạm luật.
+whole|He ate the {whole} pizza by himself.|Anh ấy ăn một mình hết toàn bộ cái bánh pizza.
+kind|He is {kind} and always helps old people.|Anh ấy tử tế, lúc nào cũng giúp người già.
+within|The doctor will see you {within} ten minutes.|Bác sĩ sẽ khám cho bạn trong vòng mười phút nữa.
+high school|She is seventeen and still in {high school}.|Cô ấy mười bảy tuổi, vẫn đang học cấp ba.
+local|We ate at a small {local} restaurant.|Chúng mình ăn ở một quán nhỏ của người địa phương.
+court|He must go to {court} and tell the truth.|Anh ta phải ra tòa và nói sự thật.
+fact|It's a {fact} that the earth is round.|Trái đất hình tròn là một sự thật.
+single|There wasn't a {single} cloud in the sky.|Trên trời không có lấy một đám mây.
+control|It's hard to {control} a car on ice.|Rất khó kiểm soát ô tô trên băng.
+death|The {death} of her dog made her very sad.|Cái chết của chú chó khiến cô ấy rất buồn.
+south|Birds fly {south} for the winter.|Chim bay về phía nam để tránh đông.
+lost|We're {lost}. Do you have a map?|Bọn mình bị lạc rồi. Bạn có bản đồ không?
+several|She has been to Japan {several} times.|Cô ấy đã đến Nhật vài lần.
+university|He is studying law at a {university} in Hanoi.|Anh ấy học luật ở một trường đại học tại Hà Nội.
+air|Open the window and let in some fresh {air}.|Mở cửa sổ cho không khí trong lành vào đi.
+bit|Can I have a {bit} of sugar, please?|Cho mình xin một chút đường được không?
+probably|He isn't here. He's {probably} still at work.|Anh ấy không ở đây. Có lẽ vẫn đang ở chỗ làm.
+understand|Sorry, I don't {understand} this question.|Xin lỗi, mình không hiểu câu hỏi này.
+international|English is an {international} language.|Tiếng Anh là một ngôn ngữ quốc tế.
+possible|Is it {possible} to change my ticket?|Mình có thể đổi vé được không?
+human|A dog can smell better than a {human}.|Chó ngửi giỏi hơn con người.
+north|Hanoi is in the {north} of Vietnam.|Hà Nội nằm ở phía bắc Việt Nam.
+low|The price is {low}, so many people buy it.|Giá thấp nên nhiều người mua.
+million|Over eight {million} people live in this city.|Hơn tám triệu người sống ở thành phố này.
+police|Someone stole my bike! Call the {police}!|Có người lấy trộm xe đạp của mình! Gọi cảnh sát đi!
+deal|The two companies made a {deal} yesterday.|Hôm qua hai công ty đã đạt được thỏa thuận.
+rather|It was a {rather} boring movie.|Đó là một bộ phim khá chán.
+report|He has to finish the sales {report} by Friday.|Anh ấy phải xong báo cáo bán hàng trước thứ Sáu.
+third|March is the {third} month of the year.|Tháng Ba là tháng thứ ba trong năm.
+among|She found her photo {among} the old letters.|Cô ấy tìm thấy bức ảnh của mình giữa những lá thư cũ.
+further|The station is {further} than I thought.|Nhà ga xa hơn mình nghĩ.
+myself|Nobody helped me. I did it all {myself}.|Không ai giúp cả. Chính mình tự làm hết.
+act|We must {act} now, before it's too late.|Mình phải hành động ngay, trước khi quá muộn.
+although|{Although} it was raining, they went for a walk.|Mặc dù trời mưa, họ vẫn đi dạo.
+major|Traffic is a {major} problem in big cities.|Giao thông là vấn đề lớn ở các thành phố lớn.
+right-hand|In America, people drive on the {right-hand} side.|Ở Mỹ, người ta lái xe ở bên phải.
+well-known|He is a {well-known} writer in Vietnam.|Ông ấy là nhà văn nổi tiếng ở Việt Nam.
+market|Mom buys fresh fish at the {market}.|Mẹ mua cá tươi ngoài chợ.
+political|The two countries have {political} problems.|Hai nước đang có vấn đề về chính trị.
+quite|The test was {quite} easy. I finished early.|Bài kiểm tra khá dễ. Mình làm xong sớm.
+west|The sun goes down in the {west}.|Mặt trời lặn ở phía tây.
+education|A good {education} can change your life.|Một nền giáo dục tốt có thể thay đổi cuộc đời bạn.
+final|This is my {final} answer.|Đây là câu trả lời cuối cùng của mình.
+chance|Please give me one more {chance}.|Cho mình thêm một cơ hội nữa đi.
+across|She swam {across} the river.|Cô ấy bơi ngang qua sông.
+clear|The rules are {clear}. Everyone understands them.|Nội quy rất rõ ràng. Ai cũng hiểu.
+himself|Did Nam paint this {himself}?|Chính Nam tự vẽ bức này à?
+video game|He plays the same {video game} every night.|Tối nào cậu ấy cũng chơi cùng một trò chơi điện tử.
+cost|How much does this jacket {cost}?|Cái áo khoác này giá bao nhiêu?
+road|This {road} goes from the village to the sea.|Con đường này đi từ làng ra biển.
+force|The {force} of the wind broke the window.|Sức gió làm vỡ cửa sổ.
+issue|Clean water is an important {issue} in this village.|Nước sạch là một vấn đề quan trọng ở ngôi làng này.
+running|{Running} every morning keeps her fit.|Việc chạy bộ mỗi sáng giúp cô ấy khỏe mạnh.
+space|There isn't enough {space} for a big sofa.|Không đủ không gian để đặt ghế sofa lớn.
+shot|The first {shot} hit the window, not him.|Phát bắn đầu tiên trúng cửa sổ, không trúng anh ấy.
+account|She opened a bank {account} yesterday.|Hôm qua cô ấy mở một tài khoản ngân hàng.
+especially|He loves fruit, {especially} bananas.|Anh ấy mê trái cây, đặc biệt là chuối.
+include|Does the price {include} breakfast?|Giá này có bao gồm bữa sáng không?
+position|This map shows the {position} of each island.|Bản đồ này cho biết vị trí của từng hòn đảo.
+similar|My phone is {similar} to yours, but older.|Điện thoại của mình tương tự cái của bạn, nhưng cũ hơn.
+common|Colds are very {common} in winter.|Cảm lạnh rất phổ biến vào mùa đông.
+film|We saw a good {film} at the cinema.|Bọn mình xem một bộ phim hay ở rạp.
+left-hand|People in London drive on the {left-hand} side.|Người ở London lái xe ở bên trái.
+likely|Look at those clouds! Rain is {likely} today.|Nhìn đám mây kia! Hôm nay nhiều khả năng sẽ mưa.
 `;
