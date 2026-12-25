@@ -14,6 +14,7 @@ import { dayKey } from './srs.js';
 import { homeScreen, moreScreen, levelsScreen, keepVillage } from './home.js';
 import { grammarScreen } from './grammar-screens.js';
 import { ipaScreen, formulaScreen } from './reference.js';
+import { followScreen } from './doc-theo.js';
 import { lessonScreen, talkScreen, talkReview, checkScreen } from './talk.js';
 
 const main = document.querySelector('main');
@@ -92,6 +93,7 @@ app.route = () => {
     case 'hoc': return part === 'truyen' ? storyScreen(id) : part ? partScreen(id, part) : unitScreen(id);
     case '5phut': return quickScreen(id === 'them');
     case 'tuvung': return vocabScreen(id, part);
+    case 'doctheo': return followScreen(id);
     case 'tra': return lookupScreen(id);
     case 'docbai': return pasteScreen();
     case 'kho': return bankScreen();

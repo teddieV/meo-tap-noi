@@ -10,6 +10,7 @@ import { app, h, button, iconButton, link, toast, persist, go, say, show, top, s
 import { wordOf, record, shuffle, recallCard, openCard, noteLine, learnWords } from './study.js';
 
 import { known, slot, twin } from './trung.js';
+import { followButton } from './doc-theo.js';
 import { reactNext } from './meo.js';
 import { sound } from './tieng.js';
 import { byLevel, setsOf, isLevelId, isPackId, KNOWN } from './bac.js';
@@ -122,7 +123,7 @@ function learnScreen(key, set) {
   if (!ids.length) return go(`${HOME}/${key}`);
   learnWords(`${HOME}/${key}`, set.name, ids, text => {
     const left = Math.min(NEW, set.ids.filter(id => !learned(id)).length); // còn từ thì mời học tiếp luôn
-    finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', [left && button(`Học ${left} từ tiếp`, () => learnScreen(key, set), '.btn'), link('Về trang chính', '#/', '.btn')], left > 0);
+    finished(`Xong ${ids.length} từ`, text, `${HOME}/${key}`, 'Về bộ từ', [left && button(`Học ${left} từ tiếp`, () => learnScreen(key, set), '.btn'), link('Về trang chính', '#/', '.btn')], left > 0, followButton(ids));
   });
 }
 /** Từ đến hạn trước, rồi từ hay sai, rồi các từ còn lại. */

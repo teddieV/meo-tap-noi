@@ -11,6 +11,7 @@ import { learnWords, wordOf } from './study.js';
 import { ipaLine } from './look.js';
 import { dueNow, homeState } from './on-tap.js';
 import { topicGrid } from './words.js';
+import { followButton } from './doc-theo.js';
 import { stopAll } from './speech.js';
 
 const vn = n => n.toLocaleString('vi-VN');
@@ -42,6 +43,7 @@ export function homeScreen() {
     h('div.lang', {}, h('div.khung', {}, village()), h('header.ten', {}, title(NAME), link('Cài đặt', '#/caidat')), h('div.chop', {}, inviteCard())),
     h('div.duoi', {},
       h('form', { role: 'search', onsubmit: e => { e.preventDefault(); const q = input.value.trim(); go(q ? `#/tra/${encodeURIComponent(q)}` : '#/tra'); } }, input, h('button.btn', { type: 'submit' }, 'Tra từ')),
+      h('a.doc-vao', { href: '#/doctheo' }, h('b', {}, 'Đọc theo'), h('span', {}, 'Mèo đọc từng câu, bạn đọc lại. 5 câu, khoảng 1 phút.'), h('i', { 'aria-hidden': 'true' })),
       section('Từ theo chủ đề', `Xem cả ${TOPICS.length} chủ đề`, '#/tuvung', topicGrid([...TOPICS].sort((a, b) => (b === next) - (a === next)), 4)),
       section('Từ theo bậc', level ? `Đã qua ${vn(level)}/${vn(ALL)} từ` : `Xem cả ${vn(ALL)} từ`, '#/bac', h('ul.sau-bac', {}, LEVELS.map(([id, name]) => h('li', {}, h('a', { href: `#/bac/${id}` }, h('b', {}, id), h('span', {}, name)))))),
       h('section', {}, h('h2', {}, 'Xem thêm'), h('ul.list', {},
@@ -111,7 +113,7 @@ export function levelsScreen(level) {
 /** Lọc: từ nào biết rồi thì bỏ qua, từ chưa biết được lưu ngay vào danh sách chờ học. Lần sau vào thì lọc nốt, lọc hết rồi thì học tiếp. */
 export function siftScreen(set, back) {
   const queue = unsorted(set.ids), total = queue.length, waiting = () => toLearn(set.ids), done = []; // done: các lần bấm, để hoàn tác
-  const learn = () => learnWords(back, set.name, waiting(), text => finished(`Xong ${set.name}`, text, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', link('Xem lại bộ này', back, '.btn')));
+  const learn = () => { const ids = waiting(); learnWords(back, set.name, ids, text => finished(`Xong ${set.name}`, text, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [followButton(ids), link('Xem lại bộ này', back, '.btn')])); };
   if (!total) return waiting().length ? learn() : go(back);
   let i = 0;
   const word = h('article.card.truoc', { 'aria-live': 'polite' });

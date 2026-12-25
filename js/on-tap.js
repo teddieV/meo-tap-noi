@@ -3,8 +3,9 @@ import { WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_TASKS } from './ngu-phap.js';
 import { isPackId, isLevelId, levelWord, levelsReady, KNOWN } from './bac.js';
-import { slot } from './trung.js';
-import { dayKey, addDays } from './srs.js';
+import { slot, twin } from './trung.js';
+import { dayKey, addDays, lastDay } from './srs.js';
+import { nextTopic } from './vocab.js';
 
 /** Câu hỏi ngữ pháp theo id, của cả khóa 10 bài lẫn ngữ pháp theo bậc. */
 export const QUESTIONS = { ...TASKS, ...GRAMMAR_TASKS };
@@ -23,4 +24,17 @@ export const homeState = (cards, today = dayKey()) => dueNow(cards, today).total
 export function nextTime(cards, ids, today = dayKey()) {
   const first = ids.map(id => cards[id].due).sort()[0], at = key => Date.UTC(...key.split('-').map((x, i) => x - (i === 1)));
   return first <= addDays(today, 1) ? 'ngày mai' : `sau ${Math.round((at(first) - at(today)) / 864e5)} ngày`;
+}
+/**
+ * “Từ hôm nay” của Đọc theo: từ vừa học hoặc vừa ôn hôm nay, mới nhất trước. Thiếu thì lấy thêm ở chủ đề đang học, từ đã học trước.
+ * seen: id → số thứ tự lần trả lời trong phiên. usable(id): từ này có câu ví dụ không.
+ */
+export function todayWords(cards, seen, usable, today = dayKey(), most = 5) {
+  const mine = Object.entries(reviewable(cards)).filter(([id, c]) => isWord(id) && c.due !== KNOWN), order = new Map(Object.keys(cards).map((id, i) => [id, i]));
+  const late = (a, b) => (seen.get(b) ?? 0) - (seen.get(a) ?? 0) || order.get(b) - order.get(a);
+  const now = mine.filter(([id, c]) => seen.has(id) || lastDay(c) === today).map(([id]) => id).sort(late);
+  const topic = nextTopic(cards)?.topic.words.map(w => w.id) ?? [], known = id => Object.hasOwn(cards, slot(cards, id));
+  const more = [...topic.filter(known), ...topic.filter(id => !known(id)), ...mine.map(([id]) => id).sort(late)], out = [];
+  for (const id of [...now, ...more]) if (out.length < most && !out.includes(id) && !out.includes(twin(id)) && usable(id)) out.push(id);
+  return out;
 }
