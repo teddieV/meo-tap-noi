@@ -1625,4 +1625,105 @@ duck|A {duck} is swimming on the lake.|Một con vịt đang bơi trên hồ.
 fence|There's a white {fence} around the garden.|Quanh vườn có hàng rào trắng.
 gradually|The sky {gradually} became dark.|Bầu trời dần dần tối lại.
 sink|The dirty dishes are in the {sink}.|Bát đĩa bẩn đang ở trong bồn rửa.
+# A2 8
+bug|There's a {bug} on your shirt!|Có con bọ trên áo bạn kìa!
+communicate|We {communicate} by email every day.|Ngày nào bọn mình cũng giao tiếp qua email.
+depend|Children {depend} on their parents for everything.|Trẻ con phụ thuộc vào bố mẹ về mọi thứ.
+occupation|Write your name, age, and {occupation} here.|Bạn ghi tên, tuổi và nghề nghiệp vào đây.
+tourist|A {tourist} asked me the way to the museum.|Một khách du lịch hỏi mình đường đến bảo tàng.
+coin|He found an old gold {coin} in the garden.|Anh ấy tìm thấy một đồng xu vàng cổ trong vườn.
+sandy|The island has long, {sandy} beaches.|Hòn đảo có những bãi biển dài đầy cát.
+uncomfortable|This chair is hard and {uncomfortable}.|Cái ghế này cứng và ngồi không thoải mái.
+clue|The police found a {clue} at the house.|Cảnh sát tìm thấy một manh mối trong căn nhà.
+heating|The house has gas {heating}, so it's always warm.|Nhà có hệ thống sưởi bằng khí đốt nên lúc nào cũng ấm.
+oak|That big {oak} tree is 300 years old.|Cây sồi lớn kia đã 300 năm tuổi.
+runner|She is the fastest {runner} in our school.|Cô ấy là người chạy nhanh nhất trường mình.
+sadly|{Sadly}, his dog died last night.|Buồn thay, con chó của anh ấy chết đêm qua.
+soap|Wash your hands with {soap} and water.|Bạn rửa tay bằng xà phòng và nước nhé.
+unnecessary|Don't buy {unnecessary} things. We need to save money.|Đừng mua những thứ không cần thiết. Mình phải tiết kiệm.
+dam|They built a {dam} across the river.|Họ xây một con đập chắn ngang sông.
+gentle|Be {gentle} with the baby.|Nhẹ nhàng với em bé nhé.
+jam|She likes butter and apple {jam} on her bread.|Cô ấy thích phết bơ và mứt táo lên bánh mì.
+mysterious|A {mysterious} man in black came at midnight.|Lúc nửa đêm, một người đàn ông bí ẩn mặc đồ đen tìm đến.
+shine|The stars {shine} at night.|Các vì sao tỏa sáng trong đêm.
+treasure|They found {treasure} under the old castle.|Họ tìm thấy kho báu dưới tòa lâu đài cổ.
+unfair|He got more than me. That's {unfair}!|Cậu ấy được nhiều hơn mình. Thật không công bằng!
+apologize|You were rude. You should {apologize} to her.|Bạn đã bất lịch sự. Bạn nên xin lỗi cô ấy.
+creature|A strange {creature} lives deep in the sea.|Một sinh vật lạ sống sâu dưới biển.
+shade|It's cool in the {shade} of this big tree.|Dưới bóng râm của cây lớn này rất mát.
+earthquake|The {earthquake} shook every building in the city.|Trận động đất làm rung mọi tòa nhà trong thành phố.
+elderly|She takes care of her {elderly} parents.|Cô ấy chăm sóc bố mẹ cao tuổi.
+embarrassing|I forgot her name. It was so {embarrassing}!|Mình quên tên cô ấy. Xấu hổ quá!
+quietly|The children sat {quietly} and listened.|Bọn trẻ ngồi yên lặng lắng nghe.
+wallet|He keeps his money in a leather {wallet}.|Anh ấy để tiền trong cái ví da.
+logical|Your answer is clear and {logical}.|Câu trả lời của bạn rõ ràng và hợp lý.
+pepper|Add a little salt and black {pepper}.|Cho thêm chút muối và hạt tiêu đen.
+pile|There's a {pile} of dirty clothes on the floor.|Có một đống quần áo bẩn trên sàn.
+scream|She saw a snake and began to {scream}.|Thấy con rắn, cô ấy bắt đầu hét lên.
+teenage|They have a {teenage} son. He's fifteen.|Họ có con trai ở tuổi thiếu niên. Cậu bé mười lăm tuổi.
+fascinating|His stories about space are {fascinating}.|Những câu chuyện về vũ trụ của ông ấy rất lôi cuốn.
+lip|She bit her {lip} and didn't answer.|Cô ấy cắn môi, không trả lời.
+precise|You must be more {precise} about the time.|Bạn phải nói chính xác hơn về thời gian.
+ski|Many people come here to {ski} in winter.|Mùa đông nhiều người đến đây trượt tuyết.
+climbing|{Climbing} is dangerous without a strong rope.|Môn leo núi rất nguy hiểm nếu không có dây thừng chắc.
+ham|He had a {ham} and cheese sandwich for lunch.|Bữa trưa anh ấy ăn bánh mì kẹp giăm bông và phô mai.
+rap|In this {rap} song, he talks very fast.|Trong bài nhạc này, anh ấy nói rất nhanh theo nhịp.
+athlete|This {athlete} runs 20 kilometers every morning.|Vận động viên này sáng nào cũng chạy 20 cây số.
+freeze|It's so cold that the lake will {freeze}.|Trời lạnh đến mức hồ sẽ đóng băng.
+happily|The children are playing {happily} in the snow.|Bọn trẻ đang chơi vui vẻ trong tuyết.
+harmony|The two families live in {harmony}.|Hai gia đình sống hòa hợp với nhau.
+noon|The store opens at {noon} on Sundays.|Chủ nhật cửa hàng mở cửa lúc 12 giờ trưa.
+nowadays|{Nowadays}, almost everyone has a phone.|Ngày nay hầu như ai cũng có điện thoại.
+stamp|This letter needs a {stamp} before you send it.|Lá thư này cần dán tem trước khi gửi.
+belly|The black dog has a white {belly}.|Con chó đen có cái bụng trắng.
+cycling|{Cycling} is popular here. Everyone has a bike.|Môn đạp xe rất phổ biến ở đây. Ai cũng có xe đạp.
+lemon|Put some {lemon} juice in your tea.|Bạn cho ít nước chanh vào trà đi.
+pour|Can you {pour} me a cup of tea?|Bạn rót cho mình một tách trà được không?
+publish|They will {publish} her first book in May.|Tháng Năm họ sẽ xuất bản cuốn sách đầu tiên của cô ấy.
+advise|Doctors {advise} people to eat less salt.|Bác sĩ khuyên mọi người ăn ít muối.
+anxious|An {anxious} mother waited outside the school.|Một người mẹ lo lắng đứng đợi ngoài trường.
+diary|She writes in her {diary} every night.|Tối nào cô ấy cũng viết nhật ký.
+disagree|You think so, but I {disagree}.|Bạn nghĩ thế, nhưng mình không đồng ý.
+disappear|The snow will {disappear} in spring.|Mùa xuân đến, tuyết sẽ biến mất.
+drill|This {drill} makes small holes in the wall.|Mũi khoan này tạo ra những lỗ nhỏ trên tường.
+euro|France and Italy both use the {euro}.|Pháp và Ý đều dùng đồng tiền chung châu Âu.
+indoor|The hotel has an {indoor} swimming pool.|Khách sạn có hồ bơi trong nhà.
+meter|One {meter} is a hundred centimeters.|Một mét là một trăm xăng-ti-mét.
+statue|There's a stone {statue} of a lion here.|Ở đây có một bức tượng sư tử bằng đá.
+teenager|Their son is thirteen. He's a {teenager} now.|Con trai họ mười ba tuổi. Giờ cậu là thiếu niên rồi.
+bride|The {bride} wore a long white dress.|Cô dâu mặc váy trắng dài.
+elephant|An {elephant} has big ears and a long nose.|Con voi có tai to và cái vòi dài.
+predict|Nobody can {predict} the future.|Không ai dự đoán được tương lai.
+adjust|You can {adjust} the chair to make it higher.|Bạn có thể điều chỉnh ghế cho cao hơn.
+basket|She carried a {basket} of fruit to the market.|Cô ấy mang một giỏ trái cây ra chợ.
+concentrate|It's too noisy here. I can't {concentrate}.|Ở đây ồn quá. Mình không tập trung được.
+consequence|Losing his job was a {consequence} of his mistake.|Mất việc là hậu quả của lỗi anh ấy gây ra.
+continent|Asia is the largest {continent}.|Châu Á là lục địa lớn nhất.
+curse|The old woman put a {curse} on the king.|Bà già đặt lời nguyền lên nhà vua.
+toe|His big {toe} came out of his sock.|Ngón chân cái của anh ấy thò ra khỏi tất.
+cheer|The fans {cheer} when their team wins.|Người hâm mộ reo hò khi đội của họ thắng.
+cigarette|He put out his {cigarette} and came in.|Anh ấy dập điếu thuốc lá rồi vào nhà.
+fried|We had {fried} chicken for dinner.|Bữa tối bọn mình ăn gà rán.
+rope|He climbed down the wall with a {rope}.|Anh ấy leo xuống tường bằng dây thừng.
+shout|Don't {shout}. I can hear you.|Đừng hét. Mình nghe được mà.
+unhappy|She was {unhappy} at work, so she left.|Cô ấy không vui ở chỗ làm nên nghỉ việc.
+washing machine|Put the dirty clothes in the {washing machine}.|Bạn cho quần áo bẩn vào máy giặt nhé.
+alarm clock|My {alarm clock} rings at six every morning.|Sáng nào đồng hồ báo thức cũng reo lúc sáu giờ.
+beg|Please don't leave me! I {beg} you!|Đừng bỏ em mà! Em cầu xin anh!
+lamp|Turn on the {lamp} on your desk.|Bạn bật cái đèn trên bàn lên đi.
+olive oil|Italian people cook with a lot of {olive oil}.|Người Ý dùng rất nhiều dầu ô liu khi nấu ăn.
+oven|Bake the cake in the {oven} for thirty minutes.|Nướng bánh trong lò nướng ba mươi phút.
+retire|Dad will {retire} at sixty.|Bố sẽ nghỉ hưu năm sáu mươi tuổi.
+rhythm|They danced to the {rhythm} of the drums.|Họ nhảy theo nhịp điệu của tiếng trống.
+slim|She is tall and {slim}, like a model.|Cô ấy cao và mảnh mai như người mẫu.
+someday|{Someday}, I will visit every country in Asia.|Một ngày nào đó, mình sẽ đi hết các nước châu Á.
+blonde|She has long {blonde} hair and blue eyes.|Cô ấy có mái tóc vàng dài và đôi mắt xanh.
+soda|Would you like a can of {soda} or water?|Bạn muốn uống một lon nước ngọt có ga hay nước lọc?
+container|Keep the rice in a plastic {container}.|Bạn để gạo trong đồ đựng bằng nhựa nhé.
+fork|He eats with a knife and {fork}.|Anh ấy ăn bằng dao và nĩa.
+junk|The garage is full of old {junk}.|Nhà để xe đầy đồ bỏ đi.
+pill|Take one {pill} after breakfast.|Uống một viên thuốc sau bữa sáng.
+semester|The first {semester} ends in January.|Học kỳ một kết thúc vào tháng Một.
+convenience|Many people shop online for {convenience}.|Nhiều người mua sắm qua mạng vì sự tiện lợi.
+disappointing|The movie was {disappointing}. We left early.|Bộ phim gây thất vọng. Bọn mình về sớm.
 `;
