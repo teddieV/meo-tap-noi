@@ -348,7 +348,7 @@ def nhom_t(f,x=0,z=0,s=1,y=0,xoay=0,lat=0):
 NET_t={'dau':dict(e='dau',m='meu'),'buon':dict(p=(0,-.07,.12),l=(.1,-.45),b=(2.52,2.36),m='meu'),'gian':dict(p=(0,-.03,.09),l=(.03,.6),b=(2.3,2.55),m='meu'),
     'lo':dict(p=(0,0,.06),b=(2.56,2.42),m='song'),'chan':dict(p=(.0,-.06,.11),l=(.0,0),m='thang'),'ngu':dict(e='ngu',m=None),'soc':dict(p=(0,0,.06),b=(2.62,2.56),m='o'),
     'liec':dict(p=(.13,-.02,.09),l=(.03,.45),b=(2.32,2.52),m='meu'),'lieT':dict(p=(-.13,-.02,.09),l=(.03,.45),b=(2.32,2.52),m='meu'),'xuong':dict(p=(0,-.12,.13),m=None),
-    'vui':dict(e='cuoi',m='ha'),'nhe':dict(e='ngu',m='o'),'met':dict(p=(0,-.08,.1),l=(-.03,-.3),m='meu'),'tuT':dict(p=(0,.0,.12),l=(.15,-.05),b=(2.52,2.58),m='ha'),'hat':dict(e='dau',m='ha'),'hoi':dict(p=(.09,.09,.1),b=(2.58,2.44),m='song'),'khocn':dict(p=(0,-.05,.12),l=(.12,.35),b=(2.34,2.5),m='meu'),'daT':dict(e='dau',m='rang')}
+    'vui':dict(e='cuoi',m='ha'),'doi':dict(p=(-.12,.03,.09),l=(.03,.5),b=(2.32,2.56),m='meu'),'camon':dict(e='cuoi',m='cuoi'),'diu':dict(p=(.07,.0,.13),m='cuoi'),'nhe':dict(e='ngu',m='o'),'met':dict(p=(0,-.08,.1),l=(-.03,-.3),m='meu'),'tuT':dict(p=(0,.0,.12),l=(.15,-.05),b=(2.52,2.58),m='ha'),'hat':dict(e='dau',m='ha'),'hoi':dict(p=(.09,.09,.1),b=(2.58,2.44),m='song'),'khocn':dict(p=(0,-.05,.12),l=(.12,.35),b=(2.34,2.5),m='meu'),'daT':dict(e='dau',m='rang')}
 def net_t(ve,n,nt):
     d=NET_t[n];e=d.get('e','mo');m=d.get('m')
     for o in MAT[-1]+MAT[-2]+(MIENG[-2:] if m else []):o.hide_render=True
@@ -366,23 +366,29 @@ def net_t(ve,n,nt):
         if 'b' in d:ve([ribbon([(q*.17,d['b'][0]),(q*.42,(d['b'][0]+d['b'][1])/2+.03),(q*.66,d['b'][1])],.042)],-.49,nt,t=.03,jit=.001)
     M='#7A1F18' if nt!='#FFC93C' else '#F29A90'
     if m=='meu':ve([ribbon([(.17*math.cos(a),1.67+.1*math.sin(a)) for a in [math.pi*k/14 for k in range(15)]],.026)],-.42,M,t=.02,jit=.001)
+    if m=='cuoi':ve([ribbon([(.2*math.cos(a),1.76-.11*math.sin(a)) for a in [math.pi*k/14 for k in range(15)]],.028)],-.42,M,t=.02,jit=.001)
     if m=='thang':ve([ribbon([(-.16,1.74),(.16,1.74)],.024)],-.42,M,t=.02,jit=.001)
     if m=='song':ve([ribbon([(-.2+.4*i/24,1.73+.035*math.sin(i/24*4*math.pi)) for i in range(25)],.024)],-.42,M,t=.02,jit=.001)
     if m=='o':ve([ell(0,1.7,.08,.09,20)],-.42,'#7A1F18',jit=.001)
     if m=='rang':ve([hop(-.2,1.62,.2,1.8,.05)],-.42,'#FFFFFF',jit=.001);[ve([ribbon([(a,1.62),(a,1.8)],.01)],-.45,'#7A1F18',t=.01,jit=.001) for a in(-.1,0,.1)];ve([ribbon([(-.2,1.71),(.2,1.71)],.01)],-.45,'#7A1F18',t=.01,jit=.001)
     if m=='ha':ve([[(-.17,1.79),(0,1.81),(.17,1.79)]+[(.17*math.cos(a),1.79-.2*math.sin(a)) for a in [math.pi*k/16 for k in range(1,16)]]],-.42,'#8E261C',jit=.001);ve([ell(0,1.65,.085,.04,18)],-.44,'#E0736C',jit=.001)
-def dau_t(x,z,s,m=DEN_t,y=0,net=None,xoay=0,them=None):
-    """riêng cái đầu mèo, tâm ở (x,z)"""
+def dau_t(x,z,s,m=DEN_t,y=0,net=None,xoay=0,them=None,quay=0):
+    """riêng cái đầu mèo, tâm ở (x,z). quay: -1 tới 1, mặt ngoảnh sang trái hay phải"""
     cu=set(bpy.data.objects.keys());ve,d=meo(x,z-2.15*s+1.84,y,s,m,1,.6);d={o.name for o in d}
     for o in bpy.data.objects:
         if o.name not in cu and o.name not in d:o.hide_render=True
     if net:net_t(ve,{'cuoi':'vui'}.get(net,net),long_t(m)[2])
     if them:them(ve)
+    if quay:
+        bpy.context.view_layer.update();V=mathutils.Vector;g=V((cx+x,0,0));k=1-.2*abs(quay);tai={o.name for _,o in TAI}
+        T=mathutils.Matrix.Translation(g+V((.2*quay*s,0,0)))@mathutils.Matrix.Diagonal(V((k,1,1,1)))@mathutils.Matrix.Translation(-g)
+        for o in [o for o in bpy.data.objects if o.name not in cu and o.name not in tai]:
+            if sum((o.matrix_world@V(c)).y for c in o.bound_box)/8<cy+y-.335*s:o.matrix_world=T@o.matrix_world
     if xoay:
         bpy.context.view_layer.update();g=mathutils.Vector((cx+x,0,2.02+z));R=mathutils.Matrix.Translation(g)@mathutils.Matrix.Rotation(math.radians(xoay),4,'Y')@mathutils.Matrix.Translation(-g)
         for o in [o for o in bpy.data.objects if o.name not in cu]:o.matrix_world=R@o.matrix_world
     return ve
-def nguoi_t(x,z,s,m=DEN_t,y=.3,net=None,nghieng=0,tt=None,tp=None,ct=None,cp=None,ao=None,yt=-.12,duoi=-1,dau=(0,1.99),nga=0,lat=0,them=None,bung=1,giay=None):
+def nguoi_t(x,z,s,m=DEN_t,y=.3,net=None,nghieng=0,tt=None,tp=None,ct=None,cp=None,ao=None,yt=-.12,duoi=-1,dau=(0,1.99),nga=0,lat=0,them=None,bung=1,giay=None,quay=0):
     """mèo đứng hai chân, chân ở (x,z), cao khoảng 2.85s. tt tp tay trái phải, ct cp chân, theo tọa độ của mèo"""
     a,b,_=long_t(m);L=lambda P:[(-u,v) for u,v in P];tt=tt or [(-.34,1.45),(-.58,1.15),(-.56,.85)];tp=tp or L(tt if tt[0][0]<0 and tt[-1]==(-.56,.85) else [(-.34,1.45),(-.58,1.15),(-.56,.85)])
     ct=ct or [(-.2,.8),(-.22,.45),(-.22,.14)];cp=cp or [(.2,.8),(.22,.45),(.22,.14)]
@@ -394,7 +400,7 @@ def nguoi_t(x,z,s,m=DEN_t,y=.3,net=None,nghieng=0,tt=None,tp=None,ct=None,cp=Non
         if ao:O([(u,v+.02) for u,v in W(1.07)],-.05,ao,t=.03)
         else:O(ell(0,1.02,.25*bung,.34,30),-.05,b,t=.02)
         for i,P in enumerate((tt,tp)):O(chi_t(P,.125),yt-.02*i,a,t=.05);O(ell(*P[-1],.16,.15,24),yt-.05-.02*i,b,t=.05)
-        dau_t(*dau,.72,m,0,net,nghieng,them)
+        dau_t(*dau,.72,m,0,net,nghieng,them,quay)
     nhom_t(f,x,z,s,y,nga,lat)
 def set_t(x,z,s,a=0,y=-.2,c='#D8281C'):
     """tia sét báo đau"""
@@ -687,35 +693,35 @@ def confident_t():
     for x,h in((-1.35,.3),(-.68,.22),(0,.3),(.68,.22),(1.35,.3)):
         z=-2.0+h;O([(x-.3,z-.25),(x-.33,z+.42),(x-.14,z+.27),(x+.14,z+.27),(x+.33,z+.42),(x+.3,z-.25)],-.2,'#2C2A39',t=.06)
 def lonely_t():
-    # một mình với vali giữa thành phố lạ ban đêm, cửa sổ nhà người ta có đôi
-    for x0,x1,h,c in((-1.88,-1.1,1.0,'#3B5F8A'),(-1.1,-.45,1.6,'#5B7390'),(.5,1.15,1.75,'#3B5F8A'),(1.15,1.88,1.15,'#5B7390')):
-        O(tay(x0,-1.5,x1,h,.03),.6,c,t=.08);n=int((h+1.1)/.42)
-        for j in range(n):
-            for i in(0,1):w=(x1-x0)/2;O(hop(x0+w*(i+.25),h-.32-j*.42,x0+w*(i+.75),h-.1-j*.42,.01),.54,'#2C3E55',t=.02)
-    O(hop(1.24,-.12,1.8,.45,.03),.5,'#F0CE86',t=.03);dau_t(1.38,.08,.17,CAM_t,.44,'cuoi');dau_t(1.66,.08,.17,KEM_t,.44,'cuoi');tim_t(1.52,.33,.006,.42)
-    O(ell(0,1.45,.26,.26,26),.62,'#F0CE86',t=.04)
-    O(tay(-1.88,-1.88,1.88,-1.48,.04),.3,'#8E98AD',t=.06);O(ell(-.1,-1.6,1.0,.14,34),.22,'#6E7890',t=.02)
-    ve=meo_t(-.2,-1.65,.62,DEN_t,.1,-1,'buon',.4);vali_t(.72,-1.42,.42,.0,'#8E4A34');giot_t(-.52,-.52,.05,-.25)
+    # một mèo ngồi thui thủi, nhóm mèo khác chơi bóng với nhau ở xa
+    O(ell(.83,.16,1.0,.24,44),.62,'#8DB07A',t=.06)
+    h=[(-.34,1.42),(-.72,1.65),(-.78,2.15)];g=[(-u,v) for u,v in h]
+    nguoi_t(.2,.2,.38,CAM_t,.5,'vui',6,tt=h,tp=g,ao='#C9402E',duoi=0)
+    nguoi_t(.85,.36,.38,KEM_t,.52,'vui',-4,tt=h,tp=g,ao='#5B93A6',duoi=0,ct=[(-.2,.8),(-.5,.62),(-.62,.32)],cp=[(.2,.8),(.48,.55),(.4,.2)])
+    nguoi_t(1.46,.16,.38,CAM_t,.5,'vui',-8,tt=h,tp=g,ao='#E9B24A',duoi=0)
+    O(ell(.6,1.66,.17,.17,26),.4,'#D8281C',t=.08);O(ribbon(arc(.6,1.66,.17,.06,180,360,12),.02),.33,'#FFFFFF',t=.02)
+    O(ell(-.9,-1.72,.95,.16,40),.4,'#8E98AD',t=.05)
+    ve=meo_t(-.95,-1.68,.72,DEN_t,.1,-1,'buon',.4);giot_t(-1.32,-.4,.065,-.28)
 def grateful_t():
-    # mèo kia vác giúp thùng nặng, mình chắp tay cúi đầu cảm ơn
-    nguoi_t(-.98,-1.85,1.0,KEM_t,.3,'cuoi',12,tt=[(-.34,1.4),(-.55,1.02),(-.07,1.2)],tp=[(.34,1.4),(.55,1.02),(.07,1.2)],ao='#C9402E',duoi=0,yt=-.36)
-    nguoi_t(1.0,-1.85,1.0,DEN_t,.4,'vui',0,tt=[(-.34,1.4),(-.66,1.1),(-.5,.75)],tp=[(.34,1.4),(.66,1.1),(.5,.75)],duoi=0,yt=-.34,ao='#5B93A6')
-    O(tay(.42,-1.25,1.6,-.35,.03),-.05,'#D9A865',t=.2);O(hop(.93,-1.24,1.1,-.36,.01),-.17,'#F0CE86',t=.02)
-    for x,z in((.5,-1.12),(1.52,-1.12)):O(ell(x,z,.17,.15,20),-.2,'#4A4660',t=.05)
-    for x,z,s in((.0,1.2,.026),(-.5,1.62,.015),(.45,1.65,.013)):tim_t(x,z,s,.0)
+    # mèo kia bê giúp thùng đồ nặng, mình chắp tay cúi đầu cảm ơn
+    nguoi_t(-1.12,-1.85,.94,CAM_t,.2,'camon',13,tt=[(-.34,1.4),(-.6,1.0),(-.07,1.12)],tp=[(.34,1.4),(.6,1.0),(.07,1.12)],ao='#C9402E',duoi=0,yt=-.5,nga=7,dau=(.06,1.8))
+    nguoi_t(.98,-1.85,1.08,DEN_t,.4,'vui',-5,tt=[(-.34,1.4),(-.74,1.1),(-.62,.62)],tp=[(.34,1.4),(.74,1.1),(.62,.62)],duoi=0,yt=-.34,ao='#5B93A6',ct=[(-.2,.8),(-.34,.45),(-.36,.14)],cp=[(.2,.8),(.34,.45),(.36,.14)])
+    # thùng đầy đồ
+    O(tay(.3,-1.32,1.66,-.45,.03),-.05,'#D9A865',t=.24);O([(.3,-.47),(.98,-.47),(.86,-.68),(.12,-.68)],-.2,'#C48F4C',t=.04);O([(.98,-.47),(1.66,-.47),(1.84,-.68),(1.1,-.68)],-.21,'#C48F4C',t=.04);O(hop(.86,-1.3,1.1,-1.08,.01),-.19,'#F0CE86',t=.02)
+    O(tay(.44,-.6,.68,-.1,.02),.04,'#3F8069',t=.06);O(tay(.7,-.6,.86,-.1,.02),.06,'#C9402E',t=.06);O(ell(1.3,-.4,.2,.2,24),.05,'#E9B24A',t=.06)
+    for x in(.36,1.6):O(ell(x,-1.2,.17,.15,20),-.24,'#4A4660',t=.05)
+    giot_t(.12,.95,.085,-.1,a=.5);giot_t(1.86,.95,.085,-.1,a=-.5)
+def hoi_t(x,z,s,y,c='#D8281C',xoay=0):
+    """dấu hỏi"""
+    nhom_t(lambda:(O(chi_t([(-.26,.42),(-.17,.64),(.05,.72),(.26,.56),(.23,.32),(.03,.12),(.0,-.12)],.085),0,c,t=.05),O(ell(0,-.38,.105,.105,18),0,c,t=.05)),x,z,s,y,xoay)
 def upset_t():
-    # quay lưng khoanh tay, mắt ngấn nước, mèo kia cầm hoa xin lỗi
-    nguoi_t(-.85,-1.85,1.12,KEM_t,.25,'khocn',-12,tt=[(-.34,1.38),(-.6,1.05),(-.05,1.02),(.24,1.1)],tp=[(.34,1.38),(.6,1.02),(.05,.92),(-.24,.96)],ao='#C9402E',duoi=0,yt=-.2)
-    giot_t(-1.28,.12,.085,-.3);giot_t(-.62,.02,.085,-.3)
-    nguoi_t(1.12,-1.85,.92,CAM_t,.4,'lo',-8,tt=[(-.34,1.4),(-.68,1.25),(-.8,1.45)],ao='#8E98AD',duoi=0,yt=-.3)
-    O(chi_t([(.38,-.75),(.32,-.15)],.03,0),-.0,'#3F8069',t=.04);O([(.32+.24*(.6+.4*abs(math.cos(a*2.5)))*math.cos(a),-.02+.24*(.6+.4*abs(math.cos(a*2.5)))*math.sin(a)) for a in [i/70*2*math.pi for i in range(70)]],-.04,'#E8604A',t=.04);O(ell(.32,-.02,.07,.07,12),-.08,'#F0B840',t=.03)
-    # trái tim vỡ
-    H=[(.036*16*math.sin(a)**3,.036*(13*math.cos(a)-5*math.cos(2*a)-2*math.cos(3*a)-math.cos(4*a))) for a in [i/50*2*math.pi for i in range(50)] if abs(a-math.pi)>.1];Z=[(0,.3),(.1,.12),(-.1,-.05),(.08,-.25),(0,-.62)]
-    from shapely.geometry import Polygon,LineString
-    from shapely.ops import split
-    for g in split(Polygon(H),LineString([(0,1)]+Z+[(0,-1)])).geoms:
-        q=1 if g.centroid.x>0 else -1
-        if g.area>.05:nhom_t(lambda:O(list(g.exterior.coords)[:-1],0,'#D8281C',t=.05),.25+q*.08,1.35,1,.0,q*9)
+    # khoanh tay, ngoảnh mặt đi chỗ khác, mèo kia không hiểu vì sao mình bị giận
+    # mèo giận là chính: to, đứng trước, mây dông trên đầu, mắt rơm rớm. mèo kia nhỏ, lùi sau, chỉ một dấu hỏi nhỏ
+    nguoi_t(-.55,-1.88,1.24,DEN_t,.1,'doi',-9,tt=[(-.34,1.38),(-.62,1.02),(-.05,1.02),(.24,1.12)],tp=[(.34,1.38),(.62,1.0),(.05,.9),(-.26,.94)],ao='#C9402E',duoi=0,yt=-.2,quay=-1,dau=(-.06,1.99))
+    giot_t(-1.2,.2,.08,-.62)
+    may_t(-.62,1.62,.42,.2,'#5C5160');O([(-.5,1.5),(-.3,1.5),(-.42,1.3),(-.28,1.3),(-.6,.98),(-.52,1.22),(-.66,1.22)],.1,'#F0B840',t=.04)
+    nguoi_t(1.22,-1.75,.76,CAM_t,.5,'lo',8,tt=[(-.34,1.4),(-.7,1.08),(-.86,1.36)],tp=[(.34,1.4),(.6,1.08),(.72,1.36)],ao='#5B93A6',duoi=0,yt=-.3,quay=-.5)
+    hoi_t(1.3,.8,.42,.4,'#8E98AD',8)
 def bored_t():
     # ở nhà cả ngày: chống cằm bên bàn, ngoài cửa sổ trời đẹp, đồ chơi vứt đó
     O(tay(-1.85,.05,-.35,1.8,.06),.6,'#8A5A2C',t=.08);O(tay(-1.72,.18,-.48,1.67,.03),.54,'#8FC9E0',t=.03);mattroi_t(-1.32,1.25,.17,.48);O(hop(-1.13,.18,-1.05,1.67,.01),.45,'#8A5A2C',t=.04);O(hop(-1.72,.85,-.48,.93,.01),.44,'#8A5A2C',t=.04)
@@ -880,17 +886,16 @@ def getoff_t():
     nguoi_t(.0,-1.5,.78,CAM_t,.0,'vui',-5,ct=[(-.2,.8),(-.42,.5),(-.5,.1)],cp=[(.2,.8),(.42,.85),(.42,.62)],tt=[(-.34,1.4),(-.72,1.25),(-.95,1.45)],tp=[(.34,1.4),(.68,1.3),(.62,1.75)],ao='#5B93A6',duoi=0,yt=-.3)
     muiten_t([(-.35,1.55),(-1.15,1.3),(-1.35,-.95)],.13,-.35,'#3F8069')
 def direction_t():
-    # biển chỉ đường nhiều hướng và la bàn
-    O(chi_t([(-.55,-1.85),(-.55,1.75)],.09,0),.1,'#7A3D2C',t=.1)
-    def bien(z,c,q,w):O([(-.55-q*w*.42,z-.21),(-.55+q*w*.75,z-.21),(-.55+q*(w*.75+.28),z),(-.55+q*w*.75,z+.21),(-.55-q*w*.42,z+.21)],-.0,c,t=.07)
-    bien(1.38,'#C9402E',1,1.25);bien(.82,'#3F8069',-1,1.15);bien(.26,'#E9B24A',1,1.05)
-    x,z,r=1.0,-.92,.82;O(ell(x,z,r,r,44),.0,'#B57F2E',t=.1);O(ell(x,z,r*.84,r*.84,40),-.06,'#FFFFFF',t=.03)
-    for i in range(8):a=i*math.pi/4;O(chi_t([(x+r*.62*math.cos(a),z+r*.62*math.sin(a)),(x+r*.74*math.cos(a),z+r*.74*math.sin(a))],.02,0),-.09,'#2C2A39',t=.02)
-    a=math.radians(60);dx,dz=math.cos(a),math.sin(a)
-    for q,c in((1,'#D8281C'),(-1,'#5B93A6')):O([(x-dz*.13,z+dx*.13),(x+q*dx*.52,z+q*dz*.52),(x+dz*.13,z-dx*.13)],-.12,c,t=.03)
-    O(ell(x,z,.08,.08,14),-.16,'#E9B24A',t=.03)
-    nguoi_t(-1.35,-1.88,.62,DEN_t,-.1,'hoi',8,tp=[(.34,1.4),(.6,1.5),(.35,1.95)],ao='#5B93A6',duoi=0,yt=-.4)
-    O(ell(-.55,-1.85,.5,.12,24),.05,'#3F8069',t=.06)
+    # biển có một mũi tên to nổi bật, mèo bình thản chỉ tay đúng hướng đó, la bàn nhỏ bên dưới
+    O(chi_t([(1.0,-1.8),(1.0,1.8)],.09,0),.2,'#7A3D2C',t=.1);O(ell(1.0,-1.8,.5,.12,24),.12,'#3F8069',t=.06)
+    O([(-.7,.72),(.95,.72),(.95,.38),(1.88,1.08),(.95,1.78),(.95,1.44),(-.7,1.44)],.0,'#D8281C',t=.1)
+    O([(-.6,.8),(1.03,.8),(1.03,.57),(1.7,1.08),(1.03,1.59),(1.03,1.36),(-.6,1.36)],-.07,'#E8553F',t=.02)
+    x,z,r=1.0,-1.0,.5;O(ell(x,z,r,r,44),.0,'#B57F2E',t=.1);O(ell(x,z,r*.84,r*.84,40),-.06,'#FFFFFF',t=.03)
+    for i in range(4):a=i*math.pi/2;O(chi_t([(x+r*.62*math.cos(a),z+r*.62*math.sin(a)),(x+r*.74*math.cos(a),z+r*.74*math.sin(a))],.025,0),-.09,'#2C2A39',t=.02)
+    for q,c in((1,'#D8281C'),(-1,'#5B93A6')):O([(x,z+.1),(x+q*.4,z),(x,z-.1)],-.12,c,t=.03)
+    O(ell(x,z,.06,.06,14),-.16,'#E9B24A',t=.03)
+    nguoi_t(-1.05,-1.85,.98,CAM_t,-.05,'diu',0,tp=[(.34,1.36),(.8,1.5),(1.25,1.58)],ao='#5B93A6',duoi=0,yt=-.4,quay=.6)
+    O(chi_t([(.28,-.29),(.5,-.27)],.055,0),-.54,'#F0B26A',t=.05)
 def oneway_t():
     # tấm vé tàu: từ ghim này sang ghim kia, chỉ có chiều đi, chiều về bị gạch
     P=[(-1.85,-1.1),(1.85,-1.1)]+arc(1.85,.15,.2,.2,-90,-270,12)+[(1.85,1.4),(-1.85,1.4)]+arc(-1.85,.15,.2,.2,90,-90,12)
