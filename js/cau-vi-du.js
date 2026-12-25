@@ -3058,4 +3058,105 @@ manual|This isn't done by machine. It's hard {manual} work.|Việc này không l
 operator|The machine {operator} must wear gloves for safety.|Người vận hành máy phải đeo găng tay để an toàn.|worker
 punch|He tried to {punch} me in the face, but he missed.|Anh ta định đấm vào mặt mình, nhưng trượt.|hit
 trailer|The truck was pulling a {trailer} full of furniture.|Chiếc xe tải kéo theo rơ-moóc chở đầy đồ gỗ.|cart
+# B2 4
+underground|The train goes {underground} when it enters the city.|Khi vào thành phố, tàu chạy dưới lòng đất.|below ground
+versus|Tonight's match is Vietnam {versus} Thailand.|Trận tối nay là Việt Nam đấu với Thái Lan.|against, vs
+amongst|She sat {amongst} her friends and felt safe.|Cô ấy ngồi giữa bạn bè và thấy an tâm.|among, with
+biological|Food and sleep are {biological} needs. Every animal has them.|Ăn và ngủ là nhu cầu sinh học. Loài vật nào cũng có.|physical, basic, natural
+chip|There's a tiny computer {chip} inside your bank card.|~Bên trong thẻ ngân hàng của bạn có một con chip máy tính bé xíu.
+concerning|I have a question {concerning} my order.|Tôi có một câu hỏi về đơn hàng của mình.|about, regarding
+database|The hospital keeps all patient records in one {database}.|Bệnh viện lưu mọi hồ sơ bệnh nhân trong một cơ sở dữ liệu.|system
+disorder|She has a sleep {disorder} and can't rest at night.|Cô ấy bị rối loạn giấc ngủ, đêm không ngủ yên được.|problem
+dynamic|He is a {dynamic} leader, full of new ideas.|Anh ấy là nhà lãnh đạo năng động, đầy ý tưởng mới.|active
+engagement|They announced their {engagement}. The wedding is in June.|Họ báo tin đính hôn. Đám cưới vào tháng Sáu.
+mask|Wear a {mask} over your mouth and nose in the hospital.|Trong bệnh viện, hãy đeo khẩu trang che miệng và mũi.
+packed|The train was {packed}. There was no room to move.|Tàu chật kín. Không còn chỗ nhúc nhích.|full, crowded
+psychology|She studies {psychology} because she wants to understand how people think.|Cô ấy học tâm lý học vì muốn hiểu cách con người suy nghĩ.
+rocket|The {rocket} took three people to the moon.|Tên lửa đưa ba người lên mặt trăng.|spaceship
+stability|After years of war, the country finally has peace and {stability}.|Sau nhiều năm chiến tranh, đất nước cuối cùng cũng hòa bình, ổn định.|security
+treaty|Both countries signed a peace {treaty} to end the war.|Hai nước ký hiệp ước hòa bình để chấm dứt chiến tranh.|agreement
+cooperation|Thank you for your {cooperation}. We couldn't do it without you.|Cảm ơn sự hợp tác của quý vị. Không có quý vị thì chúng tôi không làm được.|help, support
+devil|In the picture, the {devil} is red and lives in fire.|Trong tranh, con quỷ màu đỏ và sống trong lửa.
+edit|You should {edit} your essay before you send it.|Bạn nên chỉnh sửa bài luận trước khi gửi.|check, correct
+equity|They want {equity} in schools, so every child gets what they need.|Họ muốn sự công bằng trong trường học, để mỗi trẻ có thứ mình cần.|equality, fairness
+hardware|The computer's screen is {hardware}. The programs on it are not.|Màn hình máy tính là phần cứng. Các chương trình trên đó thì không.
+intellectual|Chess is an {intellectual} game, not a physical one.|Cờ vua là môn trí tuệ, không phải môn vận động.|mental
+involvement|The police proved his {involvement} in the crime.|Cảnh sát chứng minh được ông ta có tham gia vào vụ án.|part, role
+regime|Under the military {regime}, people were afraid to speak.|Dưới chế độ quân sự, người dân không dám lên tiếng.|government
+seal|The letter had the king's red {seal} on it.|Lá thư có con dấu đỏ của nhà vua.
+shield|The soldier held up his {shield} to stop the sword.|Người lính giơ khiên lên đỡ kiếm.
+throat|I have a pain in my {throat}, so it hurts to talk.|Mình bị đau cổ họng nên nói chuyện thấy đau.
+certificate|You will get a {certificate} when you finish the course.|Học xong khóa này, bạn sẽ được cấp giấy chứng nhận.|diploma
+coaching|With good {coaching}, she became a champion in two years.|Nhờ được huấn luyện tốt, cô ấy thành nhà vô địch sau hai năm.|training, teaching
+dated|The kitchen looks {dated}. Nobody uses orange walls now.|Căn bếp trông lỗi thời. Giờ chẳng ai sơn tường cam nữa.|old, old-fashioned
+educated|She's well {educated}. She has two degrees.|Cô ấy là người có học thức, có tới hai tấm bằng.
+eligible|You must be eighteen to be {eligible} to vote.|Bạn phải đủ mười tám tuổi mới đủ điều kiện bỏ phiếu.|allowed, able
+estimate|His {estimate} was 2,000 dollars, but the real cost was higher.|Con số anh ấy ước tính là 2.000 đô, nhưng chi phí thật cao hơn.|quote, guess
+execution|The plan was good, but its {execution} was poor.|Kế hoạch thì hay, nhưng thực hiện lại kém.
+lighting|The {lighting} in this restaurant is soft and warm.|Ánh sáng trong nhà hàng này dịu và ấm.|light
+polish|He {polishes} his shoes until they shine.|Anh ấy đánh giày cho tới khi bóng loáng.|cleans, brushes
+timing|Perfect {timing}! We just finished cooking.|Đến đúng lúc quá! Bọn mình vừa nấu xong.
+ton|This elephant weighs about five {tons}.|Con voi này nặng khoảng năm tấn.|tonnes
+worship|A church is a place of {worship}.|Nhà thờ là nơi thờ phụng.|prayer
+bloody|After the fight, he had a {bloody} nose.|Sau trận đánh nhau, mũi anh ta đầy máu.
+crucial|This is a {crucial} game. If we lose, we're out.|Đây là trận then chốt. Thua là bọn mình bị loại.|important, vital, critical, key
+mature|She is only twelve, but she's very {mature} for her age.|Con bé mới mười hai tuổi mà rất chín chắn so với tuổi.|grown-up, adult
+native speaker|He grew up in Paris, so he's a {native speaker} of French.|Anh ấy lớn lên ở Paris nên là người bản ngữ tiếng Pháp.
+prevention|Fire {prevention} starts at home. Turn off the cooker before bed.|Phòng cháy bắt đầu từ trong nhà. Hãy tắt bếp trước khi đi ngủ.|safety
+revenge|He killed the man in {revenge} for his brother's death.|Anh ta giết người đó để trả thù cho cái chết của anh trai.
+spare|Keep a {spare} key at a friend's house.|Bạn nên để một chìa khóa dự phòng ở nhà bạn bè.|extra, second
+submit|Please {submit} your application before the end of the month.|Vui lòng nộp đơn trước cuối tháng.|send, hand in
+copper|Electric wires are often made of {copper}.|Dây điện thường làm bằng đồng.|metal
+dawn|We got up at {dawn} to watch the sun rise.|Bọn mình dậy từ lúc bình minh để ngắm mặt trời mọc.|sunrise
+dispute|The two neighbors are in a {dispute} over a tree.|Hai nhà hàng xóm đang tranh chấp một cái cây.|argument, fight
+earnings|Her monthly {earnings} are about 800 dollars.|Tiền cô ấy kiếm được mỗi tháng khoảng 800 đô.|wages
+hilarious|That joke was {hilarious}! I laughed until I cried.|Câu đùa đó buồn cười kinh khủng! Mình cười chảy cả nước mắt.|funny
+margin|The teacher wrote notes in the {margin} of my page.|Cô giáo ghi chú ở lề trang giấy của mình.|corner
+stroke|After his {stroke}, Grandpa couldn't move his left arm.|Sau cơn đột quỵ, ông không cử động được tay trái.
+utility|Electricity and water are {utilities} that every home needs.|Điện và nước là những dịch vụ tiện ích nhà nào cũng cần.|services
+weed|Pull out every {weed} so the flowers can grow.|Nhổ hết cỏ dại đi để hoa còn lớn.
+acquisition|The {acquisition} of a smaller company cost them millions.|Vụ mua lại một công ty nhỏ hơn tốn của họ hàng triệu đô.|purchase
+controversy|The new law caused a lot of {controversy}. People argued for weeks.|Luật mới gây nhiều tranh cãi. Người ta cãi nhau cả mấy tuần.|debate
+fiscal|The company's {fiscal} year ends in March.|Năm tài khóa của công ty kết thúc vào tháng Ba.|financial
+offense|He took {offense} at my joke and left angry.|Anh ấy thấy bị xúc phạm vì câu đùa của mình rồi giận dữ bỏ đi.
+oral|The {oral} exam lasts ten minutes. You just talk to the teacher.|Bài thi vấn đáp kéo dài mười phút. Bạn chỉ cần nói chuyện với giáo viên.|speaking
+rip|Be careful, or you'll {rip} the paper.|Cẩn thận, không là rách giấy đấy.|tear
+segment|The last {segment} of the show is about food.|Phần cuối của chương trình nói về ẩm thực.|part, section
+venture|His new business {venture} failed, and he lost everything.|Dự án kinh doanh mới của anh ấy thất bại, anh ấy mất trắng.|project, plan
+virtually|The streets were {virtually} empty. I saw only one person.|Đường phố gần như vắng tanh. Mình chỉ thấy một người.|almost, nearly, practically
+conventional|They had a {conventional} wedding, with a church and a white dress.|Họ làm đám cưới truyền thống, có nhà thờ và váy trắng.|traditional, normal, typical
+inspector|The health {inspector} closed the dirty restaurant.|Thanh tra y tế đã đóng cửa nhà hàng bẩn.|officer
+mercy|The king showed {mercy} and let the thief go home.|Nhà vua rủ lòng thương, tha cho tên trộm về nhà.|kindness
+racism|{Racism} is hating people because of the color of their skin.|Phân biệt chủng tộc là ghét người khác vì màu da của họ.
+venue|This hall is the perfect {venue} for a wedding.|Hội trường này là địa điểm lý tưởng để tổ chức đám cưới.|place, location
+conversion|The {conversion} of the old church into a library cost millions.|Việc chuyển nhà thờ cũ thành thư viện tốn hàng triệu đô.
+exclusively|This parking area is {exclusively} for hotel guests.|Khu đỗ xe này chỉ dành riêng cho khách của khách sạn.|only
+export|Rice is Vietnam's most famous {export}.|Gạo là mặt hàng xuất khẩu nổi tiếng nhất của Việt Nam.|product
+formerly|This restaurant was {formerly} a police station.|Nhà hàng này trước đây là đồn cảnh sát.|once, previously, originally
+functional|The old elevator is ugly, but it's still {functional}.|Thang máy cũ xấu thật nhưng vẫn dùng được.|working
+naval|The {naval} officer has worked on ships all his life.|Vị sĩ quan hải quân này làm việc trên tàu cả đời.|navy
+noble|Giving your life to save others is a {noble} act.|Hy sinh mạng mình cứu người khác là hành động cao quý.|brave, good
+popularity|The singer's {popularity} grew after the show, and tickets sold out.|Sau chương trình, ca sĩ càng được ưa chuộng, vé bán hết sạch.|fame
+toxic|Don't breathe that smoke. It's {toxic}.|Đừng hít khói đó. Nó độc đấy.|dangerous, poisonous
+tunnel|The train went into a dark {tunnel} under the mountain.|Tàu đi vào đường hầm tối dưới lòng núi.
+upgrade|This phone is a big {upgrade} from my old one.|Điện thoại này là bản nâng cấp lớn so với cái cũ của mình.|improvement
+actively|He is {actively} looking for a job, with three interviews this week.|Anh ấy đang tích cực tìm việc, tuần này có ba buổi phỏng vấn.
+coalition|Three small parties formed a {coalition} to run the government.|Ba đảng nhỏ lập liên minh để điều hành chính phủ.|alliance, union
+instantly|The medicine worked {instantly}. The pain stopped in seconds.|Thuốc có tác dụng ngay lập tức. Vài giây là hết đau.|immediately, at once
+laptop|She carries her {laptop} in her bag and works anywhere.|Cô ấy để máy tính xách tay trong túi, làm việc ở đâu cũng được.|computer
+legendary|He's a {legendary} footballer. Even my grandpa knows his name.|Ông ấy là cầu thủ huyền thoại. Đến ông mình cũng biết tên.|famous
+serial|The police caught the {serial} killer after five murders.|Cảnh sát bắt được kẻ giết người hàng loạt sau năm vụ án mạng.
+shed|The garden tools are in the {shed} behind the house.|Dụng cụ làm vườn để trong nhà kho nhỏ sau nhà.|garage
+substance|The police found a white {substance} in his bag.|Cảnh sát tìm thấy một chất màu trắng trong túi anh ta.|powder
+affordable|Young families need {affordable} homes, not expensive ones.|Các gia đình trẻ cần nhà giá phải chăng, không phải nhà đắt tiền.|cheap
+completion|After the {completion} of the bridge, travel became much easier.|Sau khi cây cầu hoàn thành, đi lại dễ hơn nhiều.|construction
+employer|My last {employer} paid me on time every month.|Chủ cũ của mình tháng nào cũng trả lương đúng hẹn.|boss, company
+fluid|Keep the sauce warm so it stays {fluid}.|Giữ nước sốt ấm để nó vẫn lỏng.|liquid, thin
+interpretation|Your {interpretation} of the poem is different from mine.|Cách bạn hiểu bài thơ khác với cách của mình.|understanding, reading
+legitimate|It's a {legitimate} business with all the right papers.|Đó là doanh nghiệp hợp pháp, giấy tờ đầy đủ.|legal, proper
+outfit|She bought a new {outfit} for the party: shirt, skirt and shoes.|Cô ấy mua bộ đồ mới đi tiệc: áo, váy và giày.
+pension|After he stopped working at sixty, he lived on his {pension}.|Nghỉ làm năm sáu mươi tuổi, ông sống bằng lương hưu.
+slight|I have a {slight} headache, but it's nothing serious.|Mình hơi đau đầu, nhưng không có gì nghiêm trọng.|small, little, minor
+sue|She will {sue} the hospital for giving her the wrong medicine.|Cô ấy sẽ kiện bệnh viện vì cho nhầm thuốc.
+virtual reality|Put on these {virtual reality} glasses and walk on the moon!|Đeo kính thực tế ảo này vào rồi đi dạo trên mặt trăng!|VR
 `;
