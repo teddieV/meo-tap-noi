@@ -457,4 +457,105 @@ sister|She has one brother and one {sister}.|Cô ấy có một anh trai và m�
 bar|They had a beer at the {bar} after work.|Tan làm, họ uống bia ở quán rượu.
 brain|You think with your {brain}.|Bạn suy nghĩ bằng bộ não.
 floor|The baby is sitting on the {floor}.|Em bé đang ngồi trên sàn nhà.
+# A1 5
+rule|No phones in class. That's the {rule}.|Không dùng điện thoại trong lớp. Quy tắc là vậy.
+successful|He works hard and has a {successful} business.|Anh ấy chăm chỉ và có công việc kinh doanh thành công.
+ship|The {ship} is far out at sea.|Con tàu đang ở xa ngoài khơi.
+weekend|We don't work on the {weekend}.|Cuối tuần chúng mình không đi làm.
+band|He plays the guitar in a {band}.|Anh ấy chơi đàn ghi ta trong một ban nhạc.
+beach|The kids are swimming near the {beach}.|Bọn trẻ đang bơi gần bãi biển.
+fan|She is a big {fan} of this singer.|Cô ấy là người hâm mộ cuồng nhiệt của ca sĩ này.
+imagine|Close your eyes and {imagine} a big house.|Nhắm mắt lại và tưởng tượng một căn nhà to.
+spring|After winter comes {spring}.|Sau mùa đông là mùa xuân.
+Sunday|{Sunday} is the day after Saturday.|Chủ nhật là ngày sau thứ Bảy.
+wear|She has to {wear} glasses to read.|Cô ấy phải đeo kính để đọc sách.
+address|Write the {address} on the letter.|Bạn viết địa chỉ lên lá thư nhé.
+choose|You can only {choose} one cake.|Bạn chỉ được chọn một cái bánh thôi.
+color|What {color} is your car?|Xe của bạn màu gì?
+dream|Last night he had a bad {dream}.|Đêm qua anh ấy có một giấc mơ xấu.
+luck|Good {luck} on your test tomorrow!|Chúc bạn may mắn trong bài kiểm tra ngày mai!
+rich|He is {rich} and has three houses.|Ông ấy giàu, có ba căn nhà.
+sweet|This cake is too {sweet} for me.|Với mình thì cái bánh này ngọt quá.
+touch|Don't {touch} the cup. It's hot.|Đừng chạm vào cái cốc. Nóng đấy.
+yesterday|It is sunny today, but {yesterday} was rainy.|Hôm nay nắng, nhưng hôm qua thì mưa.
+closed|The bank is {closed} on Sundays.|Ngân hàng đóng cửa vào Chủ nhật.
+doctor|If you are sick, go see a {doctor}.|Nếu ốm thì bạn đi gặp bác sĩ đi.
+drink|You should {drink} water when it's hot.|Trời nóng thì bạn nên uống nước.
+fish|There are five {fish} in this bowl.|Trong bể nhỏ này có năm con cá.
+glad|We are {glad} to see you.|Bọn mình rất vui được gặp bạn.
+grow|Children {grow} very quickly.|Trẻ con lớn lên rất nhanh.
+machine|This {machine} makes good coffee.|Cái máy này pha cà phê ngon.
+sit|He is tired and wants to {sit} down.|Anh ấy mệt và muốn ngồi xuống.
+trip|How was your {trip} to Japan?|Chuyến đi Nhật của bạn thế nào?
+carry|Can you help me {carry} these boxes?|Bạn giúp mình bê mấy cái hộp này được không?
+Mrs.|{Mrs.} Lan and her husband have two sons.|Bà Lan và chồng có hai con trai.
+spot|He can't find a parking {spot}.|Anh ấy không tìm được chỗ đỗ xe.
+winter|It snows here every {winter}.|Mùa đông nào ở đây cũng có tuyết.
+block|The kids made a house with toy {blocks}.|Bọn trẻ xếp ngôi nhà bằng những khối đồ chơi.
+broken|We can't use this chair. It's {broken}.|Cái ghế này không dùng được. Nó bị hỏng rồi.
+shop|There is a flower {shop} on our street.|Phố nhà mình có một cửa hàng hoa.
+sick|He is {sick} and can't go to work.|Anh ấy bị ốm, không đi làm được.
+teacher|Our math {teacher} is very kind.|Giáo viên dạy toán của chúng mình rất hiền.
+camera|She takes photos with an old {camera}.|Cô ấy chụp ảnh bằng một cái máy ảnh cũ.
+hall|The school concert is in the big {hall}.|Buổi hòa nhạc của trường diễn ra trong hội trường lớn.
+nine|Ten comes after {nine}.|Số mười đứng sau số chín.
+pop|She sings {pop} songs, not opera.|Cô ấy hát nhạc trẻ, không hát nhạc kịch.
+Saturday|{Saturday} and Sunday are the weekend.|Thứ Bảy và Chủ nhật là cuối tuần.
+weather|How is the {weather} today? Is it raining?|Thời tiết hôm nay thế nào? Có mưa không?
+activity|Swimming is a fun summer {activity}.|Bơi là một hoạt động mùa hè rất vui.
+coffee|He drinks black {coffee} with no sugar.|Anh ấy uống cà phê đen không đường.
+evening|We watch TV in the {evening} after dinner.|Buổi tối, ăn cơm xong nhà mình xem tivi.
+interview|He has a job {interview} at two today.|Hai giờ chiều nay anh ấy có buổi phỏng vấn xin việc.
+library|You can borrow books from the {library}.|Bạn có thể mượn sách ở thư viện.
+fat|That cat eats too much. It's {fat}.|Con mèo đó ăn nhiều quá. Nó béo ú.
+glass|The table is made of {glass}. Be careful!|Cái bàn làm bằng thủy tinh. Cẩn thận nhé!
+ride|She can {ride} a horse.|Cô ấy biết cưỡi ngựa.
+slow|This bus is so {slow}! Let's walk.|Xe buýt này chậm quá! Mình đi bộ đi.
+speech|The king gave a long {speech}.|Nhà vua đọc một bài phát biểu dài.
+tree|A bird is singing in that {tree}.|Có con chim đang hót trên cái cây kia.
+wonderful|Thank you for a {wonderful} evening!|Cảm ơn bạn vì một buổi tối tuyệt vời!
+airport|Our plane is late. We're still at the {airport}.|Máy bay trễ. Bọn mình vẫn ở sân bay.
+begin|The movie will {begin} in five minutes.|Năm phút nữa phim sẽ bắt đầu.
+bottom|My keys are at the {bottom} of my bag.|Chìa khóa của mình nằm dưới đáy túi.
+everybody|Hello, {everybody}! Welcome to the show.|Xin chào mọi người! Chào mừng đến với chương trình.
+famous|He is a {famous} actor. Everyone knows him.|Anh ấy là diễn viên nổi tiếng. Ai cũng biết.
+partner|She and her business {partner} own two shops.|Cô ấy và đối tác kinh doanh có hai cửa hàng.
+sad|Don't be {sad}. Give me a smile!|Đừng buồn nữa. Cười lên nào!
+wind|The {wind} blew my hat away.|Gió thổi bay mũ của mình rồi.
+worry|Don't {worry}. Everything will be fine.|Đừng lo lắng. Mọi chuyện sẽ ổn thôi.
+bus|Forty students go to school on this {bus}.|Bốn mươi học sinh đi học bằng xe buýt này.
+mouth|Open your {mouth} and show me your teeth.|Bạn há miệng ra cho tôi xem răng nào.
+owner|Who is the {owner} of this restaurant?|Ai là chủ của nhà hàng này?
+smart|She is {smart} and learns very fast.|Cô ấy thông minh và học rất nhanh.
+hill|There's a small house on top of the {hill}.|Trên đỉnh ngọn đồi có một căn nhà nhỏ.
+rose|He gave her a red {rose}.|Anh ấy tặng cô ấy một bông hoa hồng đỏ.
+seat|Is this {seat} free? May I sit here?|Chỗ ngồi này còn trống không? Mình ngồi được chứ?
+animal|What {animal} has a very long neck?|Động vật nào có cái cổ rất dài?
+memory|Grandpa is old, but his {memory} is good.|Ông già rồi nhưng trí nhớ vẫn tốt.
+grade|She got a good {grade} in math.|Cô bé được điểm cao môn toán.
+Monday|On {Monday}, we go back to work.|Thứ Hai, chúng mình quay lại làm việc.
+stone|The boy threw a {stone} into the river.|Cậu bé ném hòn đá xuống sông.
+window|Look out the {window}! It's snowing.|Nhìn ra cửa sổ kìa! Tuyết đang rơi.
+bag|Put your books in your school {bag}.|Bạn cất sách vào cặp đi.
+camp|Our summer {camp} is near a river.|Trại hè của bọn mình ở gần một con sông.
+correct|Yes, your answer is {correct}. Good job!|Đúng rồi, câu trả lời của bạn chính xác. Giỏi lắm!
+television|We bought a bigger {television} for the living room.|Nhà mình mua tivi to hơn cho phòng khách.
+cat|The {cat} is playing with a mouse.|Con mèo đang vờn con chuột.
+dinner|What's for {dinner} tonight, Mom?|Mẹ ơi, bữa tối nay có món gì?
+gift|This watch is a birthday {gift} from Dad.|Cái đồng hồ này là món quà sinh nhật bố tặng.
+birth|What is your date of {birth}?|Ngày sinh của bạn là ngày nào?
+bridge|Walk over the {bridge} to the other side.|Bạn đi qua cây cầu để sang bờ bên kia.
+copy|Please {copy} these words into your notebook.|Các bạn chép lại những từ này vào vở nhé.
+dear|{Dear} Lan, how are you?|Lan thân mến, bạn khỏe không?
+garden|Mom grows roses in our {garden}.|Mẹ trồng hoa hồng trong khu vườn nhà mình.
+lucky|You won again! You are so {lucky}.|Bạn lại thắng rồi! Bạn may mắn thật.
+apple|This green {apple} is not sweet.|Quả táo xanh này không ngọt.
+birthday|Happy {birthday}! You're twenty today.|Chúc mừng sinh nhật! Hôm nay bạn hai mươi tuổi rồi.
+dress|She wore a long red {dress} to the party.|Cô ấy mặc váy đầm đỏ dài đi dự tiệc.
+horse|The farmer rides his {horse} to the field.|Bác nông dân cưỡi con ngựa ra đồng.
+map|Can you find Vietnam on this {map}?|Bạn tìm được Việt Nam trên bản đồ này không?
+busy|She is {busy} and can't talk now.|Cô ấy đang bận, chưa nói chuyện được.
+conversation|We had a long {conversation} on the phone.|Bọn mình đã có một cuộc trò chuyện dài qua điện thoại.
+corner|There's a chair in the {corner} of the room.|Có một cái ghế ở góc phòng.
+driver|The bus {driver} stopped at the red light.|Bác tài xế xe buýt dừng lại khi gặp đèn đỏ.
 `;
