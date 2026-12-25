@@ -1524,4 +1524,105 @@ marry|He wants to {marry} her next year.|Sang năm anh ấy muốn kết hôn v�
 rugby|You can carry the ball in {rugby}, unlike soccer.|Khác với bóng đá, bóng bầu dục được ôm bóng chạy.
 smooth|Her long hair is soft and {smooth}.|Mái tóc dài của cô ấy mềm và mượt.
 string|Tie the box with a piece of {string}.|Bạn buộc cái hộp bằng một sợi dây nhé.
+# A2 7
+sudden|The car came to a {sudden} stop.|Chiếc xe dừng lại đột ngột.
+bench|An old man is sitting on a park {bench}.|Một ông cụ đang ngồi trên ghế dài trong công viên.
+entrance|Meet me at the main {entrance} of the park.|Gặp mình ở lối vào chính của công viên nhé.
+friendship|Their {friendship} began in high school.|Tình bạn của họ bắt đầu từ thời cấp ba.
+medal|She won a gold {medal} at the Olympics.|Cô ấy giành huy chương vàng ở Thế vận hội.
+pan|Cook the eggs in a hot {pan}.|Rán trứng trong chảo nóng.
+reflect|The lake {reflects} the mountains like a mirror.|Mặt hồ phản chiếu núi như một tấm gương.
+shell|The kids found a pretty {shell} on the beach.|Bọn trẻ nhặt được một cái vỏ sò đẹp ở bãi biển.
+silly|Don't be {silly}! Cats can't fly.|Đừng ngớ ngẩn thế! Mèo làm sao biết bay.
+belong|These glasses {belong} to my father.|Cặp kính này thuộc về bố mình.
+suitable|This book is {suitable} for young children.|Cuốn sách này phù hợp với trẻ nhỏ.
+honey|Bees make {honey} from flowers.|Ong làm ra mật ong từ hoa.
+hunter|The {hunter} shot a wild animal in the forest.|Người thợ săn bắn một con thú trong rừng.
+remind|Please {remind} me to call Mom tonight.|Nhắc mình tối nay gọi cho mẹ nhé.
+seed|Put the {seed} in the ground and water it.|Đặt hạt giống xuống đất rồi tưới nước.
+summary|Write a short {summary} of the story.|Bạn viết một bản tóm tắt ngắn về câu chuyện nhé.
+asleep|Be quiet. The baby is {asleep}.|Yên lặng nào. Em bé đang ngủ.
+automatic|This is an {automatic} door. Don't push it.|Đây là cửa tự động. Bạn đừng đẩy.
+landscape|The {landscape} here is all hills and green fields.|Phong cảnh ở đây toàn đồi và đồng xanh.
+roughly|There were {roughly} fifty people at the party.|Có khoảng chừng năm mươi người ở bữa tiệc.
+script|The actors are reading the movie {script}.|Các diễn viên đang đọc kịch bản phim.
+banking|She works in {banking} and helps people save money.|Cô ấy làm trong ngành ngân hàng và giúp mọi người tiết kiệm tiền.
+fancy|We ate at a {fancy} restaurant on her birthday.|Sinh nhật cô ấy, bọn mình ăn ở một nhà hàng sang trọng.
+indicate|Dark clouds {indicate} that rain is coming.|Mây đen cho thấy trời sắp mưa.
+knock|{Knock} on the door before you go in.|Bạn gõ cửa trước khi vào nhé.
+leather|These shoes are made of real {leather}.|Đôi giày này làm bằng da thật.
+rob|Two men tried to {rob} the bank.|Hai người đàn ông định cướp ngân hàng.
+tear|A {tear} ran down her face.|Một giọt nước mắt lăn trên mặt cô ấy.
+terrorist|The {terrorist} wanted to attack the airport.|Kẻ khủng bố muốn tấn công sân bay.
+instant|The song was an {instant} success.|Bài hát thành công ngay lập tức.
+liberty|The country fought for its {liberty}.|Đất nước đã chiến đấu vì quyền tự do của mình.
+progressive|The school is {progressive} and tries new ideas.|Ngôi trường này tiến bộ và hay thử ý tưởng mới.
+brave|The {brave} girl jumped in to save the dog.|Cô bé dũng cảm nhảy xuống cứu con chó.
+column|Add up the numbers in this {column}.|Bạn cộng các số trong cột này lại nhé.
+difficulty|He walks with {difficulty} because of his bad leg.|Anh ấy đi lại khó khăn vì chân đau.
+greatly|Your help will {greatly} improve my English.|Bạn giúp thì tiếng Anh của mình sẽ khá lên rất nhiều.
+shore|We walked along the {shore} of the lake.|Bọn mình đi dạo dọc bờ hồ.
+trap|The mouse ran into the {trap}.|Con chuột chạy vào cái bẫy.
+wooden|He sat on an old {wooden} chair.|Anh ấy ngồi trên cái ghế cũ bằng gỗ.
+complaint|The hotel got a {complaint} about the noise.|Khách sạn nhận được lời phàn nàn về tiếng ồn.
+fighter|The {fighter} won in the first round.|Võ sĩ thắng ngay hiệp đầu.
+romance|The movie is a {romance} with a sad ending.|Bộ phim là một chuyện tình lãng mạn có kết buồn.
+bite|Be careful. That dog may {bite} you.|Cẩn thận. Con chó đó có thể cắn bạn.
+explore|They want to {explore} every corner of the city.|Họ muốn khám phá mọi góc của thành phố.
+midnight|The new year starts at {midnight}.|Năm mới bắt đầu lúc nửa đêm.
+slave|A {slave} had to work without pay.|Nô lệ phải làm việc không công.
+symbol|The heart is a {symbol} of love.|Trái tim là biểu tượng của tình yêu.
+affair|How I spend my money is a private {affair}.|Mình tiêu tiền thế nào là việc riêng của mình.
+calendar|She writes every birthday on her {calendar}.|Cô ấy ghi mọi ngày sinh nhật lên cuốn lịch.
+fortune|He had the good {fortune} to meet her.|Anh ấy có vận may gặp được cô ấy.
+invite|Let's {invite} Lan to our party.|Mình mời Lan đến dự tiệc đi.
+partly|It's {partly} his fault, but not only his.|Một phần là lỗi của anh ấy, nhưng không chỉ mình anh ấy.
+physically|Farm work is {physically} hard.|Việc đồng áng nặng nhọc về mặt thể chất.
+sauce|Add some tomato {sauce} to the pasta.|Cho thêm ít nước sốt cà chua vào mì.
+slide|The kids {slide} down the hill on the grass.|Bọn trẻ trượt trên cỏ xuống chân đồi.
+wisdom|People came to the old king for his {wisdom}.|Người ta tìm đến vị vua già vì sự khôn ngoan của ông.
+fool|Only a {fool} would believe that story.|Chỉ có kẻ ngốc mới tin chuyện đó.
+furniture|Tables, chairs, and beds are {furniture}.|Bàn, ghế và giường là đồ nội thất.
+intelligent|She's an {intelligent} girl and learns fast.|Cô bé rất thông minh và học nhanh.
+lifestyle|Eating well is part of a healthy {lifestyle}.|Ăn uống tốt là một phần của lối sống lành mạnh.
+mall|This {mall} has two hundred stores.|Trung tâm mua sắm này có hai trăm cửa hàng.
+relax|Sit down and {relax}. You worked hard today.|Ngồi xuống thư giãn đi. Hôm nay bạn vất vả rồi.
+alarm|The fire {alarm} is ringing. Get out!|Chuông báo cháy đang kêu. Ra ngoài mau!
+globe|There's a {globe} on the teacher's desk.|Trên bàn cô giáo có một quả địa cầu.
+peaceful|The village is quiet and {peaceful}.|Ngôi làng yên tĩnh và yên bình.
+photographer|The {photographer} asked us to smile.|Nhiếp ảnh gia bảo bọn mình cười lên.
+stranger|Never get in a car with a {stranger}.|Đừng bao giờ lên xe với người lạ.
+surprising|It isn't {surprising} that he failed. He never studies.|Anh ấy trượt cũng chẳng có gì đáng ngạc nhiên. Anh ấy có học bao giờ đâu.
+tap|British people drink water from the {tap}.|Người Anh uống nước từ vòi.
+acceptable|Being late is not {acceptable} at this company.|Ở công ty này, đi muộn là không chấp nhận được.
+passage|Read this {passage} and answer the questions.|Bạn đọc đoạn văn này rồi trả lời câu hỏi.
+table tennis|You play {table tennis} with a very light ball.|Bóng bàn chơi bằng quả bóng rất nhẹ.
+tune|He forgot the words but remembered the {tune}.|Anh ấy quên lời nhưng nhớ giai điệu.
+exam|Lan has a math {exam} tomorrow, so she's studying.|Ngày mai Lan có kỳ thi toán nên bạn ấy đang học bài.
+instrument|The guitar is a popular {instrument}.|Ghi-ta là nhạc cụ được nhiều người thích.
+lover|He writes a letter to his {lover} every day.|Ngày nào anh ấy cũng viết thư cho người yêu.
+menu|Can we see the {menu}, please?|Cho bọn mình xem thực đơn nhé.
+panic|People ran from the fire in {panic}.|Mọi người hoảng loạn chạy khỏi đám cháy.
+pursue|She left home to {pursue} her dream.|Cô ấy rời nhà để theo đuổi ước mơ.
+enormous|An elephant is an {enormous} animal.|Voi là loài vật khổng lồ.
+garage|There's room for two cars in our {garage}.|Chỗ để ô tô nhà mình chứa được hai xe.
+screw|This chair needs a new {screw}.|Cái ghế này cần một cái đinh vít mới.
+artificial|These flowers aren't real. They're {artificial}.|Hoa này không phải hoa thật. Chúng là hoa nhân tạo.
+classical music|Mozart wrote beautiful {classical music}.|Mozart viết nhạc cổ điển rất hay.
+gather|The family {gathers} at Grandma's house every Sunday.|Chủ nhật nào cả nhà cũng tụ họp ở nhà bà.
+chef|The {chef} at this restaurant is from Italy.|Bếp trưởng nhà hàng này là người Ý.
+complain|They {complain} about the food every day.|Ngày nào họ cũng phàn nàn về đồ ăn.
+differently|My sister and I think {differently}.|Chị mình và mình nghĩ khác nhau.
+essay|Write a 500-word {essay} about your city.|Bạn viết một bài luận 500 từ về thành phố của mình.
+maker|He is a famous guitar {maker}.|Ông ấy là người làm đàn ghi-ta nổi tiếng.
+photograph|This old {photograph} shows my grandparents' wedding.|Bức ảnh cũ này chụp đám cưới ông bà mình.
+cruise|They went on a ten-day {cruise} around the islands.|Họ đi du thuyền mười ngày quanh các đảo.
+imagination|Children have a wonderful {imagination}.|Trẻ con có trí tưởng tượng tuyệt vời.
+pleasant|The weather is {pleasant}, not too hot or cold.|Thời tiết dễ chịu, không quá nóng cũng không quá lạnh.
+portrait|This painting is a {portrait} of the queen.|Bức tranh này là chân dung nữ hoàng.
+correctly|You answered all the questions {correctly}.|Bạn trả lời chính xác tất cả câu hỏi.
+duck|A {duck} is swimming on the lake.|Một con vịt đang bơi trên hồ.
+fence|There's a white {fence} around the garden.|Quanh vườn có hàng rào trắng.
+gradually|The sky {gradually} became dark.|Bầu trời dần dần tối lại.
+sink|The dirty dishes are in the {sink}.|Bát đĩa bẩn đang ở trong bồn rửa.
 `;
