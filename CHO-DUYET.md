@@ -131,9 +131,9 @@ Chưa sửa, cần bạn quyết:
 - Nhạc nền bản C, tắt sẵn, bật trong Cài đặt. Chỉ có ở trang chính, truyện và Cài đặt, tự im khi app đọc hay nghe.
 - Ảnh truyện và nhạc chỉ tải khi dùng tới, tải rồi thì giữ trên máy. Chưa mở truyện lần nào mà mất mạng thì truyện chỉ có chữ.
 
-## Đọc theo (bản 48, chờ duyệt)
+## Đọc theo (bản 48, đã duyệt)
 - Màn `#/doctheo`: Từ hôm nay, 20 chủ đề, 6 bậc, mỗi lượt 5 câu, lần sau đọc tiếp 5 câu kế. Mã ở `js/doc-theo.js`, nhịp chữ ở `js/nhip.js`.
 - "Từ hôm nay" suy ra từ lịch ôn sẵn có, không lưu thêm gì vào tiến độ. Lựa chọn, tốc độ giọng và lượt kế tiếp nằm trong `settings.follow`.
 - Đọc theo không đổi lịch ôn, không tính là đã học từ. Có test.
-- Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì ghi tên vào `DRAWN` trong `js/hinh-tu.js`, test in sẵn dòng cần chép. Chưa có hình thì bảng chỉ có chữ.
+- Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì ghi tên vào `DRAWN` trong `js/hinh-tu.js`, test in sẵn dòng cần chép. Chưa có hình thì bảng chỉ có chữ. Đã có đủ 15 hình Ăn uống.
 - Từ "glass" (A1): nghĩa đứng đầu là cái ly, câu ví dụ mới. Vì đổi file trong `data/` nên từ điển (3,5 MB) phải tải lại một lần.

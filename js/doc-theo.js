@@ -119,7 +119,7 @@ function play(name, words, onDone) {
   const mean = () => vi.classList.toggle('an', !opt().vi);
   const root = h('div.doc-phat', {}, h('div.doc-nen'), h('header.doc-dau', {}, h('a.back', { href: HOME, 'aria-label': 'Quay lại', html: ICON.back }), title(`Đọc theo: ${name}`, '.sr'), h('div.doc-vach', { 'aria-hidden': 'true' }, bars)), hang,
     h('section.doc-the', {}, tag, line, vi, more, mute, h('div.doc-nut', {},
-      button('Câu trước', () => { const go_ = on || ended; stop(); if (!ended) k = Math.max(0, k - 1); ended = false; if (go_) start(); else { draw(); light(-1); say(`Câu ${k + 1}`); } }), toggle('Đọc chậm', 'slow'), big, toggle('Hiện nghĩa', 'vi', mean), toggle('Chờ mình đọc', 'wait'))));
+      button('Câu trước', () => { const go_ = on || ended; stop(); if (!ended) k = Math.max(0, k - 1); ended = false; if (go_) start(); else { draw(); light(-1); say(`Câu ${k + 1}`); } }), toggle('Đọc chậm', 'slow'), big, toggle('Hiện nghĩa', 'vi', mean), toggle('Chờ\u00a0mình đọc', 'wait'))));
   show(root); mean(); face('meo-xuong'); new Image().src = 'hinh/meo-nham.webp';
   // Tắt màn hình, sang tab khác hay rời màn thì dừng hẳn, quay lại phải tự bấm phát.
   const hide = () => { if (!here()) return document.removeEventListener('visibilitychange', hide); if (document.hidden && on) { stop(); say('Đang dừng'); } };

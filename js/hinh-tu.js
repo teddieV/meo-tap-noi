@@ -5,7 +5,7 @@ import { twin } from './trung.js';
 import { TOPICS, TOPIC_WORDS } from './vocab.js';
 
 /** Những từ đã có hình trong từng chủ đề, ví dụ { 'an-uong': 'order bill eat-out' }. */
-export const DRAWN = {};
+export const DRAWN = { 'an-uong': 'order ingredient spicy leftovers vegetarian boil fry taste bill tip fresh full allergic-to eat-out snack' };
 export const slug = word => word.toLowerCase().replace(/[^a-z]+/g, '-');
 const path = (topic, word) => `hinh/tu/${topic}/${slug(word)}.webp`, has = (topic, word) => Boolean(DRAWN[topic]?.split(' ').includes(slug(word)));
 const own = id => { const topic = /^cd-(.+)-\d+$/.exec(id ?? '')?.[1], w = TOPIC_WORDS[id]; return w && has(topic, w.word) ? path(topic, w.word) : null; };
