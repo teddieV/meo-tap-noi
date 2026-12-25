@@ -2290,4 +2290,105 @@ lay|{Lay} the baby on the bed very carefully.|Bạn đặt em bé xuống giư�
 properly|You must wash your hands {properly}, with soap, for twenty seconds.|Bạn phải rửa tay đúng cách, có xà phòng, trong hai mươi giây.|well, correctly
 pure|This ring is {pure} gold, with nothing else in it.|Chiếc nhẫn này là vàng nguyên chất, không lẫn gì khác.
 secure|Keep your money in a {secure} place, like a bank.|Hãy cất tiền ở nơi an toàn, chẳng hạn ngân hàng.|safe
+# B1 4
+vice president|The company's {vice president} takes over when the boss is ill.|Khi sếp ốm, phó chủ tịch công ty lên thay.
+determine|The doctors did tests to {determine} why she was ill.|Bác sĩ làm xét nghiệm để xác định vì sao cô ấy bị ốm.|find out, discover
+experienced|She is an {experienced} nurse with twenty years in the job.|Cô ấy là y tá giàu kinh nghiệm, làm nghề đã hai mươi năm.
+incredible|That's an {incredible} story! Did it really happen?|Chuyện khó tin thật! Có thật không vậy?|amazing, unbelievable
+obvious|It's {obvious} that he loves her. Everyone can see it.|Rõ ràng là anh ấy yêu cô ấy. Ai cũng thấy.|clear
+surgery|He had {surgery} on his heart, but he's fine now.|Ông ấy đã phẫu thuật tim, giờ thì ổn rồi.|an operation
+vision|He wears glasses because his {vision} is poor.|Anh ấy đeo kính vì mắt kém.|eyesight, sight
+whenever|Come and see me {whenever} you have time.|Bất cứ khi nào rảnh thì bạn ghé chơi nhé.|when
+champion|She won every game and became the world {champion}.|Cô ấy thắng mọi trận và trở thành nhà vô địch thế giới.
+crisis|The country has no food or water. It's a real {crisis}.|Đất nước không có lương thực, nước uống. Đó thực sự là khủng hoảng.
+giant|A {giant} wave, ten meters high, hit the ship.|Một con sóng khổng lồ cao mười mét đánh vào con tàu.|huge, enormous, massive
+jail|The thief spent three years in {jail}.|Tên trộm ngồi tù ba năm.|prison
+literature|She studies English {literature}, so she reads a lot of novels.|Cô ấy học văn học Anh nên đọc rất nhiều tiểu thuyết.
+mayor|The {mayor} of our city opened the new library.|Thị trưởng thành phố mình đã khánh thành thư viện mới.
+minor|It's only a {minor} problem. We can fix it in five minutes.|Chỉ là vấn đề nhỏ thôi. Năm phút là sửa xong.|small
+selection|This shop has a good {selection} of shoes in all sizes.|Tiệm này có nhiều giày để chọn, đủ mọi cỡ.|choice, range, variety
+signal|There's no phone {signal} here. I can't call anyone.|Ở đây không có sóng điện thoại. Mình không gọi được cho ai.
+stream|We drank clean water from a small mountain {stream}.|Bọn mình uống nước sạch từ một con suối nhỏ trên núi.|river
+struggle|Many poor families {struggle} to pay their bills.|Nhiều gia đình nghèo chật vật trả các hóa đơn.
+tiny|Look at the baby's {tiny} hands! They're so small.|Nhìn đôi tay bé xíu của em bé kìa! Nhỏ ghê.|little, small
+typically|A school day {typically} starts at seven in Vietnam.|Ở Việt Nam, giờ học thường bắt đầu lúc bảy giờ.|usually, normally, generally
+alcohol|She doesn't drink {alcohol}, not even beer.|Cô ấy không uống đồ có cồn, kể cả bia.
+capable|He is {capable} of running 40 kilometers without stopping.|Anh ấy có khả năng chạy 40 cây số không nghỉ.
+combination|Green is a {combination} of blue and yellow.|Màu xanh lá là sự kết hợp giữa xanh dương và vàng.|mix, mixture
+conservative|Her parents are {conservative} and don't like new ideas.|Bố mẹ cô ấy bảo thủ, không thích ý tưởng mới.|traditional
+desire|He has a strong {desire} to travel the world.|Anh ấy khao khát được đi khắp thế giới.|wish
+drunk|He had ten beers and got very {drunk}.|Anh ấy uống mười cốc bia rồi say mèm.
+essential|Water is {essential} for life. We can't live without it.|Nước là thứ thiết yếu cho sự sống. Không có nó thì không sống được.|necessary, important
+largely|The people in this area are {largely} farmers.|Người dân vùng này phần lớn là nông dân.|mostly, mainly
+medium|Would you like a small, {medium} or large coffee?|Bạn muốn cà phê cỡ nhỏ, vừa hay lớn?
+recommend|Can you {recommend} a good restaurant near here?|Bạn giới thiệu giúp mình một nhà hàng ngon gần đây được không?|suggest
+unable|She was sick and {unable} to come to work.|Cô ấy bị ốm nên không thể đi làm.
+wing|The bird can't fly because it has a broken {wing}.|Con chim không bay được vì gãy cánh.
+bomb|The {bomb} destroyed three houses, but nobody died.|Quả bom phá hủy ba ngôi nhà, nhưng không ai chết.
+cycle|The {cycle} of day and night never stops.|Chu kỳ ngày và đêm không bao giờ dừng.
+extreme|In the {extreme} cold, water becomes ice in seconds.|Trong cái lạnh cực độ, nước đóng băng chỉ sau vài giây.
+facility|The town has a new sports {facility} with two pools.|Thị trấn có khu thể thao mới với hai bể bơi.|center
+goods|The truck carries {goods} from the factory to the shops.|Xe tải chở hàng hóa từ nhà máy đến các cửa hàng.|products
+maximum|The {maximum} number of people in this elevator is ten.|Số người tối đa trong thang máy này là mười.
+republic|France is a {republic}. It has no king or queen.|Pháp là nước cộng hòa. Họ không có vua hay nữ hoàng.
+reserve|We'd like to {reserve} a table for two at seven.|Bọn mình muốn đặt trước một bàn hai người lúc bảy giờ.|book
+scared|The little boy is {scared} of the dark.|Cậu bé sợ bóng tối.|afraid
+switch|Where's the light {switch}? It's too dark in here.|Công tắc đèn ở đâu? Trong này tối quá.
+threat|Dirty water is a real {threat} to sea animals.|Nước bẩn là mối đe dọa thực sự với động vật biển.|danger
+affect|The weather can {affect} how you feel.|Thời tiết có thể ảnh hưởng đến tâm trạng của bạn.|influence, change
+aside|He stepped {aside} to let the old lady pass.|Anh ấy bước sang một bên cho bà cụ đi qua.
+assistance|If you need {assistance}, please ask the hotel staff.|Nếu cần hỗ trợ, quý khách hãy hỏi nhân viên khách sạn.|help
+bond|There is a strong {bond} between a mother and her child.|Giữa mẹ và con có sự gắn kết sâu sắc.|connection, relationship
+delivery|Order today and get free {delivery} to your home.|Đặt hôm nay, bạn được giao hàng tận nhà miễn phí.|shipping
+deserve|You worked so hard. You {deserve} a holiday.|Bạn đã làm việc vất vả rồi. Bạn xứng đáng được đi nghỉ.
+instance|Some animals, for {instance} bears, sleep all winter.|Có những con vật, chẳng hạn gấu, ngủ suốt mùa đông.|example
+mile|A {mile} is longer than a kilometer.|Một dặm dài hơn một cây số.
+prize|She won first {prize} in the singing contest.|Cô ấy đoạt giải nhất cuộc thi hát.|place
+reasonable|The food is good and the prices are {reasonable}.|Đồ ăn ngon mà giá cả hợp lý.|fair
+register|You need to {register} for the course before Friday.|Bạn phải đăng ký khóa học trước thứ Sáu.|sign up
+travel agent|The {travel agent} booked our flights and hotel.|Nhân viên đại lý du lịch đã đặt vé máy bay và khách sạn cho bọn mình.
+typical|On a {typical} day, she gets up at six.|Ngày thường, cô ấy dậy lúc sáu giờ.|normal, usual
+universe|There are more stars in the {universe} than we can count.|Số ngôi sao trong vũ trụ nhiều đến mức không đếm xuể.
+warning|The storm came without {warning}, and no one was ready.|Cơn bão ập đến không hề báo trước, chẳng ai kịp chuẩn bị.
+definition|Look up the {definition} of this word in the dictionary.|Bạn tra định nghĩa của từ này trong từ điển đi.|meaning
+heaven|Many people believe that good people go to {heaven}.|Nhiều người tin rằng người tốt sẽ lên thiên đường.
+possibility|There's a {possibility} of rain, so take an umbrella.|Có khả năng mưa đấy, bạn mang ô đi.|chance
+recovery|He made a quick {recovery} and left the hospital on Monday.|Anh ấy hồi phục nhanh và ra viện hôm thứ Hai.
+academy|She studies dance at a famous {academy} in Paris.|Cô ấy học múa ở một học viện nổi tiếng tại Paris.|school
+assume|The lights are off, so I {assume} nobody is home.|Đèn tắt hết nên mình cho là không có ai ở nhà.|think, guess, suppose
+bunch|He gave her a {bunch} of red roses.|Anh ấy tặng cô ấy một bó hoa hồng đỏ.|bouquet
+category|The website puts books into {categories}, like history or art.|Trang web xếp sách theo từng loại, như lịch sử hay nghệ thuật.
+competitive|Fashion is a very {competitive} business, with thousands of companies.|Thời trang là ngành cạnh tranh gay gắt, có hàng nghìn công ty.
+mess|Your room is a {mess}! Pick up your clothes.|Phòng con bừa bộn quá! Nhặt quần áo lên đi.
+normally|She {normally} gets home at six, but today she's late.|Bình thường cô ấy về nhà lúc sáu giờ, nhưng hôm nay về muộn.|usually, generally, typically
+opposition|There was strong {opposition} to the new airport.|Có nhiều người phản đối việc xây sân bay mới.
+permanent|It's not just for the summer. She has a {permanent} job.|Không phải chỉ làm mùa hè đâu. Cô ấy có việc làm lâu dài.
+personally|{Personally}, I think blue looks better, but you choose.|Riêng mình thấy màu xanh đẹp hơn, nhưng bạn chọn đi.
+representative|Each class sends one {representative} to the meeting.|Mỗi lớp cử một người đại diện đi họp.
+storage|The house is small, so we need more {storage} space.|Nhà nhỏ nên bọn mình cần thêm chỗ chứa đồ.
+tank|We keep three fish in a glass {tank}.|~Nhà mình nuôi ba con cá trong bể kính.
+tend|Old people {tend} to wake up early.|Người già có xu hướng dậy sớm.
+transportation|Buses are the cheapest form of public {transportation} here.|Ở đây xe buýt là phương tiện công cộng rẻ nhất.|transport
+constitution|The {constitution} gives every person the right to vote.|Hiến pháp cho mọi người dân quyền bầu cử.
+consumer|The {consumer} wants good products at low prices.|Người tiêu dùng muốn hàng tốt mà giá thấp.|customer, buyer
+depression|She was sad for months, and the doctor said it was {depression}.|Cô ấy buồn suốt nhiều tháng, bác sĩ nói đó là trầm cảm.
+employment|He is looking for {employment}, but there are few jobs.|Anh ấy đang tìm việc làm, nhưng có ít việc quá.|work
+exclusive|This beach is {exclusive} to hotel guests. Others can't use it.|Bãi biển này dành riêng cho khách của khách sạn. Người khác không được vào.
+frequently|The bus runs {frequently}, about every five minutes.|Xe buýt chạy thường xuyên, khoảng năm phút một chuyến.|often, regularly
+hopefully|{Hopefully}, the rain will stop before the picnic.|Hy vọng là mưa sẽ tạnh trước buổi dã ngoại.
+object|What's that strange {object} in the sky? Is it a plane?|Vật thể lạ trên trời kia là gì? Máy bay à?|thing
+pattern|There's a {pattern} here. He is sick every Monday.|Chuyện này lặp lại theo một khuôn mẫu. Cứ thứ Hai là anh ấy ốm.
+pregnant|She's {pregnant}. The baby will come in May.|Cô ấy đang mang thai. Tháng Năm em bé ra đời.
+promote|The band is on TV to {promote} their new album.|Ban nhạc lên tivi để quảng bá album mới.|advertise
+severe|He has a {severe} headache and can't open his eyes.|Anh ấy đau đầu dữ dội, không mở mắt nổi.|terrible, bad
+suppose|He's not at work, so I {suppose} he's sick.|Anh ấy không đi làm, mình đoán là bị ốm.|guess, think, assume
+tournament|Sixteen teams are playing in the football {tournament}.|Mười sáu đội tham gia giải bóng đá.|competition
+attend|All parents should {attend} the school meeting tonight.|Tất cả phụ huynh nên dự buổi họp ở trường tối nay.|go to, come to
+crash|Two people were hurt in a car {crash} last night.|Tối qua có hai người bị thương trong một vụ đâm xe.|accident
+depth|The {depth} of the pool is two meters, so don't jump in.|Hồ bơi sâu hai mét nên bạn đừng nhảy xuống.
+electronic|Please turn off everything {electronic}, like phones and computers.|Hãy tắt mọi đồ điện tử như điện thoại, máy tính.
+existence|Do you believe in the {existence} of ghosts?|Bạn có tin là ma tồn tại không?
+maintenance|The pool is closed for {maintenance} today. It will open tomorrow.|Hôm nay hồ bơi đóng để bảo trì. Mai sẽ mở lại.|repairs
+nearby|She buys bread at a {nearby} shop, just two minutes away.|Cô ấy mua bánh mì ở tiệm gần đó, cách có hai phút.|local
+origin|Nobody knows the {origin} of this old word.|Không ai biết nguồn gốc của từ cổ này.|source
 `;
