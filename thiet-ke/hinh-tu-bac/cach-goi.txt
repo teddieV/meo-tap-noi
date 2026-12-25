@@ -98,3 +98,4 @@ grilled = grilled fish
 worn = worn out, worn-out
 elderly = old
 outer = outer leaves
+slim = thin
