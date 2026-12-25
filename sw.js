@@ -1,9 +1,9 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-51';
+const CACHE = 'meo-tap-noi-52';
 // Từ điển, bộ soát lỗi, nhạc nền, ảnh truyện: nặng nên chỉ tải khi dùng, giữ lại qua các bản. Đổi file trong data/, lib/, nhac/ hay hinh/truyen/ thì tăng số.
 const LIB = 'thu-vien-11';
 // Hình từng từ để kho riêng: vẽ lại một hình cũ thì tăng số này, từ điển không phải tải lại.
-const PICS = 'thu-vien-hinh-1';
+const PICS = 'thu-vien-hinh-2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/am.js', 'js/app.js', 'js/art.js', 'js/bac.js', 'js/cau-vi-du.js', 'js/cong-thuc.js', 'js/course.js', 'js/dict.js', 'js/doc-theo.js', 'js/dong-nghia.js', 'js/grammar-screens.js', 'js/grammar.js', 'js/harper-worker.js', 'js/hinh-tu.js', 'js/home.js', 'js/ipa.js', 'js/lessons.js', 'js/lang.js', 'js/look.js', 'js/trung.js', 'js/viet-anh.js', 'js/meo.js', 'js/ngu-phap-a.js', 'js/ngu-phap-b.js', 'js/ngu-phap-c.js', 'js/ngu-phap.js', 'js/nen-tang.js', 'js/nhac.js', 'js/nhip.js', 'js/on-tap.js', 'js/reference.js', 'js/speech.js', 'js/srs.js', 'js/store.js', 'js/story-art.js', 'js/story.js', 'js/study.js', 'js/talk.js', 'js/text.js', 'js/tieng.js', 'js/ui.js', 'js/vocab-more.js', 'js/vocab.js', 'js/words.js',
   'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/manrope-vietnamese-wght-normal.woff2',

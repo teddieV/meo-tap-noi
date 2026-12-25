@@ -22,3 +22,11 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | 2 | 56 | bag, ice, camp, restaurant, spring, summer, magazine | đúng; camp đoán là campsite, cùng nghĩa nên giữ |
 | 3 | 51 | dollar, palace, temple, meat, bath | đúng; bath đoán là bathtub, cùng nghĩa nên giữ |
 | 4 | 68 | dish, ribbon, tube, shoe | tube bỏ (luôn đoán ra toothpaste), còn lại đúng |
+| 5 | 59 | digital camera, string, kit, market, car park | đúng; car park đoán là parking lot (Anh-Mỹ, cùng nghĩa) nên giữ |
+| 6 | 57 | pepper, oak, slice, bug, toast, treasure, sauce, wool, blanket | 9 từ sai, quá ngưỡng 8 nên dừng hỏi; sửa ở đợt sửa |
+| 7 | 59 | spaceship, envelope | sửa 1 lần, đúng |
+| sửa | 28 | slice | sửa thêm 1 lần, đúng. Gồm 13 từ người dùng nêu và 15 hình A1 lệch câu ví dụ: button, brush, bag, ice, coat, hair; đổi màu cho khớp câu: apple, butterfly, jacket, leaf, skirt, shirt, pants, grape, cloth |
+| B1 | 46 | document, pipe, spider | document, spider sửa 1 lần, pipe sửa 2 lần, đúng. gym đoán đúng nhưng hình rối nên vẽ lại |
+| B2 | 57 | rocket, spray, blade, cathedral, nut, stick | sửa 1 lần, đúng. trunk, mill đoán đúng nhưng hình xấu nên vẽ lại |
+| C | 13 | pedestal | sửa 1 lần, đúng. Hết nhóm VẬT |
+| thử mèo diễn + so sánh | 24 | full, long, eat, inside, big (hỏi kiểu chỉ danh từ) | câu hỏi trong doan.py ghi "any noun" nên ép động từ, tính từ thành danh từ. Đổi thành mọi từ loại thì còn full, long, chef sai. long, chef sửa 1 lần, full sửa 2 lần, đúng |

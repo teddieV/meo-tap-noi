@@ -7,11 +7,18 @@ import { TOPICS, TOPIC_WORDS } from './vocab.js';
 /* máy điền: npm run hinh */
 /** Những từ đã có hình trong từng chủ đề và từng bậc. */
 export const DRAWN = {
-  'a1': "airport apple apron arm autumn bag ball banana bank bat bath bathroom beach bean bed bedroom bee beef bell bike bird block boat bone book bookstore bottle bowl box brain bread bridge brush bucket building burger bus butter butterfly button cafe cake camera camp candy cap car cat chair cheese chicken chocolate church cinema circle city classroom clock cloth cloud coat coffee computer cookie corn couch cow credit-card cup desk dictionary dining-room dish dog doll dollar door dress drum ear egg eye factory farm field fire fish flag flower frog fruit garbage garden ghost gift glass glasses gold grape grass guitar hair hand hat heart hill hole horse hospital hotel house ice ice-cream island jacket jeans jet jewelry juice key kitchen kite knife leaf leg letter library lily lion living-room magazine map meat medicine milk money monkey moon mountain mouse mouth movie music newspaper nose note notebook office orange palace pants paper park pen pencil phone photo piano picture pig pizza plane pocket pool poster potato rabbit radio rain rat restaurant ribbon rice river rose ruler salad sandwich school sea sheep shelf ship shirt shoe shop shower skirt smoke snake snow soup spring stage star station stone street subway sugar summer sun supermarket t-shirt table taxi tea telephone temple theater ticket tiger toilet tomato tooth towel tower toy train tree truck turkey tv umbrella vase vegetable wall water wheel wind window winter yogurt zoo",
-  'a2': "armchair bill blackboard blood bus-stop car-park chain crown digital-camera earth elephant email fast-food forest frame lake make-up market mug museum oil path planet plant plate police-station post-office ring road salt screen square stadium storm suit sunflower track traffic-light valley village wave",
+  'a1': "airport angry apple apron arm autumn bag ball banana bank bat bath bathroom beach bean bear bed bedroom bee beef behind bell bike bird block boat bone book bookstore bottle bowl box brain bread bridge broken brush bucket building burger bus butter butterfly button cafe cake camera camp candy cap car card cat chair cheese chicken chocolate church cinema circle city classroom clock cloth cloud coat coffee computer cookie corn couch cow credit-card cup desk dictionary dining-room dirty dish doctor dog doll dollar door dress drum ear eat egg eye factory farm field fire fish fishing flag flower frog fruit full garbage garden ghost gift glass glasses gold grape grass guitar hair hand hat heart heavy hill hole horse hospital hotel house ice ice-cream island jacket jeans jet jewelry juice key king kitchen kite knife leaf leg letter library light lily lion living-room long magazine map meat medicine milk money monkey moon mountain mouse mouth movie music newspaper nose note notebook office orange palace pants paper park pen pencil phone photo piano picture pig pizza plane pocket pool poster potato rabbit radio rain rat read restaurant ribbon rice river rose ruler sad salad sandwich school sea sheep shelf ship shirt shoe shop shower skirt smoke snake snow soup spring stage star station stone street subway sugar summer sun supermarket swimming t-shirt table taxi tea telephone temple theater ticket tiger toilet tomato tooth towel tower toy train tree truck turkey tv umbrella under vase vegetable wall water wheel wind window winter yogurt zoo",
+  'a2': "alarm alarm-clock armchair astronaut balcony balloon basket battery belt bench bill blackboard blanket blood bookshelf bug bulb bus-stop bush calendar car-park carrot castle cereal chain chart chef chili coin cola comb comic crown cupboard curry dam desert diamond diary digital-camera dinosaur drawer drill drivers-license drugstore duck earring earth earthquake elephant elevator email empty envelope escalator euro fast-food feather fence flood flour fog folder forest fork frame fridge garage garlic gate globe glove ham handbag headphone highway honey id-card jam jelly kit lake lamp lemon lemonade make-up market medal melon menu mineral-water mirror mosque mug museum mushroom napkin oak oil olive-oil omelet onion oven pan pasta path pea pear pepper perfume petrol-station pill planet plant plate playground police-station portrait post-office printer racket raincoat receipt ring road roof root rope roundabout salt sauce sausage scarf scissors screen screw seafood seed shampoo shell sink slice soap sock soft-drink spaceship spoon square stadium stair stamp statue steak storm stove string suit suitcase sunflower sunglasses sweater swimsuit tablespoon tap tape thunderstorm tie toast toe toothbrush track traffic-light tram trap treasure valley village violin wallet washing-machine wave wheelchair wool",
   'an-uong': "allergic-to bill boil eat-out fresh fry full ingredient leftovers order snack spicy taste tip vegetarian",
+  'b1': "angle brick bull cell coal cotton crossing document engine finger fire-station foot grave gym lab log monitor monster muscle package percent pipe platform port pot pound prison pump question-mark remote-control sand satellite server signature sleep spider stream summit switch tank tissue tongue universe van virus wing wire",
+  'b2': "anchor arch badge barn blade bolt bud cathedral certificate cherry chip cottage crack dawn deer dna eagle fox goat hard-drive helicopter hood hook hug laptop laundry mask mill mine nut olive outlet patch pearl pin pine pitch radar rainbow rocket seal shed shield soil spray stick tag tail thread trailer trophy trunk tunnel vaccine virtual-reality wheat wolf x-ray",
+  'c1': "bouquet canoe cavity cloak fossil goose orchard peacock peninsula pigeon snail",
+  'c2': "pedestal whirlwind",
   'cam-xuc': "annoyed bored cheer-up confident confused disappointed embarrassed excited grateful jealous lonely nervous relieved stressed-out upset",
+  'cong-viec': "apply-for busy-with day-off deadline document hire meeting promote resign schedule suggest take-notes work-overtime",
   'di-lai': "crowded delay direction fare gas-station get-lost get-off give-me-a-ride luggage miss-the-bus on-foot one-way passenger shortcut traffic-jam",
+  'mua-sam': "bargain brand budget cash discount exchange fit fitting-room look-for on-sale receipt refund sold-out try-on waste",
+  'nha-o': "appliance balcony blanket decorate deposit do-the-laundry furnished get-rid-of household-chores landlord leak mortgage move-out neighborhood renovate rent spacious tenant tidy-up utility-bills",
   'suc-khoe': "appointment catch-a-cold cough fever get-enough-sleep habit headache healthy hurt injury lose-weight medicine pain recover work-out",
 };
 /** Hình dùng chung: file → các từ theo bậc khác cũng dùng hình đó. */
@@ -47,14 +54,35 @@ export const SHARED = {
   'a1/sun': "sunlight,sunny,sunshine",
   'a1/taxi': "cab",
   'a1/tv': "television",
+  'a1/under': "below,underneath",
   'a1/wind': "windy",
   'a2/blackboard': "board",
+  'a2/bookshelf': "bookcase",
+  'a2/bug': "insect",
+  'a2/cupboard': "cabinet",
+  'a2/diary': "journal",
   'a2/fast-food': "junk food",
+  'a2/fog': "foggy",
+  'a2/fridge': "refrigerator",
+  'a2/highway': "motorway",
+  'a2/id-card': "id,identity card",
+  'a2/pasta': "spaghetti",
   'a2/path': "trail",
+  'a2/soft-drink': "soda",
+  'a2/stove': "cooker",
   'a2/track': "rail,railroad,railway",
+  'b1/engine': "motor",
+  'b1/grave': "cemetery",
+  'b1/lab': "laboratory",
+  'b1/prison': "jail",
+  'b1/stream': "creek",
+  'b1/tank': "aquarium",
+  'b1/wire': "cable",
+  'b2/dna': "gene",
+  'b2/hug': "embrace",
 };
 /* hết phần máy điền */
-export const slug = word => word.toLowerCase().replace(/[^a-z]+/g, '-');
+export const slug = word => word.toLowerCase().replace(/['’]/g, '').replace(/[^a-z]+/g, '-');
 const path = (topic, word) => `hinh/tu/${topic}/${slug(word)}.webp`, has = (topic, word) => Boolean(DRAWN[topic]?.split(' ').includes(slug(word)));
 let borrowed;
 /** Từ cùng nghĩa dùng chung một hình, ví dụ bicycle dùng hình bike. */
