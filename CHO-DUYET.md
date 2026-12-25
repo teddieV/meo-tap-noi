@@ -113,3 +113,14 @@ Chưa sửa, cần bạn quyết:
 - 856 câu A1 và 1.057 câu A2. Bảng đủ câu nằm trong `thiet-ke/`.
 - Từ mượn có bản dịch gần giống tiếng Anh (inch, cola, guitar…): dịch tự nhiên, lúc gõ thì giấu bản dịch, trả lời xong mới hiện. Trong file, bản dịch đó bắt đầu bằng dấu ~.
 - Từ cùng nghĩa (fridge/refrigerator, no one/nobody…): ghi ở cột thứ tư, ngay cạnh câu, chỉ nhận từ đặt vào đúng câu đó vẫn đúng. Gõ trúng thì app nhắc chữ đầu và cho gõ lại, không tính sai.
+
+## Rà nghĩa và phiên âm C1, C2 (đã duyệt, bản 46)
+- Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/C1.md` và `C2.md`: obscure, stray, elastic, plaster (C1); scroll, counsel, splinter (C2). Đã duyệt cả 7 từ.
+
+## Câu ví dụ B1 tới C2 và bản thử (đã duyệt, bản 46)
+- 760 câu B1, 679 câu B2, 321 câu C1, 225 câu C2. Bảng ở `thiet-ke/cau-vi-du-*.md`, câu chưa chắc nằm đầu bảng.
+- Dung lượng: tải lần đầu thêm 112 KB (1.814 lên 1.926 KB), mở lần đầu và mở lại không chậm hơn. Vì vậy không tách câu theo bậc.
+- estate: đã duyệt đổi nghĩa thành "khu đất rộng; tài sản, di sản". Nghĩa bất động sản thuộc về thẻ real estate.
+- Bản thử, chưa gắn vào app: cảnh giấy của Mai ở `thiet-ke/ban-thu/truyen`, ba bản nhạc ở `thiet-ke/ban-thu/nhac`. Mã tạo ra chúng nằm trong `thiet-ke/nguon`.
+- Bản main ngay trước lần merge này (bản 44): commit `c13a87f51a9c96e7bad17966a8fe7f10a9d9c378`. Muốn quay lại thì hoàn tác (revert) commit merge.
+- Dòng "Sách khác ghi là iː" ở bảng IPA: giữ.

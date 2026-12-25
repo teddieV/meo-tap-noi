@@ -86,3 +86,8 @@ when|r
 wish|v
 work|v
 worry|v
+obscure|a
+stray|a
+elastic|a
+scroll|v
+splinter|n

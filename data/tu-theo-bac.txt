@@ -3002,7 +3002,7 @@ B2	investment	ɪnˈvestmənt	n	sự đầu tư
 B2	previously	ˈpriviəsli	r	trước đây
 B2	sister-in-law	ˈsɪstər ɪn lɔ	n	chị dâu, em dâu; chị chồng, chị vợ
 B2	budget	ˈbʌdʒɪt	a	ngân sách; giá rẻ
-B2	estate	ɪˈsteɪt	n	bất động sản; tài sản	real estate: bất động sản
+B2	estate	ɪˈsteɪt	n	khu đất rộng; tài sản, di sản	real estate: bất động sản
 B2	faith	feɪθ	n	niềm tin
 B2	profile	ˈproʊfaɪl	n	hồ sơ, trang cá nhân
 B2	understanding	əndərˈstændɪŋ	a	thông cảm, biết điều
@@ -3676,34 +3676,34 @@ B2	clause	klɔz	n	điều khoản; mệnh đề
 B2	colleague	ˈkɑlig	n	đồng nghiệp
 B2	resign	rɪˈzaɪn	v	xin nghỉ việc
 B2	commute	kəmˈjut	v	đi lại giữa nhà và chỗ làm
-C1	trying	ˈtraɪɪŋ	a	khó chịu, mệt mỏi
-C1	cost-effective	kɑst ɪˈfektɪv	a	tiết kiệm mà hiệu quả
-C1	coverage	ˈkʌvərɪdʒ	n	phạm vi bao phủ; việc đưa tin
-C1	premier	preˈmɪr	a	hàng đầu
-C1	debut	ˈdeɪbju	n	lần ra mắt đầu tiên
-C1	clinical	ˈklɪnɪkəl	a	lâm sàng
-C1	grounds	graʊndz	n	lý do, căn cứ
+C1	trying	ˈtraɪɪŋ	a	khó khăn, làm người ta mệt mỏi
+C1	cost-effective	ˌkɔst ɪˈfektɪv	a	tiết kiệm mà hiệu quả
+C1	coverage	ˈkʌvərɪdʒ	n	việc đưa tin; phạm vi bảo hiểm, phủ sóng
+C1	premier	prɪˈmɪr	a	hàng đầu
+C1	debut	deɪˈbju	n	lần ra mắt đầu tiên
+C1	clinical	ˈklɪnɪkəl	a	lâm sàng, thuộc việc khám chữa bệnh
+C1	grounds	graʊndz	n	lý do, căn cứ; khuôn viên
 C1	hence	hens	r	do đó
-C1	whilst	waɪlst	c	trong khi
+C1	whilst	waɪlst	c	trong khi (Anh-Anh, trang trọng)
 C1	legacy	ˈlegəsi	n	di sản để lại
 C1	diversity	daɪˈvɜrsɪti	n	sự đa dạng
-C1	carrier	ˈkæriər	n	hãng vận chuyển; người mang (bệnh)
+C1	carrier	ˈkæriər	n	hãng hàng không, hãng vận chuyển; người mang mầm bệnh
 C1	sacrifice	ˈsækrəfaɪs	n	sự hy sinh
-C1	collaboration	kəlæbərˈeɪʃən	n	sự cộng tác
-C1	con	kɑn	v	lừa đảo
+C1	collaboration	kəˌlæbəˈreɪʃən	n	sự cộng tác
+C1	con	kɑn	v	lừa lấy tiền
 C1	mechanism	ˈmekənɪzəm	n	cơ chế
 C1	quest	kwest	n	cuộc tìm kiếm
 C1	isolated	ˈaɪsəleɪtɪd	a	bị cô lập
 C1	suspension	səˈspenʃən	n	sự đình chỉ
 C1	charter	ˈtʃɑrtər	v	thuê trọn (tàu, máy bay)
 C1	dominant	ˈdɑmənənt	a	chiếm ưu thế
-C1	amateur	ˈæmətər	n	nghiệp dư
+C1	amateur	ˈæmətər	n	người không chuyên, dân nghiệp dư
 C1	criteria	kraɪˈtɪriə	n	các tiêu chí
-C1	transit	ˈtrænzɪt	n	sự quá cảnh, vận chuyển
+C1	transit	ˈtrænzɪt	n	sự vận chuyển, đi lại; sự quá cảnh
 C1	bulk	bʌlk	n	số lượng lớn; phần lớn
-C1	scenario	sɪˈnerioʊ	n	kịch bản, tình huống
+C1	scenario	sɪˈnerioʊ	n	tình huống có thể xảy ra
 C1	sustainable	səˈsteɪnəbəl	a	bền vững
-C1	advisory	ædˈvaɪzəri	a	mang tính tư vấn
+C1	advisory	ədˈvaɪzəri	a	mang tính tư vấn
 C1	chill	tʃɪl	v	thư giãn; làm lạnh
 C1	structural	ˈstrʌktʃərəl	a	thuộc cấu trúc
 C1	compliance	kəmˈplaɪəns	n	sự tuân thủ
@@ -3712,17 +3712,17 @@ C1	marvel	ˈmɑrvəl	v	kinh ngạc	marvel at: kinh ngạc trước
 C1	vertical	ˈvɜrtɪkəl	a	thẳng đứng
 C1	conviction	kənˈvɪkʃən	n	niềm tin chắc; sự kết án
 C1	duration	dʊˈreɪʃən	n	khoảng thời gian
-C1	self-conscious	self ˈkɑnʃəs	a	ngượng, e dè về bản thân
+C1	self-conscious	ˌself ˈkɑnʃəs	a	ngượng, e dè về bản thân
 C1	trauma	ˈtrɔmə	n	chấn thương tâm lý
 C1	linear	ˈlɪniər	a	tuyến tính, theo đường thẳng
-C1	restoration	restərˈeɪʃən	n	sự khôi phục
+C1	restoration	ˌrestəˈreɪʃən	n	sự khôi phục
 C1	facial	ˈfeɪʃəl	a	thuộc khuôn mặt
 C1	jurisdiction	dʒʊrɪsˈdɪkʃən	n	quyền tài phán
 C1	contractor	ˈkɑntræktər	n	nhà thầu
 C1	ethical	ˈeθɪkəl	a	hợp đạo đức
-C1	hostile	hɑˈstaɪl	a	thù địch
+C1	hostile	ˈhɑstəl	a	thù địch
 C1	notable	ˈnoʊtəbəl	a	đáng chú ý
-C1	testament	ˈtestəmənt	n	bằng chứng cho
+C1	testament	ˈtestəmənt	n	bằng chứng cho thấy điều gì	testament to: bằng chứng cho
 C1	demo	ˈdemoʊ	n	bản dùng thử, bản mẫu
 C1	elaborate	ɪˈlæbrət~công phu	a	công phu, tỉ mỉ
 C1	hack	hæk	v	xâm nhập máy tính
@@ -3736,8 +3736,8 @@ C1	consultation	kɑnsəlˈteɪʃən	n	buổi tư vấn
 C1	ego	ˈigoʊ	n	cái tôi
 C1	fusion	ˈfjuʒən	n	sự kết hợp
 C1	inclusion	ɪnˈkluʒən	n	sự bao gồm; sự hòa nhập
-C1	premises	ˈpreməsəz	n	khuôn viên, cơ sở
-C1	harassment	hərˈæsmənt	n	sự quấy rối
+C1	premises	ˈpreməsəz	n	nhà và đất của một cửa hàng, công ty
+C1	harassment	həˈræsmənt	n	sự quấy rối
 C1	precision	priˈsɪʒən	n	độ chính xác
 C1	voluntary	ˈvɑlənteri	a	tự nguyện
 C1	crude	krud	a	thô, sơ sài
@@ -3748,11 +3748,11 @@ C1	acoustic	əˈkustɪk	a	thuộc âm thanh; mộc (đàn)
 C1	gig	gɪg	n	buổi diễn; việc làm thời vụ
 C1	prophet	ˈprɑfət	n	nhà tiên tri
 C1	sequel	ˈsikwəl	n	phần tiếp theo
-C1	inclusive	ɪnˈklusɪv	a	bao gồm mọi người, trọn gói
+C1	inclusive	ɪnˈklusɪv	a	đón nhận mọi người; trọn gói
 C1	portable	ˈpɔrtəbəl	a	xách tay, dễ mang theo
-C1	revealing	rɪˈvilɪŋ	a	hé lộ nhiều điều
+C1	revealing	rɪˈvilɪŋ	a	hé lộ nhiều điều; hở hang (quần áo)
 C1	succession	səkˈseʃən	n	sự kế tiếp
-C1	circulation	ˈsɜrkjəleɪʃən	n	sự lưu thông
+C1	circulation	ˌsɜrkjəˈleɪʃən	n	sự lưu thông
 C1	fraction	ˈfrækʃən	n	phần nhỏ; phân số
 C1	integral	ˈɪntəgrəl	a	không thể thiếu
 C1	substantially	səbˈstænʃəli	r	đáng kể
@@ -3762,7 +3762,7 @@ C1	synthetic	sɪnˈθetɪk	a	tổng hợp, nhân tạo
 C1	profound	proʊˈfaʊnd	a	sâu sắc
 C1	robust	roʊˈbʌst	a	vững chắc, mạnh mẽ
 C1	swap	swɑp	v	đổi, tráo
-C1	terrain	tərˈeɪn	n	địa hình
+C1	terrain	təˈreɪn	n	địa hình
 C1	acre	ˈeɪkər	n	mẫu Anh (khoảng 4.000 m²)
 C1	descent	dɪˈsent	n	sự đi xuống; nguồn gốc
 C1	demographic	deməˈgræfɪk	a	thuộc nhân khẩu học
@@ -3775,7 +3775,7 @@ C1	withdrawn	wɪðˈdrɔn	a	khép kín
 C1	clutch	klʌtʃ	v	nắm chặt
 C1	credibility	kredəˈbɪlɪti	n	sự đáng tin
 C1	immense	ɪˈmens	a	mênh mông, to lớn
-C1	juvenile	ˈdʒuvənaɪl	n	thanh thiếu niên
+C1	juvenile	ˈdʒuvənaɪl	n	trẻ vị thành niên
 C1	gem	dʒem	n	đá quý; thứ quý giá
 C1	prospective	prəˈspektɪv	a	tương lai, tiềm năng
 C1	psychiatric	saɪkiˈætrɪk	a	thuộc tâm thần
@@ -3783,15 +3783,15 @@ C1	fatigue	fəˈtig	n	sự mệt mỏi
 C1	irony	ˈaɪrəni	n	sự trớ trêu
 C1	manipulation	mənɪpjəˈleɪʃən	n	sự thao túng
 C1	niche	nɪtʃ	n	thị trường ngách; chỗ thích hợp
-C1	obscure	əbˈskjʊr	v	che khuất, làm khó hiểu
+C1	obscure	əbˈskjʊr	a	ít người biết đến; khó hiểu
 C1	exploitation	eksplɔɪˈteɪʃən	n	sự bóc lột, khai thác
 C1	goose	gus	n	con ngỗng
-C1	violet	ˈvaɪəlɪt	a	màu tím
-C1	discourse	ˈdɪskɔrs	n	diễn ngôn
+C1	violet	ˈvaɪəlɪt	a	màu tím hơi xanh
+C1	discourse	ˈdɪskɔrs	n	sự trao đổi, tranh luận (trong xã hội)
 C1	inherent	ɪnˈhɪrənt	a	vốn có
 C1	organizational	ɔrgənəˈzeɪʃənəl	a	thuộc tổ chức
 C1	refreshing	rɪˈfreʃɪŋ	a	sảng khoái, mới mẻ
-C1	vicious	ˈvɪʃəs	a	hung ác
+C1	vicious	ˈvɪʃəs	a	hung dữ, độc ác
 C1	citation	saɪˈteɪʃən	n	trích dẫn
 C1	geological	dʒiəˈlɑdʒɪkəl	a	thuộc địa chất
 C1	predecessor	ˈpredəsesər	n	người tiền nhiệm
@@ -3808,13 +3808,13 @@ C1	alignment	əˈlaɪnmənt	n	sự căn chỉnh, liên kết
 C1	bliss	blɪs	n	niềm hạnh phúc tột cùng
 C1	buffer	ˈbʌfər	v	làm giảm tác động
 C1	collaborative	kəˈlæbrətɪv	a	mang tính cộng tác
-C1	compromised	ˈkɑmprəmaɪzd	a	bị tổn hại
+C1	compromised	ˈkɑmprəmaɪzd	a	bị tổn hại, không còn an toàn
 C1	render	ˈrendər	v	khiến cho; thể hiện
 C1	contested	kənˈtestɪd	a	bị tranh cãi
 C1	continuity	kɑntəˈnuəti	n	sự liên tục
 C1	credible	ˈkredəbəl	a	đáng tin
 C1	maternal	məˈtɜrnəl	a	thuộc người mẹ
-C1	offspring	ˈɔfsprɪŋ	n	con cái
+C1	offspring	ˈɔfsprɪŋ	n	con, con non (của người hay vật)
 C1	prop	prɑp	v	chống, đỡ
 C1	simplicity	sɪmˈplɪsəti	n	sự đơn giản
 C1	vegetation	vedʒəˈteɪʃən	n	thảm thực vật
@@ -3822,20 +3822,20 @@ C1	bypass	ˈbaɪpæs	v	đi vòng qua, bỏ qua
 C1	norms	nɔrmz	n	chuẩn mực
 C1	phenomenal	fəˈnɑmənəl	a	phi thường
 C1	endorsement	enˈdɔrsmənt	n	sự ủng hộ, chứng thực
-C1	forensic	fɔˈrensɪk	a	thuộc pháp y
+C1	forensic	fəˈrensɪk	a	thuộc pháp y
 C1	naive	naɪˈiv	a	ngây thơ
 C1	remotely	riˈmoʊtli	r	từ xa
 C1	specification	spesɪfɪˈkeɪʃən	n	thông số kỹ thuật
 C1	scrutiny	ˈskrutəni	n	sự xem xét kỹ
-C1	stray	streɪ	v	đi lạc
+C1	stray	streɪ	a	đi lạc, hoang (chó, mèo)
 C1	classy	ˈklæsi	a	sang, có gu
-C1	insecure	ˈɪnsəkjər	a	thiếu tự tin; không an toàn
+C1	insecure	ˌɪnsɪˈkjʊr	a	thiếu tự tin; không an toàn
 C1	occupational	ɑkjəˈpeɪʃənəl	a	thuộc nghề nghiệp
-C1	persecution	pərsəkˈjuʃən	n	sự ngược đãi
+C1	persecution	ˌpɜrsəˈkjuʃən	n	sự ngược đãi
 C1	specimen	ˈspesəmən	n	mẫu vật
 C1	sponsorship	ˈspɑnsərʃɪp	n	sự tài trợ
 C1	voluntarily	vɑlənˈterəli	r	một cách tự nguyện
-C1	induction	ɪnˈdʌkʃən	n	buổi giới thiệu cho người mới
+C1	induction	ɪnˈdʌkʃən	n	buổi giới thiệu cho người mới (Anh-Anh)
 C1	marginal	ˈmɑrdʒənəl	a	nhỏ, không đáng kể
 C1	slack	slæk	v	lơ là công việc
 C1	spontaneous	spɑnˈteɪniəs	a	tự phát, ngẫu hứng
@@ -3843,20 +3843,20 @@ C1	apprentice	əˈprentɪs	n	người học việc
 C1	domination	dɑməˈneɪʃən	n	sự thống trị
 C1	genome	ˈdʒinoʊm	n	bộ gen
 C1	meaningless	ˈminɪŋləs	a	vô nghĩa
-C1	psychiatrist	səˈkaɪətrəst	n	bác sĩ tâm thần
+C1	psychiatrist	saɪˈkaɪətrɪst	n	bác sĩ tâm thần
 C1	apt	æpt	a	phù hợp; dễ	apt to: dễ, hay làm gì
 C1	exodus	ˈeksədəs	n	cuộc di cư ồ ạt
 C1	plaque	plæk	n	tấm biển kỷ niệm; mảng bám răng
 C1	preach	pritʃ	v	thuyết giảng
 C1	purity	ˈpjʊrəti	n	sự tinh khiết
-C1	realism	ˈriəlɪzm	n	chủ nghĩa hiện thực
+C1	realism	ˈriəlɪzəm	n	chủ nghĩa hiện thực
 C1	durable	ˈdʊrəbəl	a	bền
 C1	mutually	ˈmjutʃuəli	r	lẫn nhau
 C1	preacher	ˈpritʃər	n	người giảng đạo
-C1	staple	ˈsteɪpəl	n	thực phẩm chính
+C1	staple	ˈsteɪpəl	n	món ăn chính hằng ngày; ghim giấy
 C1	cite	saɪt	v	trích dẫn
 C1	commercially	kəˈmɜrʃəli	r	về mặt thương mại
-C1	fixture	ˈfɪkstʃər	n	thiết bị gắn cố định
+C1	fixture	ˈfɪkstʃər	n	thiết bị gắn cố định; trận đấu theo lịch (Anh-Anh)
 C1	muscular	ˈmʌskjələr	a	vạm vỡ
 C1	protagonist	proʊˈtægənəst	n	nhân vật chính
 C1	snail	sneɪl	n	con ốc sên
@@ -3885,25 +3885,25 @@ C1	cavity	ˈkævəti	n	lỗ sâu răng; khoang
 C1	hostility	hɑˈstɪləti	n	sự thù địch
 C1	pigeon	ˈpɪdʒɪn	n	chim bồ câu
 C1	reminiscent	reməˈnɪsənt	a	gợi nhớ	reminiscent of: gợi nhớ đến
-C1	resin	ˈrezɪn	n	nhựa cây
+C1	resin	ˈrezɪn	n	nhựa dính của cây thông; nhựa tổng hợp
 C1	tailor	ˈteɪlər	n	thợ may
 C1	adjustable	əˈdʒʌstəbəl	a	điều chỉnh được
 C1	climax	ˈklaɪmæks	n	cao trào
 C1	degradation	degrəˈdeɪʃən	n	sự suy thoái
 C1	isolate	ˈaɪsəleɪt	v	cô lập
-C1	prolific	proʊˈlɪfɪk	a	sáng tác nhiều, sai quả
+C1	prolific	proʊˈlɪfɪk	a	làm ra rất nhiều (tác phẩm, bàn thắng)
 C1	quarry	ˈkwɔri	n	mỏ đá
-C1	sap	sæp	n	nhựa cây
+C1	sap	sæp	n	nhựa lỏng chảy trong cây
 C1	sarcastic	sɑrˈkæstɪk	a	mỉa mai
 C1	ventilation	ventəˈleɪʃən	n	sự thông gió
 C1	calorie	ˈkæləri	n	đơn vị đo năng lượng của đồ ăn
 C1	conditional	kənˈdɪʃənəl	a	có điều kiện
 C1	cynical	ˈsɪnɪkəl	a	hay hoài nghi, bi quan về người khác
-C1	elastic	ɪˈlæstɪk	n	dây chun
+C1	elastic	ɪˈlæstɪk	a	co giãn, đàn hồi; dây chun
 C1	inherently	ɪnˈherəntli	r	vốn dĩ
 C1	plumbing	ˈplʌmɪŋ	n	hệ thống ống nước
 C1	eccentric	ɪkˈsentrɪk	a	lập dị
-C1	liaison	liˈeɪzɑn	n	sự liên lạc, người liên lạc
+C1	liaison	liˈeɪzɑn	n	người liên lạc; sự liên lạc
 C1	resilience	rɪˈzɪljəns	n	khả năng phục hồi
 C1	rotate	ˈroʊteɪt	v	xoay; luân phiên
 C1	cloak	kloʊk	n	áo choàng
@@ -3913,7 +3913,7 @@ C1	orchard	ˈɔrtʃərd	n	vườn cây ăn quả
 C1	victorious	vɪkˈtɔriəs	a	chiến thắng
 C1	wary	ˈweri	a	cảnh giác
 C1	aquarium	əˈkweriəm	n	thủy cung; bể cá
-C1	batter	ˈbætər	v	đánh liên tiếp
+C1	batter	ˈbætər	v	đánh, đập liên tiếp
 C1	complementary	kɑmpləˈmentri	a	bổ sung cho nhau
 C1	convict	kənˈvɪkt~kết án	v	kết án
 C1	craving	ˈkreɪvɪŋ	n	cơn thèm
@@ -3931,34 +3931,34 @@ C1	heroine	ˈheroʊən	n	nữ anh hùng, nữ chính
 C1	knowledgeable	ˈnɑlədʒəbəl	a	am hiểu
 C1	maneuver	məˈnuvər	v	điều khiển khéo léo
 C1	numb	nʌm	a	tê cóng, tê liệt
-C1	plaster	ˈplæstər	n	thạch cao; băng dán vết thương
+C1	plaster	ˈplæstər	n	vữa trát tường, thạch cao; băng cá nhân (Anh-Anh)
 C1	quirky	ˈkwɜrki	a	kỳ quặc dễ thương
 C1	reap	rip	v	gặt hái
-C1	recess	rɪˈses	n	giờ giải lao
+C1	recess	ˈrises	n	giờ giải lao
 C1	sentimental	sentəˈmentəl	a	ủy mị, tình cảm
 C1	adrenaline	əˈdrenələn	n	chất cơ thể tiết ra khi sợ hoặc hồi hộp
 C1	alleviate	əˈlivieɪt	v	làm giảm bớt
 C1	turmoil	ˈtɜrmɔɪl	n	sự hỗn loạn
 C1	benign	bɪˈnaɪn	a	lành tính; hiền lành
 C1	collaborate	kəˈlæbəreɪt	v	cộng tác
-C1	oversee	ˈoʊvərsi	v	giám sát
+C1	oversee	ˌoʊvərˈsi	v	giám sát
 C1	parasite	ˈperəsaɪt	n	ký sinh trùng
 C1	profoundly	proʊˈfaʊndli	r	một cách sâu sắc
 C1	speculative	ˈspekjələtɪv	a	mang tính suy đoán
 C1	adjoining	əˈdʒɔɪnɪŋ	a	liền kề
 C1	avid	ˈævɪd	a	say mê
 C1	bribe	braɪb	v	hối lộ
-C1	canoe	kəˈnu	n	thuyền độc mộc, chèo bằng mái
+C1	canoe	kəˈnu	n	thuyền nhỏ, dài, chèo bằng tay
 C1	chilly	ˈtʃɪli	a	lành lạnh
 C1	provoke	prəˈvoʊk	v	khiêu khích; gây ra
 C1	resilient	rɪˈzɪljənt	a	kiên cường, phục hồi nhanh
 C1	staggering	ˈstægərɪŋ	a	gây choáng váng, kinh ngạc
 C1	tedious	ˈtidiəs	a	tẻ nhạt
 C1	intellect	ˈɪntəlekt	n	trí tuệ
-C1	lapse	læps	n	sự sơ suất, đãng trí
+C1	lapse	læps	n	lúc sơ suất, đãng trí
 C1	plunge	plʌndʒ	v	lao xuống, giảm mạnh
 C1	remorse	rɪˈmɔrs	n	sự hối hận
-C1	blockbuster	ˈblɑkbəstər	n	phim bom tấn
+C1	blockbuster	ˈblɑkbʌstər	n	phim bom tấn
 C1	notwithstanding	nɑtwɪθˈstændɪŋ	p	bất chấp
 C1	speculate	ˈspekjəleɪt	v	suy đoán; đầu cơ
 C1	apprenticeship	əˈprentəsʃɪp	n	thời gian học nghề
@@ -3972,7 +3972,7 @@ C1	estimation	estəˈmeɪʃən	n	sự đánh giá, ước lượng
 C1	suffice	səˈfaɪs	v	đủ
 C1	candid	ˈkændɪd	a	thẳng thắn
 C1	depiction	dɪˈpɪkʃən	n	sự miêu tả
-C1	gadget	ˈgædʒət	n	đồ dùng công nghệ nhỏ
+C1	gadget	ˈgædʒət	n	đồ dùng nhỏ, tiện lợi
 C1	insensitive	ɪnˈsensətɪv	a	vô tâm
 C1	pinnacle	ˈpɪnəkəl	n	đỉnh cao
 C1	recognizable	rekəgˈnaɪzəbəl	a	dễ nhận ra
@@ -3987,7 +3987,7 @@ C1	creamy	ˈkrimi	a	béo mịn
 C1	fiddle	ˈfɪdəl	v	nghịch, mân mê
 C1	rumble	ˈrʌmbəl	v	kêu ầm ầm
 C1	psyche	ˈsaɪki	n	tâm lý, tâm hồn
-C1	unconventional	ənkənˈvenʃənəl	a	khác lệ thường
+C1	unconventional	ˌʌnkənˈvenʃənəl	a	khác lệ thường
 C1	bouquet	buˈkeɪ	n	bó hoa
 C1	depict	dɪˈpɪkt	v	miêu tả
 C1	indefinite	ɪnˈdefənət	a	không xác định
@@ -4000,24 +4000,24 @@ C1	recharge	riˈtʃɑrdʒ	v	sạc lại; nạp năng lượng
 C2	standing	ˈstændɪŋ	n	vị thế, danh tiếng
 C2	regulatory	ˈregjələtɔri	a	thuộc quy định, quản lý
 C2	integration	ɪntəˈgreɪʃən	n	sự hội nhập, tích hợp
-C2	counsel	ˈkaʊnsəl	n	lời khuyên; luật sư
+C2	counsel	ˈkaʊnsəl	n	luật sư (trong một vụ án); lời khuyên
 C2	cognitive	ˈkɑgnɪtɪv	a	thuộc nhận thức
 C2	ore	ɔr	n	quặng
-C2	merit	ˈmerət	n	giá trị, công lao
+C2	merit	ˈmerət	n	ưu điểm, giá trị
 C2	provincial	prəˈvɪnʃəl	a	thuộc tỉnh; quê mùa
 C2	hull	hʌl	n	thân tàu
-C2	bout	baʊt	n	cơn, đợt
+C2	bout	baʊt	n	cơn, đợt (bệnh); trận đấu (quyền Anh)
 C2	echo	ˈekoʊ	n	tiếng vang
 C2	tactical	ˈtæktɪkəl	a	thuộc chiến thuật
 C2	herald	ˈherəld	v	báo hiệu
 C2	rhetoric	ˈretərɪk	n	thuật hùng biện; lời sáo rỗng
 C2	secular	ˈsekjələr	a	thế tục
 C2	prone	proʊn	a	dễ bị	prone to: dễ bị
-C2	accountability	əˈkaʊntəbɪlɪti	n	trách nhiệm giải trình
+C2	accountability	əˌkaʊntəˈbɪlɪti	n	trách nhiệm giải trình
 C2	hypothesis	haɪˈpɑθəsəs	n	giả thuyết
 C2	commodity	kəˈmɑdəti	n	hàng hóa
 C2	correlation	kɔrəˈleɪʃən	n	sự tương quan
-C2	scroll	skroʊl	n	cuộn giấy
+C2	scroll	skroʊl	v	lướt, cuộn màn hình; cuộn giấy cổ
 C2	autonomous	ɔˈtɑnəməs	a	tự trị, tự động
 C2	proposition	prɑpəˈzɪʃən	n	lời đề nghị; mệnh đề
 C2	synthesis	ˈsɪnθəsəs	n	sự tổng hợp
@@ -4038,21 +4038,21 @@ C2	malicious	məˈlɪʃəs	a	ác ý
 C2	proprietary	prəˈpraɪəteri	a	độc quyền
 C2	helm	helm	n	vị trí lãnh đạo; bánh lái
 C2	vocational	voʊˈkeɪʃənəl	a	thuộc dạy nghề
-C2	corpus	ˈkɔrpəs	n	kho ngữ liệu
+C2	corpus	ˈkɔrpəs	n	kho văn bản để nghiên cứu ngôn ngữ
 C2	rift	rɪft	n	sự rạn nứt
 C2	practitioner	prækˈtɪʃənər	n	người hành nghề
-C2	gale	geɪl	n	gió mạnh
+C2	gale	geɪl	n	gió rất mạnh
 C2	nostalgia	nɔˈstældʒə	n	nỗi hoài niệm
 C2	hypothetical	haɪpəˈθetɪkəl	a	giả định
-C2	proliferation	proʊlɪfərˈeɪʃən	n	sự gia tăng nhanh
+C2	proliferation	prəˌlɪfəˈreɪʃən	n	sự gia tăng nhanh
 C2	authenticity	ɔθənˈtɪsɪti	n	tính xác thực
 C2	equilibrium	ikwəˈlɪbriəm	n	trạng thái cân bằng
-C2	proportional	prəˈpɔrʃənəl	a	tỷ lệ với
+C2	proportional	prəˈpɔrʃənəl	a	tỷ lệ với	proportional to: tỷ lệ với
 C2	scholarly	ˈskɑlərli	a	thuộc học thuật
 C2	transmitter	trænsˈmɪtər	n	máy phát
 C2	adhere	ədˈhɪr	v	tuân theo; bám dính	adhere to: tuân theo, bám vào
 C2	combustion	kəmˈbʌstʃən	n	sự đốt cháy
-C2	parameter	pərˈæmətər	n	tham số, giới hạn
+C2	parameter	pəˈræmətər	n	tham số, giới hạn
 C2	eminent	ˈemənənt	a	lỗi lạc
 C2	induce	ɪnˈdus	v	gây ra; xui khiến
 C2	interrogation	ɪnterəˈgeɪʃən	n	sự thẩm vấn
@@ -4062,7 +4062,7 @@ C2	menace	ˈmenəs	n	mối đe dọa
 C2	physiological	fɪziəˈlɑdʒɪkəl	a	thuộc sinh lý
 C2	seismic	ˈsaɪzmɪk	a	thuộc động đất; chấn động
 C2	rebound	riˈbaʊnd	v	bật lại, phục hồi
-C2	residue	ˈrezədu	n	cặn còn lại
+C2	residue	ˈrezədu	n	chất còn sót lại, cặn
 C2	residual	rɪˈzɪdʒuəl	a	còn sót lại
 C2	angular	ˈæŋgjələr	a	có góc cạnh
 C2	brink	brɪŋk	n	bờ vực
@@ -4072,7 +4072,7 @@ C2	annex	ˈæneks~tòa nhà phụ	n	tòa nhà phụ
 C2	profitability	prɑfɪtəˈbɪlɪti	n	khả năng sinh lời
 C2	reconcile	ˈrekənsaɪl	v	hòa giải; dung hòa
 C2	utilization	jutələˈzeɪʃən	n	sự sử dụng
-C2	choreography	kɔriˈɑgrəfi	n	nghệ thuật biên đạo
+C2	choreography	kɔriˈɑgrəfi	n	nghệ thuật biên đạo múa
 C2	gravitational	grævɪˈteɪʃənəl	a	thuộc trọng lực
 C2	myriad	ˈmɪriəd	a	vô số
 C2	slab	slæb	n	phiến, tấm dày
@@ -4080,14 +4080,14 @@ C2	anthology	ænˈθɑlədʒi	n	tuyển tập
 C2	fabrication	fæbrɪˈkeɪʃən	n	sự bịa đặt; sự chế tạo
 C2	hysterical	hɪˈsterɪkəl	a	cuồng loạn; cực kỳ buồn cười
 C2	retrospective	retrəˈspektɪv	a	nhìn lại quá khứ
-C2	centralized	ˈsentrəlaɪzd	a	tập trung
+C2	centralized	ˈsentrəlaɪzd	a	tập trung về một mối
 C2	intrinsic	ɪnˈtrɪnsɪk	a	nội tại, vốn có
 C2	vortex	ˈvɔrteks	n	vòng xoáy
 C2	diminish	dɪˈmɪnɪʃ	v	giảm bớt
 C2	stabilize	ˈsteɪbəlaɪz	v	làm ổn định
 C2	nostalgic	nɔˈstældʒɪk	a	hoài niệm
 C2	qualitative	ˈkwɑləteɪtɪv	a	định tính
-C2	kinetic	kɪˈnetɪk	a	thuộc động năng
+C2	kinetic	kɪˈnetɪk	a	thuộc chuyển động
 C2	bogus	ˈboʊgəs	a	giả mạo
 C2	contractual	kənˈtræktʃuəl	a	theo hợp đồng
 C2	lyrical	ˈlɪrɪkəl	a	trữ tình
@@ -4113,27 +4113,27 @@ C2	misdemeanor	mɪsdəˈminər	n	tội nhẹ
 C2	rhetorical	rɪˈtɔrɪkəl	a	tu từ
 C2	beneficiary	benəˈfɪʃieri	n	người thụ hưởng
 C2	notoriously	noʊˈtɔriəsli	r	nổi tiếng (theo hướng xấu)
-C2	opaque	oʊˈpeɪk	a	mờ đục; khó hiểu
-C2	crippling	ˈkrɪplɪŋ	a	làm tê liệt, nặng nề
+C2	opaque	oʊˈpeɪk	a	đục, không nhìn xuyên qua được; khó hiểu
+C2	crippling	ˈkrɪplɪŋ	a	làm tê liệt, rất nặng nề
 C2	all-encompassing	ˌɔl ɪnˈkʌmpəsɪŋ	a	bao trùm tất cả
 C2	conjecture	kənˈdʒektʃər	v	phỏng đoán
 C2	ostensibly	ɑˈstensəbli	r	bề ngoài là
-C2	palate	ˈpælət	n	vị giác; vòm miệng
+C2	palate	ˈpælət	n	khẩu vị; vòm miệng
 C2	pedestal	ˈpedəstəl	n	bệ (tượng)
-C2	hindsight	ˈhaɪndsaɪt	n	sự nhận ra khi việc đã rồi
+C2	hindsight	ˈhaɪndsaɪt	n	sự nhìn lại khi việc đã rồi
 C2	malice	ˈmælɪs	n	ác tâm
 C2	additive	ˈædətɪv	n	chất phụ gia
-C2	adept	əˈdept	a	thành thạo
+C2	adept	əˈdept	a	thành thạo	adept at: thành thạo
 C2	agility	əˈdʒɪləti	n	sự nhanh nhẹn
 C2	deficient	dɪˈfɪʃənt	a	thiếu hụt
-C2	deterrent	dɪˈtɜrrənt	n	thứ răn đe
+C2	deterrent	dɪˈtɜrənt	n	thứ răn đe
 C2	informant	ɪnˈfɔrmənt	n	người cung cấp tin
 C2	maverick	ˈmævərɪk	n	người độc lập, khác người
-C2	uncanny	ənˈkæni	a	kỳ lạ đến khó tin
-C2	baroque	bərˈoʊk	a	theo phong cách ba-rốc
-C2	ethos	ˈiθɑs	n	tinh thần, đặc tính
+C2	uncanny	ʌnˈkæni	a	giống hay đúng đến kỳ lạ
+C2	baroque	bəˈroʊk	a	cầu kỳ theo kiểu châu Âu thế kỷ 17
+C2	ethos	ˈiθoʊs	n	tinh thần, đặc tính
 C2	philanthropy	fɪˈlænθrəpi	n	hoạt động từ thiện
-C2	redundancy	rɪˈdʌndənsi	n	sự dư thừa; sự sa thải
+C2	redundancy	rɪˈdʌndənsi	n	sự thừa, trùng lặp; việc mất việc do cắt giảm (Anh-Anh)
 C2	treacherous	ˈtretʃərəs	a	nguy hiểm khó lường; phản trắc
 C2	embodiment	emˈbɑdimənt	n	hiện thân
 C2	depressive	dɪˈpresɪv	a	trầm cảm
@@ -4145,8 +4145,8 @@ C2	perch	pɜrtʃ	v	đậu, ngồi trên cao
 C2	recourse	ˈrikɔrs	n	sự cầu viện, cách giải quyết
 C2	conduit	ˈkɑnduɪt	n	ống dẫn; kênh truyền
 C2	diffuse	dɪˈfjus~lan tỏa, rườm rà	a	lan tỏa, không tập trung
-C2	splinter	ˈsplɪntər	v	mảnh vụn, cái dằm
-C2	topography	təˈpɑgrəfi	n	địa hình
+C2	splinter	ˈsplɪntər	n	cái dằm, mảnh vụn
+C2	topography	təˈpɑgrəfi	n	đặc điểm địa hình một vùng
 C2	encompass	enˈkʌmpəs	v	bao gồm
 C2	parasitic	perəˈsɪtɪk	a	ký sinh
 C2	angst	ɑŋkst	n	nỗi bất an
@@ -4169,7 +4169,7 @@ C2	whirlwind	ˈwɜrlwɪnd	n	cơn lốc
 C2	calamity	kəˈlæməti	n	tai họa
 C2	chronology	krəˈnɑlədʒi	n	trình tự thời gian
 C2	fruition	fruˈɪʃən	n	sự thành hiện thực
-C2	meteorology	mitiərˈɑlədʒi	n	khí tượng học
+C2	meteorology	ˌmitiəˈrɑlədʒi	n	khí tượng học
 C2	fallacy	ˈfæləsi	n	sự ngụy biện, quan niệm sai
 C2	hermit	ˈhɜrmət	n	ẩn sĩ
 C2	mercantile	ˈmɜrkəntaɪl	a	thuộc buôn bán
@@ -4180,12 +4180,12 @@ C2	oblique	əˈblik	a	gián tiếp; xiên
 C2	assimilation	əsɪməˈleɪʃən	n	sự đồng hóa
 C2	imposition	ɪmpəˈzɪʃən	n	sự áp đặt
 C2	indulgence	ɪnˈdʌldʒəns	n	sự nuông chiều
-C2	notoriety	noʊtərˈaɪəti	n	tiếng xấu
+C2	notoriety	ˌnoʊtəˈraɪəti	n	tiếng xấu
 C2	ornate	ɔrˈneɪt	a	trang trí cầu kỳ
 C2	perverse	pərˈvɜrs	a	ngang ngược, trái khoáy
 C2	plume	plum	n	chùm lông; cột khói
 C2	provocation	prɑvəˈkeɪʃən	n	sự khiêu khích
-C2	unravel	ənˈrævəl	v	làm sáng tỏ; tháo gỡ
+C2	unravel	ʌnˈrævəl	v	làm sáng tỏ; tháo gỡ
 C2	zoology	zoʊˈɑlədʒi	n	động vật học
 C2	arduous	ˈɑrdʒuəs	a	gian khổ
 C2	intermediary	ɪntərˈmidieri	n	người trung gian
@@ -4199,12 +4199,12 @@ C2	autopilot	ˈɔtoʊpaɪlət	n	chế độ lái tự động
 C2	exalted	ɪgˈzɔltɪd	a	cao quý
 C2	grievance	ˈgrivəns	n	lời khiếu nại, nỗi bất bình
 C2	hitherto	ˌhɪðərˈtu	r	cho đến nay
-C2	rife	raɪf	a	đầy rẫy (điều xấu)
+C2	rife	raɪf	a	đầy rẫy (điều xấu)	rife with: đầy rẫy
 C2	adhesion	ædˈhiʒən	n	sự bám dính
 C2	avian	ˈeɪviən	a	thuộc loài chim
 C2	dispersal	dɪˈspɜrsəl	n	sự phân tán
-C2	instantaneous	ɪnstənˈtæniəs	a	tức thời
-C2	allotment	əˈlɑtmənt	n	phần được chia
+C2	instantaneous	ˌɪnstənˈteɪniəs	a	tức thời
+C2	allotment	əˈlɑtmənt	n	phần được chia; mảnh đất thuê trồng rau (Anh-Anh)
 C2	diligently	ˈdɪlədʒəntli	r	một cách siêng năng
 C2	mediate	ˈmidieɪt	v	làm trung gian hòa giải
 C2	modernism	ˈmɑdərnɪzəm	n	chủ nghĩa hiện đại
