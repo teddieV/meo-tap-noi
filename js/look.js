@@ -12,7 +12,7 @@ import { stopAll } from './speech.js';
 import { app, h, button, link, iconButton, toast, persist, say, show, title, top, wordPicture } from './ui.js';
 import { wordImage } from './hinh-tu.js';
 import { peek } from './meo.js';
-import { loadLevels, levelWord } from './bac.js';
+import { loadLevels, levelWord, withCards } from './bac.js';
 import { fromVietnamese, frequency } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
@@ -43,8 +43,7 @@ export function addOwn({ word, vi, en = '', ipa = '' }) {
 const pictured = word => Object.values(TOPIC_WORDS).find(w => keyOf(w.word) === keyOf(word) && wordImage(w)) ?? levelWord(`bac-${word.toLowerCase()}`);
 /** Một mục từ điển: phiên âm, các nghĩa, nút lưu từng nghĩa. */
 function entry(hit, context = '') {
-  const taught = TAUGHT.get(keyOf(hit.word)), box = h('div.entry');
-  const senses = [...(taught ? [{ pos: '', vi: taught.vi }] : []), ...hit.senses.filter(s => s.vi !== taught?.vi)];
+  const box = h('div.entry'), senses = withCards(hit.word, hit.senses);
   const draw = all => {
     const mine = app.state.own.find(w => keyOf(w.word) === keyOf(hit.word));
     const save = s => {
@@ -121,7 +120,7 @@ export function lookupScreen(first = '') {
     if (viet || !hit && whole.length) return out.replaceChildren(found.length ? vietList(found) : h('p', {}, `Chưa có từ tiếng Anh nào khớp “${q}”. Thử cụm ngắn hơn.`));
     const others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
     if (!hit && !others.length) { // không có thì chỉ đường: từng từ trong cụm, hoặc từ gần giống
-      const row = x => { const e = lookup(x); return e && { word: e.word, vi: (TAUGHT.get(keyOf(e.word)) ?? e.senses[0]).vi }; }, often = frequency();
+      const row = x => { const e = lookup(x); return e && { word: e.word, vi: withCards(e.word, e.senses)[0].vi }; }, often = frequency();
       const each = q.includes(' ') ? [...new Map(tokens(q).map(t => row(t) ?? row(nearest(t, often, 1)[0] ?? '')).filter(Boolean).map(x => [x.word, x])).values()] : [], near = q.includes(' ') ? [] : nearest(q, often).map(row).filter(Boolean);
       if (each.length) return out.replaceChildren(h('p', {}, `Chưa có cả cụm “${q}”. Xem từng từ:`), wordList(`Các từ trong “${q}”`, each, open));
       if (near.length) return out.replaceChildren(h('p', {}, `Không tìm thấy “${q}”. Có phải bạn muốn tìm:`), wordList('Từ gần giống', near, open));

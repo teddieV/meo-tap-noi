@@ -2,6 +2,7 @@ import { BASE, GROUPS, SHARED } from './nen-tang.js';
 import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { known as isKnown, twin } from './trung.js';
+import { tokens } from './text.js';
 // Từ vựng theo bậc CEFR, nằm trong data/tu-theo-bac.txt. Riêng nhóm nền tảng của A1 và từ bổ sung của A2, B1 nằm trong nen-tang.js. Chỉ tải khi cần. Thẻ ôn lưu theo chữ nên thứ tự trong file đổi cũng không sao.
 export const PACK = 20;
 export const TOTAL = 4225;
@@ -33,6 +34,34 @@ export const loadLevels = () => loading ??= Promise.all([fetch('data/tu-theo-bac
 export const levelWord = id => BASE.get(id) ?? words?.get(id);
 /** Mọi từ app tự soạn nghĩa. Chưa tải file bậc thì chưa có từ theo bậc. */
 export const allWords = () => [...Object.values(TOPIC_WORDS), ...Object.values(WORDS), ...[...BASE.values()].map(w => ({ ...w, level: 'A1' })), ...words?.values() ?? []];
+const keyOf = w => tokens(w).join(' ');
+/** Các ý trong một nghĩa, bỏ ngoặc và dấu câu, để biết hai nghĩa có trùng nhau không. */
+const ideas = vi => vi.replace(/\([^)]*\)/g, ' ').split(/[;,]/).map(keyOf).filter(Boolean);
+const within = (vi, list) => { const a = ideas(vi); return a.length > 0 && a.every(x => list.includes(x)); };
+let index = null;
+/** Lập một lần cho mỗi lần nạp danh sách: tra tiếng Việt hỏi từng kết quả, quét cả nghìn thẻ mỗi lần thì máy yếu bị giật. */
+function byWord() {
+  if (index && index.from === words) return index;
+  const topic = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w.vi])), levels = new Map();
+  if (words) for (const w of [...[...BASE.values()].map(w => ({ ...w, level: 'A1' })), ...words.values()].sort((a, b) => a.level.localeCompare(b.level))) { const k = keyOf(w.word); (levels.get(k) ?? levels.set(k, []).get(k)).push(w.vi); }
+  return index = { from: words, topic, levels };
+}
+/** Nghĩa trên thẻ của một từ: chủ đề hay bài học trước, rồi các thẻ theo bậc từ thấp lên. Chưa tải danh sách bậc thì chỉ có chủ đề. */
+export function cardsOf(word) {
+  const key = keyOf(word), { topic, levels } = byWord();
+  const list = [...(topic.has(key) ? [topic.get(key)] : []), ...levels.get(key) ?? []];
+  return list.filter((vi, i) => !list.some((other, j) => j !== i && within(vi, ideas(other)) && (j < i || !within(other, ideas(vi)))));
+}
+/** Phần của một nghĩa nói thêm điều chưa có trên thẻ. */
+export function beyond(vi, cards) {
+  const have = cards.flatMap(ideas);
+  return vi.split(/[;,](?![^()]*\))/).map(x => x.trim()).filter(x => x && !within(x, have)).join(', ');
+}
+/** Các nghĩa để hiện khi tra: nghĩa trên thẻ lên đầu, nghĩa từ điển không thêm ý gì mới thì bỏ. */
+export function withCards(word, senses) {
+  const cards = cardsOf(word), have = cards.flatMap(ideas);
+  return [...cards.map(vi => ({ pos: '', vi })), ...senses.filter(s => !cards.includes(s.vi) && !within(s.vi, have))];
+}
 const basics = GROUPS.flatMap(g => g.packs.map((list, i) => ({ key: `${g.key}-${i + 1}`, name: `${g.short} ${i + 1}`, level: g.level, group: g.name, n: i + 1, list })));
 /** Từ của một bộ nền tảng. Thẻ dùng chung lấy từ nơi gốc, chưa tải file bậc thì chưa có. */
 const fill = list => list.map(w => w.shared ? levelWord(w.shared) ?? WORDS[w.shared] ?? TOPIC_WORDS[w.shared] : w).filter(Boolean);

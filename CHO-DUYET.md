@@ -1,8 +1,9 @@
 # Hiện trạng và việc còn để ngỏ
 
 ## Hiện trạng
-- Trang thật và `main` đang ở bản 57. Đợt 1 và đợt 2 của việc nâng cách học đã duyệt, đã gộp. Không còn đợt nào đang làm dở.
-- `lang-giay` bằng `main`. Hai nhánh vẽ hình `hinh-tu-bac` và `hinh-tu-vung` đã gộp hết.
+- Trang thật và `main` đang ở bản 57. Đợt 1 và đợt 2 của việc nâng cách học đã duyệt, đã gộp.
+- `lang-giay` đang ở bản 58, **chờ duyệt, chưa gộp**: tra từ hiện nghĩa trên thẻ lên đầu, câu ví dụ holiday và fear khớp hình dùng chung, nghĩa ngắn cho tory, font, frost, harper, người mới chọn trình độ xong thì tải sẵn danh sách từ theo bậc.
+- Hai nhánh vẽ hình `hinh-tu-bac` và `hinh-tu-vung` đã gộp hết.
 - Bản `main` ngay trước bản 57 (bản 56): commit `e6526a8`. Trước bản 56 (bản 55): commit `1673336`. Muốn quay lại thì hoàn tác (revert) commit merge.
 - Cách app hoạt động: đọc `README.md` trước.
 
@@ -11,13 +12,11 @@ Cần người dùng thử:
 - Chưa thử trên điện thoại Android thật với đợt này: giọng đọc ở câu "nghe rồi gõ", bàn phím thật che màn, tốc độ gợi ý chính tả trên máy yếu. Micro với giọng người thật cũng chưa thử.
 
 Cần bạn quyết:
-- holiday đang dùng chung hình với vacation, fear dùng chung hình với afraid, nhưng hình chưa hợp câu ví dụ của hai từ này. Đề xuất: bỏ dùng chung ở `js/hinh-tu.js`, hai từ hiện bảng chữ tới khi có hình riêng.
+- Vài thẻ "Nền tảng" (A1) mang nghĩa hẹp và nay đứng đầu khi tra: land "hạ cánh" (trước "đất, đất liền"), initial "chữ cái đầu của tên" (trước "ban đầu"), objective "mục tiêu" (trước "khách quan"), record "ghi âm, ghi hình" (trước "kỷ lục"). Đề xuất: giữ thứ tự bậc thấp trước, sửa nghĩa từng thẻ nếu thấy chưa ổn.
 - Tag `truoc-dot-2` chưa có trên GitHub (xem Bước 2). Không gấp.
 
 Biết rồi, chưa sửa:
-- Chọn "Mới bắt đầu" hoặc "Khá rồi" rồi mất mạng ngay thì chưa học được, vì danh sách từ theo bậc phải tải một lần.
-- Tra từ lấy nghĩa đầu của từ điển mở, nên có từ nghĩa đầu lạ hoặc cổ, khác nghĩa trên thẻ (definitely từng bị vậy). Sửa từng từ thì thêm vào `scripts/nghia-thuong-gap.txt` và `data/tu-dien.txt`. Đề xuất nếu làm lớn: từ nào app có dạy theo bậc thì hiện nghĩa trên thẻ trước, như từ theo chủ đề đang làm.
-- Bốn từ dễ gõ nhầm chưa có nghĩa ngắn: tory, font, frost, harper. Gõ trúng thì vẫn tính sai, chỉ thiếu dòng giải nghĩa.
+- Chọn trình độ rồi mất mạng trước khi tải xong (hoặc bấm "Để sau") thì chưa học được từ theo bậc, vì danh sách phải tải một lần.
 - Màn rất nhỏ 320x568: 8 thẻ từ mới câu dài vẫn phải kéo nhẹ mới thấy hết.
 
 # Nhật ký các lần duyệt

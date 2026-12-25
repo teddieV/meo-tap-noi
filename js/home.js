@@ -30,9 +30,15 @@ export function followPath(path) {
   const now = app.state.path;
   if (now && now !== 'sau' && now !== path) { app.state.path = path; persist(); }
 }
+/** Chọn trình độ xong thì tải sẵn danh sách từ theo bậc. Lần đầu vào, đợi service worker nhận trang rồi mới tải, không thì bản tải không được giữ lại. */
+async function keepLevels() {
+  const sw = navigator.serviceWorker;
+  if (sw && !sw.controller) await new Promise(r => sw.addEventListener('controllerchange', r, { once: true }));
+  loadLevels().catch(() => {}); fetch('data/tu-theo-bac.txt').catch(() => {}); // đã nạp trong phiên này thì vẫn xin lại một lần để có bản lưu
+}
 /** Hỏi trình độ ngay trên thẻ giấy, chỉ với người chưa học gì. */
 function askCard() {
-  const pick = path => { app.state.path = path; persist(); const card = inviteCard(); document.querySelector('.lang .the').replaceWith(card); card.querySelector('.main').focus({ preventScroll: true }); loadPath(); };
+  const pick = path => { app.state.path = path; persist(); const card = inviteCard(); document.querySelector('.lang .the').replaceWith(card); card.querySelector('.main').focus({ preventScroll: true }); loadPath(); if (path !== 'sau') keepLevels(); };
   const choice = (name, note, path) => h('button.btn', { type: 'button', onclick: () => pick(path) }, h('b', {}, name), h('small', {}, note));
   return h('article.the.moi-on.hoi-bac', {}, h('h2', {}, 'Bạn ở mức nào?'), h('div.cac-muc', {}, choice('Mới bắt đầu', 'Từ căn bản nhất', 'A1'), choice('Biết cơ bản', 'Từ theo chủ đề', 'chu-de'), choice('Khá rồi', 'Thử từ bậc B1', 'B1')), button('Để sau', () => pick('sau'), '.text'));
 }

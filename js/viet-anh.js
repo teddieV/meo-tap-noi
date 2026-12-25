@@ -1,5 +1,5 @@
 // Tra ngược: gõ tiếng Việt, có dấu hay không dấu, ra từ tiếng Anh. Tìm trong nghĩa app tự soạn trước, rồi tới từ điển mở.
-import { allWords } from './bac.js';
+import { allWords, cardsOf, beyond, levelsReady } from './bac.js';
 import { rawEntries, isForm, lookup } from './dict.js';
 import { COMMON } from './tu-hay-gap.js';
 
@@ -55,7 +55,14 @@ function search(q, max, answered = false) {
   for (const { word, raw } of rawEntries()) if (any.test(raw) && !RUDE.has(word.toLowerCase()) && !isForm(word) && !/^-|-$/.test(word)) for (const [n, s] of raw.split('|').entries()) { const vi = s.slice(s.indexOf('~') + 1).replace('tình nhân, mèo', 'tình nhân'); if (any.test(vi) && !slang(word, vi)) keep(word, vi, 1 + Math.min(n, 5), often(word) < Infinity ? often(word) >> 9 : 99); }
   // Từ app không dạy, hoặc nghĩa phụ trong từ điển mở, là hiếm: xuống cuối, trừ khi không có từ thường nào khớp trọn cụm
   const list = [...found.values()].map(x => ({ ...x, rare: x.rank[2] > 0 && (x.rank[2] > 1 || often(x.word) === Infinity) })), plain = answered || list.some(x => !x.rare && !x.rank[0]);
-  return list.sort((a, b) => (plain ? a.rare - b.rare : 0) || compare(a.rank, b.rank)).slice(0, max).map(({ word, vi, rank, rare }) => ({ word, vi, rare, whole: !rank[0] }));
+  // Từ app có dạy mà khớp ở nghĩa từ điển thì vẫn hiện nghĩa trên thẻ trước. Thứ tự không đổi.
+  const shown = (word, vi, source) => {
+    const cards = source && levelsReady() ? cardsOf(word) : [];
+    if (!cards.length) return vi;
+    const match = cards.find(c => any.test(c)), more = !match && beyond(vi, cards);
+    return match ?? (more ? `${cards[0]} · ${more}` : cards[0]);
+  };
+  return list.sort((a, b) => (plain ? a.rare - b.rare : 0) || compare(a.rank, b.rank)).slice(0, max).map(({ word, vi, rank, rare }) => ({ word, vi: shown(word, vi, rank[2]), rare, whole: !rank[0] }));
 }
 // Cách nói hay gặp mà nghĩa trên thẻ viết khác: ra thẳng từ này trước.
 export const SAYINGS = Object.fromEntries('bạn bè=friend|ba má=parent|bố mẹ=parent|cha mẹ=parent|má=mom|ba=dad|tía=dad|xe hơi=car|bự=big|heo=pig|trái cây=fruit|bịnh=sick|dơ=dirty|mắc tiền=expensive|bóp tiền=wallet|nón=hat|phi trường=airport|nhà thương=hospital|mướn=rent|chụp hình=photograph|coi phim=watch|tivi=television|nhức đầu=headache|đậu phộng=nut|đi chợ=shopping|nấu ăn=cook|rửa chén=wash|mèo=cat|tiệc=party|quần=pants|đồng hồ=clock|áo=shirt|con gái=girl|con trai=boy'.split('|').map(x => x.split('=')));
