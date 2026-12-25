@@ -113,3 +113,6 @@ Chưa sửa, cần bạn quyết:
 - 856 câu A1 và 1.057 câu A2. Bảng đủ câu nằm trong `thiet-ke/`.
 - Từ mượn có bản dịch gần giống tiếng Anh (inch, cola, guitar…): dịch tự nhiên, lúc gõ thì giấu bản dịch, trả lời xong mới hiện. Trong file, bản dịch đó bắt đầu bằng dấu ~.
 - Từ cùng nghĩa (fridge/refrigerator, no one/nobody…): ghi ở cột thứ tư, ngay cạnh câu, chỉ nhận từ đặt vào đúng câu đó vẫn đúng. Gõ trúng thì app nhắc chữ đầu và cho gõ lại, không tính sai.
+
+## Rà nghĩa và phiên âm C1, C2 (lang-giay, bản 45)
+- Chỗ chưa chắc có dấu ❓ ở đầu hai bảng `thiet-ke/ra-nghia/C1.md` và `C2.md`: obscure, stray, elastic, plaster (C1); scroll, counsel, splinter (C2). Đã chọn sẵn một cách, đang dùng trên lang-giay.

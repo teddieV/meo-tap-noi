@@ -250,7 +250,7 @@ account data	əˈkaʊnt ˈdeɪtə	n~dữ kiện kế toán, số liệu kế to�
 account for	əˈkaʊnt fər	v~giải thích; giải trình
 account level security	əˈkaʊnt ˈlevəl sɪkˈjʊrəti	n~an toàn mức kế toán
 account name	əˈkaʊnt neɪm	n~tên chương mục, tên tài khoản
-accountability	əˈkaʊntəbɪlɪti	n~trách nhiệm giải trình; trách nhiệm|n~năng lực chịu trách nhiệm|n~trách nhiệm, trách nhiệm phải giải thích, có trách nhiệm giải trình
+accountability	əˌkaʊntəˈbɪlɪti	n~trách nhiệm giải trình; trách nhiệm|n~năng lực chịu trách nhiệm|n~trách nhiệm, trách nhiệm phải giải thích, có trách nhiệm giải trình
 accountable	əˈkaʊntəbəl	a~chịu trách nhiệm, có trách nhiệm phải giải thích|a~có thể nói rõ được, có thể giải thích được
 accountancy	əˈkaʊntənsi	n~nghề kế toán
 accountant	əˈkaʊntənt	n~nhân viên kế toán, người giữ sổ sách kế toán|n~người có trách nhiệm báo cáo về sổ sách kế toán; người bị can về một vụ tiền nong kế toán
@@ -514,7 +514,7 @@ advise	ədˈvaɪz	v~khuyên, khuyên bảo, răn bảo|v~báo cho biết|v~hỏi
 advised	ədˈvaɪzd	a~am hiểu, hiểu biết|a~đúng, đúng đắn, chí lý|a~có suy nghĩ thận trọng
 adviser	ædˈvaɪzər	n~người khuyên bảo, người chỉ bảo, cố vấn
 advisor	ædˈvaɪzər	n~người khuyên bảo, người chỉ bảo, cố vấn
-advisory	ædˈvaɪzəri	a~để hỏi, để xin ý kiến; cho ý kiến, cố vấn
+advisory	ədˈvaɪzəri	a~để hỏi, để xin ý kiến; cho ý kiến, cố vấn
 advocacy	ˈædvəkəsi	n~nhiệm vụ luật sư|n~lời biện hộ của luật sư; sự bào chữa (cho ai)|n~sự ủng hộ tích cực (một sự nghiệp)
 advocate	ˈædvəkət~người ủng hộ;ˈædvəkeɪt~ủng hộ	n~người biện hộ, người bào chữa, người bênh vực; luật sư, thầy cãi|n~người chủ trương; người tán thành, người ủng hộ|v~biện hộ, bào chữa|v~chủ trương; tán thành, ủng hộ
 aegis	ˈidʒəs	n~sự che chở, sự bảo hộ, sự bảo vệ
@@ -2167,7 +2167,7 @@ barometer	bərˈɑmɪtər	n~phong vũ biểu, cái đo khí áp, áp kế
 baron	ˈbærən	n~nam tước|n~nhà đại tư bản; vua (một ngành kinh doanh)
 baroness	ˈberənɪs	n~nam tước phu nhân|n~nữ nam tước
 baronet	ˈberənət	n~tòng nam tước|v~phong tòng nam tước
-baroque	bərˈoʊk	a~kỳ dị, lố bịch|a~barôc; hoa mỹ kỳ cục|n~xu hướng nghệ thuật Barôc
+baroque	bəˈroʊk	a~kỳ dị, lố bịch|a~barôc; hoa mỹ kỳ cục|n~xu hướng nghệ thuật Barôc
 barracks	ˈbærəks	n~trại lính; doanh trại|n~doanh trại; trại lính|n~mọi người bị trừng phạt, không được phép ra khỏi doanh trại|n~toà nhà to xấu xí
 barrage	bərˈɑʒ	n~đập nước|n~vật chướng ngại|n~sự bắn chặn, sự bắn yểm hộ; hàng rào (phòng ngự)
 barre	bɑr	n~xà ngang để cho các vũ nữ balê tập
@@ -2753,7 +2753,7 @@ block-booking	blɑk ˈbʊkɪŋ	n~sự đặt trước một số chỗ (ở nhà
 blockade	blɑˈkeɪd	n~sự phong toả, sự bao vây|n~sự ùn lại, sự tắc nghẽn (xe cộ)|n~sự mắc nghẽn (vì tuyết, băng...)|v~phong toả, bao vây|v~che mất (mắt)|v~làm tắc nghẽn, làm trở ngại (lối đi lại)
 blockade-runner	blɑˈkeɪd ˈrʌnər	n~tàu thủy hoặc người chạy thoát khỏi vùng bị phong toả
 blockage	ˈblɑkɪdʒ	n~sự bao vây; tình trang bị bao vây
-blockbuster	ˈblɑkbəstər	n~bom tấn|n~phim/sách được công chúng hâm mộ và đạt doanh thu khổng lồ
+blockbuster	ˈblɑkbʌstər	n~bom tấn|n~phim/sách được công chúng hâm mộ và đạt doanh thu khổng lồ
 blocker	ˈblɑkər	n~xem block
 blocking	ˈblɑkɪŋ	a~khóa; chặn; kết khối
 blocking factor	ˈblɑkɪŋ ˈfæktər	n~hệ số kết khối
@@ -4669,7 +4669,7 @@ circuitry	ˈsɜrkətri	n~mạch điện; hệ thống mạch điện
 circular	ˈsɜrkjələr	n~thông tri, thông tư|n~giấy báo (gửi cho khách hàng)|a~tròn, vòng, vòng quanh
 circulate	ˈsɜrkjəleɪt	v~lưu hành, truyền, truyền bá|v~lưu thông, luân chuyển, tuần hoàn|v~lưu hành (tiền)|v~lan truyền
 circulating	ˈsɜrkjəleɪtɪŋ	a~tuần hoàn; lưu thông
-circulation	ˈsɜrkjəleɪʃən	n~sự lưu thông|n~chu kỳ|n~sự lưu hành (tiền tệ|n~tổng số phát hành (báo, tạp chí...)|n~tiền, đồng tiền|n~lưu số
+circulation	ˌsɜrkjəˈleɪʃən	n~sự lưu thông|n~chu kỳ|n~sự lưu hành (tiền tệ|n~tổng số phát hành (báo, tạp chí...)|n~tiền, đồng tiền|n~lưu số
 circulatory	ˈsɜrkjələtɔri	a~lưu thông (máu, nhựa cây)
 circumcision	sərkəmˈsɪʒən	n~sự cắt bao quy đầu
 circumference	sərˈkʌmfrəns	n~đường tròn|n~chu vi
@@ -5161,7 +5161,7 @@ cole-seed	koʊl sid	n~cải dầu
 coliseum	kɑləˈsiəm	n~đại hý trường La-mã
 colitis	kəˈlaɪtɪs	n~viêm ruột kết
 collaborate	kəˈlæbəreɪt	v~cộng tác|v~cộng tác với địch
-collaboration	kəlæbərˈeɪʃən	n~sự cộng tác|n~sự cộng tác với địch
+collaboration	kəˌlæbəˈreɪʃən	n~sự cộng tác|n~sự cộng tác với địch
 collaborative	kəˈlæbrətɪv	a~xem collaborate
 collaborator	kəˈlæbəreɪtər	n~người cộng tác; cộng tác viên
 collage	kəˈlɑʒ	n~nghệ thuật cắt dán (ảnh, giấy, que diêm... thành những hình nghệ thuật)|n~bộ sưu tập
@@ -6240,7 +6240,7 @@ cost of capital	kɑst əv ˈkæpətəl	n~chi phí vốn; chi phí huy động v�
 cost of living	kɑst əv ˈlɪvɪŋ	n~chi phí cho sinh hoạt; Giá sinh hoạt
 cost of protection	kɑst əv prəˈtekʃən	n~chi phí bảo hộ
 cost up	kɑst ʌp	v~tính toán chi phí
-cost-effective	kɑst ɪˈfektɪv	a~có hiệu quả kinh tế, có hiệu quả chi phí
+cost-effective	ˌkɔst ɪˈfektɪv	a~có hiệu quả kinh tế, có hiệu quả chi phí
 cost-effectively	kɑst ɪˈfektɪvli	r~xem cost-effective
 cost-effectiveness	kɑst ɪˈfektɪvnəs	n~sự sinh lợi nhuận, sự sinh lãi
 cost-plus	kɑst plʌs	a~giá sản xuất cộng với tiền lãi vừa phải
@@ -7262,7 +7262,7 @@ debt ratio	det ˈreɪʃioʊ	n~tỷ số nợ giữa vốn vay và vốn cổ ph�
 debtor	ˈdetər	n~người mắc nợ, con nợ; người chưa thực hiện được (nhiệm vụ, nghĩa vụ...)
 debug	diˈbʌg	v~tìm kiếm và loại bỏ lỗi, đặc biệt trong chương trình máy tính|v~loại bỏ thiết bị theo dõi điện tử khỏi một nơi nào đó
 debugging	diˈbʌgɪŋ	a~gỡ rối
-debut	ˈdeɪbju	n~lần trình diễn đầu tiên (của diễn viên)|n~sự xuất hiện đầu tiên trước công chúng
+debut	deɪˈbju	n~lần trình diễn đầu tiên (của diễn viên)|n~sự xuất hiện đầu tiên trước công chúng
 dec	dek	~tháng mười hai (December)|~viết tắt
 decade	ˈdekeɪd	n~thập kỷ|n~chục, bộ mười, nhóm mười|n~thập kỷ, thập niên (thời kỳ mười năm)|n~tuần (mười ngày)|n~/ˈdɛ.ˌkɪd/ Chục (mười lần đọc kinh Kính Mừng Maria dùng chuỗi tràng hạt)
 decade box	ˈdekeɪd bɑks	n~hộp thập phân
@@ -7685,7 +7685,7 @@ determine	dɪˈtɜrmən	v~định, xác định, định rõ|v~quyết định, 
 determined	dɪˈtɜrmənd	a~quyết tâm|a~đã được xác định, đã được định rõ|a~nhất định, nhất quyết, quả quyết; kiên quyết
 deterministic	dɪtərməˈnɪstɪk	a~xem determinism
 deterrence	dɪˈtɜrəns	n~sự ngăn cản, sự ngăn chặn, sự cản trở|n~sự làm nản lòng, sự làm nhụt chí, sự làm thoái chí
-deterrent	dɪˈtɜrrənt	a~để ngăn cản, để ngăn chặn, để cản trở|a~làm nản lòng, làm nhụt chí, làm thoái chí|n~cái ngăn cản, cái ngăn chặn|n~cái làm nản lòng, cái làm nhụt chí, cái làm thoái chí
+deterrent	dɪˈtɜrənt	a~để ngăn cản, để ngăn chặn, để cản trở|a~làm nản lòng, làm nhụt chí, làm thoái chí|n~cái ngăn cản, cái ngăn chặn|n~cái làm nản lòng, cái làm nhụt chí, cái làm thoái chí
 detest	dɪˈtest	v~ghét, ghét cay ghét đắng; ghê tởm
 detonate	ˈdetəneɪt	v~làm nổ
 detonation	detəˈneɪʃən	n~sự nổ|n~tiếng nổ
@@ -9837,7 +9837,7 @@ ethnic	ˈeθnɪk	a~thuộc dân tộc, thuộc tộc người|a~không theo tôn
 ethnically	ˈeθnɪkli	r~về mặt dân tộc
 ethnicity	eθˈnɪsɪti	n~tính cách sắc tộc
 ethnographic	eθnəˈgræfɪk	a~dân tộc học
-ethos	ˈiθɑs	n~đặc tính, nét đặc biệt, thái độ sống (của một tập thể, một chủng tộc...)
+ethos	ˈiθoʊs	n~đặc tính, nét đặc biệt, thái độ sống (của một tập thể, một chủng tộc...)
 ethyl	ˈeθəl	n~etyla
 ethylene	ˈeθəlin	n~etylen
 etiquette	ˈetəkət	n~phép xã giao|n~nghi lễ, nghi thức|n~quy ước mặc nhận (của một giới chuyên môn)
@@ -11699,7 +11699,7 @@ foreign-build	ˈfɑrən bɪld	n~xây dựng ở nước ngoài (tàu)
 foreigner	ˈfɑrənər	n~người nước ngoài|n~tàu nước ngoài|n~con vật nhập từ nước ngoài; đồ nhập từ nước ngoài
 foreman	ˈfɔrmən	n~quản đốc, đốc công|n~chủ tịch ban hội thẩm (toà đại hình)
 foremost	ˈfɔrmoʊst	a~đầu tiên, trước nhất|a~đứng đầu, cao nhất, tốt nhất, trên hết, lỗi lạc nhất|r~trước tiên, trước hết, trước nhất
-forensic	fɔˈrensɪk	a~pháp lý, (thuộc) toà án
+forensic	fəˈrensɪk	a~pháp lý, (thuộc) toà án
 foreplay	ˈfɔrpleɪ	n~sự vuốt ve kích thích trước khi giao hợp
 forerunner	ˈfɔrənər	n~người báo hiệu; người báo trước|n~người tiền bối; tổ tiên|n~nguyên mẫu đầu tiên
 foresee	fɔrˈsi	v~nhìn thấy trước, dự kiến trước, đoán trước, biết trước
@@ -13884,7 +13884,7 @@ happy birthday	ˈhæpi ˈbɜrθdeɪ	i~chúc mừng sinh nhật, sinh nhật vui 
 Happy-go-lucky	ˈhæpi goʊ ˈlʌki	d~vô tư lự, lạc quan, phó mặc cho số phận
 haram	həˈrɑːm	n~harem|n~nơi thiêng liêng (Hồi giáo)
 harass	hərˈæs	v~gây ưu phiền, gây lo lắng; quấy rầy, phiền nhiễu|v~quấy rối
-harassment	hərˈæsmənt	n~sự quấy rầy, sự phiền nhiễu; sự lo lắng ưu phiền|n~sự quấy rối (quân địch)
+harassment	həˈræsmənt	n~sự quấy rầy, sự phiền nhiễu; sự lo lắng ưu phiền|n~sự quấy rối (quân địch)
 harbinger	ˈhɑrbɪndʒər	n~người báo hiệu, vật báo hiệu (cái gì sắp tới)|n~người đi tiền trạm (để thu xếp chỗ ăn ở chi một đạo quân, cho nhà vua ngự giá)|v~báo hiệu, báo trước
 harbor	ˈhɑrbər	n~cảng biển; bến cảng; nơi neo đậu tàu thuyền
 harbour	ˈhɑrbər	v~chứa chấp; che giấu, cho ẩn náu|v~nuôi dưỡng (ý nghĩ xấu...)|v~bỏ neo ở cảng, đậu ở cảng (tàu thủy)|n~bến tàu, cảng|n~nơi an toàn; nơi ẩn náu
@@ -14701,7 +14701,7 @@ host	hoʊst	n~chủ nhà; người dẫn chương trình|v~tổ chức, đón ti
 hostage	ˈhɑstɪdʒ	n~con tin|n~đồ thế, đồ đảm bảo
 hostel	ˈhɑstəl	n~nhà ký túc (của học sinh)|n~nhà tập thể (cho công nhân)|n~cũ nhà trọ
 hostess	ˈhoʊstəs	n~bà chủ nhà|n~bà chủ tiệc|n~bà chủ khách sạn, bà chủ quán trọ|n~cô phục vụ trên máy bay ((cũng) air hostess)
-hostile	hɑˈstaɪl	a~thù địch|a~không thân thiện|a~chống đối|n~kẻ thù địch
+hostile	ˈhɑstəl	a~thù địch|a~không thân thiện|a~chống đối|n~kẻ thù địch
 hostility	hɑˈstɪləti	n~sự thù địch; thái độ thù địch; hành vi thù địch|n~tình trạng chiến tranh|n~hành động chiến tranh; chiến sự
 hot	hɑt	a~nóng; cay|a~nóng, nóng bức|a~cay nồng, cay bỏng (ớt, tiêu...)|a~nồng nặc, còn ngửi thấy rõ (hơi thú săn)|a~nóng nảy
 hot dog	hɑt dɔg	n~xúc xích
@@ -15626,7 +15626,7 @@ inscription	ɪnsˈkrɪpʃən	n~câu viết, câu khắc, câu ghi (trên bia...)
 insect	ˈɪnsekt	n~sâu bọ, côn trùng|n~đồ nhãi nhép, đồ sâu bọ, đồ giun dế
 insect-eater	ˈɪnsekt ˈitər	n~loài ăn sâu bọ
 insecticide	ɪnˈsektəsaɪd	n~thuốc trừ sâu
-insecure	ˈɪnsəkjər	a~không an toàn|a~không vững chắc, bấp bênh
+insecure	ˌɪnsɪˈkjʊr	a~không an toàn|a~không vững chắc, bấp bênh
 insecurity	ɪnsɪkˈjʊrɪti	n~tính không an toàn|n~tình trạng bấp bênh (về tài chính...)|n~cái bấp bênh, điều không chắc|n~sự thiếu tự tin
 insensitive	ɪnˈsensətɪv	a~không có cảm giác; không nhạy cảm
 inseparable	ɪnˈsepərəbəl	a~không thể tách rời được, không thể chia lìa được|n~những người (bạn...) không rời nhau, những vật không tách rời được
@@ -15663,7 +15663,7 @@ installer	ɪnˈstɔlər	n~người đặt (hệ thống máy móc...)
 installment	ɪnˈstɔlmənt	n~phần trả mỗi lần (của một số tiền); phần cung cấp mỗi lần, phần đăng (báo...) mỗi lần
 instance	ˈɪnstəns	n~thí dụ, ví dụ (chứng minh, minh hoạ)|n~trường hợp cá biệt|n~sự xét xử|n~bản sao của chương trình đang chạy|n~thực thể, đối tượng; thành viên của một lớp|n~phó bản|v~đưa (sự kiện...) làm ví dụ|v~chứng minh bằng ví dụ
 instant	ˈɪnstənt	a~xảy ra ngay lập tức, sắp xảy ra|a~khẩn trương, cấp bách, gấp|a~ngay tức khắc, lập tức|a~ăn ngay được, uống ngay được|a~inst (của) tháng này|n~lúc, chốc lát|n~(thông tục) đồ ăn uống dùng ngay được|n~thời điểm|r~lập tức
-instantaneous	ɪnstənˈtæniəs	a~xảy ra ngay lập tức, tức thời, được làm ngay|a~có ở một lúc nào đó, thuộc một lúc nào đó|a~tức thời
+instantaneous	ˌɪnstənˈteɪniəs	a~xảy ra ngay lập tức, tức thời, được làm ngay|a~có ở một lúc nào đó, thuộc một lúc nào đó|a~tức thời
 instantaneously	ɪnstənˈtæniəsli	r~ngay lập tức, tức thời
 instantly	ˈɪnstəntli	r~ngay lập tức|c~ngay khi
 instead	ɪnˈsted	r~thay vào đó|r~để thay vào, để thế cho; đáng lẽ là; thay vì
@@ -18450,7 +18450,7 @@ meteor	ˈmitiər	n~sao sa, sao băng|n~hiện tượng khí tượng|n~người 
 meteorite	ˈmitiɔraɪt	n~vẫn thạch, đá trời
 meteorological	mitiɔrəˈlɑdʒɪkəl	a~khí trời, (thuộc) thời tiết
 meteorologist	mitiərˈɑlədʒɪst	n~nhà khí tượng học
-meteorology	mitiərˈɑlədʒi	n~khí tượng học
+meteorology	ˌmitiəˈrɑlədʒi	n~khí tượng học
 meter	ˈmitər	n~cái đo; cái đòng hồ đo; người đo ((thường) trong từ ghép); mét|n~mét
 methadone	ˈmeθədoʊn	n~thuốc ngủ gây tê (thay cho morphin hoặc heroin)
 methane	ˈmeθeɪn	n~metan
@@ -19617,7 +19617,7 @@ non-periodic	nɑn pɪriˈɑdɪk	a~không tuần hoàn, không theo chu kỳ
 non-perishable	nɑn ˈperɪʃəbəl	n~thức ăn để lâu được
 non-productive	nɑn prəˈdʌktɪv	a~không sản xuất|a~không sinh lợi
 non-professional	nɑn prəˈfeʃənəl	a~không chuyên, tài tử, nghiệp dư|n~người không chuyên nghiệp
-non-proliferation	nɑn proʊlɪfərˈeɪʃən	n~sự hạn chế các loại vũ khí hủy diệt hàng loạt
+non-proliferation	nɑn prəˌlɪfəˈreɪʃən	n~sự hạn chế các loại vũ khí hủy diệt hàng loạt
 non-random	nɑn ˈrændəm	n~không ngẫu nhiên
 non-reflexive	nɑn rəˈfleksɪv	a~không phản xạ
 non-relativistic	nɑn relətɪˈvɪstɪk	a~phi tương đối tính
@@ -19739,7 +19739,7 @@ noticeably	ˈnoʊtɪsəbli	r~đáng lưu ý, đáng quan tâm
 notification	noʊtəfəˈkeɪʃən	n~sự báo, sự khai báo; sự thông báo
 notify	ˈnoʊtəfaɪ	v~báo, khai báo; thông báo, cho hay, cho biết
 notion	ˈnoʊʃən	n~ý niệm, khái niệm|n~ý kiến, quan điểm|n~ý định|n~đồ dùng lặt vặt, tạp hoá
-notoriety	noʊtərˈaɪəti	n~trạng thái rõ ràng, trạng thái hiển nhiên, trạng thái ai cũng biết|n~(nghĩa xấu) người nổi danh, người ai cũng biết
+notoriety	ˌnoʊtəˈraɪəti	n~trạng thái rõ ràng, trạng thái hiển nhiên, trạng thái ai cũng biết|n~(nghĩa xấu) người nổi danh, người ai cũng biết
 notorious	noʊˈtɔriəs	a~khét tiếng|a~rõ ràng, hiển nhiên, ai cũng biết|a~nổi danh, nổi tiếng; có tiếng xấu
 notoriously	noʊˈtɔriəsli	r~lừng danh, khét tiếng
 notwithstanding	nɑtwɪθˈstændɪŋ	r~cũng cứ; ấy thế mà, tuy thế mà, tuy nhiên|p~mặc dù, bất kể|c~tuy, dù
@@ -20601,7 +20601,7 @@ overriding	ˈoʊvərraɪdɪŋ	a~quan trọng hơn bất cứ nhận định nào
 overrun	ˈoʊvərrən	v~tràn qua, lan qua|v~tàn phá, giày xéo|v~chạy vượt quá, (hàng hải) vượt quá (nơi đỗ, kế hoạch hành trình)|v~in quá nhiều bản của (báo, sách...), in thêm bản của (báo, sách... vì nhu cầu đột xuất)|n~sự lan tràn, sự tràn ra|n~sự vượt quá, sự chạy vượt|n~số lượng (in...) thừa[, ouvə'rʌn]
 oversaw	ˈoʊvərsɔ	v~trông nom, giám thị|v~quan sát
 overseas	ˌoʊvərˈsiz	a~ngoài nước, hải ngoại
-oversee	ˈoʊvərsi	v~trông nom, giám thị|v~quan sát
+oversee	ˌoʊvərˈsi	v~trông nom, giám thị|v~quan sát
 overseen	ˈoʊvərsin	v~trông nom, giám thị|v~quan sát
 overseer	ˈoʊvərˈsiər	n~giám thị|n~đốc công
 oversight	ˈoʊvərsaɪt	n~sự quên sót; điều lầm lỗi|n~sự bỏ đi|n~sự giám sát, sự giám thị
@@ -20903,7 +20903,7 @@ parallel-series	ˈperəlel ˈsɪriz	n~song song - nối tiếp
 paralysed	pˈærəlˌaɪzd	a~làm tê liệt; làm đờ người
 paralysis	pərˈæləsəs	n~chứng liệt|n~tình trạng tê liệt
 paramedic	perəˈmedɪk	n~người phụ giúp về công việc y tế
-parameter	pərˈæmətər	n~thông số, tham số, tham biến
+parameter	pəˈræmətər	n~thông số, tham số, tham biến
 parametric	perəˈmetrɪk	a~thông số, (thuộc) tham số, (thuộc) tham biến
 paramilitary	perəˈmɪləteri	a~nửa quân sự
 paramount	ˈperəmaʊnt	a~tối cao|a~tột bực, hết sức|a~hơn, cao hơn|n~người nắm quyền tối cao
@@ -21405,7 +21405,7 @@ perplexed	pərˈplekst	a~lúng túng, bối rối|a~phức tạp, rắc rối, k
 perplexing	pərˈpleksɪŋ	a~làm lúng túng, làm bối rối|a~làm phức tạp, làm rắc rối, làm khó hiểu
 perry	ˈperi	n~rượu lê
 pers	pɜrs	n~viết tắt của person (con người)|n~viết tắt của personal (cá nhân)
-persecution	pərsəkˈjuʃən	n~sự khủng bố, sự đàn áp, sự truy bức, sự hành hạ
+persecution	ˌpɜrsəˈkjuʃən	n~sự khủng bố, sự đàn áp, sự truy bức, sự hành hạ
 perseverance	pərsəˈvɪrəns	n~tính kiên nhẫn, tính kiên trì; sự bền gan, sự bền chí
 persevere	pərsəˈvɪr	v~kiên nhẫn, kiên trì; bền gan, bền chí
 persian	ˈpɜrʒən	n~người Ba tư|n~tiếng Ba tư|a~ba tư
@@ -22473,7 +22473,7 @@ prelude	ˈpreɪlud	v~mở đầu, mào đầu, giáo đầu, dùng làm mở đ�
 premature	priməˈtʃʊr	a~sớm, yểu non|a~hấp tấp, vội vã|n~sự nổ sớm (lựu đạn...)
 prematurely	priməˈtʃʊrli	r~sớm (xảy ra trước thời gian mong đợi); đẻ non (trẻ con)|r~hấp tấp, vội vã (hành động quá gấp gáp)
 premeditated	priˈmedəteɪtɪd	a~có suy nghĩ trước, có suy tính trước, có mưu tính trước, có chủ tâm
-premier	preˈmɪr	n~thủ tướng|a~nhất, đầu
+premier	prɪˈmɪr	n~thủ tướng|a~nhất, đầu
 premiere	preˈmɪr	n~buổi công chiếu đầu tiên
 premiership	preˈmɪrʃɪp	n~chức vị thủ tướng; nhiệm kỳ của một thủ tướng
 premise	ˈpremɪs	n~tiền đề|n~những cái kể trên; (pháp lý) tài sản kể trên|n~sinh cơ, nhà cửa, vườn tược
@@ -22803,7 +22803,7 @@ projection	prəˈdʒekʃən	n~sự phóng ra, sự bắn ra|n~phép chiếu, s�
 projector	prəˈdʒektər	n~người đặt kế hoạch, người đặt đề án|n~người đề xướng thành lập các tổ chức đầu cơ|n~máy chiếu; đèn pha|n~súng phóng
 proletarian	proʊləˈteriən	a~vô sản|n~người vô sản
 proletariat	proʊləˈteriət	n~giai cấp vô sản
-proliferation	proʊlɪfərˈeɪʃən	n~sự nảy nở|n~sự tăng nhanh
+proliferation	prəˌlɪfəˈreɪʃən	n~sự nảy nở|n~sự tăng nhanh
 prolific	proʊˈlɪfɪk	a~sinh sản nhiều, sản xuất nhiều, đẻ nhiều; mắn (đẻ), sai (quả)|a~đầy phong phú
 prologue	ˈproʊlɑg	n~đoạn mở đầu (giới thiệu một vở kịch...))|n~việc làm mở đầu, sự kiện mở đầu|v~giới thiệu bằng đoạn mở đầu; viết đoạn mở đầu
 prolong	prəˈlɔŋ	v~kéo dài; nối dài; gia hạn|v~phát âm kéo dài (một âm tiết...)
@@ -22977,7 +22977,7 @@ psych-	ˈsaɪkəʊ	~tâm lý|~tinh thần|~thần kinh; bộ não
 psyche	ˈsaɪki	n~linh hồn, tinh thần, tâm thần|n~bướm lông
 psychedelic	saɪkəˈdelɪk	a~ở trạng thái lâng lâng, ở trạng thái phiêu phiêu (do thuốc phiện...)|a~ma tuý
 psychiatric	saɪkiˈætrɪk	a~bệnh tinh thần, (thuộc) bệnh tâm thần
-psychiatrist	səˈkaɪətrəst	n~thầy thuốc bệnh tinh thần, thầy thuốc bệnh tâm thần
+psychiatrist	saɪˈkaɪətrɪst	n~thầy thuốc bệnh tinh thần, thầy thuốc bệnh tâm thần
 psychiatry	saɪˈkaɪətri	n~bệnh học tinh thần, bệnh học tâm thần
 psychic	ˈsaɪkɪk	n~bà đồng; ông đồng
 psycho	ˈsaɪkoʊ	a~bị bệnh tinh thần|n~người bị bệnh tinh thần
@@ -23759,7 +23759,7 @@ real image	ril ˈɪmɪdʒ	n~ảnh thật
 real national output	ril ˈnæʃnəl ˈaʊtpʊt	n~sản lượng quốc dân thực tế
 realignment	riəˈlaɪnmənt	n~sự tổ chức lại, sự tập hợp lại
 realise	ˈriəlaɪz	v~thực hiện, thực hành (kế hoạch hy vọng...)|v~thấy rõ, hiểu rõ, nhận thức rõ (việc gì...)|v~bán được, thu được
-realism	ˈriəlɪzm	n~chủ nghĩa hiện thực|n~thuyết duy thực
+realism	ˈriəlɪzəm	n~chủ nghĩa hiện thực|n~thuyết duy thực
 realist	ˈriəlɪst	n~người theo thuyết duy thực|n~người có óc thực tế|a~realistic
 realistic	riəˈlɪstɪk	a~hiện thực|a~theo thuyết duy thực|a~có óc thực tế
 reality	riˈæləti	n~thực tế|n~sự thực, thực tế, thực tại; sự vật có thực|n~tính chất chính xác, tính chất xác thực, tính chất đúng (như nguyên bản)
@@ -23830,7 +23830,7 @@ reception-room	rɪˈsepʃən rum	n~phòng tiếp khách
 receptionist	rɪˈsepʃənɪst	n~người tiếp khách (ở phòng khám bệnh, hiệu ảnh...)
 receptive	rɪˈseptɪv	a~dễ tiếp thu, dễ lĩnh hội
 receptor	riˈseptər	n~cơ quan nhận cảm, thụ quan
-recess	rɪˈses	n~thời gian ngừng họp (quốc hội...)|n~kỳ nghỉ (trường trung học, đại học)|n~giờ giải lao, giờ ra chơi chính (trường học)|n~sự rút đi (thuỷ triều)|n~chỗ thầm kín, nơi sâu kín, nơi hẻo lánh|n~chỗ thụt vào (của dãy núi)|v~đục lõm vào, đào hốc (ở tường...)|v~để (cái gì) ở nơi sâu kín; để (cái gì) vào hốc tường|v~ngừng họp; hoãn lại (phiên họp...)
+recess	ˈrises	n~thời gian ngừng họp (quốc hội...)|n~kỳ nghỉ (trường trung học, đại học)|n~giờ giải lao, giờ ra chơi chính (trường học)|n~sự rút đi (thuỷ triều)|n~chỗ thầm kín, nơi sâu kín, nơi hẻo lánh|n~chỗ thụt vào (của dãy núi)|v~đục lõm vào, đào hốc (ở tường...)|v~để (cái gì) ở nơi sâu kín; để (cái gì) vào hốc tường|v~ngừng họp; hoãn lại (phiên họp...)
 recession	rɪˈseʃən	n~sự lùi lại, sự thụt lại, sự lùi vào, sự thụt vào; chỗ thụt vào, chỗ lõm vào (ở tường)|n~sự rút đi|n~tình trạng buôn bán ế ẩm; tình trạng sản xuất giảm sút; cuộc khủng hoảng kinh tế ngắn kỳ
 recessive	rəˈsesɪv	a~lùi lại, thụt lùi|a~lặn (đặc tính trong di truyền)|n~tính lặn (trong di truyền)
 recharge	riˈtʃɑrdʒ	v~nạp lại
@@ -24364,7 +24364,7 @@ resting-spore	ˈrestɪŋ spɔr	n~bào tử nghỉ ngơi
 restitution	restɪˈtuʃən	n~sự hoàn lại, sự trả lại (vật bí mật); sự bồi thường, bồi hoàn, hoàn trả, trao trả|n~sự hồi phục (trạng thái cũ)
 restless	ˈrestləs	a~không nghỉ, không ngừng|a~không yên, luôn luôn động đậy, hiếu động|a~không nghỉ được, không ngủ được, thao thức; bồn chồn, áy náy
 restlessness	ˈrestləsnəs	n~sự không nghỉ|n~sự luôn luôn động đậy, sự hiếu động|n~sự không ngủ được, sự thao thức; sự bồn chồn, sự áy náy
-restoration	restərˈeɪʃən	n~sự hoàn lại, sự trả lại (vật gì mất)|n~sự sửa chữa, sự tu bổ lại; sự xây dựng lại như cũ|n~sự phục hồi (chức vị...)|n~sự khôi phục, sự hồi phục; sự lập lại|n~thời kỳ khôi phục chế độ quân chủ (ở Anh, 1660)|n~hình tạo lại (của một con vật đã tuyệt giống, của một công trình xây dựng đã đổ nát)
+restoration	ˌrestəˈreɪʃən	n~sự hoàn lại, sự trả lại (vật gì mất)|n~sự sửa chữa, sự tu bổ lại; sự xây dựng lại như cũ|n~sự phục hồi (chức vị...)|n~sự khôi phục, sự hồi phục; sự lập lại|n~thời kỳ khôi phục chế độ quân chủ (ở Anh, 1660)|n~hình tạo lại (của một con vật đã tuyệt giống, của một công trình xây dựng đã đổ nát)
 restorative	rəˈstɔrətɪv	a~làm hồi phục sức khoẻ; bổ|a~làm hổi tỉnh lại|n~thuốc bổ; thức ăn bổ|n~thuốc làm hồi tỉnh lại
 restore	rɪˈstɔr	v~hoàn lại, trả lại|v~sửa chữa lại, phục hồi lại, xây dựng lại như cũ (toà nhà, bức tranh...)|v~phục (chức)|v~đặt lại chỗ cũ|v~khôi phục lại, hồi phục (sức khoẻ...); lập lại|v~tạo lại (hình dạng của một con vật đã tuyệt giống, một công trình xây dựng đã đổ nát)
 restrain	riˈstreɪn	v~ngăn trở; cản trở, ngăn giữ|v~kiềm chế, nén, dằn lại; hạn chế|v~cầm giữ, giam (những người bị bệnh thần kinh)
@@ -25950,7 +25950,7 @@ self-confessed	self kənˈfest	a~tự nhận, thú nhận (khi làm điều xấ
 self-confidence	self ˈkɑnfədəns	n~sự tự tin; lòng tự tin
 self-confident	self ˈkɑnfədənt	a~tự tin
 self-conjugate	self ˈkɑndʒəgət	a~tự liên hợp
-self-conscious	self ˈkɑnʃəs	a~có ý thức về bản thân mình, tự giác|a~ngượng ngùng, e thẹn, lúng túng (trước những người khác)
+self-conscious	ˌself ˈkɑnʃəs	a~có ý thức về bản thân mình, tự giác|a~ngượng ngùng, e thẹn, lúng túng (trước những người khác)
 self-consciously	self ˈkɑnʃəsli	r~có ý thức về bản thân mình, tự giác|r~e dè, ngượng ngập, có vẻ như bồn chồn, không tự nhiên (trước những người khác)
 self-consciousness	self ˈkɑnʃəsnəs	n~sự biết mình, sự có ý thức về bản thân mình, sự có ý thức về bản ngã|n~sự ngượng ngùng, sự e thẹn, sự lúng túng (trước những người khác)
 self-consistency	self kənˈsɪstənsi	n~tính trước sau như một với bản thân mình
@@ -29940,7 +29940,7 @@ terms	tɜrmz	n~điều khoản, điều kiện đề nghị, điều kiện đư
 terra	ˈterɑ	n~đất
 terrace	ˈterəs	n~nền đất cao, chỗ đất đắp cao|n~mái bằng, sân thượng; sân hiên|n~dãy nhà|n~thềm|v~đắp cao thành nền, đắp cao
 terracotta	ˌterəˈkɒtə	n~đất nung, sành|n~đồ bằng đất nung, đồ sành|n~màu đất nung, màu sành|n~bằng đất nung, bằng sành
-terrain	tərˈeɪn	n~(địa lý, địa chất) địa thế, địa hình địa vật
+terrain	təˈreɪn	n~(địa lý, địa chất) địa thế, địa hình địa vật
 terrestrial	tərˈestriəl	a~đất, (thuộc) trái đất|a~ở trên mặt đất, ở thế gian|a~ở cạn, sống trên mặt đất
 terrible	ˈterəbəl	a~kinh khủng, rất tệ|a~dễ sợ, ghê gớm, khủng khiếp|a~quá chừng, thậm tệ
 terribly	ˈterəbli	r~rất tệ; không chịu nổi; quá chừng|r~rất; thực sự
@@ -31372,7 +31372,7 @@ unbridled	ənˈbraɪdəld	a~thả cương|a~thả lỏng, không kiềm chế
 unbroken	ənˈbroʊkən	a~không bị bẻ gãy, không sứt mẻ; nguyên vẹn|a~không cày; chưa cày|a~không được tập cho thuần (ngựa)|a~không bị phá (kỷ lục)|a~không bị phá vỡ, không bị chọc thủng (mặt trận)|a~không bị va chạm
 uncalled	ənˈkɔld	a~không được gọi, không được mời
 uncalled-for	ənˈkɔld fər	a~không cần thiết; không đáng
-uncanny	ənˈkæni	a~kỳ lạ, huyền bí|a~không khôn ngoan, dại dột
+uncanny	ʌnˈkæni	a~kỳ lạ, huyền bí|a~không khôn ngoan, dại dột
 uncensored	ənˈsensərd	a~không bị kiểm duyệt (sách, báo)
 uncertain	ənˈsɜrtən	a~không chắc, còn ngờ|a~hay thay đổi, không kiên định|a~không đáng tin cậy
 uncertainty	ənˈsɜrtənti	n~sự không chắc chắn|n~điều không chắc chắn; điều không rõ; điều không xác thực|n~tính dễ đổi, tính dễ biến|n~sự bất định|n~độ không đảm bảo đo
@@ -31400,7 +31400,7 @@ uncontested	ənkənˈtestɪd	a~không cãi được, không bác được|a~khô
 uncontrollable	ənkənˈtroʊləbəl	a~không kiểm soát được, không kiểm tra được|a~không ngăn được, không nén được|a~khó dạy, bất trị (trẻ con)
 uncontrollably	ənkənˈtroʊləbli	r~xem uncontrollable
 uncontrolled	ənkənˈtroʊld	a~không bị kiềm chế, không có gì ngăn cản, mặc sức
-unconventional	ənkənˈvenʃənəl	a~không theo quy ước|a~trái với thói thường, độc đáo
+unconventional	ˌʌnkənˈvenʃənəl	a~không theo quy ước|a~trái với thói thường, độc đáo
 uncover	ənˈkʌvər	v~để hở, mở (vung, nắp); cởi (áo); bỏ (mũ)|v~mở ra để tấn công|v~nói ra, tiết lộ; khám phá ra|v~bỏ mũ (để tỏ ý kính trọng)
 uncovered	ənˈkʌvərd	a~bị mở ra, không đậy, không được che; để trần (đầu); cởi trần; không cây cối, trơ trụi (đất, miền)
 uncovering	ənˈkʌvərɪŋ	n~sự lộ; vết lộ; sự mở vỉa; sự bóc
@@ -31656,7 +31656,7 @@ unpublished	ənˈpʌblɪʃt	a~chưa in; không xuất bản|a~không công bố
 unpunished	ənˈpʌnɪʃt	a~không bị trừng phạt, không bị phạt
 unqualified	ənˈkwɑlɪfaɪd	a~không đủ tiêu chuẩn, không đủ trình độ|a~hoàn toàn, mọi mặt (lời khen chê, sự ưng thuận...)
 unquestionably	ənˈkwestʃənəbli	r~xem unquestionable
-unravel	ənˈrævəl	v~tháo ra, gỡ mối (chỉ)|v~làm cho ra manh mối; làm sáng tỏ|v~sổ sợi x ra (quần áo)
+unravel	ʌnˈrævəl	v~tháo ra, gỡ mối (chỉ)|v~làm cho ra manh mối; làm sáng tỏ|v~sổ sợi x ra (quần áo)
 unreal	ənˈril	a~không thực, không thực tế, h o huyền
 unrealistic	ənriˈlɪstɪk	a~không chân thật, phi hiện thực
 unreasonable	ənˈriznəbəl	a~vô lý|a~không biết điều; không phi chăng; quá, quá chừng
