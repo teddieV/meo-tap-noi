@@ -1120,4 +1120,105 @@ half-price|Tickets for children are {half-price}: five dollars, not ten.|Vé tr�
 normal|It's {normal} to feel nervous before a test.|Lo lắng trước khi thi là chuyện bình thường.
 population|This town has a {population} of ten thousand.|Thị trấn này có dân số mười nghìn người.
 pressure|He is under a lot of {pressure} at work.|Anh ấy đang chịu nhiều áp lực công việc.
+# A2 3
+text|Send me a {text} when you get home.|Về đến nhà thì gửi tin nhắn cho mình nhé.
+beginning|We were late and missed the {beginning}.|Bọn mình đến muộn nên lỡ phần đầu.
+certainly|She works so hard. She will {certainly} pass.|Cô ấy học chăm thế. Chắc chắn sẽ đỗ.
+credit|The bank gives {credit} to small companies.|Ngân hàng cấp tín dụng cho các công ty nhỏ.
+female|A cow is a {female} animal.|Bò cái là con vật giống cái.
+nearly|It's {nearly} midnight. Go to bed!|Gần nửa đêm rồi. Đi ngủ thôi!
+speed|Drive at a safe {speed} near the school.|Lái xe với tốc độ an toàn khi ở gần trường học.
+consider|You should {consider} the price before you buy.|Trước khi mua, bạn nên cân nhắc giá cả.
+contact|Please {contact} me by phone or email.|Bạn liên lạc với mình qua điện thoại hoặc email nhé.
+drop|A {drop} of rain fell on my nose.|Một giọt mưa rơi trúng mũi mình.
+tour|We took a two-hour {tour} of the old city.|Chúng mình đi tham quan phố cổ hai tiếng.
+additional|There's an {additional} fee for a second bag.|Mang túi thứ hai thì phải trả thêm phí.
+beyond|The price is {beyond} what we can pay.|Giá đó vượt quá khả năng của chúng mình.
+car park|British drivers leave their cars in a {car park}.|Tài xế người Anh để xe trong bãi đỗ xe.
+extra|Bring an {extra} pen, just in case.|Mang thêm một cây bút, phòng khi cần.
+nature|She loves {nature}: trees, rivers, and animals.|Cô ấy yêu thiên nhiên: cây cối, sông ngòi, động vật.
+quick|Can I ask you a {quick} question?|Mình hỏi nhanh một câu được không?
+significant|There's a {significant} difference between the two prices.|Có sự chênh lệch đáng kể giữa hai mức giá.
+episode|The last {episode} of the show was sad.|Tập phim cuối cùng của loạt phim đó rất buồn.
+manager|The food was cold, so he called the {manager}.|Đồ ăn nguội nên anh ấy gọi người quản lý.
+scene|The first {scene} of the movie is in Paris.|Cảnh phim đầu tiên diễn ra ở Paris.
+statement|The company made a {statement} to the newspapers.|Công ty đưa ra lời tuyên bố với báo chí.
+ability|Birds have the {ability} to fly.|Chim có khả năng bay.
+gun|The police officer has a {gun}.|Viên cảnh sát có một khẩu súng.
+knowledge|He has a good {knowledge} of history.|Anh ấy có kiến thức lịch sử rất tốt.
+search|The police will {search} for the lost child.|Cảnh sát sẽ tìm kiếm đứa trẻ bị lạc.
+wide|The river is {wide}. We need a boat.|Con sông rộng. Mình cần có thuyền.
+author|Who is the {author} of this book?|Tác giả của cuốn sách này là ai?
+developed|Japan is a {developed} country.|Nhật Bản là một nước phát triển.
+fear|She has a {fear} of flying.|Cô ấy có nỗi sợ đi máy bay.
+fit|He runs every day, so he is very {fit}.|Ngày nào anh ấy cũng chạy bộ nên rất khỏe mạnh, cân đối.
+material|Wood is a good {material} for making tables.|Gỗ là vật liệu tốt để làm bàn.
+nobody|The room was empty. {Nobody} was there.|Căn phòng trống trơn. Không ai ở đó cả.
+product|This {product} is made in Vietnam.|Sản phẩm này được làm tại Việt Nam.
+regular|{Regular} exercise is good for your heart.|Tập thể dục đều đặn tốt cho tim.
+secretary|His {secretary} answers all his phone calls.|Thư ký của ông ấy nghe mọi cuộc điện thoại.
+unit|An hour is a {unit} of time.|Giờ là một đơn vị thời gian.
+anymore|He doesn't live here {anymore}.|Anh ấy không sống ở đây nữa.
+degree|She has a {degree} in computer science.|Cô ấy có bằng ngành khoa học máy tính.
+fast food|Don't eat too much {fast food}. It's not healthy.|Đừng ăn quá nhiều đồ ăn nhanh. Không tốt cho sức khỏe đâu.
+image|The {image} on this old TV isn't clear.|Hình ảnh trên chiếc tivi cũ này không rõ.
+opinion|In my {opinion}, this movie is too long.|Theo ý kiến của mình, phim này dài quá.
+physical|Building houses is hard {physical} work.|Xây nhà là công việc thể chất nặng nhọc.
+seriously|He takes his job very {seriously}.|Anh ấy làm việc rất nghiêm túc.
+worst|That was the {worst} movie of the year.|Đó là bộ phim tệ nhất trong năm.
+clearly|Please speak slowly and {clearly}.|Bạn nói chậm và rõ ràng nhé.
+effort|Learning a language takes time and {effort}.|Học một ngôn ngữ cần thời gian và nỗ lực.
+impact|One good teacher can have a big {impact}.|Một giáo viên giỏi có thể tạo ra tác động lớn.
+lack|The plants died because of a {lack} of water.|Mấy cái cây chết vì thiếu nước.
+latest|Do you have the {latest} news?|Bạn có tin tức mới nhất không?
+senior|After ten years, he became a {senior} manager.|Sau mười năm, anh ấy trở thành quản lý cấp cao.
+anyway|It was raining, but we went out {anyway}.|Trời mưa, nhưng dù sao bọn mình vẫn ra ngoài.
+competition|Twelve singers are in the {competition}.|Có mười hai ca sĩ tham gia cuộc thi.
+direct|Is there a {direct} flight to London?|Có chuyến bay trực tiếp đến London không?
+easily|She is very smart and learns {easily}.|Cô ấy rất thông minh nên học dễ dàng.
+necessary|You don't need a tie. It isn't {necessary}.|Bạn khỏi đeo cà vạt. Không cần thiết đâu.
+doubt|There is no {doubt} that he's the best.|Không nghi ngờ gì nữa, anh ấy giỏi nhất.
+notice|Did you {notice} her new haircut?|Bạn có để ý kiểu tóc mới của cô ấy không?
+basic|He only knows a few {basic} words in Chinese.|Anh ấy chỉ biết vài từ tiếng Trung cơ bản.
+captain|The {captain} of the soccer team is number ten.|Đội trưởng đội bóng đá mang áo số mười.
+explain|Can you {explain} this grammar rule to me?|Bạn giải thích quy tắc ngữ pháp này cho mình được không?
+fully|The hotel is {fully} booked tonight.|Tối nay khách sạn đã kín phòng hoàn toàn.
+plant|Put this {plant} near the window. It needs sun.|Đặt cái cây này gần cửa sổ. Nó cần nắng.
+worse|The weather today is {worse} than yesterday.|Thời tiết hôm nay tệ hơn hôm qua.
+award|She won an {award} for best actor.|Cô ấy giành giải thưởng diễn viên xuất sắc nhất.
+challenge|Climbing this mountain is a real {challenge}.|Leo ngọn núi này là một thử thách thật sự.
+nation|The whole {nation} watched the final game.|Cả quốc gia theo dõi trận chung kết.
+purpose|What is the {purpose} of your visit?|Mục đích chuyến thăm của bạn là gì?
+agency|The travel {agency} booked our flights and hotel.|Công ty đại lý du lịch đặt vé máy bay và khách sạn cho bọn mình.
+avoid|Leave early to {avoid} the traffic.|Đi sớm để tránh kẹt xe.
+coast|They live in a small town on the {coast}.|Họ sống ở một thị trấn nhỏ ven bờ biển.
+drug|This {drug} helps people sleep.|Loại thuốc này giúp người ta dễ ngủ.
+meaning|What's the {meaning} of this word?|Ý nghĩa của từ này là gì?
+therefore|He was sick and {therefore} missed the test.|Anh ấy ốm, vì vậy đã lỡ bài kiểm tra.
+truly|This is a {truly} beautiful place.|Đây thật sự là một nơi rất đẹp.
+condition|The car is old but in good {condition}.|Chiếc xe cũ nhưng tình trạng còn tốt.
+flight|Our {flight} to Japan leaves at midnight.|Chuyến bay đi Nhật của bọn mình cất cánh lúc nửa đêm.
+freedom|The bird flew out of the window to {freedom}.|Con chim bay qua cửa sổ, tìm đến tự do.
+heat|The {heat} from the fire kept us warm.|Hơi nóng từ đống lửa giữ ấm cho bọn mình.
+murder|The {murder} of the king shocked everyone.|Vụ giết nhà vua khiến ai cũng sốc.
+queen|This country has a {queen}, not a king.|Đất nước này có nữ hoàng, không có vua.
+walking|{Walking} is good exercise for old people.|Việc đi bộ là bài tập tốt cho người già.
+accept|Do you {accept} credit cards here?|Ở đây có chấp nhận thẻ tín dụng không?
+appear|The moon will {appear} from behind the clouds.|Mặt trăng sẽ xuất hiện từ sau đám mây.
+attempt|He passed the driving test on his first {attempt}.|Anh ấy thi bằng lái đỗ ngay lần thử đầu tiên.
+police officer|A {police officer} stopped the car.|Một viên cảnh sát chặn chiếc xe lại.
+powerful|The king was rich and {powerful}.|Nhà vua giàu có và quyền lực.
+receive|Did you {receive} my letter last week?|Tuần trước bạn có nhận được thư của mình không?
+royal|The {royal} family lives in a palace.|Gia đình hoàng gia sống trong cung điện.
+screen|My phone {screen} is broken.|Màn hình điện thoại của mình bị vỡ.
+serve|They {serve} breakfast from six to ten.|Họ phục vụ bữa sáng từ sáu đến mười giờ.
+traffic|The {traffic} is terrible at five o'clock.|Năm giờ chiều giao thông khủng khiếp lắm.
+whom|To {whom} should I send this letter?|Mình nên gửi lá thư này cho ai?
+police station|They took the thief to the {police station}.|Họ đưa tên trộm về đồn cảnh sát.
+solution|We talked for hours and found a {solution}.|Bọn mình bàn hàng giờ và tìm ra giải pháp.
+square|A chess board has a {square} shape.|Bàn cờ có hình vuông.
+structure|We learned about the {structure} of the body.|Bọn mình học về cấu trúc của cơ thể.
+traditional|They wear {traditional} clothes on their wedding day.|Họ mặc trang phục truyền thống trong ngày cưới.
+twice|She brushes her teeth {twice} a day.|Cô ấy đánh răng hai lần một ngày.
+cent|There are 100 {cents} in a dollar.|Một đô la có 100 xu.
 `;
