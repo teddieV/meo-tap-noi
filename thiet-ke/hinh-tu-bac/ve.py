@@ -1,30 +1,40 @@
-# Vẽ hình cho từ A1, A2, cùng giấy, đèn và máy quay với hình chủ đề.
+# Vẽ hình cho từ theo bậc, cùng giấy, đèn và máy quay với hình chủ đề.
 # Cài: python3.13 -m pip install bpy pillow
-# Chạy: python3.13 thiet-ke/hinh-tu-bac/ve.py cup mug glass     không ghi từ nào thì vẽ hết
-# Thêm --thu ở đầu để xem nhanh, 16 mẫu, nhanh gấp đôi. Bản cuối thì bỏ --thu.
-# Hình ra hinh/tu/<bậc>/<từ>.webp, 320px, nền trong suốt. Từ có dấu cách thì thay bằng gạch nối.
-# Vật mới: thêm một hàm vào vat.py, vẽ quanh gốc (0,0) trong khoảng -1.9 tới 1.9, rồi ghi vào TU ở cuối file đó.
+# Chạy: python3.13 thiet-ke/hinh-tu-bac/ve.py cup mug glass     không ghi từ nào thì vẽ mọi từ chưa có hình
+# Thêm --thu ở đầu để xem nhanh: khung 320, 16 mẫu. Bản cuối thì bỏ --thu.
+# Hình ra hinh/tu/<bậc>/<từ>.webp, 320px, nền trong suốt. Tên file lấy từ lap-bang.py.
+# Vật mới: thêm hàm có @ve('từ') vào một file vat-*.py, vẽ quanh gốc (0,0) trong khoảng -1.9 tới 1.9.
 # File này đọc nguon/lang-giay.py rồi chèn thêm vật vào VAT lúc chạy, không sửa file gốc.
-import os,subprocess,sys,tempfile
+import glob,importlib.util,os,subprocess,sys,tempfile
 DAY=os.path.dirname(os.path.abspath(__file__));GOC=os.path.dirname(os.path.dirname(DAY))
+VATS='\n'.join(open(f,encoding='utf-8').read() for f in [DAY+'/vat.py']+sorted(glob.glob(DAY+'/vat-*.py')))
 if len(sys.argv)>1 and sys.argv[1]=='--dung':
-    # tiến trình con: --dung RỘNG CAO SỐ_MẪU RA.png TỪ
-    sys.argv=['lang-giay.py']+sys.argv[2:]
+    # tiến trình con: --dung CỠ SỐ_MẪU THƯ_MỤC từ từ...   mỗi từ một file <số thứ tự>.png
+    co,mau,ra,*tu=sys.argv[2:]
     ma=open(GOC+'/thiet-ke/nguon/lang-giay.py',encoding='utf-8').read();moc='if MODE in VAT:\n    _before='
     assert ma.count(moc)==1,'lang-giay.py đã đổi, xem lại chỗ chèn'
-    vat=open(DAY+'/vat.py',encoding='utf-8').read()
-    exec(compile(ma.replace(moc,vat+'\nVAT=TU\n'+moc),'lang-giay+vat','exec'),{'__name__':'__main__'});sys.exit()
+    ma=compile(ma.replace(moc,VATS+'\nVAT={"tu:"+k:f for k,f in TU.items()}\n'+moc),'lang-giay+vat','exec')
+    for i,t in enumerate(tu):
+        sys.argv=['lang-giay.py',co,co,mau,f'{ra}/{i}.png','tu:'+t]  # thêm tu: để không trùng tên chế độ có sẵn như card, cat
+        try:exec(ma,{'__name__':'__main__'})
+        except Exception:
+            import traceback;print('LỖI',t,traceback.format_exc()[-700:],file=sys.stderr)
+    sys.exit()
 from PIL import Image
-BAC={d[1]:d[0].lower() for d in (l.split('\t') for l in open(GOC+'/data/tu-theo-bac.txt',encoding='utf-8')) if d[0] in('A1','A2')}
-tu=sys.argv[1:];MAU='16' if '--thu' in tu else '64';tu=[t for t in tu if t!='--thu']
+sp=importlib.util.spec_from_file_location('b',DAY+'/lap-bang.py');b=importlib.util.module_from_spec(sp);sp.loader.exec_module(b)
+tu=sys.argv[1:];thu='--thu' in tu;tu=[t for t in tu if t!='--thu'];CO,MAU=('320','16') if thu else ('448','16')
 if not tu:
-    ns={};exec(open(DAY+'/vat.py',encoding='utf-8').read(),ns);tu=list(ns['TU'])
-for t in tu:
-    ra=f"{GOC}/hinh/tu/{BAC[t]}/{t.lower().replace(' ','-')}.webp";os.makedirs(os.path.dirname(ra),exist_ok=True)
-    with tempfile.TemporaryDirectory() as d:
-        p=subprocess.run([sys.executable,__file__,'--dung','640','640',MAU,d+'/a.png',t],capture_output=True,text=True)
-        if not os.path.exists(d+'/a.png'):sys.exit(f'{t}: không dựng được\n'+(p.stdout+p.stderr)[-1500:])
-        im=Image.open(d+'/a.png').convert('RGBA');b=im.getchannel('A').getbbox()
-        if b[0]<3 or b[1]<3 or b[2]>637 or b[3]>637:print(t,'chạm mép khung',b)
-        im.resize((320,320),Image.LANCZOS).save(ra,quality=88,method=6)
-    print(os.path.relpath(ra,GOC),os.path.getsize(ra))
+    import re;tu=[t for t in re.findall(r"^@ve\('(.+?)'\)",VATS,re.M) if b.N(t)[0]!='CHỮ' and not os.path.exists(GOC+'/'+b.tep(t))]
+def lo(tu):
+  with tempfile.TemporaryDirectory() as d:
+      p=subprocess.run([sys.executable,__file__,'--dung',CO,MAU,d,*tu],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,text=True)
+      loi=[l for l in p.stderr.split('\n') if l.strip() and 'Deprecat' not in l]
+      if loi:print('\n'.join(loi[-40:]))
+      for i,t in enumerate(tu):
+          if not os.path.exists(f'{d}/{i}.png'):print(t,'KHÔNG DỰNG ĐƯỢC');continue
+          im=Image.open(f'{d}/{i}.png').convert('RGBA');k=im.getchannel('A').getbbox();n=int(CO)
+          if not k:print(t,'TRỐNG');continue
+          if min(k[:2])<3 or max(k[2:])>n-3:print(t,'chạm mép khung',k)
+          if max(k[2]-k[0],k[3]-k[1])<n*.6:print(t,'hơi nhỏ',k)
+          ra=GOC+'/'+b.tep(t);os.makedirs(os.path.dirname(ra),exist_ok=True);im.resize((320,320),Image.LANCZOS).save(ra,quality=86,method=6)
+for i in range(0,len(tu),8):lo(tu[i:i+8])  # Blender hay tự tắt nếu vẽ quá nhiều hình trong một tiến trình
