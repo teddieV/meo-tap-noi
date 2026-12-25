@@ -3,10 +3,11 @@ import { UNITS, PARTS, WORDS, TASKS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_IDS, GRAMMAR_TASKS, TIERS, QUIZ } from './ngu-phap.js';
 import { tokens } from './text.js';
+import { PACE, LOW, HIGH } from './nhip.js';
 export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
 const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS, GRAMMAR_TASKS].flatMap(Object.keys));
-export const fresh = () => ({ own: [], text: '', chua: [], at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false, sound: false, music: false } });
+export const fresh = () => ({ own: [], text: '', chua: [], at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false, sound: false, music: false, follow: { slow: false, vi: true, wait: true, pace: [...PACE], at: {} } } });
 const LEVEL_WORD = /^(?:bac|nen)-[\p{L}' .-]{1,40}$/u;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
@@ -52,6 +53,11 @@ export function clean(raw) {
   if (typeof r.text === 'string') s.text = r.text.slice(0, 20000);
   if (set.sound === true) s.settings.sound = true;
   if (set.music === true) s.settings.music = true;
+  // “Đọc theo”: các nút đang bật, tốc độ thật của giọng, lượt kế tiếp của từng chủ đề và bậc. Không dính tới lịch ôn.
+  const f = obj(set.follow), mine_ = s.settings.follow;
+  for (const k of ['slow', 'vi', 'wait']) if (typeof f[k] === 'boolean') mine_[k] = f[k];
+  if (Array.isArray(f.pace) && f.pace.length === 2 && f.pace.every(x => typeof x === 'number' && x >= LOW && x <= HIGH)) mine_.pace = [...f.pace];
+  for (const [k, n] of Object.entries(obj(f.at))) if (/^([ABC][12]|[a-z-]{2,20})$/.test(k) && int(n, 0, 999)) mine_.at[k] = n;
   if (set.deep === true) s.settings.deep = true;
   if (typeof set.mic === 'boolean') s.settings.mic = set.mic;
   return s;

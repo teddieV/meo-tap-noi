@@ -98,7 +98,7 @@ export const slots = template => template.split(/\{([^}]+)\}/).map((x, i) => i %
 export function finished(heading, text, back = '#/', label = 'Về trang chính', second, swap = false, third, mood = 'gio') {
   const nap = mood === 'ngu'; app.view++; reactNext(nap ? null : mood, true); if (mood === 'gio') sound('xong');
   const first = link(label, back, '.btn'), [main, ...rest] = (swap ? [second, first, third] : [first, second, third]).flat().filter(Boolean);
-  main.className = 'btn main'; for (const x of rest) x.className = 'text';
+  main.className = 'btn main'; for (const x of rest) x.className = 'wide' in x.dataset ? 'text rong' : 'text'; rest.sort((a, b) => b.classList.contains('rong') - a.classList.contains('rong'));
   show(h('div.man.bao-xong', {}, h('div.giua', {}, !nap && peek(), h('div.chop', {}, nap && peek('con'), h('div.card.the', {}, title(heading), h('p', {}, text)))), h('div.nut', {}, main, rest)));
 }
 export const failedScreen = back => show(h('div.man.bao-xong', {}, h('div.giua', {}, peek(), h('div.chop', {}, h('div.card.the', {}, title('Chưa tải được từ'), h('p', {}, 'Kiểm tra mạng rồi thử lại. Chỉ cần tải một lần.')))),
