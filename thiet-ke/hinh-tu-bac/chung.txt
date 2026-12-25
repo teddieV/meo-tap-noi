@@ -1,0 +1,78 @@
+bike, bicycle
+plane, airplane, aircraft
+taxi, cab
+TV, television
+phone, mobile phone
+computer, PC
+couch, sofa
+fridge, refrigerator
+stove, cooker
+photo, photograph
+picture, painting
+ID card, ID, identity card
+money, cash
+bookshelf, bookcase
+pants, trousers
+cookie, biscuit
+burger, hamburger
+fast food, junk food
+pasta, spaghetti
+pool, swimming pool
+living room, sitting room
+shop, store
+bookstore, bookshop
+highway, motorway
+sun, sunny, sunshine, sunlight
+rain, rainy
+snow, snowy
+cloud, cloudy
+fog, foggy
+wind, windy
+garbage, trash
+diary, journal
+paper, sheet
+cloth, fabric
+cupboard, cabinet
+fire, flame
+ship, vessel
+sea, ocean
+beach, seaside
+path, trail
+stream, creek
+track, railway, railroad, rail
+prison, jail
+lab, laboratory
+grave, cemetery
+engine, motor
+wire, cable
+DNA, gene
+movie, film
+bug, insect
+stone, rock
+tank, aquarium
+big, large, huge, enormous, giant, massive
+small, little, tiny
+fast, quick
+tidy, clean
+fat, overweight
+thin, slim
+noisy, loud
+same, identical
+under, below, underneath
+next to, beside, alongside, next door
+near, nearby
+crowded, packed
+healthy, fit
+old, elderly
+photographer, photography
+businessman, businesswoman
+police officer, policeman, policewoman, police
+waiter, waitress
+actor, actress
+hug, embrace
+vacation, holiday
+hiking, hike
+soccer, football, footballer
+blackboard, board
+letter, mail
+soft drink, soda

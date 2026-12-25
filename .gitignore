@@ -5,3 +5,4 @@ thiet-ke/*
 !thiet-ke/mau-on-tu/
 !thiet-ke/nguon/
 !thiet-ke/hinh-tu-bac/
+__pycache__/
