@@ -1423,4 +1423,105 @@ PC|He plays games on his {PC} at home.|Anh ấy chơi trò chơi trên máy tín
 raw|Don't eat that chicken! It's still {raw}.|Đừng ăn thịt gà đó! Nó vẫn còn sống.
 sample|Would you like to try a free {sample}?|Bạn có muốn dùng mẫu thử miễn phí không?
 unknown|This singer was {unknown} before 2020.|Trước năm 2020, ca sĩ này không được biết đến.
+# A2 6
+automatically|The doors open {automatically} when you walk up.|Cửa tự động mở khi bạn bước đến.
+battery|My phone needs a new {battery}.|Điện thoại của mình cần thay pin mới.
+chest|Put your hand on your {chest}, over your heart.|Đặt tay lên ngực, chỗ trái tim.
+destroy|The fire will {destroy} the whole forest.|Đám cháy sẽ phá hủy cả khu rừng.
+license|You need a {license} to drive a car.|Lái ô tô thì phải có bằng.
+pilot|The {pilot} can fly three kinds of planes.|Phi công này lái được ba loại máy bay.
+principal|The {principal} reason for the change is money.|Lý do chính của sự thay đổi là tiền.
+regularly|He exercises {regularly}, three times a week.|Anh ấy tập thể dục đều đặn, ba lần một tuần.
+survive|Did anyone {survive} the car accident?|Có ai sống sót sau vụ tai nạn ô tô không?
+campus|Most students live on the university {campus}.|Hầu hết sinh viên sống trong khuôn viên trường đại học.
+fee|There is a small {fee} to enter the park.|Vào công viên phải trả một khoản lệ phí nhỏ.
+lock|Don't forget to {lock} the door at night.|Buổi tối đừng quên khóa cửa.
+musical|Do you play a {musical} instrument?|Bạn có chơi nhạc cụ nào không?
+organized|Her desk is very clean and {organized}.|Bàn của cô ấy rất sạch và ngăn nắp.
+plastic|Please don't use {plastic} bags.|Đừng dùng túi nhựa nhé.
+tie|He wears a shirt and {tie} to the office.|Anh ấy mặc sơ mi, đeo cà vạt đi làm.
+wealth|Health is more important than {wealth}.|Sức khỏe quan trọng hơn sự giàu có.
+wise|Grandpa is old and {wise}. Listen to him.|Ông già cả và khôn ngoan. Hãy nghe lời ông.
+aged|The club is for children {aged} six to ten.|Câu lạc bộ dành cho trẻ ở độ tuổi sáu đến mười.
+fairly|The room is {fairly} big, but not very big.|Căn phòng khá rộng, nhưng không rộng lắm.
+inner|The {inner} part of this fruit is white.|Phần bên trong của quả này màu trắng.
+operate|Do you know how to {operate} this machine?|Bạn có biết vận hành cái máy này không?
+permission|You need your parents' {permission} to go.|Bạn cần có sự cho phép của bố mẹ mới được đi.
+reply|She didn't {reply} to my email.|Cô ấy không trả lời email của mình.
+bush|A rabbit is hiding behind the {bush}.|Một con thỏ đang trốn sau bụi cây.
+highway|Cars go very fast on the {highway}.|Xe chạy rất nhanh trên đường cao tốc.
+inch|One {inch} is about 2.5 centimeters.|Một đơn vị đo này của Mỹ dài khoảng 2,5 xăng-ti-mét.
+junior|He's only a {junior} manager, not the boss.|Anh ấy chỉ là quản lý cấp dưới, không phải sếp.
+pride|He talks about his daughter with {pride}.|Ông ấy nói về con gái với niềm tự hào.
+shop assistant|The {shop assistant} helped me find my size.|Nhân viên bán hàng giúp mình tìm đúng cỡ.
+speaker|The next {speaker} will talk about health.|Người nói tiếp theo sẽ nói về sức khỏe.
+tone|Don't use that {tone} of voice with me!|Đừng dùng giọng điệu đó với mình!
+earn|How much do you {earn} in a month?|Một tháng bạn kiếm được bao nhiêu?
+rush|Don't {rush} your homework. Take your time.|Đừng làm bài tập vội. Cứ từ từ thôi.
+soft drink|Cola is a very popular {soft drink}.|Cola là loại nước ngọt rất được ưa thích.
+trick|Use this {trick} to remember new words easily.|Bạn dùng mẹo này để nhớ từ mới dễ dàng.
+audio|Listen to the {audio} file and answer.|Bạn nghe tệp âm thanh rồi trả lời.
+chart|This {chart} shows our sales for each month.|Biểu đồ này cho thấy doanh số từng tháng.
+gate|Close the {gate}, or the dog will run out.|Đóng cổng lại, không thì con chó chạy ra mất.
+ID card|Show your {ID card} to enter the building.|Bạn đưa thẻ căn cước ra mới được vào tòa nhà.
+killer|The police know the name of the {killer}.|Cảnh sát biết tên kẻ giết người.
+mirror|She looked at her face in the {mirror}.|Cô ấy soi mặt mình trong gương.
+strongly|I {strongly} disagree with you about this.|Mình phản đối mạnh mẽ ý kiến của bạn về việc này.
+adventure|Their boat trip was a big {adventure}.|Chuyến đi thuyền của họ là một cuộc phiêu lưu lớn.
+argue|They always {argue} about money.|Họ lúc nào cũng tranh cãi về tiền.
+awful|It was an {awful} day. Everything went wrong.|Hôm đó là một ngày kinh khủng. Mọi chuyện đều hỏng hết.
+contrast|There's a big {contrast} between day and night here.|Ở đây ngày và đêm có sự tương phản lớn.
+elsewhere|This restaurant is full. Let's go {elsewhere}.|Nhà hàng này kín chỗ rồi. Mình đi nơi khác đi.
+establish|They want to {establish} a new school here.|Họ muốn thành lập một trường mới ở đây.
+loose|These pants are {loose}. I need a belt.|Cái quần này rộng quá. Mình cần thắt lưng.
+shock|The bad news was a {shock} to everyone.|Tin xấu ấy là cú sốc với mọi người.
+silence|We sat in {silence}. Nobody said a word.|Bọn mình ngồi trong im lặng. Không ai nói một lời.
+soldier|The {soldier} came home after the war.|Sau chiến tranh, người lính trở về nhà.
+violent|This movie is too {violent} for children.|Phim này quá bạo lực, không hợp cho trẻ em xem.
+angel|The {angel} in the picture has long white hair.|Thiên thần trong tranh có mái tóc trắng dài.
+bonus|Good workers get a {bonus} at New Year.|Năm mới, nhân viên giỏi được tiền thưởng.
+castle|The king lives in a stone {castle}.|Nhà vua sống trong một lâu đài đá.
+compare|{Compare} the two prices before you buy.|Bạn hãy so sánh hai mức giá trước khi mua.
+cooking|He does the {cooking}, and she washes the dishes.|Anh ấy lo việc nấu ăn, còn cô ấy rửa bát.
+mystery|Nobody knows who did it. It's a {mystery}.|Không ai biết ai đã làm. Đó là một điều bí ẩn.
+photography|He bought a camera and is studying {photography}.|Anh ấy mua máy ảnh và đang học nhiếp ảnh.
+rating|This restaurant has a five-star {rating}.|Nhà hàng này có mức đánh giá năm sao.
+refer|Please don't {refer} to my age again.|Đừng nhắc đến tuổi của mình nữa nhé.
+successfully|She finished the course {successfully}.|Cô ấy hoàn thành khóa học một cách thành công.
+unusual|She has an {unusual} name. Nobody else has it.|Cô ấy có cái tên khác thường, không ai trùng cả.
+badly|Our team played {badly} and lost.|Đội mình chơi tệ nên thua.
+deeply|She loves her children {deeply}.|Cô ấy yêu các con sâu sắc.
+explanation|The teacher gave a clear {explanation} of the rule.|Cô giáo đưa ra lời giải thích rõ ràng về quy tắc.
+fiction|This story isn't true. It's {fiction}.|Câu chuyện này không có thật. Nó là truyện hư cấu.
+happiness|Money can't buy {happiness}.|Tiền không mua được hạnh phúc.
+mood|Dad is in a good {mood} today.|Hôm nay tâm trạng của bố rất tốt.
+pleased|We are {pleased} with our new house.|Bọn mình hài lòng với căn nhà mới.
+retired|Grandpa is {retired}. He doesn't work now.|Ông đã nghỉ hưu, giờ không đi làm nữa.
+shadow|The tree makes a long {shadow} on the ground.|Cái cây in một cái bóng dài trên mặt đất.
+tape|Use some {tape} to close the box.|Bạn dùng ít băng dính để dán hộp lại.
+commitment|Having a baby is a big {commitment}.|Có con là một sự cam kết lớn.
+helpful|The hotel workers were kind and {helpful}.|Nhân viên khách sạn tốt bụng và hay giúp đỡ.
+horror|He can't sleep after watching a {horror} movie.|Xem phim kinh dị xong, cậu ấy không ngủ được.
+reveal|She won't {reveal} the secret to anyone.|Cô ấy sẽ không tiết lộ bí mật cho ai.
+romantic|They had a {romantic} dinner by the sea.|Họ có một bữa tối lãng mạn bên bờ biển.
+alright|Don't worry. Everything will be {alright}.|Đừng lo. Mọi chuyện sẽ ổn thôi.
+architecture|He studies {architecture} because he loves old buildings.|Anh ấy học kiến trúc vì yêu những tòa nhà cổ.
+belt|These pants are too big without a {belt}.|Không có thắt lưng thì cái quần này rộng quá.
+comic|He reads a new {comic} every night.|Tối nào cậu ấy cũng đọc một cuốn truyện tranh mới.
+diamond|Her ring has a large {diamond} on it.|Nhẫn của cô ấy có đính một viên kim cương lớn.
+dressed|Get {dressed}! The bus comes in five minutes.|Mặc quần áo đi! Năm phút nữa xe buýt đến rồi.
+kit|He keeps a tool {kit} in his car.|Anh ấy để một bộ dụng cụ sửa chữa trong xe.
+stomach|My {stomach} hurts. I ate too much.|Mình đau bụng. Mình ăn nhiều quá.
+dust|There's a lot of {dust} under the bed.|Dưới gầm giường có nhiều bụi lắm.
+inspiration|His mother is the {inspiration} for his songs.|Mẹ là nguồn cảm hứng cho các bài hát của anh ấy.
+remote|They live in a {remote} village in the mountains.|Họ sống ở một ngôi làng hẻo lánh trên núi.
+root|The {root} of a tree is under the ground.|Rễ cây nằm dưới mặt đất.
+steal|Lock your bike, or someone will {steal} it.|Khóa xe lại đi, không thì có người ăn trộm mất.
+annoying|That noise is so {annoying}! Please stop it.|Tiếng ồn đó khó chịu quá! Thôi đi mà.
+desert|It almost never rains in the {desert}.|Ở sa mạc hầu như không bao giờ mưa.
+downtown|She lives in the country but works {downtown}.|Cô ấy sống ở quê nhưng làm việc ở trung tâm thành phố.
+marry|He wants to {marry} her next year.|Sang năm anh ấy muốn kết hôn với cô ấy.
+rugby|You can carry the ball in {rugby}, unlike soccer.|Khác với bóng đá, bóng bầu dục được ôm bóng chạy.
+smooth|Her long hair is soft and {smooth}.|Mái tóc dài của cô ấy mềm và mượt.
+string|Tie the box with a piece of {string}.|Bạn buộc cái hộp bằng một sợi dây nhé.
 `;
