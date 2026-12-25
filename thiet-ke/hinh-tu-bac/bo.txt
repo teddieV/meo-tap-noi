@@ -98,3 +98,10 @@ prophet	tôn giáo nhạy cảm, không vẽ
 preacher	tôn giáo nhạy cảm, không vẽ
 peasant	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
 hermit	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+quick	câu là "a quick question", nghĩa nhanh gọn, không có hình riêng khác fast
+beautiful	khen chê theo ý người xem, hình ra thành vật được khen
+ugly	khen chê theo ý người xem, và hình dễ thành chê bai
+visible	nghĩa nhìn thấy được không có dấu hiệu riêng, hình ra thành moon
+everywhere	nghĩa quá rộng, không có một hình duy nhất
+apart	câu nói khoảng cách giữa hai nhà, không tách được khỏi distance
+next door	hình hai nhà cạnh nhau ra thành neighbor hoặc next to

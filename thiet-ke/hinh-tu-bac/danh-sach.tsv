@@ -291,7 +291,7 @@ A1	hear	CHỮ		nghe thấy
 A1	price	CHỮ		giá
 A1	summer	VẬT	Bốn mùa	mùa hè
 A1	wife	CHỮ		vợ
-A1	beautiful	SO SÁNH	Tính từ	đẹp
+A1	beautiful	CHỮ		đẹp
 A1	date	CHỮ		ngày tháng; buổi hẹn hò
 A1	miss	CHỮ		nhớ (ai đó); lỡ, bỏ lỡ; cô (trước tên)
 A1	site	CHỮ		địa điểm; trang web
@@ -605,7 +605,7 @@ A1	smoke	VẬT	Nơi chốn, cảnh vật	khói; hút thuốc
 A1	teach	MÈO DIỄN	Hành động, hoạt động	dạy
 A1	angry	MÈO DIỄN	Cảm xúc, cảm giác	tức giận
 A1	discuss	CHỮ		thảo luận
-A1	everywhere	SO SÁNH	Giới từ, vị trí	khắp nơi
+A1	everywhere	CHỮ		khắp nơi
 A1	hole	VẬT	Nơi chốn, cảnh vật	cái lỗ
 A1	holiday	MÈO DIỄN	Hành động, hoạt động	kỳ nghỉ; ngày lễ
 A1	leg	VẬT	Bộ phận cơ thể	chân
@@ -737,7 +737,7 @@ A1	flower	VẬT	Cây cối	bông hoa
 A1	ghost	VẬT	Con vật	con ma
 A1	skill	CHỮ		kỹ năng
 A1	solve	CHỮ		giải quyết
-A1	ugly	SO SÁNH	Tính từ	xấu xí
+A1	ugly	CHỮ		xấu xí
 A1	cousin	CHỮ		anh chị em họ
 A1	knife	VẬT	Đồ vật	con dao
 A1	mum	CHỮ		mẹ
@@ -1160,7 +1160,7 @@ A2	beyond	CHỮ		vượt quá, bên kia
 A2	car park	VẬT	Nơi chốn, cảnh vật	bãi đỗ xe (Anh-Anh)
 A2	extra	CHỮ		thêm, phụ
 A2	nature	CHỮ		thiên nhiên
-A2	quick	SO SÁNH	Tính từ	nhanh
+A2	quick	CHỮ		nhanh
 A2	significant	CHỮ		đáng kể, quan trọng
 A2	episode	CHỮ		tập phim
 A2	manager	MÈO DIỄN	Nghề nghiệp	người quản lý
@@ -1290,7 +1290,7 @@ A2	negative	CHỮ		tiêu cực
 A2	prevent	CHỮ		ngăn chặn
 A2	trouble	CHỮ		rắc rối
 A2	advantage	CHỮ		lợi thế, ưu điểm
-A2	apart	SO SÁNH	Giới từ, vị trí	cách xa, tách ra
+A2	apart	CHỮ		cách xa, tách ra
 A2	decide	CHỮ		quyết định
 A2	herself	CHỮ		chính cô ấy
 A2	impossible	CHỮ		không thể
@@ -2189,7 +2189,7 @@ B1	region	CHỮ		vùng, khu vực
 B1	sort	CHỮ		loại; sắp xếp, phân loại
 B1	air force	CHỮ		không quân
 B1	link	CHỮ		đường dẫn, liên kết
-B1	next door	SO SÁNH	Giới từ, vị trí	ở nhà bên cạnh
+B1	next door	CHỮ		ở nhà bên cạnh
 B1	positive	CHỮ		tích cực
 B1	throughout	CHỮ		trong suốt; khắp
 B1	welcome	CHỮ		chào mừng; được chào đón
@@ -2729,7 +2729,7 @@ B1	occasionally	CHỮ		thỉnh thoảng
 B1	physics	CHỮ		vật lý
 B1	reduction	CHỮ		sự giảm
 B1	resource	CHỮ		nguồn lực, tài nguyên
-B1	visible	SO SÁNH	Tính từ	nhìn thấy được
+B1	visible	CHỮ		nhìn thấy được
 B1	angle	VẬT	Đồ vật	góc; góc nhìn
 B1	commonly	CHỮ		thường, phổ biến
 B1	connect	CHỮ		kết nối

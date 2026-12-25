@@ -6,8 +6,8 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | VẬT | 256 | 199 | 60 | 65 | 12 | 2 | 594 | 533 |
 | MÈO DIỄN | 95 | 130 | 36 | 16 | 4 | 2 | 283 | 222 |
-| SO SÁNH | 57 | 49 | 32 | 12 | 3 | 0 | 153 | 131 |
-| CHỮ | 513 | 771 | 731 | 656 | 302 | 222 | 3195 |  |
+| SO SÁNH | 54 | 47 | 30 | 12 | 3 | 0 | 146 | 129 |
+| CHỮ | 516 | 773 | 733 | 656 | 302 | 222 | 3202 |  |
 | Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
@@ -126,23 +126,23 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - B2: physician, rider
 - C1: carpenter, tailor
 
-## SO SÁNH: 153 từ
+## SO SÁNH: 146 từ
 
 ### Tính từ
 
-- A1: new, first, long, same, high, little, old, big, second, left, different, full, small, young, large, short, front, beautiful, strong, middle, hot, cool, fast, poor, dark, cold, clean, heavy, rich, sweet, closed, broken, fat, slow, healthy, dry, warm, expensive, quiet, bright, tight, dirty, tall, thin, thick, ugly, blank
-- A2: whole, lost, low, third, similar, alone, missing, straight, double, quick, wide, fit, fresh, cheap, soft, weak, opposite, empty, wet, raw, inner, loose, dressed, smooth, wooden, enormous, sandy, elderly, indoor, fried, slim, crowded, underwater, colorful, overweight, grilled, noisy, tidy
-- B1: half, round, huge, solid, flat, massive, upper, equal, giant, tiny, pregnant, hidden, loud, blind, rough, sharp, plain, damaged, liquid, narrow, visible, frozen, worn, outer
+- A1: new, first, long, same, high, little, old, big, second, left, different, full, small, young, large, short, front, strong, middle, hot, cool, fast, poor, dark, cold, clean, heavy, rich, sweet, closed, broken, fat, slow, healthy, dry, warm, expensive, quiet, bright, tight, dirty, tall, thin, thick, blank
+- A2: whole, lost, low, third, similar, alone, missing, straight, double, wide, fit, fresh, cheap, soft, weak, opposite, empty, wet, raw, inner, loose, dressed, smooth, wooden, enormous, sandy, elderly, indoor, fried, slim, crowded, underwater, colorful, overweight, grilled, noisy, tidy
+- B1: half, round, huge, solid, flat, massive, upper, equal, giant, tiny, pregnant, hidden, loud, blind, rough, sharp, plain, damaged, liquid, narrow, frozen, worn, outer
 - B2: deep, packed, identical, rocky, invisible, transparent, upside down
 - C1: vertical, elastic, spacious
 
 ### Giới từ, vị trí
 
-- A1: into, many, between, under, together, along, behind, below, everywhere, beside
-- A2: up, out of, around, next to, without, few, among, across, forward, apart, toward
-- B1: more, through, near, above, face to face, next door, onto, nearby
+- A1: into, many, between, under, together, along, behind, below, beside
+- A2: up, out of, around, next to, without, few, among, across, forward, toward
+- B1: more, through, near, above, face to face, onto, nearby
 - B2: outside, inside, alongside, rear, underneath
 
-## CHỮ: 3195 từ
+## CHỮ: 3202 từ
 
 Danh sách đủ nằm trong `danh-sach.tsv`.

@@ -52,18 +52,14 @@ stone, rock
 tank, aquarium
 big, large, huge, enormous, giant, massive
 small, little, tiny
-fast, quick
-tidy, clean
 fat, overweight
-thin, slim
 noisy, loud
 same, identical
 under, below, underneath
-next to, beside, alongside, next door
+next to, beside, alongside
 near, nearby
 crowded, packed
 healthy, fit
-old, elderly
 photographer, photography
 businessman, businesswoman
 police officer, policeman, policewoman, police

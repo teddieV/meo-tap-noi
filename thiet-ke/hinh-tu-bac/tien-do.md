@@ -37,4 +37,9 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | MÈO DIỄN 5 | 25 | cheer, beg, slide | xem đợt vét |
 | MÈO DIỄN 6 | 23 | measure, receptionist, reporter, search | xem đợt vét |
 | MÈO DIỄN 7 | 26 | parade | xem đợt vét. graduate, kiss đoán đúng nhưng hình lỗi nên vẽ lại |
-| MÈO DIỄN vét | 20 | measure, beg, cheer, wipe, kiss | wipe sửa 1 lần, measure, cheer sửa 2 lần, đúng. beg, kiss, upset bỏ. Hết nhóm MÈO DIỄN, 97 từ không vẽ ghi lý do trong bo.txt |
+| MÈO DIỄN vét | 20 | measure, beg, cheer, wipe, kiss | wipe sửa 1 lần, measure, cheer sửa 2 lần, đúng. beg, kiss, upset bỏ. Hết nhóm MÈO DIỄN, 99 từ không vẽ ghi lý do trong bo.txt |
+| SO SÁNH 1 | 24 | elderly, old, worn, low | elderly, old tách thành hai hình, worn sửa 1 lần, đúng. low chưa đạt |
+| SO SÁNH 2 | 22 | frozen, grilled, fried | grilled, fried sửa 1 lần, frozen sửa 2 lần, đúng |
+| SO SÁNH 3 | 22 | underwater, indoor, alone | sửa 1 lần, đúng |
+| SO SÁNH 4 | 24 | pregnant, damaged, outer, inner, middle, next to, plain, upper | sửa 1 lần, đúng, riêng inner chưa đạt |
+| SO SÁNH 5 | 24 | liquid, forward, face to face, along, sandy, without, toward, together, more, elastic | sai 10, vượt mức 8 nên dừng. Mười từ này chưa sửa, chưa có hình. smooth chưa vẽ |
