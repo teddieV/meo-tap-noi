@@ -861,4 +861,61 @@ bicycle|A car has four wheels. A {bicycle} has two.|Ô tô có bốn bánh. Xe �
 hers|This isn't his coat. It's {hers}.|Đây không phải áo khoác của anh ấy. Của cô ấy đấy.
 skirt|She wears a white shirt and a blue {skirt}.|Cô ấy mặc áo sơ mi trắng và chân váy xanh.
 lily|A {lily} is a big white flower.|Hoa loa kèn là một loài hoa to màu trắng.
+# A1 9
+pencil|Write in {pencil}, not pen.|Viết bằng bút chì, đừng viết bút mực.
+sixteen|You must be {sixteen} to see this movie.|Bạn phải đủ mười sáu tuổi mới được xem phim này.
+hobby|Her favorite {hobby} is taking photos.|Sở thích lớn nhất của cô ấy là chụp ảnh.
+towel|Take a {towel} to the swimming pool.|Đi bơi thì mang theo khăn tắm nhé.
+vegetable|A potato is a {vegetable}, not a fruit.|Khoai tây là rau củ, không phải trái cây.
+butterfly|A yellow {butterfly} is flying over the flowers.|Một con bướm vàng đang bay trên những bông hoa.
+sixty|One minute has {sixty} seconds.|Một phút có sáu mươi giây.
+airplane|The {airplane} flies from Hanoi to Hue.|Chiếc máy bay bay từ Hà Nội vào Huế.
+hometown|He goes back to his {hometown} every New Year.|Năm mới nào anh ấy cũng về quê.
+frog|The green {frog} jumped into the water.|Con ếch xanh nhảy xuống nước.
+thirteen|She is {thirteen} and goes to a new school.|Cô bé mười ba tuổi và học trường mới.
+umbrella|It's raining. Take an {umbrella} with you.|Trời đang mưa. Bạn mang ô theo đi.
+fourteen|Two weeks is {fourteen} days.|Hai tuần là mười bốn ngày.
+seventeen|There are {seventeen} floors in this building.|Tòa nhà này có mười bảy tầng.
+tomato|A {tomato} is red and good in salad.|Cà chua màu đỏ, trộn rau ăn rất ngon.
+volleyball|They play {volleyball} on the beach with their hands.|Họ chơi bóng chuyền bằng tay trên bãi biển.
+ruler|Draw a straight line with your {ruler}.|Bạn lấy thước kẻ vẽ một đường thẳng nhé.
+merry|{Merry} Christmas and Happy New Year!|Chúc Giáng sinh vui vẻ và năm mới hạnh phúc!
+eighteen|In Vietnam, people can vote at {eighteen}.|Ở Việt Nam, mười tám tuổi là được bỏ phiếu.
+ribbon|She has a red {ribbon} in her hair.|Cô ấy cài dải ruy băng đỏ trên tóc.
+sofa|Three people can sit on this {sofa}.|Ghế dài này ngồi được ba người.
+grandpa|{Grandpa} and Grandma live on a farm.|Ông và bà sống ở một trang trại.
+picnic|Let's have a {picnic} in the park on Sunday.|Chủ nhật này mình đi dã ngoại ở công viên đi.
+sailor|The {sailor} works on a big ship.|Người thủy thủ làm việc trên một con tàu lớn.
+seventy|Grandpa is {seventy}, but he still runs every day.|Ông bảy mươi tuổi mà vẫn chạy bộ mỗi ngày.
+supermarket|Mom buys food at the {supermarket} every week.|Tuần nào mẹ cũng mua đồ ăn ở siêu thị.
+eighty|My grandparents' house is {eighty} years old.|Nhà của ông bà mình đã được tám mươi năm.
+notebook|Write the new words in your {notebook}.|Bạn viết từ mới vào vở nhé.
+rainy|It's {rainy} today. Stay at home.|Hôm nay trời mưa. Ở nhà đi.
+greet|{Greet} your guests at the door with a smile.|Bạn hãy mỉm cười chào khách ở cửa.
+nationality|What is your {nationality}? Are you Japanese?|Quốc tịch của bạn là gì? Bạn là người Nhật à?
+ninety|The movie is {ninety} minutes long.|Bộ phim dài chín mươi phút.
+grape|She gave me one green {grape}.|Cô ấy cho mình một quả nho xanh.
+haircut|Your hair is too long. You need a {haircut}.|Tóc bạn dài quá rồi. Đi cắt tóc thôi.
+trousers|These {trousers} are too long for his legs.|Cái quần dài này dài quá so với chân anh ấy.
+yogurt|She has {yogurt} and fruit for breakfast.|Bữa sáng cô ấy ăn sữa chua với trái cây.
+waiter|The {waiter} brought our food. He was very nice.|Anh bồi bàn mang đồ ăn ra. Anh ấy rất dễ mến.
+nineteen|The hotel has {nineteen} rooms for guests.|Khách sạn có mười chín phòng cho khách.
+waitress|The {waitress} brought our drinks. She was nice.|Cô bồi bàn mang đồ uống ra. Cô ấy dễ mến.
+cloudy|It's {cloudy} today. We can't see the sun.|Hôm nay nhiều mây. Không nhìn thấy mặt trời.
+kite|There's a lot of wind. Let's fly a {kite}!|Gió nhiều đấy. Mình thả diều đi!
+vase|Put the flowers in this {vase}.|Bạn cắm hoa vào lọ này nhé.
+interviewer|The {interviewer} asked me about my last job.|Người phỏng vấn hỏi mình về công việc trước.
+foreigner|He is a {foreigner}, but he speaks Vietnamese well.|Anh ấy là người nước ngoài nhưng nói tiếng Việt giỏi.
+snowy|It's cold and {snowy} in January.|Tháng Một trời lạnh và có tuyết.
+biscuit|British people have a {biscuit} with their tea.|Người Anh hay ăn bánh quy khi uống trà.
+hamburger|This {hamburger} has two pieces of meat.|Cái bánh mì tròn này kẹp hai miếng thịt.
+bookstore|She bought this dictionary at a {bookstore}.|Cô ấy mua cuốn từ điển này ở hiệu sách.
+apron|Dad wears an {apron} when he cooks.|Bố đeo tạp dề khi nấu ăn.
+classmate|Nam is my {classmate}. We sit together at school.|Nam là bạn cùng lớp của mình. Bọn mình ngồi cạnh nhau.
+foggy|It's {foggy}. We can't see the bridge.|Trời có sương mù. Không nhìn thấy cây cầu.
+grandparent|Every child here came with a {grandparent}.|Trẻ nào ở đây cũng đi cùng ông hoặc bà.
+character|This {character} in the story is a cat.|Nhân vật này trong truyện là một con mèo.
+coach|The soccer {coach} talks to his players.|Huấn luyện viên bóng đá nói chuyện với các cầu thủ.
+healthy|Eat vegetables and run every day to stay {healthy}.|Ăn rau và chạy bộ mỗi ngày để khỏe mạnh.
+pollution|Too many cars make a lot of {pollution}.|Quá nhiều ô tô gây ra nhiều ô nhiễm.
 `;
