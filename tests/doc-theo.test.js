@@ -3,7 +3,7 @@ import { split, wordAt, cost, total, follow, learn, PACE } from '../js/nhip.js';
 import { TOPICS, TOPIC_WORDS } from '../js/vocab.js'; import { SENTENCES } from '../js/cau-vi-du.js'; import { plain } from '../js/text.js';
 import { fresh, clean } from '../js/store.js'; import { review, lastDay, addDays } from '../js/srs.js'; import { todayWords } from '../js/on-tap.js';
 import { filled, waiting } from '../scripts/dien-hinh.mjs';
-import { DRAWN, SHARED, wordImage, cardImage, missing, slug } from '../js/hinh-tu.js'; import { KNOWN } from '../js/bac.js';
+import { DRAWN, SHARED, COURSE, wordImage, cardImage, missing, slug } from '../js/hinh-tu.js'; import { KNOWN } from '../js/bac.js'; import { WORDS } from '../js/course.js'; import { twin } from '../js/trung.js';
 
 test('chia từ: dấu câu đi cùng từ, dấu đứng riêng đi cùng từ trước', () => {
   assert.deepEqual(split('I’m {full}.'.replace(/[{}]/g, '')), ['I’m', 'full.']);
@@ -56,6 +56,10 @@ test('hình chờ sửa thì từ hiện bảng chữ, từ cùng nghĩa dùng c
   for (const x of waiting()) { const [dir, name] = x.split('/'), t = TOPICS.find(t => t.id === dir); assert.ok(!DRAWN[dir].split(' ').includes(name) && !SHARED[x], x); assert.equal(t ? wordImage(t.words.find(w => slug(w.word) === name)) : row(name, dir.toUpperCase()), null, x); }
   assert.equal(row('bicycle', 'A1'), 'hinh/tu/a1/bike.webp'); assert.equal(row('TV', 'A1'), 'hinh/tu/a1/tv.webp'); assert.equal(row('board', 'A1'), 'hinh/tu/a2/blackboard.webp'); assert.equal(row('because', 'A1'), null);
   for (const file of Object.keys(SHARED)) assert.ok(existsSync(new URL(`../hinh/tu/${file}.webp`, import.meta.url)), file);
+});
+test('khóa 10 bài: chỉ nối hình với từ trùng cả từ lẫn nghĩa', () => {
+  for (const [id, file] of Object.entries(COURSE)) { const w = WORDS[id], word = w.word.toLowerCase(), [dir, name] = file.split('/'); assert.equal(wordImage(w), `hinh/tu/${file}.webp`); assert.ok(DRAWN[dir].split(' ').includes(name), file); assert.ok(slug(word) === name || SHARED[file]?.split(',').includes(word), id); assert.equal(twin(id), `bac-${word}`, 'phải là cặp cùng nghĩa'); }
+  for (const id of ['tu-ke-hoach-2', 'tu-ly-ca-phe-1', 'tu-ly-ca-phe-3']) assert.equal(wordImage(WORDS[id]), null, id);
 });
 test('có hình thì đúng file của từ đó', () => { const old = DRAWN['an-uong']; DRAWN['an-uong'] = 'order eat-out'; try { const [a, b] = ['an-uong-1', 'an-uong-14'].map(x => wordImage(TOPIC_WORDS['cd-' + x])); assert.equal(a, 'hinh/tu/an-uong/order.webp'); assert.equal(b, 'hinh/tu/an-uong/eat-out.webp'); assert.equal(wordImage(TOPIC_WORDS['cd-an-uong-2']), null); } finally { DRAWN['an-uong'] = old; } });
 test('hình trên thẻ học: bỏ từ chỉ học bằng câu và hình không tải được', () => {

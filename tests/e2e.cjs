@@ -491,7 +491,9 @@ const undoSift = async () => {
     for (const height of [420, 380, 330]) { await p.setViewportSize({ width: 375, height }); await p.waitForTimeout(100); const f = await p.locator('.answer input').boundingBox(), n = await p.locator('.nut').boundingBox(); assert.ok(f.y > 0 && f.y + f.height <= n.y + 4 && n.y + n.height <= height + 1, `bàn phím mở, cao ${height}: ô gõ hoặc nút bị đẩy ra`); if (height < 381) assert.ok(!await pic(p).isVisible()); }
     await p.setViewportSize(size); await tap(p, 'Không biết'); await p.locator('.verdict').waitFor(); await ready(p); await beside('.card > .vi.big');
     // chưa có hình, hoặc từ chỉ học bằng câu: không có ô nào
-    for (const id of ['bac-idea', 'cd-xa-hoi-1', 'bac-between']) { await ask(id); assert.equal(await pic(p).count(), 0, id); await tap(p, 'Không biết'); await p.locator('.verdict').waitFor(); assert.equal(await pic(p).count(), 0, id); }
+    for (const id of ['bac-idea', 'cd-xa-hoi-1', 'tu-ke-hoach-2']) { await ask(id); assert.equal(await pic(p).count(), 0, id); await tap(p, 'Không biết'); await p.locator('.verdict').waitFor(); assert.equal(await pic(p).count(), 0, id); }
+    // hình mới và từ khóa 10 bài dùng chung hình
+    for (const [id, src] of [['bac-between', /a1\/between/], ['tu-lua-chon-2', /a2\/repair/], ['cd-moi-truong-1', /moi-truong\//]]) { await ask(id); assert.match(await ready(p), src); await beside('.card > .vi.big'); await fits(p, id); }
     // nghe rồi gõ: chỉ hiện sau khi trả lời
     await seed(p, { cards: { 'cd-an-uong-1': card } }); await p.goto(url + '#/tuvung/an-uong/nghe'); await p.locator('.answer input').waitFor(); await p.waitForTimeout(200); assert.equal(await pic(p).count(), 0, 'câu nghe không được lộ hình'); await tap(p, 'Không biết'); assert.match(await ready(p), /an-uong\/order/);
     // lật thẻ: mặt trước không có hình
