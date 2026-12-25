@@ -30,3 +30,18 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | B2 | 57 | rocket, spray, blade, cathedral, nut, stick | sửa 1 lần, đúng. trunk, mill đoán đúng nhưng hình xấu nên vẽ lại |
 | C | 13 | pedestal | sửa 1 lần, đúng. Hết nhóm VẬT |
 | thử mèo diễn + so sánh | 24 | full, long, eat, inside, big (hỏi kiểu chỉ danh từ) | câu hỏi trong doan.py ghi "any noun" nên ép động từ, tính từ thành danh từ. Đổi thành mọi từ loại thì còn full, long, chef sai. long, chef sửa 1 lần, full sửa 2 lần, đúng |
+| MÈO DIỄN 1: việc hằng ngày, cảm xúc | 42 | upset, confident, party, touch, disappointed, exercise | party, touch, disappointed, exercise sửa 1 lần, confident sửa 2 lần, đúng. upset bỏ. So câu: passenger (tàu, không phải taxi), pain (đau lưng), drink (bỏ chai) vẽ lại |
+| MÈO DIỄN 2: thể thao | 31 | rugby, stretch | sửa 1 lần, đúng |
+| MÈO DIỄN 3: nghề, cảm xúc | 38 | musician | sửa 1 lần, đúng. clown, barber đoán đúng nhưng hình rối nên vẽ lại |
+| MÈO DIỄN 4: việc nhà, đi lại | 32 | hide, hurry, baby, kiss | xem đợt vét |
+| MÈO DIỄN 5 | 25 | cheer, beg, slide | xem đợt vét |
+| MÈO DIỄN 6 | 23 | measure, receptionist, reporter, search | xem đợt vét |
+| MÈO DIỄN 7 | 26 | parade | xem đợt vét. graduate, kiss đoán đúng nhưng hình lỗi nên vẽ lại |
+| MÈO DIỄN vét | 20 | measure, beg, cheer, wipe, kiss | wipe sửa 1 lần, measure, cheer sửa 2 lần, đúng. beg, kiss, upset bỏ. Hết nhóm MÈO DIỄN, 99 từ không vẽ ghi lý do trong bo.txt |
+| SO SÁNH 1 | 24 | elderly, old, worn, low | elderly, old tách thành hai hình, worn sửa 1 lần, đúng. low chưa đạt |
+| SO SÁNH 2 | 22 | frozen, grilled, fried | grilled, fried sửa 1 lần, frozen sửa 2 lần, đúng |
+| SO SÁNH 3 | 22 | underwater, indoor, alone | sửa 1 lần, đúng |
+| SO SÁNH 4 | 24 | pregnant, damaged, outer, inner, middle, next to, plain, upper | sửa 1 lần, đúng, riêng inner chưa đạt |
+| SO SÁNH 5 | 24 | liquid, forward, face to face, along, sandy, without, toward, together, more, elastic | sai 10, vượt mức 8 nên dừng. Xem đợt vét |
+| SO SÁNH vét | 13 | elastic, low, smooth, forward, sandy, without | 9 từ đúng, face to face vẽ lại cho hợp câu. low, forward, elastic, without sửa 2 lần không đạt, bỏ. Hết cả ba nhóm |
+| Duyệt lại | 8 | outer, solid, smile | theo góp ý của người duyệt. big, hot, inside, between, raw vẽ lại, đúng. outer, solid bỏ. smile đoán mù ra happy, người duyệt chọn dùng bản cười hiền |

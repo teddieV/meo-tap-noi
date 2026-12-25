@@ -1,1 +1,113 @@
 tube	đoán là toothpaste sau 1 lần sửa
+upset	không vẽ tách được khỏi sad và angry, đoán ra moody rồi heartbroken
+beg	van xin không tách được khỏi xin lỗi, đoán ra heartless rồi apologize
+see	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+work	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+look	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+come	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+find	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+put	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+play	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+tell	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+bring	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+meet	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+fight	bạo lực hoặc vũ khí, không vẽ
+hear	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+player	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+answer	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+learn	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+visit	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+officer	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+speak	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+join	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+interested	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+wear	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+birth	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+driver	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+fly	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+discuss	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+kiss	đoán 4 lần chỉ 1 lần đúng, 3 lần ra love
+contest	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+celebrate	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+worker	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+arrive	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+collect	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+introduce	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+breathe	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+spy	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+homework	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+borrow	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+merry	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+greet	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+director	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+follow	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+send	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+crazy	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+secretary	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+captain	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+serve	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+agent	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+guard	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+assistant	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+lawyer	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+strike	hình trùng với protest, không tách được
+editor	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+prepare	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+shop assistant	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+hunter	bạo lực hoặc vũ khí, không vẽ
+invite	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+athlete	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+teenager	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+visitor	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+clerk	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+lend	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+swallow	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+psychologist	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+wander	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+orphan	chuyện mất cha mẹ, không vẽ
+amused	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+playful	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+headteacher	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+president	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+mayor	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+travel agent	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+attend	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+calm	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+print	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+grab	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+hunt	bạo lực hoặc vũ khí, không vẽ
+producer	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+broadcast	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+praise	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+satisfied	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+emperor	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+witness	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+commander	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+regret	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+impressed	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+punch	bạo lực hoặc vũ khí, không vẽ
+worship	tôn giáo nhạy cảm, không vẽ
+volunteer	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+inspector	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+marathon	hình trùng với running và race, không tách được
+pose	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+servant	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+grief	nghĩa rộng, vẽ ra thành từ khác (mắt, tai, nhà, bóng...)
+trainer	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+prophet	tôn giáo nhạy cảm, không vẽ
+preacher	tôn giáo nhạy cảm, không vẽ
+peasant	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+hermit	nghề hoặc vai người không có dấu hiệu riêng, hình ra thành từ khác
+quick	câu là "a quick question", nghĩa nhanh gọn, không có hình riêng khác fast
+beautiful	khen chê theo ý người xem, hình ra thành vật được khen
+ugly	khen chê theo ý người xem, và hình dễ thành chê bai
+visible	nghĩa nhìn thấy được không có dấu hiệu riêng, hình ra thành moon
+everywhere	nghĩa quá rộng, không có một hình duy nhất
+apart	câu nói khoảng cách giữa hai nhà, không tách được khỏi distance
+next door	hình hai nhà cạnh nhau ra thành neighbor hoặc next to
+low	đã sửa 2 lần, hình ra thành cheapest
+forward	đã sửa 2 lần, hình ra thành above
+elastic	đã sửa 2 lần, hình ra thành wide hoặc stretch
+without	đã sửa 2 lần, hình ra thành black coffee
+outer	hình ra thành petal hoặc leaf
+solid	hình ra thành ice

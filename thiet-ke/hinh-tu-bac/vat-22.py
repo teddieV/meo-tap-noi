@@ -16,7 +16,7 @@ def hai(dung,sai,s=.5,z=0,s2=None,trai=1):
     [L([(0,-1.6+i*.4),(0,-1.4+i*.4)],.02,.3,NHD,.02,False) for i in range(9)]
 @ve('big')
 def _():
-    b=TU['bear'];nhom_t(b,-.55,.1,.7,0);nhom_t(lambda:nhat(b),1.42,-.93,.2,0);[L([(.93,-1.6+i*.4),(.93,-1.4+i*.4)],.02,.3,NHD,.02,False) for i in range(8)]
+    b=TU['bear'];nhom_t(b,-.62,.3,.62,0);nhom_t(lambda:nhat(b),1.2,-1.05,.36,.0)
 @ve('long')
 def _():
     # hai mèo bằng nhau, tóc dài chấm đất và tóc ngắn, thước đo bên tóc dài
@@ -88,7 +88,7 @@ def to_sup(nong):
 def _():
     def n():
         to_sup(1);x=1.75;R(x-.14,-.7,x+.14,1.5,.0,KEM,.14,.06);E(x,-.85,.28,.28,-.01,KEM,t=.06);R(x-.06,-.8,x+.06,1.25,-.06,'#D8281C',.03,.02);E(x,-.85,.19,.19,-.07,'#D8281C',t=.03)
-    nhom_t(n,-.65,.45,.72,0);nhom_t(lambda:nhat(lambda:to_sup(0)),1.25,-1.0,.4,0)
+    nhom_t(n,-.75,.65,.68,0);nhom_t(lambda:nhat(lambda:to_sup(0)),.95,-1.05,.6,0)
 @ve('under')
 def _():hai(lambda:ban_bong(1),lambda:ban_bong(0),.85,.15)
 @ve('behind')
@@ -107,14 +107,15 @@ def cong_vien():
     E(0,-.65,.95,.16,.1,LA,t=.05);[(R(x-.06,-.65,x+.06,-.0,.08,NAU,.01,.05),E(x,.25,.38,.42,.03,LAD,t=.1)) for x in(-.5,.55)];R(-.35,-.42,.35,-.34,-.05,NAUS,.01,.06);R(-.35,-.22,.35,-.12,-.03,NAUS,.01,.03);[R(q*.28-.03,-.62,q*.28+.03,-.4,-.04,DEN_,.01,.03) for q in(-1,1)]
 @ve('between')
 def _():
-    f=lambda:(nhat(lambda:(nhom_t(truong,-1.3,.0,.62,.05),nhom_t(cong_vien,1.3,.0,.66,.05))),nhom_t(ngan_hang,0,.02,.66,0))
-    nhom_t(f,0,.75,1,0);[muiten_t([(q*.98,1.75),(q*.3,1.55)],.05,0,DO) for q in()];L([(-1.3,1.75),(-1.3,1.62)],.0001,0,VG)
-    muiten_t([(0,1.86),(0,1.58)],.06,-.1,DO)
-    nhat(lambda:(nhom_t(truong,-1.35,-1.25,.42,.05),nhom_t(cong_vien,-.55,-1.25,.42,.05),nhom_t(ngan_hang,1.25,-1.25,.42,0)));[L([(-1.7+i*.4,-.35),(-1.5+i*.4,-.35)],.02,.3,NHD,.02,False) for i in range(9)]
+    # một con mèo đứng giữa hai cái cây
+    E(0,-1.62,1.85,.2,.5,LA,t=.05)
+    for q in(-1,1):
+        R(q*1.25-.13,-1.6,q*1.25+.13,.2,.2,NAU,.04,.15);[E(q*1.25+a,b,r,r*.95,.12-.03*i,[LAD,LA][i%2],t=.15) for i,(a,b,r) in enumerate(((0,.75,.6),(-.22,.4,.36),(.24,.45,.36),(.02,1.05,.38)))]
+    nguoi_t(0,-1.6,.85,CAM_t,.0,'cuoi',ao=XD,duoi=0);[muiten_t([(q*.08,1.55),(q*.75,1.55)],.07,0,DO) for q in(-1,1)]
 def tiem(trong):
     R(-1.2,-1.6,1.2,1.0,.4,'#E6D3A8',.03,.1);R(-1.0,-1.5,1.0,.55,.33,'#BFE3EC' if 0 else '#F6E6C0',.03,.03);R(-1.0,-.2,-.3,-.12,.2,NAUS,.01,.1);[R(x-.08,-.12,x+.08,.15,.2,c,.02,.08) for x,c in((-.85,DO),(-.62,LA),(-.4,VG))]
     [P_([(-1.35+i*.45,1.15),(-.9+i*.45,1.15),(-.9+i*.45,.6),(-1.35+i*.45,.6)],-.2,[DO,KEM][i%2],.08) for i in range(6)];[E(-1.125+i*.45,.6,.225,.15,-.2,[DO,KEM][i%2],t=.08) for i in range(6)];R(-1.2,-1.75,1.2,-1.55,-.1,NAUD,.01,.3)
     nguoi_t(.1 if trong else 1.65,-1.55,.78,CAM_t,.15,'cuoi' if trong else 'buon',0,ao=XD,duoi=0)
     [giot_t(x,z,.08,-.1,'#5B93A6') for x,z in((-1.6,1.4),(-1.55,.3),(-1.65,-.7),(1.6,1.45),(1.45,.55),(1.75,-.1 if trong else 1.0),(1.5,-1.0 if trong else 1.2),(-.8,1.6),(.1,1.55),(.9,1.6))]
 @ve('inside')
-def _():hai(lambda:tiem(1),lambda:tiem(0),.55,0) if 0 else (nhom_t(lambda:tiem(1),-.62,.35,.74,0),nhom_t(lambda:nhat(lambda:tiem(0)),1.12,-1.05,.42,0))
+def _():nhom_t(lambda:tiem(1),-.82,.72,.58,0);nhom_t(lambda:nhat(lambda:tiem(0)),.82,-.85,.54,-.3)
