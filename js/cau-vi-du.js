@@ -2694,4 +2694,65 @@ rely|You can always {rely} on your best friend for help.|Khi cần giúp, bạn 
 remarkable|She climbed the mountain at 80. That's {remarkable}!|Bà ấy leo núi ở tuổi 80. Đáng nể thật!|amazing, incredible
 tale|Grandma told us a {tale} about a princess and a frog.|Bà kể cho bọn mình câu chuyện về công chúa và chú ếch.|story
 worthy|He is a {worthy} winner. He played better than everyone.|Anh ấy chiến thắng xứng đáng. Anh ấy chơi hay hơn mọi người.
+# B1 8
+consideration|After careful {consideration}, she decided not to take the job.|Sau khi cân nhắc kỹ, cô ấy quyết định không nhận việc.|thought
+dependent|Babies are {dependent} on their parents for everything.|Em bé phụ thuộc vào cha mẹ trong mọi chuyện.
+filter|Water goes through the {filter} and comes out clean.|Nước đi qua bộ lọc rồi chảy ra sạch sẽ.
+involve|The job {involves} a lot of travel. He's never home.|Công việc này phải đi nhiều. Anh ấy chẳng mấy khi ở nhà.|includes, needs, means
+judgment|Don't make a {judgment} about him before you meet him.|Đừng vội phán xét anh ấy khi chưa gặp.|judgement
+logo|The company's {logo} is a red apple.|~Logo của công ty là một quả táo đỏ.|symbol
+publicly|He said sorry to her {publicly}, on national TV.|Anh ấy công khai xin lỗi cô ấy trên truyền hình quốc gia.
+pump|Use this {pump} to get water out of the ground.|Bạn dùng cái máy bơm này để hút nước ngầm lên.
+satisfied|The boss is {satisfied} with my work. He wants no changes.|Sếp hài lòng với việc mình làm. Không cần sửa gì.|happy, pleased
+slip|Be careful! The floor is wet, and you may {slip}.|Cẩn thận! Sàn ướt, bạn trượt chân đấy.|fall
+specialist|Her doctor sent her to see a heart {specialist}.|Bác sĩ chuyển cô ấy đến gặp chuyên gia tim mạch.|doctor, expert
+tourism|The island makes most of its money from {tourism}.|Hòn đảo kiếm tiền chủ yếu nhờ du lịch.|tourists
+challenging|This job is {challenging}, but he loves difficult work.|Việc này nhiều thử thách, nhưng anh ấy lại thích việc khó.|hard, difficult
+chaos|The lights went out, and there was {chaos} in the stadium.|Đèn phụt tắt, sân vận động trở nên hỗn loạn.
+concentration|Chess needs a lot of {concentration}. Please don't talk.|Chơi cờ cần tập trung cao. Đừng nói chuyện nhé.|focus, attention
+frequent|He's a {frequent} visitor. He comes here every weekend.|Anh ấy là khách ghé thường xuyên. Cuối tuần nào cũng tới.|regular
+moderate|Cook it over {moderate} heat, not too high or low.|Nấu ở lửa vừa phải, không to quá cũng không nhỏ quá.|medium
+overcome|She worked hard to {overcome} her fear of flying.|Cô ấy cố gắng nhiều để vượt qua nỗi sợ đi máy bay.|beat
+pit|They dug a deep {pit} in the ground.|Họ đào một cái hố sâu dưới đất.|hole
+psychological|His problem is {psychological}. There's nothing wrong with his body.|Vấn đề của anh ấy là về tâm lý. Cơ thể không bị sao cả.|mental
+radiation|{Radiation} from the sun can be bad for your eyes.|Bức xạ từ mặt trời có thể hại mắt.|light
+shocked|We were {shocked} by the news of his death.|~Bọn mình bị sốc khi nghe tin anh ấy qua đời.|surprised
+stunning|The view from the top is {stunning}. Bring your camera.|Cảnh từ trên đỉnh đẹp sững sờ. Nhớ mang máy ảnh.|beautiful, amazing, wonderful
+vessel|A large fishing {vessel} came in from the sea.|Một chiếc tàu cá lớn từ biển vào.|boat, ship
+wherever|Sit {wherever} you like. All the seats are free.|Bạn thích ngồi đâu cũng được. Ghế trống cả.|where, anywhere
+bold|It was a {bold} idea, and many people were afraid of it.|Đó là ý tưởng táo bạo, nhiều người thấy sợ.|brave
+classical|He loves {classical} music, like Mozart.|Anh ấy mê nhạc cổ điển, như Mozart.
+clip|She sent me a funny {clip} of a dancing cat.|Cô ấy gửi mình một đoạn phim ngắn buồn cười về con mèo nhảy múa.|video, film
+convince|He tried to {convince} me that he was right.|Anh ấy cố thuyết phục mình rằng anh ấy đúng.|persuade, tell, show
+encounter|She had a frightening {encounter} with a bear in the forest.|Cô ấy có cuộc chạm trán đáng sợ với một con gấu trong rừng.|meeting
+equality|They want {equality} between men and women.|Họ muốn có sự bình đẳng giữa nam và nữ.
+examination|You must pass the final {examination} to finish the course.|Bạn phải đậu kỳ thi cuối khóa để hoàn thành khóa học.|exam, test
+mutual|We have a {mutual} friend. We both know Nam.|Bọn mình có một người bạn chung. Cả hai đều biết Nam.|common, shared
+requirement|Good English is a {requirement} for this job.|Tiếng Anh tốt là yêu cầu của công việc này.
+scope|That question is outside the {scope} of this class.|Câu hỏi đó nằm ngoài phạm vi lớp học này.|range, subject
+terror|The people ran away from the fire in {terror}.|Mọi người khiếp sợ bỏ chạy khỏi đám cháy.|fear, panic
+worn|These old shoes are {worn}. There's a hole in one of them.|Đôi giày cũ này mòn rồi. Một chiếc còn bị thủng.
+arrangement|She changed the {arrangement} of the furniture in her room.|Cô ấy thay đổi cách sắp xếp đồ đạc trong phòng.|position
+brick|The house is made of red {brick}, not wood.|Ngôi nhà xây bằng gạch đỏ, không phải gỗ.
+considerable|He spent {considerable} time on this painting, almost a year.|Anh ấy bỏ ra một khoảng thời gian đáng kể cho bức tranh này, gần một năm.|substantial
+emperor|The last {emperor} of China was a small child.|Hoàng đế cuối cùng của Trung Quốc là một đứa trẻ.
+forgive|I'm so sorry. Can you ever {forgive} me?|Mình xin lỗi nhiều lắm. Bạn có thể tha thứ cho mình không?
+inquiry|We received an {inquiry} about our prices from a customer.|Chúng tôi nhận được câu hỏi của một khách hàng về giá cả.|enquiry, question
+nevertheless|He was very tired. {Nevertheless}, he kept working.|Anh ấy rất mệt. Tuy nhiên, anh ấy vẫn làm tiếp.|however, still
+outer|Take off the {outer} leaves and wash the others.|Bạn bóc lớp lá bên ngoài rồi rửa các lá còn lại.|outside
+oxygen|We need {oxygen} in the air to live.|Ta cần khí ô-xy trong không khí để sống.
+pipe|Water is coming out of the broken {pipe}.|Nước đang rò ra từ đường ống bị vỡ.
+powder|Mix the milk {powder} with warm water.|Bạn pha sữa bột với nước ấm.
+shelter|They found {shelter} from the storm in an old house.|Họ tìm được chỗ trú bão trong một ngôi nhà cũ.|protection
+signature|Please put your {signature} at the bottom of the page.|Vui lòng ký tên ở cuối trang.|name
+spider|A {spider} has eight legs.|Con nhện có tám cái chân.
+trigger|Bright light can be a {trigger} for headaches.|Ánh sáng chói có thể là nguyên nhân gây đau đầu.|cause, reason
+vary|The prices {vary} from shop to shop.|Giá thay đổi tùy từng cửa hàng.|change, are different
+folk|They danced to old {folk} music from their village.|Họ nhảy theo nhạc dân gian xưa của làng.
+combine|{Combine} the eggs and the sugar in a bowl.|Bạn trộn trứng với đường trong tô.|mix
+warn|I must {warn} you, the water is very cold.|Mình phải cảnh báo bạn là nước lạnh lắm đấy.|tell
+advertise|They {advertise} their new car on TV.|Họ quảng cáo xe mới trên tivi.|promote, sell
+afford|The house is too expensive. We can't {afford} it.|Ngôi nhà đắt quá. Bọn mình không đủ tiền mua.|buy
+connect|A new bridge will {connect} the two sides of the river.|Cây cầu mới sẽ nối hai bờ sông.|join, link
+reliable|She is very {reliable}. She always does what she says.|Cô ấy rất đáng tin. Đã nói là làm.
 `;
