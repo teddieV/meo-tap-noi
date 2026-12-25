@@ -1322,4 +1322,105 @@ behavior|The teacher was angry about his bad {behavior}.|Cô giáo giận vì c�
 honor|It is an {honor} to meet you, sir.|Thưa ông, được gặp ông là một vinh dự.
 native|Our English teacher is a {native} speaker.|Giáo viên tiếng Anh của bọn mình là người bản xứ.
 ray|A {ray} of sunshine came through the window.|Một tia nắng chiếu qua cửa sổ.
+# A2 5
+ancient|These {ancient} walls are 2,000 years old.|Những bức tường cổ xưa này đã 2.000 năm tuổi.
+capital letter|Start every sentence with a {capital letter}.|Bắt đầu mỗi câu bằng một chữ viết hoa.
+communication|Good {communication} is important in a team.|Giao tiếp tốt rất quan trọng trong một đội.
+ending|The movie has a happy {ending}.|Bộ phim có phần kết có hậu.
+express|It's hard for him to {express} his feelings.|Anh ấy khó bày tỏ cảm xúc của mình.
+hero|He saved ten people. He's a {hero}!|Anh ấy cứu mười người. Đúng là anh hùng!
+joke|He told a {joke}, but nobody laughed.|Anh ấy kể một câu nói đùa mà chẳng ai cười.
+soft|This bed is so {soft} and comfortable.|Cái giường này mềm và thoải mái quá.
+surprised|We were {surprised} to see snow in April.|Bọn mình ngạc nhiên khi thấy tuyết vào tháng Tư.
+appropriate|Jeans aren't {appropriate} for a wedding.|Mặc quần bò đi đám cưới thì không phù hợp.
+golden|The king wore a {golden} crown.|Nhà vua đội vương miện bằng vàng.
+mistake|You made a {mistake}. Two and two is four.|Bạn mắc lỗi rồi. Hai cộng hai là bốn.
+scientific|This is a {scientific} study of sleep.|Đây là một nghiên cứu khoa học về giấc ngủ.
+comfortable|These shoes are very {comfortable} for walking.|Đôi giày này đi bộ rất thoải mái.
+concern|Money is our main {concern} this year.|Tiền là mối lo chính của bọn mình năm nay.
+perform|The band will {perform} at eight tonight.|Tối nay ban nhạc sẽ biểu diễn lúc tám giờ.
+storm|The {storm} last night brought strong wind and rain.|Cơn bão đêm qua mang theo gió mạnh và mưa.
+strike|The bus drivers are on {strike} for more money.|Tài xế xe buýt đang đình công đòi tăng lương.
+weak|He was sick for a week and feels {weak}.|Anh ấy ốm cả tuần nên thấy người yếu.
+apartment|Their {apartment} has two bedrooms and a kitchen.|Căn hộ của họ có hai phòng ngủ và một bếp.
+chain|The dog has a heavy {chain} around its neck.|Con chó đeo dây xích nặng quanh cổ.
+chapter|Read the first {chapter} of the book tonight.|Tối nay đọc chương đầu tiên của cuốn sách nhé.
+journey|It was a long {journey} across the desert.|Đó là một hành trình dài băng qua sa mạc.
+task|Your first {task} is to clean the kitchen.|Nhiệm vụ đầu tiên của bạn là dọn bếp.
+argument|They had an {argument} about money.|Họ có một cuộc tranh cãi về tiền bạc.
+escape|The bird wants to {escape} through the window.|Con chim muốn trốn thoát qua cửa sổ.
+fault|I'm sorry. It was my {fault}.|Mình xin lỗi. Đó là lỗi của mình.
+temperature|The {temperature} today is 35 degrees.|Nhiệt độ hôm nay là 35 độ.
+thousand|Ten hundreds make a {thousand}.|Mười trăm là một nghìn.
+basically|These two phones are {basically} the same.|Hai chiếc điện thoại này về cơ bản là giống nhau.
+besides|{Besides} English, she speaks French and Chinese.|Ngoài tiếng Anh ra, cô ấy nói được tiếng Pháp và tiếng Trung.
+context|You can guess a new word from its {context}.|Bạn có thể đoán từ mới dựa vào ngữ cảnh.
+display|There's a {display} of old cars at the museum.|Ở bảo tàng có trưng bày xe hơi cổ.
+slowly|He walks {slowly} because his leg hurts.|Anh ấy đi chậm rãi vì đau chân.
+stadium|Forty thousand fans came to the {stadium}.|Bốn mươi nghìn người hâm mộ đến sân vận động.
+editor|The {editor} found two mistakes in my story.|Biên tập viên tìm ra hai lỗi trong truyện của mình.
+kingdom|The king loves the people of his {kingdom}.|Nhà vua yêu thương người dân trong vương quốc.
+opposite|They sat on {opposite} sides of the table.|Họ ngồi ở hai phía đối diện của cái bàn.
+ourselves|We painted the house by {ourselves}.|Bọn mình tự sơn nhà.
+unfortunately|{Unfortunately}, all the tickets are gone.|Tiếc là vé hết sạch rồi.
+usual|He sat in his {usual} seat by the window.|Anh ấy ngồi chỗ thường lệ bên cửa sổ.
+wave|A big {wave} hit our boat.|Một con sóng lớn đánh vào thuyền của bọn mình.
+bus station|Buses to Hanoi leave from this {bus station}.|Xe đi Hà Nội xuất phát từ bến xe buýt này.
+fail|If your plan {fails}, try again.|Nếu kế hoạch thất bại thì thử lại.
+familiar|Your face is {familiar}. Do I know you?|Mặt bạn quen quen. Mình có quen nhau không?
+ID|Show your {ID} at the front desk, please.|Bạn cho xem giấy tờ tùy thân ở quầy lễ tân nhé.
+perfectly|The dress fits her {perfectly}.|Cái váy vừa vặn hoàn hảo với cô ấy.
+seek|Many people {seek} work in big cities.|Nhiều người tìm kiếm việc làm ở thành phố lớn.
+educational|This game is fun and {educational} for kids.|Trò chơi này vừa vui vừa có tính giáo dục cho trẻ.
+entertainment|There's no TV or other {entertainment} here.|Ở đây không có tivi hay hình thức giải trí nào khác.
+mainly|Cows eat {mainly} grass.|Bò chủ yếu ăn cỏ.
+salt|This soup needs a little more {salt}.|Món súp này cần thêm chút muối.
+armed|Two {armed} men robbed the bank.|Hai người đàn ông có vũ trang cướp ngân hàng.
+danger|The animals in this forest are in {danger}.|Động vật trong khu rừng này đang gặp nguy hiểm.
+empty|The bottle is {empty}. There's no water left.|Cái chai rỗng. Không còn nước nữa.
+gender|What is the {gender} of the baby?|Giới tính của em bé là gì?
+singing|{Singing} and dancing are her favorite hobbies.|Ca hát và nhảy múa là sở thích của cô ấy.
+web page|This {web page} loads very slowly.|Trang mạng này tải rất chậm.
+admit|He won't {admit} that he was wrong.|Anh ta không chịu thừa nhận là mình sai.
+branch|The bank has a {branch} near my office.|Ngân hàng có một chi nhánh gần văn phòng mình.
+drawing|This pencil {drawing} of a horse is beautiful.|Bức vẽ con ngựa bằng bút chì này đẹp quá.
+favor|Can you do me a {favor}, please?|Bạn giúp mình một việc được không?
+frame|The photo is in a wooden {frame}.|Bức ảnh nằm trong khung gỗ.
+independence|Vietnam celebrates its {independence} on September 2.|Việt Nam kỷ niệm ngày độc lập vào mùng 2 tháng 9.
+load|The truck carries a heavy {load} of stones.|Xe tải chở một khối đá nặng.
+represent|She will {represent} our school at the contest.|Cô ấy sẽ đại diện cho trường mình ở cuộc thi.
+achieve|She worked hard to {achieve} her goal.|Cô ấy làm việc chăm chỉ để đạt được mục tiêu.
+chemical|A {chemical} factory polluted the river.|Một nhà máy hóa chất làm ô nhiễm dòng sông.
+detail|He told us every {detail} of his trip.|Anh ấy kể cho bọn mình từng chi tiết của chuyến đi.
+diet|A healthy {diet} includes a lot of vegetables.|Chế độ ăn lành mạnh có nhiều rau.
+lane|Slow cars should stay in the right {lane}.|Xe chạy chậm nên đi ở làn bên phải.
+prefer|Which do you {prefer}, tea or coffee?|Bạn thích gì hơn, trà hay cà phê?
+unlike|{Unlike} his brother, he is very quiet.|Không giống anh trai, cậu ấy rất ít nói.
+weekly|Our team has a {weekly} meeting on Mondays.|Đội bọn mình có cuộc họp hàng tuần vào thứ Hai.
+crown|The queen wears a gold {crown} on her head.|Nữ hoàng đội vương miện vàng trên đầu.
+golf|In {golf}, you hit a small white ball.|Chơi môn gôn thì đánh một quả bóng nhỏ màu trắng.
+importance|Teachers talk about the {importance} of reading.|Giáo viên nói về tầm quan trọng của việc đọc.
+brilliant|What a {brilliant} idea! You're so smart.|Ý tưởng xuất sắc quá! Bạn thông minh thật.
+digital camera|A {digital camera} doesn't need film.|Máy ảnh kỹ thuật số không cần phim.
+error|There's an {error} in this computer program.|Chương trình máy tính này có lỗi.
+expression|This {expression} means "good luck".|Cách diễn đạt này có nghĩa là "chúc may mắn".
+joy|Her children bring her a lot of {joy}.|Các con mang lại cho cô ấy rất nhiều niềm vui.
+manner|She spoke in a quiet and polite {manner}.|Cô ấy nói năng theo cách nhỏ nhẹ và lịch sự.
+personality|Everyone likes him because of his warm {personality}.|Ai cũng quý anh ấy vì tính cách ấm áp.
+plate|Put the cake on a clean {plate}.|Đặt bánh lên một cái đĩa sạch.
+prepare|It takes an hour to {prepare} dinner.|Mất một tiếng để chuẩn bị bữa tối.
+roof|The cat is sleeping on the {roof}.|Con mèo đang ngủ trên mái nhà.
+tour guide|Our {tour guide} told us about the temple.|Hướng dẫn viên du lịch kể cho bọn mình nghe về ngôi đền.
+advertising|He works in {advertising} for a big company.|Anh ấy làm trong ngành quảng cáo cho một công ty lớn.
+heavily|He was breathing {heavily} after the long run.|Chạy một quãng dài xong, anh ấy thở nặng nề.
+manage|She can {manage} a team of thirty people.|Cô ấy quản lý được một đội ba mươi người.
+wet|It rained, and now my shoes are {wet}.|Trời mưa, giờ giày mình ướt hết rồi.
+widely|English is {widely} used around the world.|Tiếng Anh được dùng rộng rãi trên khắp thế giới.
+anniversary|Today is our wedding {anniversary}. We married in 2010.|Hôm nay là ngày kỷ niệm ngày cưới. Bọn mình cưới năm 2010.
+attractive|The town is {attractive} to tourists.|Thị trấn này hấp dẫn khách du lịch.
+hardly|It's so dark. I can {hardly} see you.|Tối quá. Mình hầu như không nhìn thấy bạn.
+PC|He plays games on his {PC} at home.|Anh ấy chơi trò chơi trên máy tính cá nhân ở nhà.
+raw|Don't eat that chicken! It's still {raw}.|Đừng ăn thịt gà đó! Nó vẫn còn sống.
+sample|Would you like to try a free {sample}?|Bạn có muốn dùng mẫu thử miễn phí không?
+unknown|This singer was {unknown} before 2020.|Trước năm 2020, ca sĩ này không được biết đến.
 `;
