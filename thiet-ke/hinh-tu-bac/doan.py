@@ -18,12 +18,14 @@ def chay(ts):
                 try:return [(ts[x['n']-1],x) for x in json.loads(m[0])]
                 except Exception:pass
         return [(t,{'answer':'?','other':[],'problem':'không có trả lời: '+r[-200:]}) for t in ts]
-ch=lambda x:re.sub(r'[^a-z ]','',x.lower().replace('-',' ')).strip()
+ANH={'theatre':'theater','grey':'gray','jewellery':'jewelry','yoghurt':'yogurt','tyre':'tire','omelette':'omelet','storey':'story','makeup':'make up'}  # cách viết Anh-Anh
+import unicodedata
+ch=lambda x:' '.join(ANH.get(w,w) for w in re.sub(r'[^a-z ]','',unicodedata.normalize('NFD',x.lower()).replace('-',' ')).split())
 def dung(t,a):
     ds=[x for x in b.M if b.goc.get(x,x)==b.goc.get(t,t)]
     for x in ds:
         x,a=ch(x),ch(a)
-        if a==x or a==x+'s' or a+'s'==x or a.endswith(' '+x) or a.endswith(' '+x+'s') or len(x)>3 and a.endswith(x):  # campfire tính là fire, smartphone tính là phone
+        if a==x or a==x+'s' or a==x+'es' or a+'s'==x or a.endswith(' '+x) or a.endswith(' '+x+'s') or len(x)>3 and a.endswith(x):  # campfire tính là fire, smartphone tính là phone
            return True
     return False
 with ThreadPoolExecutor(5) as ex:kq=[y for z in ex.map(chay,nhom) for y in z]

@@ -75,3 +75,4 @@ hiking, hike
 soccer, football, footballer
 blackboard, board
 letter, mail
+soft drink, soda

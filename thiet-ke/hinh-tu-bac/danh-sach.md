@@ -4,10 +4,10 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 
 | nhóm | A1 | A2 | B1 | B2 | C1 | C2 | cộng | số hình |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| VẬT | 257 | 199 | 60 | 65 | 12 | 2 | 595 | 535 |
+| VẬT | 256 | 199 | 60 | 65 | 12 | 2 | 594 | 533 |
 | MÈO DIỄN | 133 | 161 | 49 | 29 | 7 | 3 | 382 | 370 |
 | SO SÁNH | 57 | 49 | 32 | 12 | 3 | 0 | 153 | 131 |
-| CHỮ | 474 | 740 | 718 | 643 | 299 | 221 | 3095 |  |
+| CHỮ | 475 | 740 | 718 | 643 | 299 | 221 | 3096 |  |
 | Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
@@ -24,11 +24,11 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - Từ cùng nghĩa dùng chung một hình, xem `chung.txt`. Bảng từ và file: `tu-file.tsv`.
 - Mỗi hình qua một lượt đoán của agent chưa biết đáp án. Đúng nghĩa là câu trả lời đầu tiên trùng từ đó, trùng từ dùng chung hình, hoặc là cụm có từ đó làm chính (wall clock tính là clock). Sai thì sửa, tối đa 2 lần, vẫn sai thì ghi vào `bo.txt` và thành CHỮ.
 
-## VẬT: 595 từ
+## VẬT: 594 từ
 
 ### Đồ vật
 
-- A1: money, music, book, light, phone, board, TV, gold, movie, picture, key, cup, door, bed, paper, table, ball, box, card, note, wall, radio, computer, photo, letter, block, camera, glass, window, bag, television, gift, map, magazine, medicine, credit card, mail, mobile phone, chair, bowl, ticket, newspaper, painting, bell, dollar, flag, bottle, button, circle, shower, wheel, guitar, bath, clock, desk, knife, telephone, pen, tube, glasses, piano, toilet, toy, brush, dish, poster, garbage, couch, jewelry, drum, bucket, doll, cloth, dictionary, shelf, pencil, towel, umbrella, ruler, ribbon, sofa, notebook, kite, vase
+- A1: money, music, book, light, phone, board, TV, gold, movie, picture, key, cup, door, bed, paper, table, ball, box, card, note, wall, radio, computer, photo, letter, block, camera, glass, window, bag, television, gift, map, magazine, medicine, credit card, mail, mobile phone, chair, bowl, ticket, newspaper, painting, bell, dollar, flag, bottle, button, circle, shower, wheel, guitar, bath, clock, desk, knife, telephone, pen, glasses, piano, toilet, toy, brush, dish, poster, garbage, couch, jewelry, drum, bucket, doll, cloth, dictionary, shelf, pencil, towel, umbrella, ruler, ribbon, sofa, notebook, kite, vase
 - A2: make-up, film, bill, cash, screen, square, ring, email, chain, ID, frame, crown, digital camera, plate, roof, PC, battery, chart, gate, ID card, mirror, tape, comic, diamond, kit, string, bench, medal, pan, shell, trap, calendar, alarm, globe, tap, menu, screw, photograph, portrait, fence, sink, coin, soap, treasure, wallet, stamp, diary, drill, euro, statue, basket, blanket, rope, washing machine, alarm clock, lamp, oven, fork, pill, fridge, printer, receipt, wool, balloon, spoon, envelope, wheelchair, drawer, perfume, folder, violin, driver's license, mug, stove, feather, bulb, refrigerator, scissors, shampoo, suitcase, comb, cupboard, handbag, toothbrush, cooker, racket, headphone, stair, armchair, napkin, tablespoon, blackboard, bookshelf, bookcase
 - B1: percent, question mark, engine, journal, platform, wing, switch, tank, motor, document, identity card, coal, package, server, wire, trash, pot, sheet, angle, log, monitor, remote control, cotton, pound, tissue, pump, brick, pipe, signature
 - B2: hard drive, stick, X-ray, cable, cabinet, tag, thread, hook, trailer, chip, mask, seal, shield, certificate, pin, laptop, virtual reality, hood, patch, radar, blade, spray, trophy, pearl, fabric, laundry, bolt, anchor, badge, outlet, vaccine
@@ -144,6 +144,6 @@ Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác t
 - B1: more, through, near, above, face to face, next door, onto, nearby
 - B2: outside, inside, alongside, rear, underneath
 
-## CHỮ: 3095 từ
+## CHỮ: 3096 từ
 
 Danh sách đủ nằm trong `danh-sach.tsv`.
