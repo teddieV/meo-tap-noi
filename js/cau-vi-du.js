@@ -3766,4 +3766,105 @@ vitality|At eighty, she is still full of energy and {vitality}.|Ở tuổi tám 
 bribery|The judge was arrested for {bribery} after he accepted money from a killer.|Thẩm phán bị bắt vì tội hối lộ sau khi nhận tiền của kẻ giết người.|corruption
 professionalism|The staff dealt with the emergency with calm and {professionalism}.|Nhân viên xử lý tình huống khẩn cấp bình tĩnh và chuyên nghiệp.
 recharge|My phone is dead. I need to {recharge} the battery.|Điện thoại mình hết pin rồi. Mình cần sạc lại.|charge
+# C2 1
+standing|The scandal damaged the bank's {standing} in the business community.|Vụ bê bối làm tổn hại vị thế của ngân hàng trong giới kinh doanh.|reputation, status, position
+regulatory|The new drug needs {regulatory} approval before the company can sell it.|Thuốc mới cần được cơ quan quản lý phê duyệt thì công ty mới được bán.
+integration|Language classes help the {integration} of immigrants into society.|Các lớp ngôn ngữ giúp người nhập cư hội nhập vào xã hội.|inclusion
+counsel|The defense {counsel} asked the witness three more questions.|Luật sư bào chữa hỏi nhân chứng thêm ba câu.|lawyer, attorney
+cognitive|The test measures {cognitive} skills such as memory and attention.|Bài kiểm tra đo các kỹ năng nhận thức như trí nhớ và khả năng chú ý.|mental, intellectual
+ore|Iron {ore} is dug from the ground and turned into steel.|Quặng sắt được đào từ lòng đất rồi luyện thành thép.
+merit|The idea has some {merit}, so let's discuss it at the next meeting.|Ý tưởng này có ưu điểm, nên ta hãy bàn thêm ở cuộc họp tới.|value, worth
+provincial|The {provincial} government is responsible for local schools and roads.|Chính quyền tỉnh chịu trách nhiệm về trường học và đường sá địa phương.|regional
+hull|The rock made a hole in the {hull}, and the ship began to sink.|Tảng đá làm thủng thân tàu, và con tàu bắt đầu chìm.
+bout|She missed work because of a severe {bout} of stomach pain.|Cô ấy nghỉ làm vì một đợt đau bụng nặng.|attack
+echo|He shouted into the empty tunnel and heard the {echo} of his voice.|Anh ấy hét vào đường hầm trống và nghe tiếng vang của giọng mình.
+tactical|Taking off his best striker was a {tactical} mistake by the coach.|Rút tiền đạo giỏi nhất ra là sai lầm chiến thuật của huấn luyện viên.
+herald|These peace talks could {herald} a new age for the region.|Cuộc đàm phán hòa bình này có thể báo hiệu một thời đại mới cho khu vực.|signal
+rhetoric|He used powerful {rhetoric} in his speeches to win over the crowd.|Ông dùng thuật hùng biện mạnh mẽ trong các bài phát biểu để thu phục đám đông.
+secular|France has a {secular} government, so religion is kept out of public schools.|Pháp có chính quyền thế tục, nên tôn giáo không được vào trường công.
+prone|Low land near the river is {prone} to flooding every autumn.|Vùng đất thấp gần sông dễ bị ngập vào mỗi mùa thu.|vulnerable, subject, susceptible
+accountability|Voters demand more {accountability} from leaders who waste public money.|Cử tri đòi hỏi trách nhiệm giải trình từ những lãnh đạo lãng phí tiền công.|responsibility
+commodity|Oil is the most valuable {commodity} that the country exports.|Dầu mỏ là hàng hóa có giá trị nhất mà nước này xuất khẩu.|product
+correlation|Studies show a strong {correlation} between income and health.|Các nghiên cứu cho thấy sự tương quan chặt chẽ giữa thu nhập và sức khỏe.|connection, link, relationship
+scroll|{Scroll} down to the bottom of the page and click "Accept".|Bạn cuộn màn hình xuống cuối trang rồi bấm "Accept".
+autonomous|Several {autonomous} regions make their own laws on education and language.|Một số vùng tự trị tự ra luật về giáo dục và ngôn ngữ.|self-governing
+proposition|The bank made her an attractive business {proposition}.|Ngân hàng đưa cho cô ấy một lời đề nghị làm ăn hấp dẫn.|proposal, offer
+synthesis|The report is a {synthesis} of findings from forty different studies.|Bản báo cáo là sự tổng hợp kết quả từ bốn mươi nghiên cứu khác nhau.|combination
+wholly|The bank is {wholly} owned by the government, with no private partners.|Ngân hàng hoàn toàn thuộc sở hữu của chính phủ, không có đối tác tư nhân.|completely, entirely, totally, fully
+methodology|The article explains the research {methodology}, step by step.|Bài báo giải thích từng bước phương pháp luận nghiên cứu.|method, approach
+ironic|It is {ironic} that the swimming teacher is afraid of water.|Thật trớ trêu là giáo viên dạy bơi lại sợ nước.
+vicinity|Police closed all the roads in the {vicinity} of the airport.|Cảnh sát chặn mọi con đường ở vùng lân cận sân bay.|area, neighborhood
+cosmic|{Cosmic} dust travels in the empty space between the stars.|Bụi vũ trụ trôi trong khoảng không giữa các vì sao.|space
+incumbent|The {incumbent} lost the election to a young challenger.|Người đương nhiệm thua một ứng viên trẻ trong cuộc bầu cử.
+corpse|The police found the {corpse} of a man in the river.|Cảnh sát tìm thấy xác chết của một người đàn ông dưới sông.|body
+spatial|Playing with blocks develops a child's {spatial} awareness.|Chơi xếp khối giúp trẻ phát triển nhận thức về không gian.
+mesh|Their working styles don't {mesh}, so the two managers argue constantly.|Phong cách làm việc của họ không khớp với nhau nên hai quản lý cãi nhau suốt.|match
+paramount|When you fly a plane, safety is of {paramount} importance.|Khi lái máy bay, an toàn là điều tối quan trọng.|supreme, vital, utmost
+solitary|A {solitary} tree stands in the middle of the empty field.|Một cái cây đơn độc đứng giữa cánh đồng trống.|single, lone, lonely
+reconciliation|After ten years of silence, there was finally a {reconciliation} between the brothers.|Sau mười năm không nói chuyện, cuối cùng hai anh em cũng hòa giải.
+tactic|Delaying the meeting was just a {tactic} to gain more time.|Hoãn cuộc họp chỉ là chiến thuật để có thêm thời gian.|trick
+malicious|Someone is telling {malicious} lies to destroy her career.|Có kẻ đang tung tin dối trá ác ý để phá sự nghiệp của cô ấy.|vicious
+proprietary|The company uses {proprietary} software that no one else can copy.|Công ty dùng phần mềm độc quyền mà không ai khác được sao chép.|exclusive
+helm|With a new director at the {helm}, the company began to recover.|Có giám đốc mới ở vị trí lãnh đạo, công ty bắt đầu hồi phục.
+vocational|The college offers {vocational} training for future chefs, drivers and nurses.|Trường có dạy nghề cho đầu bếp, tài xế và y tá tương lai.|job
+corpus|The dictionary is based on a {corpus} of two billion words.|Cuốn từ điển dựa trên một kho văn bản hai tỷ từ.
+rift|The argument over money caused a deep {rift} in the family.|Cuộc cãi vã vì tiền gây ra rạn nứt sâu sắc trong gia đình.|split, division
+practitioner|She is a legal {practitioner} with thirty years of experience in court.|Bà là người hành nghề luật với ba mươi năm kinh nghiệm ở tòa.|professional
+gale|The {gale} blew down trees and tore roofs off houses.|Gió rất mạnh làm đổ cây và tốc mái nhà.|wind
+nostalgia|Old songs fill him with {nostalgia} for his school days.|Những bài hát cũ khiến anh ấy tràn ngập nỗi hoài niệm về thời đi học.
+hypothetical|Let's take a {hypothetical} situation: what would you do if you lost everything?|Hãy lấy một tình huống giả định: bạn sẽ làm gì nếu mất hết mọi thứ?|theoretical, imaginary
+proliferation|The {proliferation} of online shops has hurt small local stores.|Sự gia tăng nhanh của các cửa hàng trên mạng gây khó cho những tiệm nhỏ ở địa phương.|spread, growth, rise
+authenticity|Experts doubt the {authenticity} of the painting and suspect it's a copy.|Giới chuyên gia nghi ngờ tính xác thực của bức tranh, cho rằng đó là bản sao.
+equilibrium|The market returned to {equilibrium} when supply finally matched demand.|Thị trường trở lại trạng thái cân bằng khi cung bằng với cầu.|balance
+proportional|The punishment should be {proportional} to the crime.|Hình phạt phải tỷ lệ với tội trạng.|proportionate
+scholarly|Her {scholarly} articles appear in the top journals of history.|Các bài viết học thuật của bà đăng trên những tạp chí sử học hàng đầu.|academic
+transmitter|The radio {transmitter} on the hill sends signals across the valley.|Máy phát sóng trên đồi truyền tín hiệu khắp thung lũng.
+adhere|All members must strictly {adhere} to the rules of the club.|Mọi thành viên phải tuân theo nghiêm ngặt nội quy câu lạc bộ.|stick, conform
+combustion|The {combustion} of coal produces heat, smoke and harmful gases.|Sự đốt cháy than sinh ra nhiệt, khói và khí độc hại.|burning
+parameter|Change one {parameter}, such as speed, and the computer gives a new result.|Chỉ cần đổi một tham số, chẳng hạn tốc độ, là máy tính cho ra kết quả khác.
+eminent|An {eminent} heart specialist was invited to speak at the conference.|Một chuyên gia tim mạch lỗi lạc được mời phát biểu tại hội nghị.|distinguished, famous, outstanding
+induce|Some medicines {induce} sleep, so don't drive after taking them.|Một số thuốc gây buồn ngủ, nên đừng lái xe sau khi uống.|cause
+interrogation|After six hours of police {interrogation}, he admitted to the crime.|Sau sáu tiếng bị cảnh sát thẩm vấn, hắn thừa nhận tội.|questioning
+subsidy|Farmers receive a government {subsidy} to keep food prices low.|Nông dân nhận tiền trợ cấp của chính phủ để giữ giá thực phẩm thấp.|grant
+curator|The {curator} of Egyptian art chose sixty pieces for the new exhibition.|Người phụ trách mảng nghệ thuật Ai Cập của bảo tàng chọn sáu mươi hiện vật cho triển lãm mới.
+menace|Drunk drivers are a {menace} to everyone on the road.|Tài xế say rượu là mối đe dọa cho mọi người trên đường.|danger, threat
+physiological|Fear causes {physiological} changes, such as faster breathing.|Nỗi sợ gây ra những thay đổi sinh lý, như thở nhanh hơn.|physical, bodily
+seismic|After the earthquake, scientists recorded more {seismic} activity in the region.|Sau trận động đất, các nhà khoa học ghi nhận thêm hoạt động địa chấn trong vùng.
+rebound|After a terrible year, house prices are expected to {rebound}.|Sau một năm tệ hại, giá nhà được dự đoán sẽ bật lại.|recover
+residue|The soap left a white {residue} on the glasses.|Xà phòng để lại cặn trắng trên mấy cái ly.
+residual|Months after the accident, he still feels some {residual} pain.|Nhiều tháng sau tai nạn, anh ấy vẫn thấy chút đau còn sót lại.|remaining, lingering
+angular|He has a thin, {angular} face with a sharp nose.|Anh ấy có khuôn mặt gầy, có góc cạnh, mũi nhọn.
+brink|The two countries were on the {brink} of war.|Hai nước đã ở bên bờ vực chiến tranh.|edge, verge
+mediation|The dispute was settled through {mediation} by a third country.|Tranh chấp được giải quyết nhờ sự hòa giải của một nước thứ ba.
+procedural|The case was thrown out of court because of a {procedural} error.|Vụ án bị tòa bác bỏ vì một lỗi thủ tục.
+annex|The library's old books are kept in a small {annex} behind it.|Sách cổ của thư viện được cất trong một tòa nhà phụ nhỏ phía sau.
+profitability|The company cut costs to improve its {profitability}.|Công ty cắt giảm chi phí để nâng khả năng sinh lời.
+reconcile|A friend tried to {reconcile} the couple after their divorce.|Một người bạn cố hòa giải cho hai vợ chồng sau khi họ ly hôn.
+utilization|Better {utilization} of office space could save the firm millions.|Sử dụng không gian văn phòng tốt hơn có thể giúp công ty tiết kiệm hàng triệu.|use
+choreography|The dancers were brilliant, and the {choreography} was full of surprising moves.|Các vũ công rất giỏi, còn phần biên đạo múa thì đầy động tác bất ngờ.
+gravitational|The Earth's {gravitational} force pulls everything toward the ground.|Lực hấp dẫn, tức trọng lực của Trái Đất, kéo mọi vật về phía mặt đất.
+myriad|The forest is home to a {myriad} of insects, birds and plants.|Khu rừng là nhà của vô số côn trùng, chim và cây cối.|multitude, host, lot
+slab|The statue stands on a heavy {slab} of stone.|Bức tượng đứng trên một phiến đá nặng.|block
+anthology|This {anthology} contains short stories by twenty young writers.|Tuyển tập này gồm truyện ngắn của hai mươi cây bút trẻ.|collection
+fabrication|The journalist's story was a complete {fabrication}. None of it happened.|Câu chuyện của nhà báo hoàn toàn là bịa đặt. Chẳng có gì xảy ra cả.|lie, invention
+hysterical|The crowd became {hysterical} with fear, and people screamed and ran.|Đám đông trở nên cuồng loạn vì sợ, người ta la hét bỏ chạy.|mad, crazy
+retrospective|The gallery held a {retrospective} exhibition of fifty years of her work.|Phòng tranh tổ chức triển lãm nhìn lại năm mươi năm sáng tác của bà.
+centralized|In a {centralized} system, the capital makes all the decisions.|Trong một hệ thống tập trung về một mối, mọi quyết định đều do trung ương đưa ra.
+intrinsic|Money has no {intrinsic} value. It's only paper.|Tiền không có giá trị nội tại. Nó chỉ là giấy.|inherent
+vortex|The boat was pulled down into a {vortex} of spinning water.|Con thuyền bị hút xuống một vòng xoáy nước.|whirlpool
+diminish|The pain will slowly {diminish} as the medicine takes effect.|Cơn đau sẽ từ từ giảm bớt khi thuốc có tác dụng.|decrease, lessen, ease, subside
+stabilize|The central bank took steps to {stabilize} the economy after the crisis.|Ngân hàng trung ương có các biện pháp làm ổn định nền kinh tế sau khủng hoảng.|steady
+nostalgic|Looking at childhood photos always makes her feel {nostalgic}.|Nhìn ảnh thời thơ ấu lúc nào cũng khiến cô ấy thấy hoài niệm.
+qualitative|Interviews give {qualitative} data, while surveys give numbers.|Phỏng vấn cho dữ liệu định tính, còn khảo sát thì cho con số.
+kinetic|A moving car has {kinetic} energy, but a parked car does not.|Xe đang chạy có năng lượng chuyển động (động năng), còn xe đỗ thì không.
+bogus|He was arrested for selling {bogus} tickets to the concert.|Hắn bị bắt vì bán vé giả mạo của buổi hòa nhạc.|fake, counterfeit
+contractual|Both sides must meet their {contractual} obligations by the end of June.|Hai bên phải hoàn thành nghĩa vụ theo hợp đồng trước cuối tháng Sáu.
+lyrical|His early poetry is soft and {lyrical}, full of love and nature.|Thơ thời kỳ đầu của ông nhẹ nhàng, trữ tình, đầy tình yêu và thiên nhiên.|poetic
+stringent|Baby food must pass {stringent} safety tests.|Thức ăn trẻ em phải qua những cuộc kiểm tra an toàn nghiêm ngặt.|strict, tough
+hitch|We had no money, so we decided to {hitch} a ride to the coast.|Không có tiền nên bọn mình quyết định đi nhờ xe ra biển.|catch, get
+solitude|The writer moved to the mountains because she needed {solitude}.|Nhà văn chuyển lên núi vì cần được ở một mình yên tĩnh.
+turret|The castle has a small round {turret} on each corner.|Lâu đài có một tháp nhỏ hình tròn ở mỗi góc.|tower
+agile|Monkeys are so {agile} that they can jump easily between trees.|Khỉ nhanh nhẹn đến mức nhảy dễ dàng từ cây này sang cây khác.|quick, nimble
+artifact|The museum displays a gold {artifact} from an ancient Egyptian temple.|Bảo tàng trưng bày một hiện vật khảo cổ bằng vàng lấy từ ngôi đền Ai Cập cổ.|relic
+austerity|During the years of {austerity}, the government cut spending on schools.|Trong những năm thắt lưng buộc bụng, chính phủ cắt giảm chi tiêu cho trường học.
 `;
