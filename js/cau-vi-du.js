@@ -558,4 +558,105 @@ busy|She is {busy} and can't talk now.|Cô ấy đang bận, chưa nói chuyện
 conversation|We had a long {conversation} on the phone.|Bọn mình đã có một cuộc trò chuyện dài qua điện thoại.
 corner|There's a chair in the {corner} of the room.|Có một cái ghế ở góc phòng.
 driver|The bus {driver} stopped at the red light.|Bác tài xế xe buýt dừng lại khi gặp đèn đỏ.
+# A1 6
+farm|They have cows and pigs on their {farm}.|Trang trại của họ có bò và lợn.
+file|Save the {file} before you turn off the computer.|Lưu tập tin lại trước khi tắt máy tính nhé.
+fly|Birds can {fly}, but dogs can't.|Chim bay được, còn chó thì không.
+surprise|Don't tell her about the party. It's a {surprise}.|Đừng kể cho cô ấy về bữa tiệc. Đó là điều bất ngờ đấy.
+yours|This pen isn't mine. Is it {yours}?|Cây bút này không phải của mình. Của bạn à?
+dry|It never rains here. The ground is so {dry}.|Ở đây chẳng bao giờ mưa. Mặt đất khô khốc.
+lovely|Thank you for the {lovely} flowers!|Cảm ơn bạn vì những bông hoa đáng yêu!
+magazine|She reads a sports {magazine} every month.|Tháng nào cô ấy cũng đọc một cuốn tạp chí thể thao.
+arm|He broke his {arm}, so he can't write.|Anh ấy gãy cánh tay nên không viết được.
+excellent|She is an {excellent} student.|Cô ấy là một học sinh xuất sắc.
+mountain|There is snow on top of the {mountain}.|Trên đỉnh ngọn núi có tuyết.
+sport|Tennis is a {sport} for two or four players.|Quần vợt là môn thể thao cho hai hoặc bốn người.
+tea|Do you want milk in your {tea}?|Bạn có muốn cho sữa vào trà không?
+afternoon|Let's have lunch, then go swimming this {afternoon}.|Ăn trưa xong, buổi chiều mình đi bơi nhé.
+clothes|Put your dirty {clothes} in this bag.|Bạn cho quần áo bẩn vào túi này nhé.
+credit card|Can I pay with a {credit card}?|Mình trả bằng thẻ tín dụng được không?
+mail|Is there any {mail} for me today?|Hôm nay có thư nào cho mình không?
+mobile phone|Please turn off your {mobile phone} in the theater.|Vào rạp, bạn vui lòng tắt điện thoại di động.
+pair|He bought a new {pair} of shoes.|Anh ấy mua một đôi giày mới.
+plane|The {plane} is flying above the clouds.|Máy bay đang bay trên những đám mây.
+prince|The {prince} will be king one day.|Một ngày nào đó hoàng tử sẽ thành vua.
+quarter|He ate a {quarter} of the pizza.|Anh ấy ăn một phần tư cái pizza.
+sky|There are no clouds in the {sky} today.|Hôm nay bầu trời không một gợn mây.
+bear|A big brown {bear} lives in these mountains.|Có một con gấu nâu to sống ở vùng núi này.
+boat|We went down the river in a small {boat}.|Chúng mình đi dọc sông trên một chiếc thuyền nhỏ.
+rain|Take your umbrella. I think it will {rain}.|Mang ô theo đi. Mình nghĩ trời sẽ mưa.
+terrible|The food was {terrible}. We didn't eat it.|Đồ ăn kinh khủng quá. Bọn mình không ăn nổi.
+tired|After work, Dad is {tired} and wants to sleep.|Đi làm về, bố mệt và muốn ngủ.
+warm|This coat will keep you {warm} in winter.|Cái áo khoác này giữ ấm cho bạn vào mùa đông.
+afraid|Are you {afraid} of snakes?|Bạn có sợ rắn không?
+good afternoon|{Good afternoon}! It's two o'clock and time for class.|Chào buổi chiều! Hai giờ rồi, đến giờ học thôi.
+moon|The {moon} is big and bright tonight.|Đêm nay mặt trăng to và sáng.
+chair|Please sit on this {chair}.|Mời bạn ngồi cái ghế này.
+expensive|Fifty dollars for a T-shirt? That's too {expensive}!|Năm mươi đô một cái áo thun? Đắt quá!
+survey|We did a {survey} about food at school.|Bọn mình làm một cuộc khảo sát về đồ ăn ở trường.
+writer|He is a famous {writer} of children's books.|Ông ấy là nhà văn nổi tiếng viết sách cho trẻ em.
+yellow|Bananas are {yellow} when they are ready.|Chuối chín thì có màu vàng.
+girlfriend|He is having dinner with his {girlfriend}.|Anh ấy đang ăn tối với bạn gái.
+restaurant|Let's eat at the new Japanese {restaurant}.|Mình đi ăn ở nhà hàng Nhật mới mở đi.
+shopping|We went {shopping} for clothes yesterday.|Hôm qua bọn mình đi mua sắm quần áo.
+sugar|Do you take {sugar} in your coffee?|Bạn có cho đường vào cà phê không?
+drama|She likes {drama}, but he likes funny movies.|Cô ấy thích phim chính kịch, còn anh ấy thích phim hài.
+pool|This hotel has a {pool} for children.|Khách sạn này có hồ bơi cho trẻ em.
+smoke|There is black {smoke} coming from that house.|Có khói đen bốc ra từ căn nhà kia.
+teach|They {teach} English at a small school.|Họ dạy tiếng Anh ở một trường nhỏ.
+angry|He is {angry} because you broke his phone.|Anh ấy tức giận vì bạn làm vỡ điện thoại của anh ấy.
+discuss|Let's {discuss} this problem at the meeting.|Mình thảo luận vấn đề này trong cuộc họp nhé.
+everywhere|Her cat is always with her. It goes {everywhere}.|Con mèo luôn ở bên cô ấy, đi theo khắp nơi.
+hole|There's a {hole} in my pocket.|Túi quần mình bị thủng một lỗ.
+holiday|The winter {holidays} start in December.|Kỳ nghỉ đông bắt đầu vào tháng Mười Hai.
+leg|He hurt his {leg} and can't walk.|Anh ấy bị đau chân, không đi được.
+lunch|We eat {lunch} at twelve o'clock.|Chúng mình ăn bữa trưa lúc mười hai giờ.
+milk|Babies drink {milk}, not coffee.|Em bé uống sữa, không uống cà phê.
+snow|The {snow} on the ground is white.|Tuyết trên mặt đất trắng xóa.
+actor|That {actor} is in a new movie.|Diễn viên đó đóng một phim mới.
+cook|Can you {cook} rice?|Bạn biết nấu cơm không?
+cute|Your little dog is so {cute}!|Chú chó nhỏ của bạn dễ thương quá!
+kitchen|Mom is making soup in the {kitchen}.|Mẹ đang nấu súp trong nhà bếp.
+quiet|Please be {quiet}. The baby is sleeping.|Giữ yên tĩnh nhé. Em bé đang ngủ.
+twenty|The bus ticket is {twenty} dollars.|Vé xe buýt giá hai mươi đô la.
+fill|Please {fill} this bottle with water.|Bạn đổ đầy nước vào chai này giúp mình.
+smile|{Smile}, please! I'm taking a photo.|Bạn mỉm cười nhé! Mình đang chụp ảnh đây.
+strange|What's that {strange} noise?|Tiếng gì lạ thế nhỉ?
+truck|He drives a big {truck} full of fruit.|Anh ấy lái chiếc xe tải lớn chở đầy trái cây.
+bird|A little {bird} sings outside my window.|Một con chim nhỏ hót ngoài cửa sổ phòng mình.
+bowl|He ate a big {bowl} of rice.|Anh ấy ăn một bát cơm to.
+chicken|We have ten {chickens} on the farm.|Trang trại nhà mình có mười con gà.
+false|Is this sentence true or {false}?|Câu này đúng hay sai?
+meat|She doesn't eat {meat}, only vegetables.|Cô ấy không ăn thịt, chỉ ăn rau.
+neck|Wear this around your {neck}. It's cold.|Quàng cái này quanh cổ đi. Trời lạnh đấy.
+shirt|He wears a white {shirt} to the office.|Anh ấy mặc áo sơ mi trắng đi làm.
+Tuesday|{Tuesday} is the day after Monday.|Thứ Ba là ngày sau thứ Hai.
+orange|He ate an {orange} and drank some water.|Cậu ấy ăn một quả cam và uống chút nước.
+Thursday|{Thursday} comes between Wednesday and Friday.|Thứ Năm nằm giữa thứ Tư và thứ Sáu.
+breakfast|He has eggs for {breakfast} every morning.|Sáng nào anh ấy cũng ăn trứng vào bữa sáng.
+bright|The sun is very {bright} today.|Hôm nay mặt trời rất sáng.
+ticket|How much is a {ticket} to Hanoi?|Vé đi Hà Nội bao nhiêu tiền?
+newspaper|Grandpa reads the {newspaper} every morning.|Sáng nào ông cũng đọc báo.
+painting|Who made this beautiful {painting}?|Ai vẽ bức tranh đẹp này vậy?
+row|Our seats are in the front {row}.|Chỗ của bọn mình ở hàng đầu.
+bell|The school {bell} rings at eight.|Chuông trường reo lúc tám giờ.
+boyfriend|She is going to the movies with her {boyfriend}.|Cô ấy sắp đi xem phim với bạn trai.
+careful|Be {careful} with that knife!|Cẩn thận với con dao đó!
+dollar|The book is only one {dollar}.|Cuốn sách chỉ có một đô la.
+Wednesday|{Wednesday} is the day before Thursday.|Thứ Tư là ngày trước thứ Năm.
+flag|The {flag} of Japan is red and white.|Lá cờ Nhật Bản màu đỏ và trắng.
+guest|We have a {guest} for dinner tonight.|Tối nay nhà mình có khách đến ăn cơm.
+kiss|Moms {kiss} their babies on the head.|Các mẹ hay hôn lên đầu con.
+sentence|Write one {sentence} with this word.|Bạn viết một câu có từ này nhé.
+bottle|Buy me a {bottle} of water, please.|Mua giúp mình một chai nước nhé.
+cheese|This pizza has a lot of {cheese}.|Cái bánh pizza này có nhiều phô mai.
+fruit|Apples and bananas are {fruit}.|Táo và chuối là trái cây.
+item|There are five {items} on the shopping list.|Trong danh sách mua sắm có năm món.
+parent|One {parent} must come to the school meeting.|Bố hoặc mẹ phải đến họp ở trường.
+pleasure|Reading gives her a lot of {pleasure}.|Đọc sách mang lại cho cô ấy nhiều niềm vui.
+T-shirt|He is wearing jeans and a white {T-shirt}.|Anh ấy mặc quần bò và áo thun trắng.
+tight|These jeans are too {tight}. I can't sit down.|Cái quần bò này chật quá. Mình không ngồi được.
+yard|The dog is running around the {yard}.|Con chó đang chạy quanh sân.
+anybody|Is {anybody} home? Hello?|Có ai ở nhà không? Xin chào?
+basketball|He is tall and plays {basketball} very well.|Cậu ấy cao và chơi bóng rổ rất giỏi.
 `;
