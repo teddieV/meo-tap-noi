@@ -18,11 +18,21 @@ export const DRAWN = {
   'cong-nghe': "addicted-to artificial-intelligence automate back-up connect crash data-breach device out-of-date password privacy replace screen-time update user-friendly",
   'cong-viec': "apply-for busy-with day-off deadline document hire meeting promote resign schedule suggest take-notes work-overtime",
   'di-lai': "crowded delay direction fare gas-station get-lost get-off give-me-a-ride luggage miss-the-bus on-foot one-way passenger shortcut traffic-jam",
+  'gia-dinh': "argue-with break-up bring-up childhood close-to divorced engaged extended-family generation-gap in-common keep-in-touch look-up-to make-up nuclear-family relative sibling strict support take-after trust",
   'giao-duc': "assess assignment concentrate-on distance-learning drop-out encourage graduate-from lecture memorize peer-pressure scholarship tuition-fees vocational-training",
+  'khoa-hoc': "accurate analyze cause cure discover effect experiment gene gravity invention laboratory measure planet research space-exploration vaccine",
   'moi-truong': "carbon-footprint climate-change deforestation drought eco-friendly emissions endangered-species flood fossil-fuels global-warming habitat pollution protect raise-awareness recycle renewable-energy run-out-of single-use-plastic wildlife",
   'mua-sam': "bargain brand budget cash discount exchange fit fitting-room look-for on-sale receipt refund sold-out try-on waste",
+  'nghe-thuat': "applause audition character creative exhibition gallery handmade inspire live-music lyrics masterpiece novel performance plot review sculpture stage talent",
   'nha-o': "appliance balcony blanket decorate deposit do-the-laundry furnished get-rid-of household-chores landlord leak mortgage move-out neighborhood renovate rent spacious tenant tidy-up utility-bills",
+  'phap-luat': "arrest break-the-law evidence fine fraud guilty illegal innocent investigate lawyer prevent prison sentence suspect theft victim witness",
   'suc-khoe': "appointment catch-a-cold cough fever get-enough-sleep habit headache healthy hurt injury lose-weight medicine pain recover work-out",
+  'thanh-pho': "agriculture community convenient cost-of-living facilities green-space infrastructure livestock migrate noise overcrowded pedestrian public-transport rural rush-hour skyscraper slum suburb urban",
+  'the-thao': "beat board-game championship coach draw hang-out keep-fit leisure-time match opponent outdoor record referee spectator sweat teamwork warm-up",
+  'tien-bac': "bankrupt competitor contract debt demand entrepreneur expense income inflation invest-in launch loan negotiate profit run-a-business savings tax",
+  'truyen-thong': "advertisement audience broadcast censorship comment-on documentary fake-news follower go-viral headline influence journalist subscribe-to",
+  'van-hoa': "abroad accommodation book-a-room breathtaking check-in culture-shock diverse festival heritage-site hospitality itinerary off-the-beaten-track peak-season sightseeing souvenir tourist-attraction tradition travel-light",
+  'xa-hoi': "aging-population charity citizen debate discrimination election gender-equality government homeless inequality minority poverty unemployment volunteer vote-for",
 };
 /** Hình dùng chung: file → các từ theo bậc khác cũng dùng hình đó. */
 export const SHARED = {
