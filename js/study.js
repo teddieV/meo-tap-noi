@@ -112,6 +112,8 @@ export function choices(options, done) {
 }
 
 /* ---------- Từ mới ---------- */
+/** Từ mượn: bản dịch gần giống đáp án (một ki-lô-mét), nên chỉ hiện sau khi trả lời. Câu trong cau-vi-du.js thì đánh dấu ngay ở đó. */
+const HIDDEN = new Set(['cd-nha-o-15', 'cd-khoa-hoc-7', 'bac-vaccine', 'bac-email']);
 const form = w => (w.en.match(/\{[^}]+\}/g) ?? []).map(x => x.slice(1, -1)).join(' ') || w.word;
 const cap = s => s.toLowerCase();
 /** Nhìn nghĩa, tự gõ từ. done(ok) sau lần trả lời duy nhất, gõ trúng từ đồng nghĩa thì được gõ lại. next(ok): chữ trên nút đi tiếp.
@@ -121,7 +123,7 @@ export function recallCard(w, done, { listen = false, next = () => 'Từ tiếp 
   const want = form(w), first = want.split(' ').map(x => x.length > 1 ? x[0] + '…' : '…').join(' ');
   const clue = listen ? [h('p.hoi', {}, 'Bạn nghe được từ gì?'), h('div.row.ba', {}, button('Nghe từ', () => say(want), '.btn', 'play'), button('Nghe chậm', () => say(want, true), '.btn', 'play'), gap && button('Nghe câu', () => say(plain(w.en)), '.btn', 'play'))]
     : cloze ? [h('p.vi.big.mean', {}, w.exVi), h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/))]
-    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && h('p.vi.dich', {}, w.exVi)];
+    : [h('p.vi.big.mean', {}, w.vi), gap && h('p.en.small-en', { lang: 'en' }, gaps(w.en, /\{[^}]+\}/)), gap && w.exVi && (w.hide || HIDDEN.has(w.id) ? h('p.vi.dich.cho', {}, 'Bản dịch gần giống đáp án, trả lời xong sẽ hiện.') : h('p.vi.dich', {}, w.exVi))];
   if (listen) say(want);
   const label = listen ? 'Bạn nghe được từ gì?' : cloze ? 'Điền từ còn thiếu' : `Gõ tiếng Anh: ${first}${gap || want.includes(' ') ? '' : `, ${want.length} chữ cái`}`;
   const input = h('input.field', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: false, autocorrect: 'off', enterKeyHint: 'done', lang: 'en', maxLength: 200, 'aria-label': label, placeholder: listen ? 'Gõ từ bạn nghe được' : label });

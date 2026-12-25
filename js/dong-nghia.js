@@ -1,7 +1,7 @@
 // Gõ trúng từ đồng nghĩa thì không tính sai, chỉ nhắc để gõ lại.
 import { tokens } from './text.js';
 
-// Thẻ có câu ví dụ: chỉ nhận từ đặt vào đúng câu đó vẫn đúng. Đã xét từng câu, nên thẻ không có tên ở đây thì không nhận từ nào.
+// Thẻ có câu ví dụ: chỉ nhận từ đặt vào đúng câu đó vẫn đúng. Đã xét từng câu, nên thẻ không có tên ở đây thì không nhận từ nào. Câu trong cau-vi-du.js thì từ đồng nghĩa nằm ngay ở cột thứ tư.
 // Ví dụ near không nhận close, vì câu “The bank is near the school” phải là close to.
 export const IN_SENTENCE = {
   'nen-hello': 'hi hey', 'nen-hi': 'hello hey', 'nen-bye': 'goodbye', 'nen-yeah': 'yes yep', 'nen-start': 'begin', 'nen-pick': 'choose select', 'nen-throw': 'toss',
@@ -17,6 +17,6 @@ const BY_MEANING = [['shut close', /đóng/], ['start begin', /bắt đầu/], [
 export function synonymHint(typed, want, w) {
   const a = tokens(typed).join(' '), b = tokens(want).join(' '), base = tokens(w.word).join(' ');
   if (!a || a === b || a === base) return '';
-  const fits = w.en ? (IN_SENTENCE[w.id] ?? '').split(' ').includes(a) : BY_MEANING.some(([list, sense]) => list.includes(a) && list.includes(base) && sense.test(w.vi));
+  const fits = w.en ? (w.syn ?? (IN_SENTENCE[w.id] ?? '').split(' ')).some(x => tokens(x).join(' ') === a) : BY_MEANING.some(([list, sense]) => list.includes(a) && list.includes(base) && sense.test(w.vi));
   return fits ? `Đúng nghĩa, nhưng từ cần tìm bắt đầu bằng ${b[0]}${a[0] === b[0] ? ` và có ${want.length} chữ cái` : ''}` : '';
 }
