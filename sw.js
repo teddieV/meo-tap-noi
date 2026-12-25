@@ -1,5 +1,5 @@
 // Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu.
-const CACHE = 'meo-tap-noi-48';
+const CACHE = 'meo-tap-noi-49';
 // Từ điển, bộ soát lỗi, nhạc nền, ảnh truyện, hình từng từ: nặng nên chỉ tải khi dùng, giữ lại qua các bản. Đổi file trong data/, lib/, nhac/, hinh/truyen/ hay hinh/tu/ thì tăng số.
 const LIB = 'thu-vien-11';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css',

@@ -1,4 +1,4 @@
-import test from 'node:test'; import assert from 'node:assert/strict'; import { existsSync, readdirSync } from 'node:fs';
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { split, wordAt, cost, total, follow, learn, PACE } from '../js/nhip.js';
 import { TOPICS, TOPIC_WORDS } from '../js/vocab.js'; import { SENTENCES } from '../js/cau-vi-du.js'; import { plain } from '../js/text.js';
 import { fresh, clean } from '../js/store.js'; import { review, lastDay, addDays } from '../js/srs.js'; import { todayWords } from '../js/on-tap.js';
@@ -43,8 +43,13 @@ test('Từ hôm nay: từ vừa học trước, thiếu thì lấy chủ đề �
 });
 test('từ chưa có hình riêng thì không mượn hình chủ đề; DRAWN khớp với file trong hinh/tu', () => {
   const root = new URL('../hinh/tu/', import.meta.url), names = t => readdirSync(new URL(t + '/', root)).map(f => f.replace(/\.webp$/, '')).sort();
-  const dirs = existsSync(root) ? readdirSync(root).filter(d => TOPICS.some(t => t.id === d)) : [];
+  const dirs = existsSync(root) ? readdirSync(root) : [];
   assert.deepEqual(Object.fromEntries(dirs.map(d => [d, names(d).join(' ')])), Object.fromEntries(Object.entries(DRAWN).map(([d, x]) => [d, x.split(' ').sort().join(' ')])), 'chép dòng này vào DRAWN');
   for (const t of TOPICS) { assert.equal(new Set(t.words.map(w => slug(w.word))).size, t.words.length); for (const w of t.words) { const src = wordImage(w); if (!DRAWN[t.id]) assert.equal(src, null); if (src) assert.ok(existsSync(new URL('../' + src, import.meta.url)), src); } }
+});
+test('từ theo bậc có hình ở hinh/tu/<bậc>/, mỗi file là một từ có thật của bậc đó', () => {
+  const rows = readFileSync(new URL('../data/tu-theo-bac.txt', import.meta.url), 'utf8').split('\n').map(r => r.split('\t'));
+  for (const [key, list] of Object.entries(DRAWN)) if (!TOPICS.some(t => t.id === key)) for (const name of list.split(' ')) { const row = rows.find(r => r[0].toLowerCase() === key && slug(r[1]) === name); assert.ok(row, `${key}/${name}`); assert.equal(wordImage({ id: 'bac-' + row[1].toLowerCase(), word: row[1], level: row[0], en: 'x' }), `hinh/tu/${key}/${name}.webp`); }
+  assert.equal(wordImage({ id: 'bac-cup', word: 'cup', level: 'B1', en: 'x' }), null);
 });
 test('có hình thì đúng file của từ đó', () => { const old = DRAWN['an-uong']; DRAWN['an-uong'] = 'order eat-out'; try { const [a, b] = ['an-uong-1', 'an-uong-14'].map(x => wordImage(TOPIC_WORDS['cd-' + x])); assert.equal(a, 'hinh/tu/an-uong/order.webp'); assert.equal(b, 'hinh/tu/an-uong/eat-out.webp'); assert.equal(wordImage(TOPIC_WORDS['cd-an-uong-2']), null); } finally { DRAWN['an-uong'] = old; } });

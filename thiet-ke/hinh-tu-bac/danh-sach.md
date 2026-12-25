@@ -18,7 +18,7 @@ Lấy từ `data/tu-theo-bac.txt`, chọn nghĩa theo cột nghĩa tiếng Việ
 
 ## Từ cần chủ dự án quyết
 
-- `glass`: vẫn ở nhóm VẼ và vẽ cái ly, nhưng câu ví dụ là "The table is made of glass", tức thủy tinh. Hình và câu đang lệch nhau.
+- `glass`: đã xong. Câu ví dụ đổi thành "Can I have a glass of water?", khớp với hình cái ly.
 - Bộ phận cơ thể (`eye`, `hand`, `nose`, `tooth`...), người trong nhà (`mother`, `baby`...) và nhân vật (`king`, `ghost`...): không thuộc loại nào bạn nêu, tạm KHÔNG VẼ.
 - Bốn mùa và màu sắc: tạm KHÔNG VẼ.
 - `beer`, `wine`, `champagne`: tạm KHÔNG VẼ, vì có thể coi là nhạy cảm như `cigarette`.
