@@ -2189,4 +2189,105 @@ bet|He {bet} ten dollars on the black horse and lost.|Anh ấy cá mười đô 
 firm|She is a lawyer at a big {firm} in the city.|Cô ấy là luật sư ở một hãng lớn trong thành phố.|company
 spirit|The team lost, but their {spirit} is still strong.|Đội thua rồi, nhưng tinh thần vẫn vững.
 aware|Are you {aware} of the dangers of smoking?|Bạn có biết hút thuốc nguy hiểm thế nào không?|conscious
+# B1 3
+eastern|The sun comes up over the {eastern} hills.|Mặt trời mọc trên những ngọn đồi phía đông.
+nor|He doesn't read books, {nor} does he watch TV.|Anh ấy không đọc sách, cũng không xem tivi.
+progress|Her English is getting better. She's making good {progress}.|Tiếng Anh của cô ấy khá lên rồi. Cô ấy tiến bộ tốt đấy.
+proud|He came first in the class, and his parents were very {proud}.|Cậu ấy đứng nhất lớp, bố mẹ rất tự hào.
+require|These plants {require} a lot of water.|Mấy cây này cần rất nhiều nước.|need
+van|The workers put their tools in the back of the {van}.|Mấy người thợ để đồ nghề ở phía sau xe tải nhỏ.|truck
+concept|Time is a difficult {concept} for young children.|Thời gian là khái niệm khó với trẻ nhỏ.|idea
+journal|She writes about her day in a {journal} before bed.|Trước khi ngủ, cô ấy viết nhật ký về một ngày của mình.|diary
+leadership|The team won because of the captain's strong {leadership}.|Đội thắng nhờ khả năng lãnh đạo tốt của đội trưởng.
+length|The {length} of this table is two meters.|Chiều dài cái bàn này là hai mét.
+onto|The cat jumped {onto} the table and ate the fish.|Con mèo nhảy lên bàn rồi ăn mất con cá.|on
+rare|Snow is very {rare} in Vietnam. We almost never see it.|Tuyết rất hiếm ở Việt Nam. Gần như chẳng bao giờ thấy.|unusual
+setting|The {setting} of this story is a small village in 1900.|Bối cảnh câu chuyện là một ngôi làng nhỏ năm 1900.
+ad|I saw an {ad} for this phone on TV.|Mình thấy quảng cáo điện thoại này trên tivi.|advertisement, commercial
+balance|She lost her {balance} and fell off the bike.|Cô ấy mất thăng bằng và ngã khỏi xe đạp.
+connection|The internet {connection} here is very slow.|Kết nối mạng ở đây chậm lắm.
+vehicle|A bus is a bigger {vehicle} than a car.|Xe buýt là loại xe to hơn ô tô.
+volume|I can't hear the TV. Please turn up the {volume}.|Mình không nghe thấy tivi. Bạn vặn to âm lượng lên nhé.|sound
+aid|Many countries sent food and {aid} after the flood.|Sau trận lụt, nhiều nước gửi thực phẩm và hàng viện trợ.|help
+concerned|She's {concerned} about her son. He hasn't called for days.|Bà ấy lo cho con trai. Mấy ngày rồi nó chưa gọi về.|worried, anxious
+cultural|The city has many {cultural} events, like music and dance festivals.|Thành phố có nhiều sự kiện văn hóa như lễ hội âm nhạc, nhảy múa.
+guide|The {guide} showed us around the old city.|Hướng dẫn viên dẫn bọn mình tham quan phố cổ.
+investigation|Police have started an {investigation} into the fire.|Cảnh sát đã mở cuộc điều tra vụ cháy.
+slightly|He is only {slightly} taller than me, just one centimeter.|Anh ấy chỉ cao hơn mình một chút, có một phân thôi.|a little, a bit
+treat|They {treat} their dog like a child.|Họ đối xử với con chó như con mình.
+unique|There is nothing like it in the world. It's {unique}.|Trên đời không có gì giống nó. Nó là độc nhất.
+variety|The market sells a wide {variety} of fruit.|Chợ bán đủ loại trái cây.|range, choice
+violence|There is too much {violence} in this film: fights, guns, blood.|Phim này nhiều bạo lực quá: đánh nhau, súng, máu me.
+edge|Don't put the glass so near the {edge} of the table.|Đừng để ly sát mép bàn như thế.|end, side
+iron|This old gate is made of {iron}, so it's very heavy.|Cánh cổng cũ này làm bằng sắt nên rất nặng.
+prepared|It may snow, so be {prepared} and bring warm clothes.|Có thể có tuyết, nên hãy chuẩn bị sẵn, mang theo đồ ấm.|ready
+religion|People of every {religion} can visit this temple.|Người theo mọi tôn giáo đều có thể vào thăm ngôi đền này.
+blog|She writes about her trips on her travel {blog}.|~Cô ấy viết về các chuyến đi trên blog du lịch của mình.
+democratic|In a {democratic} country, people choose their leaders.|Ở một nước dân chủ, người dân chọn ra lãnh đạo.
+ground floor|In Britain, you enter a building on the {ground floor}.|Ở Anh, vào tòa nhà là bạn đang ở tầng trệt.
+honest|Be {honest}. Do you really like my new haircut?|Nói thật nhé. Bạn có thực sự thích kiểu tóc mới của mình không?
+nuclear|{Nuclear} power lights many cities, but it can be dangerous.|Điện hạt nhân thắp sáng nhiều thành phố, nhưng có thể nguy hiểm.
+port|The ship left the {port} early in the morning.|Con tàu rời cảng từ sáng sớm.|harbor
+presence|The children were quiet in the {presence} of their teacher.|Có mặt cô giáo thì bọn trẻ ngồi im.
+reduce|To lose weight, you should {reduce} the sugar in your food.|Muốn giảm cân, bạn nên bớt đường trong đồ ăn.|cut, lower, decrease
+solid|Ice is {solid}, but water is not.|Đá là chất rắn, còn nước thì không.|hard
+stress|Too much work can cause {stress}.|Làm việc quá nhiều có thể gây căng thẳng.
+victory|The fans danced in the streets after the team's {victory}.|Người hâm mộ nhảy múa ngoài phố sau chiến thắng của đội.|win, success
+entirely|These two brothers look {entirely} different.|Hai anh em này trông hoàn toàn khác nhau.|completely, totally
+flat|The land here is {flat}. There are no hills.|Đất ở đây bằng phẳng. Không có đồi.|level
+fuel|The car stopped because it had no {fuel}.|Xe dừng lại vì hết nhiên liệu.|gas, petrol
+massive|They live in a {massive} house with twenty bedrooms.|Họ sống trong ngôi nhà đồ sộ có hai mươi phòng ngủ.|huge, enormous, giant
+regional|Each part of the country has its own {regional} food.|Mỗi miền của đất nước đều có món ăn riêng của vùng.|local
+session|There are two training {sessions} a week, on Monday and Friday.|Mỗi tuần có hai buổi tập, vào thứ Hai và thứ Sáu.
+teaching|She loves children, so {teaching} is the perfect job for her.|Cô ấy yêu trẻ con nên dạy học là nghề hợp nhất.
+upper|The {upper} floors of the hotel have the best views.|Mấy tầng trên của khách sạn có cảnh đẹp nhất.|top
+alternative|The road is closed, so we need an {alternative} way.|Đường bị chặn nên bọn mình cần lối đi khác.|another, other, different
+capacity|The stadium has a {capacity} of 40,000 people.|Sân vận động có sức chứa 40.000 người.
+climate|The {climate} in Hanoi is hot and wet in summer.|Mùa hè, khí hậu Hà Nội nóng và ẩm.|weather
+duty|It is a doctor's {duty} to help sick people.|Giúp người bệnh là bổn phận của bác sĩ.|job, responsibility
+governor|The {governor} of California asked everyone to stay home.|Thống đốc California yêu cầu mọi người ở nhà.
+industrial|This is an {industrial} city full of factories.|Đây là thành phố công nghiệp, đầy nhà máy.
+joint|They're married and have a {joint} bank account.|Họ là vợ chồng và có tài khoản ngân hàng chung.|shared
+remove|Please {remove} your shoes before you enter the house.|Bạn hãy cởi giày trước khi vào nhà.|take off
+steel|These strong knives are made of {steel}.|Mấy con dao cứng này làm bằng thép.|metal
+border|Trucks wait for hours to go over the {border} into China.|Xe tải chờ hàng giờ để qua biên giới sang Trung Quốc.
+command|The dog sat down when he gave the {command}.|Con chó ngồi xuống khi anh ấy ra lệnh.|order
+dating|Online {dating} is popular with young people these days.|Dạo này giới trẻ chuộng hẹn hò qua mạng.
+enemy|Cats are the {enemy} of mice.|Mèo là kẻ thù của chuột.
+ensure|Please {ensure} that all the windows are closed before you leave.|Trước khi về, bạn nhớ đảm bảo mọi cửa sổ đã đóng.|make sure
+environmental|Dirty air is a big {environmental} problem in the city.|Không khí bẩn là vấn đề môi trường lớn ở thành phố.
+limit|The speed {limit} here is 50 kilometers an hour.|Tốc độ tối đa ở đây là 50 cây số một giờ.
+ocean|It took weeks to go across the {ocean} from Europe to America.|Phải mất nhiều tuần để vượt đại dương từ châu Âu sang châu Mỹ.|sea
+proof|The police know he did it, but they have no {proof}.|Cảnh sát biết hắn làm, nhưng không có bằng chứng.|evidence
+historical|It's a {historical} film about an old French king.|Đó là phim lịch sử về một vị vua Pháp ngày xưa.|history
+honestly|{Honestly}, I don't know the answer. I'm not lying.|Thật lòng mà nói, mình không biết câu trả lời. Mình không nói dối đâu.|really, truly, to be honest
+minimum|You need a {minimum} of ten people for a group ticket.|Muốn mua vé đoàn thì cần tối thiểu mười người.
+flow|The {flow} of water in the river is very strong today.|Hôm nay dòng nước trên sông chảy rất mạnh.
+stuck|The door is {stuck}. I can't open it.|Cửa bị kẹt rồi. Mình không mở được.
+transport|Trucks {transport} fruit from the farms to the city.|Xe tải chở trái cây từ nông trại về thành phố.|carry, take, bring
+appeal|The {appeal} of this game is that anyone can play it.|Sức hấp dẫn của trò này là ai cũng chơi được.
+entry|The main {entry} to the building is behind the bank.|Lối vào chính của tòa nhà nằm phía sau ngân hàng.|entrance
+era|The invention of the internet started a new {era}.|Sự ra đời của mạng internet mở ra một kỷ nguyên mới.|age
+exchange rate|The {exchange rate} is about 25,000 dong to one dollar.|Tỷ giá là khoảng 25.000 đồng một đô.
+grant|Poor students can get a {grant} from the government to study.|Sinh viên nghèo có thể nhận tiền trợ cấp của chính phủ để đi học.|scholarship
+platform|The train to Hue leaves from {platform} two.|Tàu đi Huế khởi hành ở sân ga số hai.
+regarding|I'm writing to you {regarding} the job on your website.|Tôi viết thư này về công việc đăng trên trang web của quý công ty.|about, concerning
+duty-free|You can buy {duty-free} chocolate at the airport for less.|Ở sân bay, bạn mua được sô-cô-la miễn thuế rẻ hơn.|tax-free
+emotional|She gets {emotional} at weddings and always cries.|Cứ dự đám cưới là cô ấy xúc động và lần nào cũng khóc.
+internal|The heart is an {internal} part of the body.|Tim là một bộ phận bên trong cơ thể.
+relatively|The exam was {relatively} easy. Most students passed.|Kỳ thi tương đối dễ. Phần lớn học sinh đều đậu.|quite, fairly, rather
+studio|The band is recording a new song in the {studio}.|~Ban nhạc đang thu bài mới trong studio.
+confidence|Speaking every day gave her more {confidence} in her English.|Nói mỗi ngày giúp cô ấy tự tin hơn với tiếng Anh.
+equal|Cut the cake into eight {equal} pieces.|Bạn cắt bánh thành tám miếng bằng nhau nhé.
+fake|It isn't a real gold watch. It's {fake}.|Không phải đồng hồ vàng thật đâu. Đồ giả đấy.
+identity|The police don't know the {identity} of the dead man.|Cảnh sát chưa biết danh tính người đàn ông đã chết.|name
+maintain|You need to exercise to {maintain} a healthy weight.|Bạn cần tập thể dục để duy trì cân nặng hợp lý.|keep
+numerous|She has visited Japan {numerous} times, at least ten.|Cô ấy đã đến Nhật nhiều lần, ít nhất mười lần.|many, several
+approximately|The trip takes {approximately} two hours, maybe a little more.|Chuyến đi mất xấp xỉ hai tiếng, có thể hơn một chút.|about, around, roughly
+conflict|The {conflict} between the two countries lasted ten years.|Xung đột giữa hai nước kéo dài mười năm.|war, fight
+distribution|They organized the {distribution} of food to poor families.|Họ tổ chức phát thực phẩm cho các gia đình nghèo.
+lay|{Lay} the baby on the bed very carefully.|Bạn đặt em bé xuống giường thật cẩn thận nhé.|put, place
+properly|You must wash your hands {properly}, with soap, for twenty seconds.|Bạn phải rửa tay đúng cách, có xà phòng, trong hai mươi giây.|well, correctly
+pure|This ring is {pure} gold, with nothing else in it.|Chiếc nhẫn này là vàng nguyên chất, không lẫn gì khác.
+secure|Keep your money in a {secure} place, like a bank.|Hãy cất tiền ở nơi an toàn, chẳng hạn ngân hàng.|safe
 `;
