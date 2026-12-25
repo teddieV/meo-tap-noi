@@ -2856,4 +2856,105 @@ fox|The {fox} got into the garden and killed three chickens.|Con cáo lẻn vào
 grown-up|They have two {grown-up} children who live in London.|Họ có hai người con đã trưởng thành sống ở London.|adult
 liberal|Her parents are quite {liberal} and let her make her own choices.|Bố mẹ cô ấy khá cởi mở, để cô ấy tự lựa chọn.|open
 payment|The first {payment} is due at the beginning of May.|Khoản thanh toán đầu tiên đến hạn vào đầu tháng Năm.
+# B2 2
+sector|More people now work in the service {sector} than in farming.|Giờ người làm trong lĩnh vực dịch vụ nhiều hơn làm nông.|industry
+high-tech|It's a {high-tech} factory where machines do most of the work.|Đó là nhà máy công nghệ cao, phần lớn việc do máy làm.|modern
+specifically|I {specifically} asked for no sugar, but this coffee is sweet.|Mình đã dặn cụ thể là không đường, vậy mà cà phê này lại ngọt.|clearly
+aircraft|The {aircraft} landed an hour late with 200 passengers.|Máy bay hạ cánh trễ một tiếng, chở 200 hành khách.|plane, airplane
+considering|{Considering} her age, Grandma is very strong.|Xét về tuổi tác thì bà vẫn rất khỏe.|given, for
+corporate|He left the {corporate} world and opened a small farm.|Anh ấy rời giới doanh nghiệp để mở một nông trại nhỏ.|business
+determined|She is {determined} to finish the race, even with a bad knee.|Dù đau đầu gối, cô ấy vẫn quyết tâm về đích.
+friendly|The people in this village are {friendly} and always say hello.|Người trong làng này thân thiện, lúc nào cũng chào hỏi.|nice, kind
+phase|The first {phase} of the construction will take six months.|Giai đoạn xây dựng đầu tiên sẽ mất sáu tháng.|stage, part
+revenue|The company's {revenue} grew by ten percent this year.|Doanh thu công ty năm nay tăng mười phần trăm.|sales, income
+remaining|We ate two cakes and gave the {remaining} three to the neighbors.|Bọn mình ăn hai cái bánh, ba cái còn lại đem cho hàng xóm.|other, last
+estimated|The {estimated} cost is 500 dollars, but it could be more.|Chi phí ước tính là 500 đô, nhưng có thể nhiều hơn.|expected
+theme|Love is the main {theme} of this novel.|Tình yêu là chủ đề chính của cuốn tiểu thuyết này.|subject, topic
+assembly|The whole school meets for {assembly} every Monday morning.|Sáng thứ Hai nào cả trường cũng tập trung chào cờ.
+draft|This is just a first {draft}. I'll improve it later.|Đây mới là bản nháp đầu tiên. Mình sẽ sửa sau.|version
+improved|The new, {improved} phone has a better camera.|Điện thoại mới đã được cải thiện, có camera tốt hơn.
+prime minister|In Britain, the {prime minister} leads the government, not the king.|Ở Anh, thủ tướng đứng đầu chính phủ, không phải nhà vua.
+relevant|Please send only {relevant} information. We don't need the rest.|Vui lòng chỉ gửi thông tin có liên quan. Phần khác không cần.|necessary, important
+solo|After ten years in a band, she started a {solo} career.|~Sau mười năm hát trong ban nhạc, cô ấy bắt đầu hát solo.
+statistics|{Statistics} show that women live longer than men.|Số liệu thống kê cho thấy phụ nữ sống thọ hơn đàn ông.
+territory|The army moved deep into enemy {territory}.|Đội quân tiến sâu vào lãnh thổ quân địch.|land
+corporation|She works for a large {corporation} with offices in thirty countries.|Cô ấy làm cho một tập đoàn lớn có văn phòng ở ba mươi nước.|company
+motion|Don't open the door while the train is in {motion}.|Đừng mở cửa khi tàu đang chuyển động.
+resolution|The photo is not clear because the {resolution} is too low.|Ảnh không nét vì độ phân giải thấp quá.
+saving|Buy two and get a {saving} of five dollars.|Mua hai cái, bạn tiết kiệm được năm đô.|discount
+senator|The {senator} from California voted against the new law.|Thượng nghị sĩ bang California bỏ phiếu chống luật mới.
+index|Look in the {index} at the back of the book.|Bạn tra trong phần chỉ mục ở cuối sách nhé.
+navy|He joined the {navy} because he loves ships and the sea.|Anh ấy vào hải quân vì yêu tàu và biển.
+scheme|The government has a new {scheme} to help poor farmers.|Chính phủ có chương trình mới giúp nông dân nghèo.|plan, program
+ultimately|We gave her advice, but {ultimately}, the choice is hers.|Bọn mình có góp ý, nhưng cuối cùng thì lựa chọn là ở cô ấy.|in the end, finally
+X-ray|Doctors use {X-rays} to see the bones inside your body.|Bác sĩ dùng tia X để nhìn thấy xương bên trong cơ thể.
+counter|Please pay at the {counter} near the door.|Vui lòng thanh toán ở quầy gần cửa.|desk
+creation|The new factory led to the {creation} of 500 jobs.|Nhà máy mới tạo ra 500 việc làm.
+identify|Can you {identify} the man who stole your bag?|Bạn có nhận ra người đã trộm túi của bạn không?|recognize
+manufacturing|Car {manufacturing} is the biggest industry in this city.|Sản xuất ô tô là ngành lớn nhất ở thành phố này.|production
+personnel|Only hospital {personnel} can use this door.|Chỉ nhân sự bệnh viện mới được dùng cửa này.|staff, workers, employees
+perspective|Living abroad gave him a new {perspective} on life.|Sống ở nước ngoài cho anh ấy một góc nhìn mới về cuộc sống.|view
+revolution|The king lost his power in the {revolution} of 1789.|Nhà vua mất quyền lực trong cuộc cách mạng năm 1789.
+ban|There is a {ban} on smoking in all public buildings.|Có lệnh cấm hút thuốc ở mọi tòa nhà công cộng.
+carbon|Trees take {carbon} out of the air and store it.|~Cây hút carbon từ không khí và giữ lại.
+deputy|When the manager is away, her {deputy} takes charge.|Khi quản lý đi vắng, cấp phó của cô ấy phụ trách.|assistant
+interior|The {interior} of the car is all black leather.|Nội thất xe toàn bằng da màu đen.|inside
+legislation|The government passed new {legislation} to protect workers.|Chính phủ thông qua luật mới để bảo vệ người lao động.|laws, rules
+mate|Hello, {mate}! How about a drink after work?|Chào ông bạn! Tan làm đi uống một ly không?|friend, pal, buddy
+panel|A {panel} of five experts will answer your questions.|Nhóm năm chuyên gia sẽ trả lời câu hỏi của bạn.|group, team
+relief|It was a great {relief} to hear that everyone was safe.|Nghe tin mọi người an toàn, mình nhẹ cả người.
+resistance|The army met strong {resistance} when it entered the town.|Quân đội gặp sự kháng cự mạnh khi tiến vào thị trấn.|opposition
+self-confidence|After failing twice, he lost all his {self-confidence}.|Sau hai lần thất bại, anh ấy mất hết tự tin.|confidence
+somewhat|The second book is {somewhat} better, but not by much.|Cuốn thứ hai hay hơn phần nào, nhưng không nhiều.|slightly, a little
+cable|Strong steel {cables} hold up the bridge.|Những sợi dây cáp thép chắc chắn giữ lấy cây cầu.|wires
+constant|The {constant} noise from the road keeps her awake at night.|Tiếng ồn liên tục ngoài đường làm cô ấy mất ngủ.|continuous
+dumb|That was a {dumb} question. Sorry, I wasn't thinking.|Câu hỏi đó ngu ngốc quá. Xin lỗi, mình không nghĩ kỹ.|stupid, silly
+expansion|The company's {expansion} into Asia created hundreds of jobs.|Việc công ty mở rộng sang châu Á tạo ra hàng trăm việc làm.|move
+significantly|Prices have risen {significantly}, almost thirty percent.|Giá đã tăng đáng kể, gần ba mươi phần trăm.|a lot, sharply
+peak|Hotels cost more during the {peak} season in July.|Mùa cao điểm tháng Bảy, khách sạn đắt hơn.|high, busy
+portion|The {portions} here are huge. We can share one.|Khẩu phần ở đây to lắm. Bọn mình ăn chung một suất được.|meals
+reform|The new leader promised {reform} of the school system.|Nhà lãnh đạo mới hứa cải cách hệ thống trường học.|improvement
+retirement|He plans to travel a lot after his {retirement} at sixty.|Ông ấy định đi du lịch nhiều sau khi nghỉ hưu ở tuổi sáu mươi.
+secondary|Money is {secondary}. Your health comes first.|Tiền bạc là thứ yếu. Sức khỏe của bạn là trên hết.
+solar|The {solar} lamp in our garden gets its power from sunlight.|Đèn năng lượng mặt trời trong vườn nhà mình lấy điện từ ánh nắng.
+suffering|The war caused terrible {suffering} for many families.|Chiến tranh gây ra đau khổ khủng khiếp cho nhiều gia đình.|pain
+ultimate|A gold medal is the {ultimate} goal of every runner.|Huy chương vàng là mục tiêu cao nhất, tột bậc của mọi vận động viên chạy.|greatest, final, main
+attached|Please see the {attached} file for more details.|Vui lòng xem tập tin đính kèm để biết thêm chi tiết.
+decade|Ten years is a {decade}.|Mười năm là một thập kỷ.
+external|The {external} walls of the house need new paint.|Tường bên ngoài của ngôi nhà cần sơn lại.|outside, outer
+presidential|The {presidential} election takes place every four years.|Cuộc bầu cử tổng thống diễn ra bốn năm một lần.
+shipping|The book costs ten dollars, plus five for {shipping}.|Sách giá mười đô, cộng năm đô phí vận chuyển.|delivery
+therapy|She had speech {therapy} after the accident and can now talk again.|Sau tai nạn, cô ấy trị liệu ngôn ngữ và giờ nói lại được rồi.|treatment
+adopted|They have two sons, one {adopted} from Vietnam.|Họ có hai con trai, một đứa được nhận nuôi từ Việt Nam.
+commander|The soldiers follow the orders of their {commander}.|Binh lính làm theo lệnh của chỉ huy.|leader, captain, officer
+detailed|She gave the police a {detailed} description of the thief.|Cô ấy tả tên trộm rất chi tiết cho cảnh sát.|full, complete
+injured|Three {injured} passengers were taken to the hospital.|Ba hành khách bị thương được đưa đến bệnh viện.|hurt, wounded
+quote|You must {quote} the author's exact words in your essay.|Trong bài luận, bạn phải trích dẫn đúng nguyên văn lời tác giả.|use
+convention|Thousands of comic fans came to the annual {convention}.|Hàng nghìn người mê truyện tranh đến dự hội nghị hằng năm.|festival, conference
+employee|Every new {employee} gets two weeks of training.|Mỗi nhân viên mới được đào tạo hai tuần.|worker
+fed up|I'm {fed up} with this rain! It never stops!|Mình chán ngấy trận mưa này rồi! Chẳng bao giờ tạnh!|bored
+gang|A {gang} of thieves has robbed three banks this year.|~Một băng nhóm trộm cướp đã cướp ba ngân hàng trong năm nay.|group
+cabinet|Put the clean glasses back in the kitchen {cabinet}.|Bạn cất ly sạch vào tủ bếp nhé.|cupboard
+criticism|The film received a lot of {criticism}. Few people liked it.|Bộ phim bị chỉ trích nhiều. Ít ai thích nó.
+DNA|You get half of your {DNA} from each parent.|~Bạn nhận một nửa ADN từ mỗi người, bố và mẹ.
+effectively|We must use our time more {effectively} before the exam.|Bọn mình phải dùng thời gian hiệu quả hơn trước kỳ thi.|wisely, carefully, efficiently
+extensive|The fire caused {extensive} damage. The whole building is gone.|Đám cháy gây thiệt hại trên diện rộng. Cả tòa nhà không còn gì.|serious, massive
+formation|Wind and water played a part in the {formation} of these hills.|Gió và nước góp phần hình thành những ngọn đồi này.|creation
+jury|The {jury} decided that he was not guilty.|Bồi thẩm đoàn quyết định rằng anh ta vô tội.|court
+universal|Music is a {universal} language. Everyone understands it.|Âm nhạc là ngôn ngữ chung của nhân loại. Ai cũng hiểu.|common, global
+consistent|Her work is {consistent}. It is always good.|Công việc của cô ấy ổn định, nhất quán. Lúc nào cũng tốt.
+necessarily|Expensive things aren't {necessarily} better.|Đồ đắt tiền không nhất thiết là tốt hơn.|always
+partnership|The two brothers run the shop in {partnership}.|Hai anh em hợp tác cùng quản lý cửa hàng.
+percentage|A high {percentage} of students, about 80%, passed the exam.|Tỷ lệ học sinh đậu kỳ thi khá cao, khoảng 80%.|proportion
+regardless|Everyone is welcome, {regardless} of age.|Ai cũng được chào đón, bất kể tuổi tác.
+circuit|Electricity can't flow if the {circuit} is broken.|Điện không chạy được nếu mạch bị ngắt.|wire, cable
+clothing|Take warm {clothing} because the mountains are cold.|Mang theo quần áo ấm vì trên núi lạnh lắm.|clothes
+divided|The country is deeply {divided} on this question.|Cả nước chia rẽ sâu sắc về vấn đề này.|split
+province|Lang Son is a {province} in the north of Vietnam.|Lạng Sơn là một tỉnh ở miền Bắc Việt Nam.
+recognition|She finally got the {recognition} she deserved for her work.|Cuối cùng cô ấy cũng được công nhận xứng đáng với công sức.|praise, reward
+assessment|The teacher made a fair {assessment} of each student's work.|Giáo viên đánh giá công bằng bài làm của từng học sinh.|evaluation
+extension|The essay isn't ready. Can I have an {extension} until Monday?|Bài luận chưa xong. Em xin gia hạn đến thứ Hai được không ạ?
+gear|We packed our camping {gear}: blankets, ropes and lamps.|Bọn mình xếp đồ cắm trại: chăn, dây thừng, đèn.|equipment, things
+moral|Helping poor people is a {moral} duty, not a legal one.|Giúp người nghèo là bổn phận đạo đức, không phải nghĩa vụ pháp lý.
+sensitive|She's very {sensitive}, so be careful what you say to her.|Cô ấy rất nhạy cảm, nên bạn cẩn thận lời nói nhé.|emotional
 `;
