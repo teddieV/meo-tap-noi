@@ -29,3 +29,4 @@ Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `
 | B1 | 46 | document, pipe, spider | document, spider sửa 1 lần, pipe sửa 2 lần, đúng. gym đoán đúng nhưng hình rối nên vẽ lại |
 | B2 | 57 | rocket, spray, blade, cathedral, nut, stick | sửa 1 lần, đúng. trunk, mill đoán đúng nhưng hình xấu nên vẽ lại |
 | C | 13 | pedestal | sửa 1 lần, đúng. Hết nhóm VẬT |
+| thử mèo diễn + so sánh | 24 | full, long, eat, inside, big (hỏi kiểu chỉ danh từ) | câu hỏi trong doan.py ghi "any noun" nên ép động từ, tính từ thành danh từ. Đổi thành mọi từ loại thì còn full, long, chef sai. long, chef sửa 1 lần, full sửa 2 lần, đúng |

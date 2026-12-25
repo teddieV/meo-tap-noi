@@ -6,13 +6,15 @@ from PIL import Image
 D=os.path.dirname(os.path.abspath(__file__));G=os.path.dirname(os.path.dirname(D))
 sp=importlib.util.spec_from_file_location('b',D+'/lap-bang.py');b=importlib.util.module_from_spec(sp);sp.loader.exec_module(b)
 tu=sys.argv[1:];random.shuffle(tu);n=max(1,-(-len(tu)//8));nhom=[tu[i::n] for i in range(n)]
-HOI='''Look at the picture files 01.png to %02d.png in the current directory with the Read tool. Do not open anything else. They are picture flashcards for English learners. Each picture stands for one English word or short term (any noun, from beginner to advanced). Judge each picture on its own. For each, give the ONE answer you think is intended, and up to two other possible answers, and in a few words anything in the drawing that looks wrong or misleading (or ""). Be honest. Reply with only JSON: [{"n":1,"answer":"...","other":["..."],"problem":"..."}, ...]'''
+HOI='''Look at the picture files 01.png to %02d.png in the current directory with the Read tool. Do not open anything else. They are picture flashcards for English learners. Each picture stands for one English word or short term (%s, from beginner to advanced). Judge each picture on its own. For each, give the ONE answer you think is intended, and up to two other possible answers, and in a few words anything in the drawing that looks wrong or misleading (or ""). Be honest. Reply with only JSON: [{"n":1,"answer":"...","other":["..."],"problem":"..."}, ...]'''
+# nhóm VẬT toàn danh từ. Mèo diễn và so sánh có động từ, tính từ, giới từ, hỏi danh từ thì đoán lệch ngay từ câu hỏi
+LOAI='any noun' if all(b.N(t)[0]=='VẬT' for t in tu) else 'it can be a noun, verb, adjective or preposition'
 def chay(ts):
     with tempfile.TemporaryDirectory(prefix='cards') as d:
         for i,t in enumerate(ts,1):
             a=Image.open(G+'/'+b.tep(t)).convert('RGBA');K=Image.new('RGB',(340,340),'#FBF5E6');K.paste(a,(10,10),a);K.save(f'{d}/{i:02d}.png')
         for _ in range(2):
-            r=subprocess.run(['claude','-p',HOI%len(ts),'--allowedTools','Read','--strict-mcp-config'],cwd=d,stdin=subprocess.DEVNULL,capture_output=True,text=True).stdout
+            r=subprocess.run(['claude','-p',HOI%(len(ts),LOAI),'--allowedTools','Read','--strict-mcp-config'],cwd=d,stdin=subprocess.DEVNULL,capture_output=True,text=True).stdout
             m=re.search(r'\[\s*\{.*\}\s*\]',r,re.S)
             if m:
                 try:return [(ts[x['n']-1],x) for x in json.loads(m[0])]

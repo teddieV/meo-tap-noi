@@ -65,3 +65,6 @@ percent = percent sign, percentage
 mill = windmill
 whirlwind = tornado
 nut = nuts
+swimming = swim
+angry = anger
+read = reading
