@@ -93,3 +93,10 @@ const own = id => { const topic = /^cd-(.+)-\d+$/.exec(id ?? '')?.[1], w = TOPIC
 export const wordImage = w => own(w.id) ?? ofLevel(w) ?? (TOPIC_WORDS[twin(w.id)]?.en === w.en ? own(twin(w.id)) : null);
 /** Tải sẵn hình cả chủ đề để lần sau mất mạng vẫn xem được. */
 export const keepImages = topic => (TOPICS.find(t => t.id === topic)?.words ?? []).filter(w => has(topic, w.word)).map(w => { const i = new Image(); i.src = path(topic, w.word); return i; });
+/** Hình không tải được (mất mạng mà chưa có sẵn): thẻ coi như từ chưa có hình. Lượt sau tải được thì hiện lại. */
+export const missing = new Set();
+/** Hình để đặt lên thẻ học. Từ chỉ học bằng câu thì không có hình. */
+export const cardImage = w => { const src = w && !w.cloze ? wordImage(w) : null; return src && !missing.has(src) ? src : null; };
+let held = [];
+/** Tải trước hình của đúng các từ trong lượt đang học. */
+export const loadImages = words => { held = [...new Set(words.filter(w => w && !w.cloze).map(wordImage).filter(Boolean))].map(src => { const i = new Image(); i.onload = () => missing.delete(src); i.onerror = () => missing.add(src); i.src = src; return i; }); };

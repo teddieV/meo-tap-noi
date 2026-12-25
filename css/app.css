@@ -542,3 +542,18 @@ th,td{padding:9px 12px;text-align:left}th{background:var(--deep);color:var(--cre
 @media(max-height:599px){.doc-phat{min-height:100dvh}.doc-bang{--rong:150px;padding-top:58px}.doc-bang::before,.doc-bang::after{height:64px}.doc-giay.chu{min-height:96px;padding:12px;gap:6px}.doc-cau{font-size:23px}.doc-meo{width:104px;height:66px}.doc-meo img{width:104px}.doc-the{padding-top:20px}.doc-nut{margin-top:8px}}
 @media(max-height:480px){.doc-nut{grid-template-columns:repeat(6,auto);max-width:680px}.doc-bang{display:none}.doc-phat{padding-bottom:0}}
 @media(max-width:799px) and (max-height:760px){.doc-meo{width:96px;height:61px;right:10px}.doc-meo img{width:96px}}
+
+/* Hình của từ trên thẻ học. Không có hình thì không luật nào ở đây chạy, bố cục giữ nguyên. */
+.anh-tu{display:block;object-fit:contain}.anh-tu.to{justify-self:center;width:auto;height:min(54vw,26vh,220px);margin:-12px 0 -8px}
+.the.sau:has(>.anh-tu.to){min-height:0;gap:12px}
+:is(.card,.entry):has(>.anh-tu.ben){grid-template-columns:minmax(0,1fr) auto;column-gap:0}:is(.card,.entry):has(>.anh-tu.ben)>:where(:not(.nhan)){grid-column:1/-1}
+:is(.card,.entry):has(>.anh-tu.ben)>:is(.vi.big,.small,.saved){grid-column:1;display:grid;align-content:center;align-self:stretch}
+:is(.card,.entry)>.anh-tu.ben{grid-column:2;align-self:start;box-sizing:content-box;width:clamp(92px,28vw,132px);height:auto;padding-left:12px}
+.the:has(>.anh-tu.ben)>.vi.big{font-size:clamp(24px,7vw,36px)}
+.the>.dong~.anh-tu.ben{padding-top:12px;border-top:2px dashed #D9C7A0}
+@media(min-width:760px) and (min-height:701px){.giua:has(.anh-tu.to){padding-top:112px}.giua:has(.anh-tu.to) .meo{width:186px}}
+@media(max-height:700px){:is(.card,.entry)>.anh-tu.ben{width:92px}.the.sau:has(>.anh-tu.to){gap:9px;padding-block:20px 16px}}
+@media(max-height:600px){.anh-tu.to{height:21vh}.the.sau:has(>.anh-tu.to){gap:6px}}
+/* bàn phím mở: hình thu nhỏ, thấp nữa thì ẩn, ô gõ và nút phải còn trên màn */
+@media(max-height:480px){:is(.card,.entry)>.anh-tu.ben{width:60px}.the:has(>.anh-tu.ben)>.vi.big{font-size:24px}.the.sau:has(>.anh-tu.to){grid-template-columns:auto minmax(0,1fr);column-gap:18px}.the.sau>.anh-tu.to{grid-row:1/9;align-self:center;height:min(34vw,44vh)}.the.sau:has(>.anh-tu.to)>:not(.anh-tu,.nhan){grid-column:2}}
+@media(max-height:380px){.the>.anh-tu.ben,.entry>.anh-tu.ben{display:none}}

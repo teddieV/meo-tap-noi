@@ -9,9 +9,10 @@ import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
 import { stopAll } from './speech.js';
-import { app, h, button, link, iconButton, toast, persist, say, show, title, top } from './ui.js';
+import { app, h, button, link, iconButton, toast, persist, say, show, title, top, wordPicture } from './ui.js';
+import { wordImage } from './hinh-tu.js';
 import { peek } from './meo.js';
-import { loadLevels } from './bac.js';
+import { loadLevels, levelWord } from './bac.js';
 import { fromVietnamese } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
@@ -38,6 +39,8 @@ export function addOwn({ word, vi, en = '', ipa = '' }) {
   return persist() ? w : null;
 }
 
+/** Từ trong app có hình riêng, để mục tra từ mượn hình. Từ ở chủ đề trước, rồi từ theo bậc. */
+const pictured = word => Object.values(TOPIC_WORDS).find(w => keyOf(w.word) === keyOf(word) && wordImage(w)) ?? levelWord(`bac-${word.toLowerCase()}`);
 /** Một mục từ điển: phiên âm, các nghĩa, nút lưu từng nghĩa. */
 function entry(hit, context = '') {
   const taught = TAUGHT.get(keyOf(hit.word)), box = h('div.entry');
@@ -51,7 +54,7 @@ function entry(hit, context = '') {
     };
     box.replaceChildren(
       h('div.word-row', {}, h('div', {}, h('p.en', { lang: 'en' }, hit.word), ipaLine(hit)), iconButton(`Nghe “${hit.word}”`, () => say(hit.word), 'play')),
-      mine ? h('p.saved', {}, `Đã lưu với nghĩa: ${mine.vi}`) : h('p.small', {}, senses.length > 1 ? 'Chọn nghĩa hợp với câu để lưu.' : 'Lưu lại để ôn sau.'),
+      mine ? h('p.saved', {}, `Đã lưu với nghĩa: ${mine.vi}`) : h('p.small', {}, senses.length > 1 ? 'Chọn nghĩa hợp với câu để lưu.' : 'Lưu lại để ôn sau.'), ...[wordPicture(pictured(hit.word), 'ben')].filter(Boolean),
       h('ul.senses', {}, senses.slice(0, all ? 99 : 5).map(s => h('li', {}, h('p', {}, s.pos && h('span.small', {}, s.pos + ' '), s.vi), !mine && h('button.save', { type: 'button', onclick: () => save(s), 'aria-label': `Lưu nghĩa: ${s.vi}` }, 'Lưu')))),
       ...(senses.length > 5 && !all ? [button(`Xem thêm ${senses.length - 5} nghĩa`, () => draw(true), '.text')] : []));
   };
@@ -65,7 +68,7 @@ async function openSheet(words, i, sentence) {
   const body = h('div.sheet-body', { 'aria-live': 'polite' }, h('p', {}, 'Đang mở từ điển…'));
   const box = h('dialog.sheet', { 'aria-label': `Tra từ ${words[i]}`, onclick: e => { if (e.target === box) box.close(); }, onclose: () => box.remove() }, body, h('div.row', {}, button('Đóng', () => box.close(), '.btn')));
   document.querySelector('main').append(box); box.showModal();
-  try { await loadDict(); } catch { body.replaceChildren(h('p.warn', {}, failed)); return; }
+  try { await Promise.all([loadDict(), loadLevels().catch(() => {})]); } catch { body.replaceChildren(h('p.warn', {}, failed)); return; }
   const one = lookup(words[i]), many = phraseAt(words, i);
   const hits = [many, one, one?.base && lookup(one.base)].filter((x, n, a) => x && a.findIndex(y => y?.word === x.word) === n);
   body.replaceChildren(...(hits.length ? hits.map(x => entry(x, sentence)) : [h('p.en', { lang: 'en' }, words[i]), h('p', {}, 'Từ này chưa có trong từ điển. Có thể là tên riêng.')]));

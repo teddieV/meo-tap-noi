@@ -134,6 +134,7 @@ Chưa sửa, cần bạn quyết:
 ## Đọc theo (bản 48, đã duyệt)
 - Màn `#/doctheo`: Từ hôm nay, 20 chủ đề, 6 bậc, mỗi lượt 5 câu, lần sau đọc tiếp 5 câu kế. Mã ở `js/doc-theo.js`, nhịp chữ ở `js/nhip.js`.
 - "Từ hôm nay" suy ra từ lịch ôn sẵn có, không lưu thêm gì vào tiến độ. Lựa chọn, tốc độ giọng và lượt kế tiếp nằm trong `settings.follow`.
+- Bản 53, chưa merge: hình từng từ ở thẻ từ mới, thẻ ôn, lật thẻ (mặt sau) và tra từ. Câu nghe chỉ hiện hình sau khi trả lời.
 - Bản 51: thêm nút "Câu sau". Hàng trên là câu trước, phát, câu sau; hàng dưới là ba nút bật tắt.
 - Đọc theo không đổi lịch ôn, không tính là đã học từ. Có test.
 - Hình từng từ: `hinh/tu/<mã chủ đề>/<từ>.webp`, nền trong suốt 320px. Thêm hình thì chạy `npm run hinh`, script tự điền `DRAWN` và từ dùng chung hình. Hình chờ sửa ghi ở `scripts/hinh-cho-sua.txt`. Vẽ lại hình đã lên trang thì tăng `PICS` trong `sw.js`. Chưa có hình thì bảng chỉ có chữ. Bản 52 có 7 chủ đề (thêm Công việc, Mua sắm, Nhà ở) và 6 bậc, trừ between, big, hot, inside đang chờ duyệt.

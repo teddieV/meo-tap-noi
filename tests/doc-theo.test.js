@@ -3,7 +3,7 @@ import { split, wordAt, cost, total, follow, learn, PACE } from '../js/nhip.js';
 import { TOPICS, TOPIC_WORDS } from '../js/vocab.js'; import { SENTENCES } from '../js/cau-vi-du.js'; import { plain } from '../js/text.js';
 import { fresh, clean } from '../js/store.js'; import { review, lastDay, addDays } from '../js/srs.js'; import { todayWords } from '../js/on-tap.js';
 import { filled, waiting } from '../scripts/dien-hinh.mjs';
-import { DRAWN, SHARED, wordImage, slug } from '../js/hinh-tu.js'; import { KNOWN } from '../js/bac.js';
+import { DRAWN, SHARED, wordImage, cardImage, missing, slug } from '../js/hinh-tu.js'; import { KNOWN } from '../js/bac.js';
 
 test('chia từ: dấu câu đi cùng từ, dấu đứng riêng đi cùng từ trước', () => {
   assert.deepEqual(split('I’m {full}.'.replace(/[{}]/g, '')), ['I’m', 'full.']);
@@ -58,3 +58,7 @@ test('hình chờ sửa thì từ hiện bảng chữ, từ cùng nghĩa dùng c
   for (const file of Object.keys(SHARED)) assert.ok(existsSync(new URL(`../hinh/tu/${file}.webp`, import.meta.url)), file);
 });
 test('có hình thì đúng file của từ đó', () => { const old = DRAWN['an-uong']; DRAWN['an-uong'] = 'order eat-out'; try { const [a, b] = ['an-uong-1', 'an-uong-14'].map(x => wordImage(TOPIC_WORDS['cd-' + x])); assert.equal(a, 'hinh/tu/an-uong/order.webp'); assert.equal(b, 'hinh/tu/an-uong/eat-out.webp'); assert.equal(wordImage(TOPIC_WORDS['cd-an-uong-2']), null); } finally { DRAWN['an-uong'] = old; } });
+test('hình trên thẻ học: bỏ từ chỉ học bằng câu và hình không tải được', () => {
+  const w = TOPIC_WORDS['cd-an-uong-1'], src = wordImage(w); assert.equal(cardImage(w), src); assert.equal(cardImage({ ...w, cloze: true }), null); assert.equal(cardImage(undefined), null);
+  missing.add(src); assert.equal(cardImage(w), null); assert.equal(wordImage(w), src, 'Đọc theo không đổi'); missing.delete(src); assert.equal(cardImage(w), src);
+});
