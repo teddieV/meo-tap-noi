@@ -1,99 +1,149 @@
-# Lọc từ A1 và A2 để vẽ hình
+# Xếp nhóm từ A1 tới C2 để làm hình
 
-Lấy từ `data/tu-theo-bac.txt`, chọn nghĩa theo cột nghĩa tiếng Việt và câu ví dụ trong app. Bản cho máy đọc: `danh-sach.tsv` (bậc, từ, nhóm, loại, nghĩa).
+Lập tự động bằng `lap-bang.py`. Muốn chuyển từ sang nhóm khác thì sửa `nhom.txt` rồi chạy lại.
 
-| nhóm | A1 | A2 | cộng |
-|---|--:|--:|--:|
-| VẼ | 236 | 190 | 426 |
-| ĐỂ SAU | 115 | 132 | 247 |
-| KHÔNG VẼ | 570 | 827 | 1397 |
-| Cộng | 921 | 1149 | 2070 |
+| nhóm | A1 | A2 | B1 | B2 | C1 | C2 | cộng | số hình |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| VẬT | 257 | 199 | 60 | 65 | 12 | 2 | 595 | 535 |
+| MÈO DIỄN | 133 | 161 | 49 | 29 | 7 | 3 | 382 | 370 |
+| SO SÁNH | 57 | 49 | 32 | 12 | 3 | 0 | 153 | 131 |
+| CHỮ | 474 | 740 | 718 | 643 | 299 | 221 | 3095 |  |
+| Cộng | 921 | 1149 | 859 | 749 | 321 | 226 | 4225 | |
 
 ## Cách xếp
 
-- Mỗi từ chỉ nằm ở một nhóm. Từ nhiều nghĩa thì xếp theo nghĩa của câu ví dụ, ví dụ `fan` (người hâm mộ), `branch` (chi nhánh), `scale` (quy mô), `chest` (ngực) là KHÔNG VẼ; `watch` (xem), `fly` (bay), `lock` (khóa lại), `roll` (lăn) là ĐỂ SAU.
-- Tên môn thể thao tính là hoạt động, nên để sau.
-- Động từ không nhìn ra được (`believe`, `become`) thì KHÔNG VẼ.
-- Bữa ăn (`dinner`, `lunch`), từ gộp (`food`, `animal`, `furniture`) và chất liệu (`wood`, `metal`) thì KHÔNG VẼ.
+- VẬT: nhìn là biết. MÈO DIỄN: hành động, cảm xúc, nghề nghiệp, dùng mèo, không vẽ người. SO SÁNH: tính từ và giới từ, vẽ hai vế, vế đúng nghĩa rõ màu, vế kia nhạt. CHỮ: còn lại.
+- Từ nhiều nghĩa thì xếp theo câu ví dụ, ví dụ `season` (mùa giải), `hard` (khó), `fan` (người hâm mộ) là CHỮ.
+- Từ ngữ pháp, khái niệm trừu tượng, vũ khí, bạo lực, chất gây nghiện: CHỮ.
+- Màu sắc, người trong nhà, bia rượu: giữ CHỮ theo lần duyệt trước.
+- Bộ phận cơ thể là miếng giấy rời, không vẽ cả người. Bốn mùa: cùng một cái cây.
 
-## Từ cần chủ dự án quyết
+## Luật cho hình
 
-- `glass`: vẫn ở nhóm VẼ và vẽ cái ly, nhưng câu ví dụ là "The table is made of glass", tức thủy tinh. Hình và câu đang lệch nhau.
-- Bộ phận cơ thể (`eye`, `hand`, `nose`, `tooth`...), người trong nhà (`mother`, `baby`...) và nhân vật (`king`, `ghost`...): không thuộc loại nào bạn nêu, tạm KHÔNG VẼ.
-- Bốn mùa và màu sắc: tạm KHÔNG VẼ.
-- `beer`, `wine`, `champagne`: tạm KHÔNG VẼ, vì có thể coi là nhạy cảm như `cigarette`.
+- Hình chỉ gợi đúng MỘT từ, không thêm vật thứ hai có thể bị đoán nhầm.
+- Từ cùng nghĩa dùng chung một hình, xem `chung.txt`. Bảng từ và file: `tu-file.tsv`.
+- Mỗi hình qua một lượt đoán của agent chưa biết đáp án. Đúng nghĩa là câu trả lời đầu tiên trùng từ đó, trùng từ dùng chung hình, hoặc là cụm có từ đó làm chính (wall clock tính là clock). Sai thì sửa, tối đa 2 lần, vẫn sai thì ghi vào `bo.txt` và thành CHỮ.
 
-## Từ cùng nghĩa, nên dùng chung một hình
+## VẬT: 595 từ
 
-Vẽ riêng cũng không giúp người học phân biệt được.
+### Đồ vật
 
-- bike, bicycle · plane, airplane · taxi, cab · TV, television · phone, mobile phone · computer, PC
-- sofa, couch · fridge, refrigerator · stove, cooker · photo, photograph · ID, ID card · money, cash · bookshelf, bookcase
-- pants, trousers · cookie, biscuit · burger, hamburger · pasta, spaghetti
-- pool, swimming pool · living room, sitting room · shop, store · bookstore, bookshop · highway, motorway
-- sunny, sun · rainy, rain · snowy, snow · cloudy, cloud · foggy, fog · windy, wind
+- A1: money, music, book, light, phone, board, TV, gold, movie, picture, key, cup, door, bed, paper, table, ball, box, card, note, wall, radio, computer, photo, letter, block, camera, glass, window, bag, television, gift, map, magazine, medicine, credit card, mail, mobile phone, chair, bowl, ticket, newspaper, painting, bell, dollar, flag, bottle, button, circle, shower, wheel, guitar, bath, clock, desk, knife, telephone, pen, tube, glasses, piano, toilet, toy, brush, dish, poster, garbage, couch, jewelry, drum, bucket, doll, cloth, dictionary, shelf, pencil, towel, umbrella, ruler, ribbon, sofa, notebook, kite, vase
+- A2: make-up, film, bill, cash, screen, square, ring, email, chain, ID, frame, crown, digital camera, plate, roof, PC, battery, chart, gate, ID card, mirror, tape, comic, diamond, kit, string, bench, medal, pan, shell, trap, calendar, alarm, globe, tap, menu, screw, photograph, portrait, fence, sink, coin, soap, treasure, wallet, stamp, diary, drill, euro, statue, basket, blanket, rope, washing machine, alarm clock, lamp, oven, fork, pill, fridge, printer, receipt, wool, balloon, spoon, envelope, wheelchair, drawer, perfume, folder, violin, driver's license, mug, stove, feather, bulb, refrigerator, scissors, shampoo, suitcase, comb, cupboard, handbag, toothbrush, cooker, racket, headphone, stair, armchair, napkin, tablespoon, blackboard, bookshelf, bookcase
+- B1: percent, question mark, engine, journal, platform, wing, switch, tank, motor, document, identity card, coal, package, server, wire, trash, pot, sheet, angle, log, monitor, remote control, cotton, pound, tissue, pump, brick, pipe, signature
+- B2: hard drive, stick, X-ray, cable, cabinet, tag, thread, hook, trailer, chip, mask, seal, shield, certificate, pin, laptop, virtual reality, hood, patch, radar, blade, spray, trophy, pearl, fabric, laundry, bolt, anchor, badge, outlet, vaccine
+- C1: cloak, bouquet
+- C2: pedestal
 
-## VẼ: 426 từ
+### Phương tiện
 
-### Đồ vật: 172
+- A1: car, train, ship, bus, plane, boat, truck, bike, jet, taxi, subway, bicycle, airplane
+- A2: cab, elevator, tram, spaceship, escalator
+- B1: van, satellite, vessel
+- B2: aircraft, rocket, helicopter
+- C1: canoe
 
-- A1 (81): money, book, light, phone, board, TV, picture, key, cup, door, bed, paper, table, ball, box, card, note, wall, radio, computer, photo, letter, block, camera, glass, window, bag, television, gift, map, magazine, medicine, credit card, mail, mobile phone, chair, bowl, ticket, newspaper, painting, bell, dollar, flag, bottle, button, tool, shower, wheel, guitar, bath, clock, desk, knife, telephone, pen, tube, glasses, piano, toilet, toy, brush, dish, poster, garbage, couch, jewelry, drum, bucket, doll, cloth, dictionary, shelf, pencil, towel, umbrella, ruler, ribbon, sofa, notebook, kite, vase
-- A2 (91): make-up, bill, cash, screen, ring, chain, ID, frame, crown, digital camera, plate, roof, PC, battery, chart, gate, ID card, mirror, tape, comic, diamond, kit, string, bench, medal, pan, shell, trap, calendar, alarm, globe, tap, menu, screw, photograph, portrait, fence, sink, coin, soap, treasure, wallet, stamp, diary, drill, euro, statue, basket, blanket, rope, washing machine, alarm clock, lamp, oven, container, fork, pill, fridge, printer, receipt, balloon, spoon, envelope, wheelchair, drawer, perfume, folder, violin, driver's license, mug, stove, feather, bulb, refrigerator, scissors, shampoo, suitcase, comb, cupboard, handbag, toothbrush, cooker, racket, headphone, stair, armchair, napkin, tablespoon, blackboard, bookshelf, bookcase
+### Con vật
 
-### Phương tiện: 18
+- A1: dog, fish, cat, horse, bear, bird, chicken, turkey, ghost, mouse, bat, tiger, lion, snake, sheep, rat, cow, pig, bee, monkey, rabbit, butterfly, frog
+- A2: duck, bug, elephant, dinosaur, insect
+- B1: monster, bull, spider
+- B2: fox, wolf, tail, eagle, deer, goat
+- C1: goose, snail, pigeon, peacock
 
-- A1 (13): car, train, ship, bus, plane, boat, truck, bike, jet, taxi, subway, bicycle, airplane
-- A2 (5): cab, elevator, tram, spaceship, escalator
+### Món ăn, đồ uống
 
-### Con vật: 26
+- A1: water, ice, coffee, apple, tea, sugar, milk, meat, orange, cheese, fruit, rice, cake, bread, chocolate, ice cream, egg, pizza, butter, juice, beef, candy, corn, salad, soup, sandwich, potato, burger, cookie, banana, bean, vegetable, tomato, grape, yogurt, biscuit, hamburger
+- A2: oil, fast food, salt, soft drink, honey, sauce, jam, pepper, ham, lemon, olive oil, soda, mineral water, flour, slice, steak, curry, toast, garlic, pasta, onion, sausage, jelly, cereal, cola, chili, seafood, spaghetti, mushroom, carrot, pea, pear, lemonade, melon, omelet
+- B2: cherry, olive, nut, junk food, wheat
 
-- A1 (22): dog, fish, cat, horse, bear, bird, chicken, turkey, mouse, bat, tiger, lion, snake, sheep, rat, cow, pig, bee, monkey, rabbit, butterfly, frog
-- A2 (4): duck, bug, elephant, dinosaur
+### Cây cối
 
-### Món ăn, đồ uống: 72
+- A1: tree, rose, flower, grass, leaf, lily
+- A2: plant, bush, root, seed, oak, sunflower
+- B2: pine, bud, trunk
 
-- A1 (37): water, ice, coffee, apple, tea, sugar, milk, meat, orange, cheese, fruit, rice, cake, bread, chocolate, ice cream, egg, pizza, butter, juice, beef, candy, corn, salad, soup, sandwich, potato, burger, cookie, banana, bean, vegetable, tomato, grape, yogurt, biscuit, hamburger
-- A2 (35): oil, fast food, salt, soft drink, honey, sauce, jam, pepper, ham, lemon, olive oil, soda, mineral water, flour, slice, steak, curry, toast, garlic, pasta, onion, sausage, jelly, cereal, cola, chili, seafood, spaghetti, mushroom, carrot, pea, pear, lemonade, melon, omelet
+### Quần áo
 
-### Cây cối: 12
+- A1: dress, shirt, T-shirt, hat, cap, pants, pocket, coat, jacket, shoe, jeans, skirt, trousers, apron
+- A2: suit, tie, belt, sweater, glove, sunglasses, scarf, sock, swimsuit, earring, raincoat
 
-- A1 (6): tree, rose, flower, grass, leaf, lily
-- A2 (6): plant, bush, root, seed, oak, sunflower
+### Nơi chốn, cảnh vật
 
-### Quần áo: 26
+- A1: house, school, city, office, fire, building, street, field, star, bank, church, park, stage, hospital, sea, living room, river, store, island, station, sun, hotel, beach, shop, library, airport, hill, stone, camp, bridge, garden, farm, mountain, moon, restaurant, pool, smoke, hole, kitchen, factory, bathroom, tower, bedroom, palace, temple, theater, swimming pool, cinema, classroom, zoo, dining room, cafe, supermarket, bookstore
+- A2: market, road, post office, earth, rock, track, car park, police station, lake, village, bus stop, sitting room, traffic light, valley, museum, path, forest, planet, stadium, wave, highway, castle, desert, garage, dam, mosque, playground, balcony, petrol station, seaside, motorway, roundabout, bookshop, drugstore
+- B1: fire station, prison, port, ocean, jail, stream, universe, railway, trail, sand, gym, lab, rail, crossing, railroad, grave, laboratory, summit
+- B2: mine, pitch, soil, crack, mill, creek, dawn, tunnel, shed, flame, rainbow, cemetery, arch, cottage, barn, cathedral
+- C1: peninsula, fossil, orchard, aquarium
+- C2: whirlwind
 
-- A1 (15): dress, clothes, shirt, T-shirt, hat, cap, pants, pocket, coat, jacket, shoe, jeans, skirt, trousers, apron
-- A2 (11): suit, tie, belt, sweater, glove, sunglasses, scarf, sock, swimsuit, earring, raincoat
+### Thời tiết
 
-### Nơi chốn, cảnh vật: 86
+- A1: wind, rain, snow, cloud, sunshine, sunny, rainy, cloudy, snowy, foggy
+- A2: storm, flood, earthquake, fog, sunlight, windy, thunderstorm
 
-- A1 (53): house, school, city, office, fire, building, street, field, star, bank, church, park, stage, hospital, sea, living room, river, store, island, station, sun, hotel, beach, shop, library, airport, hill, stone, camp, bridge, garden, farm, mountain, moon, restaurant, pool, smoke, kitchen, factory, bathroom, tower, bedroom, palace, temple, theater, swimming pool, cinema, classroom, zoo, dining room, cafe, supermarket, bookstore
-- A2 (33): market, road, post office, earth, rock, track, car park, police station, lake, village, bus stop, sitting room, traffic light, valley, museum, path, forest, planet, stadium, wave, highway, castle, desert, garage, dam, mosque, playground, balcony, petrol station, motorway, roundabout, bookshop, drugstore
+### Bộ phận cơ thể
 
-### Thời tiết: 14
+- A1: hand, heart, hair, eye, brain, mouth, arm, leg, nose, bone, ear, tooth
+- A2: blood, toe
+- B1: cell, foot, finger, muscle, virus, tongue, gene
+- B2: DNA
+- C1: cavity
 
-- A1 (9): wind, rain, snow, cloud, sunny, rainy, cloudy, snowy, foggy
-- A2 (5): storm, flood, fog, windy, thunderstorm
+### Bốn mùa
 
-## ĐỂ SAU: 247 từ
+- A1: summer, spring, winter, autumn
 
-### Hành động, hoạt động: 145
+## MÈO DIỄN: 382 từ
 
-- A1 (78): see, think, work, look, come, find, give, put, play, read, tell, call, order, open, thank, pay, ask, watch, buy, turn, bring, meet, fight, hear, answer, learn, reading, eat, football, vote, walk, listen, build, visit, speak, write, sell, clean, wear, choose, touch, drink, grow, sit, carry, interview, ride, fly, shopping, teach, discuss, cook, fill, smile, kiss, basketball, baseball, hide, sing, paint, dancing, celebrate, soccer, fishing, swimming, pray, arrive, collect, introduce, tennis, breathe, awake, hurry, borrow, volleyball, picnic, greet, haircut
-- A2 (67): study, video game, running, board game, send, writing, travel, search, walking, serve, pull, enter, raise, roll, exercise, pack, perform, strike, escape, singing, drawing, golf, burn, lock, rush, argue, cooking, photography, repair, marry, rugby, asleep, knock, bite, explore, slide, relax, table tennis, scream, ski, climbing, freeze, cycling, pour, cheer, shout, beg, camping, sailing, weigh, hike, chess, lend, bake, hiking, swallow, skating, skiing, spill, boil, surfing, sew, recycle, badminton, skateboarding, snowboarding, sightseeing
+### Hành động, hoạt động
 
-### Cảm xúc, cảm giác: 43
+- A1: see, think, work, look, come, find, give, put, play, read, tell, call, order, party, open, thank, pay, ask, watch, buy, turn, bring, meet, fight, hear, answer, learn, meeting, reading, eat, football, vote, walk, listen, build, visit, speak, write, join, sell, wear, choose, touch, drink, grow, sit, carry, interview, ride, birth, fly, shopping, teach, discuss, holiday, cook, fill, smile, kiss, basketball, concert, baseball, hide, sing, contest, paint, dancing, celebrate, smell, soccer, fishing, swimming, pray, vacation, arrive, collect, introduce, tennis, breathe, awake, hurry, homework, borrow, volleyball, picnic, greet, haircut
+- A2: study, video game, running, performance, follow, board game, send, writing, travel, search, walking, serve, wedding, pull, enter, raise, roll, exercise, pack, perform, strike, escape, singing, drawing, golf, prepare, burn, lock, rush, argue, cooking, photography, repair, marry, rugby, asleep, knock, bite, explore, invite, slide, relax, table tennis, shine, scream, ski, climbing, freeze, cycling, pour, cheer, shout, beg, camping, sailing, weigh, hike, chess, lend, bake, bury, hiking, swallow, skating, skiing, spill, boil, surfing, wander, sew, recycle, badminton, skateboarding, snowboarding, sightseeing
+- B1: cut, race, sleep, count, click, push, taste, laugh, measure, chat, attend, deliver, print, grab, graduate, lift, hunt, rescue, protest, chase, prayer, broadcast, stretch, ice hockey, praise, presentation, drag, slip
+- B2: jump, swing, punch, polish, worship, volunteer, embrace, marathon, parade, pose, hug, donate, sketch, martial art, massage, sail, whip, wipe
+- C1: recharge
+- C2: scroll, perch
 
-- A1 (17): love, happy, sorry, interested, glad, sick, sad, worry, surprise, excited, tired, afraid, angry, hungry, lonely, shy, merry
-- A2 (26): fear, mad, ill, surprised, worried, upset, joy, pride, confused, happiness, pleased, disappointed, nervous, grateful, panic, bored, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, amused, uneasy, dizzy
+### Cảm xúc, cảm giác
 
-### Nghề nghiệp: 59
+- A1: love, happy, sorry, interested, glad, sick, sad, worry, surprise, excited, tired, afraid, angry, hungry, lonely, lazy, fever, shy, headache, merry
+- A2: crazy, fear, mad, ill, surprised, worried, upset, joy, pride, confused, happiness, pleased, confident, disappointed, nervous, grateful, panic, bored, embarrassing, anxious, unhappy, relaxed, envy, frightened, thirsty, sleepy, impatient, amused, playful, uneasy, dizzy, toothache, stomachache
+- B1: pain, proud, scared, calm, curious, anger, satisfied, shocked
+- B2: relief, regret, impressed, grief
+- C1: fatigue
 
-- A1 (20): player, officer, coach, doctor, teacher, driver, writer, actor, singer, engineer, worker, nurse, reporter, spy, scientist, farmer, musician, sailor, waiter, waitress
-- A2 (39): police, director, manager, author, secretary, captain, police officer, agent, boss, guard, assistant, lawyer, editor, tour guide, pilot, shop assistant, soldier, hunter, photographer, chef, athlete, clerk, dancer, businessman, clown, painter, cleaner, dentist, composer, barber, psychologist, policeman, footballer, astronaut, fisherman, receptionist, businesswoman, headteacher, policewoman
+### Nghề nghiệp
 
-## KHÔNG VẼ: 1397 từ
+- A1: player, officer, coach, doctor, teacher, driver, writer, actor, singer, engineer, worker, nurse, reporter, spy, scientist, farmer, musician, sailor, waiter, waitress
+- A2: police, director, manager, author, secretary, captain, police officer, agent, boss, guard, assistant, lawyer, editor, tour guide, pilot, shop assistant, soldier, hunter, photographer, chef, athlete, clerk, dancer, businessman, clown, painter, cleaner, dentist, composer, barber, psychologist, policeman, footballer, astronaut, fisherman, receptionist, businesswoman, headteacher, policewoman
 
-- A1 (570): to, and, of, you, with, this, at, he, not, by, but, from, have to, my, or, we, your, his, they, me, if, can, will, just, out, what, when, no, who, their, there, her, which, time, get, would, she, new, people, how, some, also, them, now, other, its, our, than, good, only, first, him, into, know, two, any, then, could, these, us, because, well, way, much, where, should, may, here, need, really, right, year, day, too, before, why, still, many, never, those, life, world, great, all right, best, man, long, something, same, both, every, three, between, always, better, high, little, old, another, own, under, game, thing, place, again, each, Mr., end, must, big, sure, team, family, keep, please, free, second, someone, away, left, number, name, night, let, real, different, group, business, care, each other, week, already, anything, case, nothing, person, today, change, everything, full, point, yet, bad, four, hard, once, music, believe, head, small, white, job, side, yes, good night, line, party, everyone, black, following, together, war, face, five, maybe, story, course, health, hope, important, news, information, post, thanks, video, young, ago, last name, social, hand, mind, often, become, body, food, guy, problem, true, almost, history, large, room, wrong, along, anyone, else, girl, matter, pretty, remember, friend, nice, class, close, idea, due, question, woman, late, special, either, morning, short, age, reason, red, soon, form, heart, yourself, child, fun, living, art, behind, easy, plan, six, front, list, ready, son, college, example, program, type, baby, father, good morning, March, song, word, action, month, self, moment, mother, town, fine, price, summer, wife, beautiful, date, miss, site, strong, June, period, club, personal, April, happen, test, event, hour, middle, result, wish, boy, design, gold, July, king, hot, movie, role, cool, ground, meeting, September, usually, save, blue, fast, feeling, green, match, size, mom, page, review, science, brother, character, October, August, language, November, add, article, enjoy, January, kill, poor, technology, code, cover, foreign, hair, seven, sign, daughter, December, difficult, whose, forget, goal, Internet, practice, sir, below, ten, dark, piece, culture, February, tonight, album, cold, eight, eye, funny, peace, student, tomorrow, brown, difference, husband, interesting, join, message, quickly, section, fair, kid, sale, minute, agree, favorite, spend, collection, Friday, heavy, subject, dad, lady, leader, sister, bar, brain, floor, rule, successful, weekend, band, fan, imagine, spring, Sunday, address, color, dream, luck, rich, sweet, yesterday, closed, machine, trip, Mrs., spot, winter, broken, hall, nine, pop, Saturday, weather, activity, evening, fat, slow, speech, wonderful, begin, bottom, everybody, famous, partner, mouth, owner, smart, seat, animal, memory, grade, healthy, Monday, correct, dinner, birth, copy, dear, lucky, birthday, busy, conversation, corner, file, yours, dry, lovely, arm, excellent, sport, afternoon, festival, pair, prince, quarter, sky, terrible, warm, good afternoon, expensive, survey, yellow, girlfriend, drama, everywhere, hole, holiday, leg, lunch, cute, quiet, twenty, strange, false, neck, Tuesday, Thursday, breakfast, bright, row, boyfriend, careful, Wednesday, guest, sentence, item, parent, pleasure, tight, yard, anybody, describe, excuse, circle, concert, dirty, noise, exciting, sight, contest, princess, pink, smoking, tall, nose, shoulder, repeat, smell, topic, meal, bone, everyday, lesson, thin, carefully, thick, gray, math, Olympics, pet, uncle, ideal, p.m., boring, ear, ghost, skill, solve, ugly, cousin, mum, vacation, thirty, spell, a.m., twelve, delicious, reader, sum, elementary, knee, celebration, fifty, opera, autumn, poem, rude, grandfather, habit, lazy, strict, suggestion, fever, handsome, clever, forty, pollution, beside, grammar, aunt, ours, sunshine, blank, fifteen, grandmother, homework, eleven, grandma, neighbor, cartoon, fairy, tooth, o'clock, paragraph, headache, hers, sixteen, hobby, sixty, hometown, thirteen, fourteen, seventeen, eighteen, grandpa, seventy, eighty, nationality, ninety, nineteen, interviewer, foreigner, classmate, grandparent
+### Nghề nghiệp, nhân vật
 
-- A2 (827): as, so, up, out of, no one, over, most, being, while, such, home, use, used, part, around, help, during, next to, without, against, show, ever, might, company, few, set, thought, however, government, system, enough, mean, support, power, national, actually, first name, less, country, area, good-looking, law, whole, kind, within, early, high school, local, court, fact, single, control, death, south, lost, research, several, university, air, bit, probably, understand, international, possible, human, north, low, million, deal, rather, report, third, among, further, myself, act, although, major, right-hand, well-known, political, quite, west, education, final, experience, chance, across, clear, himself, cost, instead, force, issue, space, shot, account, especially, include, position, similar, common, film, left-hand, likely, military, perfect, share, center, couple, dead, online, private, return, sense, view, break, member, training, finally, interest, society, alone, average, certain, east, medical, original, performance, themselves, exactly, provide, source, value, evidence, follow, official, production, rate, stuff, whatever, step, forward, hey, range, trade, attention, natural, style, blood, complete, itself, title, attack, perhaps, release, situation, website, choice, continue, lose, seem, simple, simply, staff, crazy, daily, die, figure, modern, popular, safe, voice, success, base, mark, missing, offer, pass, professional, truth, recent, straight, main course, married, response, shall, specific, century, create, effect, except, recently, weight, addition, ahead, allow, association, capital, committee, double, expect, gas, half-price, normal, population, pressure, text, beginning, certainly, credit, female, nearly, speed, consider, contact, drop, tour, additional, beyond, extra, nature, quick, significant, episode, scene, statement, ability, gun, knowledge, wide, developed, fit, material, nobody, opportunity, product, regular, unit, anymore, degree, image, opinion, physical, seriously, direction, worst, clearly, effort, impact, lack, latest, senior, anyway, competition, direct, easily, necessary, doubt, notice, basic, crime, explain, fully, worse, advice, award, challenge, nation, purpose, agency, avoid, coast, drug, meaning, therefore, truly, condition, flight, freedom, heat, murder, queen, accept, appear, attempt, exchange, mobile, powerful, receive, royal, traffic, whom, solution, square, structure, traditional, twice, brand, cent, fresh, mostly, realize, remain, scale, separate, wedding, fashion, feature, generation, metal, target, apply, department store, draw, silver, adult, apparently, chairman, method, somebody, strength, wild, winner, dangerous, extremely, improve, indeed, negative, prevent, trouble, advantage, apart, decide, herself, impossible, influence, produce, wood, background, host, labor, possibly, software, alive, magic, request, beauty, develop, frank, sports center, suggest, youth, appreciate, forever, somewhere, strategy, web, wine, audience, bay, description, exist, shoot, classic, electric, emergency, plenty, proper, shape, toward, useful, zone, accident, advanced, anywhere, cheap, discussion, fantastic, hundred, promise, beer, crowd, intelligence, text message, appearance, behavior, honor, native, ray, ancient, capital letter, communication, email, ending, express, hero, illegal, joke, soft, appropriate, golden, mistake, schedule, scientific, comfortable, concern, weak, apartment, chapter, journey, task, argument, debate, fault, talent, temperature, thousand, basically, besides, context, display, novel, slowly, kingdom, opposite, ourselves, unfortunately, usual, bus station, customer, fail, familiar, perfectly, seek, creative, educational, entertainment, mainly, armed, danger, empty, gender, web page, admit, attitude, branch, favor, independence, load, rent, replace, represent, achieve, chemical, detail, diet, lane, prefer, unlike, weekly, importance, brilliant, error, expression, manner, personality, prepare, tip, advertising, championship, heavily, manage, wet, widely, anniversary, attractive, hardly, raw, sample, unknown, automatically, chest, destroy, license, principal, regularly, survive, campus, childhood, fee, musical, organized, plastic, wealth, wise, aged, fairly, inner, operate, permission, reply, tradition, appointment, gallery, inch, junior, speaker, tone, earn, trick, audio, killer, strongly, adventure, awful, contrast, elsewhere, establish, loose, shock, silence, violent, angel, bonus, compare, encourage, mystery, rating, refer, successfully, unusual, badly, deeply, explanation, fiction, mood, retired, shadow, commitment, confident, custom, helpful, horror, reveal, romantic, alright, architecture, dressed, stomach, dust, inspiration, remote, steal, annoying, delay, downtown, smooth, sudden, abroad, citizen, discover, entrance, friendship, reflect, silly, belong, passenger, suitable, exhibition, remind, summary, automatic, landscape, roughly, script, banking, fancy, indicate, leather, rob, tear, terrorist, instant, liberty, progressive, brave, column, difficulty, greatly, shore, uniform, wooden, complaint, fighter, purple, romance, midnight, slave, symbol, affair, fortune, invite, partly, physically, wisdom, fool, furniture, intelligent, lifestyle, mall, succeed, peaceful, stranger, surprising, acceptable, passage, tune, exam, instrument, lover, pursue, enormous, artificial, classical music, gather, complain, differently, essay, maker, cruise, imagination, pleasant, correctly, gradually, communicate, depend, occupation, tourist, sandy, uncomfortable, clue, heating, runner, sadly, unnecessary, gentle, mysterious, shine, unfair, apologize, creature, shade, convenient, earthquake, elderly, embarrassing, quietly, logical, pile, teenage, fascinating, lip, precise, rap, happily, harmony, noon, nowadays, belly, publish, advise, disagree, disappear, indoor, meter, teenager, bride, predict, adjust, concentrate, consequence, continent, curse, toe, cigarette, fried, retire, rhythm, slim, someday, blonde, invention, harvest, junk, semester, convenience, disappointing, creativity, grocery store, visitor, chin, pal, uncertain, crowded, organize, pity, satisfy, admire, ankle, fortunately, harmful, robbery, cheek, prediction, theirs, bargain, brake, consist, fare, oppose, impress, reunion, countryside, leisure, luckily, polite, underwater, ambition, wool, champagne, snack, bury, thief, breeze, endangered, lively, sunlight, grandson, advertisement, daylight, dessert, superstar, quiz, vocabulary, colorful, unpleasant, loudly, softly, symphony, textbook, gram, insect, greedy, pleasing, amusement, overweight, singular, supper, rumor, aisle, atom, petrol, unhealthy, verb, disadvantage, energetic, grilled, boiled, scenery, smoothly, confuse, frightening, noisy, wander, forbid, pronounce, criticize, barbecue, invade, noun, granddaughter, orphan, seaside, silently, inexpensive, invent, traveler, disturb, impatient, plural, playful, tidy, beginner, dishonest, pronunciation, surname, ancestor, cheque, unforgettable, annoy, liter, cafeteria, timetable, midday, learner, adjective, angrily, lunchtime, weekday, punctuation, injure, unimportant, kilometer, sleepless, laziness, grandchild, frighten, kilogram, guidebook, centimeter, pollute, terrify, toothache, schoolwork, granddad, stomachache
+- A1: baby, king, student, prince, princess, fairy
+- A2: queen, winner, magic, audience, crowd, angel, passenger, tourist, runner, teenager, bride, visitor, orphan, traveler
+- B1: president, judge, professor, artist, champion, mayor, travel agent, actress, producer, journalist, twin, priest, emperor
+- B2: witness, commander, inspector, physician, servant, trainer, rider
+- C1: prophet, carpenter, preacher, peasant, tailor
+- C2: hermit
+
+## SO SÁNH: 153 từ
+
+### Tính từ
+
+- A1: new, first, long, same, high, little, old, big, second, left, different, full, small, young, large, short, front, beautiful, strong, middle, hot, cool, fast, poor, dark, cold, clean, heavy, rich, sweet, closed, broken, fat, slow, healthy, dry, warm, expensive, quiet, bright, tight, dirty, tall, thin, thick, ugly, blank
+- A2: whole, lost, low, third, similar, alone, missing, straight, double, quick, wide, fit, fresh, cheap, soft, weak, opposite, empty, wet, raw, inner, loose, dressed, smooth, wooden, enormous, sandy, elderly, indoor, fried, slim, crowded, underwater, colorful, overweight, grilled, noisy, tidy
+- B1: half, round, huge, solid, flat, massive, upper, equal, giant, tiny, pregnant, hidden, loud, blind, rough, sharp, plain, damaged, liquid, narrow, visible, frozen, worn, outer
+- B2: deep, packed, identical, rocky, invisible, transparent, upside down
+- C1: vertical, elastic, spacious
+
+### Giới từ, vị trí
+
+- A1: into, many, between, under, together, along, behind, below, everywhere, beside
+- A2: up, out of, around, next to, without, few, among, across, forward, apart, toward
+- B1: more, through, near, above, face to face, next door, onto, nearby
+- B2: outside, inside, alongside, rear, underneath
+
+## CHỮ: 3095 từ
+
+Danh sách đủ nằm trong `danh-sach.tsv`.

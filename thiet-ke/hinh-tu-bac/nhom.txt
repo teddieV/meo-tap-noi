@@ -1,0 +1,52 @@
+[VẬT|Đồ vật]
+money, book, light, phone, TV, key, paper, card, ball, box, door, bed, table, radio, letter, computer, photo, picture, camera, glass, cup, bag, television, gift, map, window, wall, magazine, medicine, credit card, mail, mobile phone, chair, ticket, newspaper, painting, bell, dollar, flag, bottle, button, guitar, clock, desk, knife, telephone, pen, tube, glasses, piano, toilet, toy, brush, dish, poster, garbage, couch, jewelry, drum, bucket, doll, dictionary, shelf, pencil, towel, umbrella, ruler, ribbon, sofa, notebook, kite, vase, cloth, make-up, bowl, board, bath, shower, block, bill, screen, ring, chain, frame, crown, digital camera, plate, PC, battery, chart, ID card, ID, mirror, tape, diamond, kit, string, bench, medal, pan, trap, calendar, alarm, globe, tap, menu, screw, photograph, portrait, fence, sink, coin, soap, treasure, wallet, stamp, diary, drill, euro, statue, basket, blanket, rope, washing machine, alarm clock, lamp, oven, fork, pill, fridge, printer, receipt, balloon, spoon, envelope, wheelchair, drawer, perfume, folder, violin, mug, stove, feather, bulb, refrigerator, scissors, shampoo, suitcase, comb, cupboard, handbag, toothbrush, cooker, racket, headphone, napkin, tablespoon, armchair, blackboard, bookshelf, bookcase, driver's license, roof, gate, stair, wheel, cash, comic, note, shell
+[VẬT|Phương tiện]
+car, ship, train, bus, plane, boat, truck, bike, jet, taxi, subway, bicycle, airplane, cab, tram, spaceship, elevator, escalator
+[VẬT|Con vật]
+dog, fish, cat, horse, bear, bird, chicken, turkey, mouse, bat, tiger, lion, snake, sheep, rat, cow, pig, bee, monkey, rabbit, butterfly, frog, duck, bug, elephant, dinosaur
+[VẬT|Món ăn, đồ uống]
+water, coffee, tea, apple, sugar, milk, meat, orange, cheese, fruit, rice, cake, bread, chocolate, ice cream, egg, pizza, butter, juice, beef, candy, corn, salad, soup, sandwich, potato, burger, cookie, banana, bean, vegetable, tomato, grape, yogurt, biscuit, hamburger, fast food, salt, soft drink, sauce, honey, jam, pepper, ham, lemon, olive oil, soda, mineral water, flour, slice, steak, curry, toast, garlic, pasta, onion, sausage, jelly, cereal, cola, chili, seafood, spaghetti, mushroom, carrot, pea, pear, lemonade, melon, omelet, oil, ice
+[VẬT|Cây cối]
+tree, rose, flower, grass, leaf, lily, plant, bush, root, seed, oak, sunflower
+[VẬT|Quần áo]
+dress, shirt, T-shirt, hat, cap, pants, coat, jacket, shoe, jeans, skirt, trousers, apron, suit, tie, belt, sweater, glove, sunglasses, scarf, sock, swimsuit, earring, raincoat, pocket
+[VẬT|Nơi chốn, cảnh vật]
+house, school, city, office, building, street, bank, church, park, hospital, living room, sea, river, store, island, station, hotel, beach, shop, library, airport, hill, bridge, garden, farm, mountain, restaurant, pool, kitchen, factory, bathroom, tower, bedroom, palace, temple, theater, swimming pool, cinema, classroom, zoo, dining room, cafe, supermarket, bookstore, field, stage, camp, fire, smoke, stone, sun, star, moon, market, road, post office, car park, lake, village, police station, bus stop, sitting room, traffic light, valley, museum, path, forest, stadium, planet, earth, rock, track, highway, castle, desert, dam, mosque, playground, balcony, petrol station, motorway, roundabout, bookshop, drugstore, garage, wave
+[VẬT|Thời tiết]
+wind, rain, snow, cloud, sunny, rainy, cloudy, snowy, foggy, windy, storm, fog, thunderstorm, flood
+[VẬT|Bộ phận cơ thể]
+hand, eye, ear, nose, tooth, mouth, arm, leg, heart, brain, bone
+[VẬT|Bốn mùa]
+spring, summer, autumn, winter
+[MÈO DIỄN|Hành động, hoạt động]
+see, look, come, find, give, put, play, read, tell, call, order, open, thank, pay, ask, watch, buy, turn, bring, meet, fight, hear, answer, learn, eat, vote, walk, listen, build, visit, speak, write, sell, choose, touch, drink, sit, carry, ride, fly, teach, discuss, cook, smile, kiss, hide, sing, paint, celebrate, pray, arrive, breathe, hurry, borrow, greet, fill, wear, grow, collect, introduce, think, work, send, serve, pull, enter, raise, perform, argue, marry, explore, relax, freeze, pour, cheer, beg, weigh, bake, swallow, spill, boil, sew, recycle, lend, climbing, football, basketball, soccer, baseball, tennis, volleyball, golf, rugby, table tennis, badminton, chess, swimming, fishing, dancing, shopping, running, walking, reading, writing, singing, cooking, cycling, camping, hiking, hike, skating, skiing, ski, surfing, sailing, skateboarding, snowboarding, sightseeing, exercise, picnic, haircut, video game, board game, travel, study, knock, bite, scream, shout, burn, escape, strike, pack, rush, repair, lock, roll, slide, asleep, awake, photography, drawing, interview, search
+[MÈO DIỄN|Cảm xúc, cảm giác]
+love, happy, interested, grateful, worry, sad, angry, tired, excited, glad, afraid, hungry, bored, lonely, shy, merry, sorry, surprised, surprise, worried, upset, mad, confused, pleased, disappointed, nervous, anxious, unhappy, relaxed, frightened, thirsty, sleepy, amused, uneasy, dizzy, fear, joy, happiness, envy, pride, panic, sick, ill
+[MÈO DIỄN|Nghề nghiệp]
+doctor, teacher, driver, writer, actor, singer, engineer, worker, nurse, reporter, scientist, farmer, musician, sailor, waiter, waitress, officer, coach, police, police officer, policeman, policewoman, director, manager, author, secretary, captain, lawyer, editor, pilot, tour guide, shop assistant, soldier, photographer, chef, dancer, clerk, businessman, businesswoman, clown, painter, cleaner, dentist, composer, barber, psychologist, footballer, astronaut, fisherman, receptionist, headteacher, guard, agent, boss, athlete, hunter, assistant, player, spy
+[VẬT|Đồ vật]
+question mark, engine, motor, platform, wing, switch, tank, document, coal, package, server, wire, cable, pot, log, monitor, remote control, tissue, pound, pump, brick, pipe, signature, trash, sheet, journal, identity card, hard drive, stick, tag, thread, hook, trailer, chip, mask, shield, seal, certificate, pin, laptop, virtual reality, radar, blade, spray, trophy, pearl, laundry, bolt, anchor, badge, outlet, vaccine, cabinet, fabric, X-ray, bouquet, pedestal, gold, wool, movie, film, music, email, circle, square, percent, angle, cotton, patch, hood, cloak
+[VẬT|Phương tiện]
+van, rocket, helicopter, aircraft, canoe, vessel, satellite
+[VẬT|Con vật]
+spider, bull, fox, wolf, eagle, deer, goat, goose, snail, peacock, pigeon, insect, monster, ghost, tail
+[VẬT|Món ăn, đồ uống]
+cherry, olive, nut, wheat, junk food
+[VẬT|Cây cối]
+pine, bud, trunk
+[VẬT|Bộ phận cơ thể]
+foot, finger, tongue, muscle, cell, virus, DNA, gene, blood, hair, toe, cavity
+[VẬT|Nơi chốn, cảnh vật]
+fire station, prison, jail, port, universe, ocean, railway, railroad, rail, sand, gym, lab, laboratory, crossing, grave, summit, stream, creek, trail, mine, mill, dawn, tunnel, shed, cottage, cemetery, arch, barn, cathedral, pitch, flame, rainbow, orchard, aquarium, peninsula, fossil, hole, soil, crack, whirlwind, seaside
+[VẬT|Thời tiết]
+sunshine, sunlight, earthquake
+[MÈO DIỄN|Hành động, hoạt động]
+sleep, cut, push, laugh, race, count, click, taste, chat, hunt, chase, lift, print, slip, broadcast, stretch, grab, drag, deliver, attend, measure, rescue, praise, protest, graduate, jump, punch, hug, embrace, swing, sketch, sail, whip, wipe, polish, volunteer, marathon, parade, massage, pose, donate, vote, worship, martial art, ice hockey, prayer, presentation, scroll, perch, recharge, haircut, bury, wedding, party, follow, join, wander, smell, invite, prepare, shine, meeting, homework, holiday, vacation, birth, concert, contest, performance
+[MÈO DIỄN|Cảm xúc, cảm giác]
+scared, calm, curious, shocked, anger, grief, proud, pain, headache, toothache, stomachache, fever, satisfied, crazy, impressed, regret, fatigue, embarrassing, lazy, impatient, confident, playful, relief
+[MÈO DIỄN|Nghề nghiệp, nhân vật]
+judge, professor, artist, actress, priest, emperor, journalist, producer, travel agent, champion, mayor, president, physician, commander, trainer, servant, rider, inspector, carpenter, tailor, preacher, peasant, prophet, king, queen, prince, princess, angel, fairy, baby, bride, student, tourist, traveler, teenager, twin, audience, crowd, orphan, passenger, winner, runner, visitor, witness, magic, hermit
+[SO SÁNH|Tính từ]
+new, clean, old, long, short, high, low, big, large, small, little, young, full, empty, fat, thin, thick, heavy, fast, slow, quick, dirty, dry, wet, hot, cold, warm, cool, dark, bright, closed, broken, tall, tight, loose, strong, weak, wide, narrow, deep, same, different, soft, smooth, rough, sharp, flat, round, straight, raw, fried, grilled, expensive, cheap, rich, poor, healthy, fit, beautiful, ugly, noisy, quiet, loud, crowded, alone, double, half, whole, opposite, upside down, vertical, tiny, huge, enormous, giant, massive, frozen, tidy, hidden, visible, invisible, transparent, indoor, underwater, identical, slim, overweight, blank, sandy, wooden, colorful, plain, blind, elderly, similar, damaged, worn, elastic, spacious, rocky, equal, lost, missing, pregnant, packed, fresh, sweet, solid, liquid, dressed, first, second, third, front, left, middle, outer, inner, upper
+[SO SÁNH|Giới từ, vị trí]
+under, behind, between, next to, beside, inside, outside, into, out of, above, below, up, around, across, through, along, among, near, nearby, underneath, face to face, apart, together, toward, onto, forward, everywhere, more, few, many, alongside, next door, without, rear

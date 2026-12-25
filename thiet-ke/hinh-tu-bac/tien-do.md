@@ -1,0 +1,21 @@
+# Tiến độ vẽ hình từ theo bậc
+
+Mục tiêu: vẽ hết nhóm VẬT từ A1 tới C2, sau đó vẽ thử 12 từ MÈO DIỄN và 12 từ SO SÁNH rồi dừng cho chủ app xem.
+
+## Cách làm một đợt
+
+1. Viết hàm vẽ trong `vat-NN.py` (`@ve('từ')`, khổ x và z từ -1,9 tới 1,9, y càng nhỏ càng gần mắt).
+2. `python3.13 thiet-ke/hinh-tu-bac/ve.py từ từ...` ra webp 320px nền trong. Cần `pip install bpy` cho python3.13.
+3. `python3 thiet-ke/hinh-tu-bac/doan.py từ từ...` cho phiên `claude -p` sạch đoán mù.
+4. Sai thì sửa, tối đa 2 lần. Vẫn sai thì ghi từ vào `bo.txt` và xóa hình.
+5. `python3 thiet-ke/hinh-tu-bac/lap-bang.py` để cập nhật danh sách và bảng từ sang file.
+6. `git add -f thiet-ke/hinh-tu-bac hinh/tu`, lưu, đẩy lên nhánh `hinh-tu-bac`. Một đợt sai hơn 8 từ ở lần đoán đầu thì dừng.
+
+Từ còn thiếu hình: các dòng "chưa" trong `tu-file.tsv` (nhóm xem ở `danh-sach.tsv`).
+
+## Các đợt
+
+| đợt | số hình | đoán sai lần đầu | sau khi sửa |
+|---|--:|---|---|
+| vẽ thử | 24 | tea, coffee | đúng hết |
+| 1 | 44 | movie, water, music, light, TV | đúng hết |
