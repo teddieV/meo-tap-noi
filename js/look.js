@@ -4,7 +4,7 @@ import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { IPA, FIXED } from './ipa.js';
 import { toCard } from './am.js';
-import { loadDict, lookup, phraseAt, suggest, isVietnamese } from './dict.js';
+import { loadDict, lookup, phraseAt, suggest, nearest, trimQuery, isVietnamese } from './dict.js';
 import { cleanWord } from './store.js';
 import { plain, tokens } from './text.js';
 import { dayKey } from './srs.js';
@@ -13,7 +13,7 @@ import { app, h, button, link, iconButton, toast, persist, say, show, title, top
 import { wordImage } from './hinh-tu.js';
 import { peek } from './meo.js';
 import { loadLevels, levelWord } from './bac.js';
-import { fromVietnamese } from './viet-anh.js';
+import { fromVietnamese, frequency } from './viet-anh.js';
 
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
 const FORMS = new Set(['nói nhanh', 'nhấn mạnh', 'trước nguyên âm']);
@@ -104,23 +104,29 @@ export function aloud(paragraphs) {
 
 /* ---------- Trang Tra từ ---------- */
 /** Kết quả tra từ tiếng Việt: chạm vào một từ để mở mục đầy đủ. */
-const vietList = (q, found, open) => h('ul.viet', { 'aria-label': `Từ tiếng Anh cho “${q}”` }, found.map(x => h('li', {}, h('button', { type: 'button', onclick: () => open(x.word) }, h('b', { lang: 'en' }, x.word), h('span', {}, x.vi)))));
+const wordList = (label, found, open) => h('ul.viet', { 'aria-label': label }, found.map(x => h('li', {}, h('button', { type: 'button', onclick: () => open(x.word) }, h('b', { lang: 'en' }, x.word), h('span', {}, x.vi)))));
 export function lookupScreen(first = '') {
   const out = h('div', { 'aria-live': 'polite' }), more = h('ul.chips');
   let ready = false, start = ''; try { start = decodeURIComponent(first).slice(0, 60); } catch { /* đường dẫn lạ */ }
   const input = h('input.field', { type: 'search', value: start, autocapitalize: 'none', autocomplete: 'off', spellcheck: false, lang: 'en', maxLength: 60 });
   const draw = async () => {
-    const q = input.value.trim();
+    const q = trimQuery(input.value);
     page.classList.toggle('gon', !!q); more.replaceChildren();
     if (!q) return out.replaceChildren();
     if (!ready) out.replaceChildren(h('p', {}, 'Đang mở từ điển…'));
     try { await Promise.all([loadDict(), loadLevels().catch(() => {})]); ready = true; } catch { out.replaceChildren(h('p.warn', {}, failed)); return; }
-    if (q !== input.value.trim() || !page.isConnected) return;
+    if (q !== trimQuery(input.value) || !page.isConnected) return;
     const open = word => { input.value = word; draw(); scrollTo(0, 0); };
-    const viet = isVietnamese(q), hit = viet ? null : lookup(q), found = fromVietnamese(q, 20), whole = found.filter(x => x.whole);
-    if (viet || !hit && whole.length) return out.replaceChildren(found.length ? vietList(q, found, open) : h('p', {}, `Chưa có từ tiếng Anh nào khớp “${q}”. Thử cụm ngắn hơn.`));
+    const viet = isVietnamese(q), hit = viet ? null : lookup(q), found = fromVietnamese(q, 20), whole = found.filter(x => x.whole), vietList = list => wordList(`Từ tiếng Anh cho “${q}”`, list, open);
+    if (viet || !hit && whole.length) return out.replaceChildren(found.length ? vietList(found) : h('p', {}, `Chưa có từ tiếng Anh nào khớp “${q}”. Thử cụm ngắn hơn.`));
     const others = suggest(q).filter(n => n !== hit?.word.toLowerCase());
-    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : `Không tìm thấy “${q}”. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.`), hit && whole.length ? h('section.nguoc', {}, h('p.small', {}, `Nếu “${q}” là tiếng Việt không dấu:`), vietList(q, whole.slice(0, 3), open)) : '');
+    if (!hit && !others.length) { // không có thì chỉ đường: từng từ trong cụm, hoặc từ gần giống
+      const row = x => { const e = lookup(x); return e && { word: e.word, vi: (TAUGHT.get(keyOf(e.word)) ?? e.senses[0]).vi }; }, often = frequency();
+      const each = q.includes(' ') ? [...new Map(tokens(q).map(t => row(t) ?? row(nearest(t, often, 1)[0] ?? '')).filter(Boolean).map(x => [x.word, x])).values()] : [], near = q.includes(' ') ? [] : nearest(q, often).map(row).filter(Boolean);
+      if (each.length) return out.replaceChildren(h('p', {}, `Chưa có cả cụm “${q}”. Xem từng từ:`), wordList(`Các từ trong “${q}”`, each, open));
+      if (near.length) return out.replaceChildren(h('p', {}, `Không tìm thấy “${q}”. Có phải bạn muốn tìm:`), wordList('Từ gần giống', near, open));
+    }
+    out.replaceChildren(hit ? entry(hit) : h('p', {}, others.length ? 'Chọn một từ bên dưới, hoặc gõ tiếp.' : `Không tìm thấy “${q}”. Kiểm tra lại chính tả, hoặc thử từ ngắn hơn.`), hit && whole.length ? h('section.nguoc', {}, h('p.small', {}, `Nếu “${q}” là tiếng Việt không dấu:`), vietList(whole.slice(0, 3))) : '');
     more.replaceChildren(...others.map(n => h('li', {}, button(n, () => open(n), '.chip'))));
   };
   input.addEventListener('input', draw);

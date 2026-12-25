@@ -148,3 +148,10 @@ Chưa sửa, cần bạn quyết:
 - Gõ đúng từ gốc khi câu cần dạng khác (resign, resigned) vẫn tính là đúng như trước.
 - Gõ gần đúng áp dụng cả khi học từ mới và khi luyện, không riêng lượt ôn.
 - Chọn "Mới bắt đầu" hoặc "Khá rồi" rồi mất mạng ngay thì chưa học được, vì danh sách từ theo bậc phải tải một lần.
+
+## Nâng cách học, đợt 2 (bản 57)
+- Hay quên: từ đang học mà đã sai từ hai lần. Nhớ lại được tới mốc 14 ngày thì ra khỏi mục này.
+- "Tất cả" trong màn Từ đã học có cả từ bấm "Biết rồi" (ghi nhãn "Đã biết") và câu luyện nói, nên có thể nhiều hơn đang học cộng nhớ lâu.
+- Người chọn học theo bậc thì cuối lượt ôn nút ghi "Học từ mới" hoặc "Học tiếp … từ", vì phải lọc trước, chưa biết là mấy từ.
+- Từ chửi, từ miệt thị vẫn tra được bằng tiếng Anh, chỉ không hiện khi tra bằng tiếng Việt.
+- Thứ tự từ hay gặp lấy từ js/tu-hay-gap.js. Chạy lại: node scripts/build-hay-gap.mjs <file tần suất>.

@@ -11,13 +11,14 @@ import { slot, twin, answer } from './trung.js';
 import { react, lookDown } from './meo.js';
 import { sound } from './tieng.js';
 import { pick, dayKey } from './srs.js';
-import { QUESTIONS, reviewable, dueNow, nextTime } from './on-tap.js';
+import { QUESTIONS, reviewable, dueNow, nextTime, memory, slippery, wordCounts } from './on-tap.js';
+import { nextLesson } from './home.js';
 import { stopAll, noEnglishVoice } from './speech.js';
 import { picture } from './story-art.js';
 import { followButton } from './doc-theo.js';
 import { check as checkGrammar, harper, apart } from './grammar.js';
-import { ipaLine, tappable, tapTip, aloud } from './look.js';
-import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, frame, stage, wordHead, wordPicture, scenePage, paperImage, sheet } from './ui.js';
+import { ipaLine, ipaOf, ipaText, tappable, tapTip, aloud } from './look.js';
+import { app, h, button, iconButton, link, persist, go, say, show, top, slots, gaps, finished, failedScreen, frame, stage, wordHead, wordPicture, scenePage, paperImage, sheet } from './ui.js';
 import { loadImages, brokenImage } from './hinh-tu.js';
 import { colored, listenButtons } from './talk.js';
 
@@ -337,7 +338,7 @@ export const quickScreen = async (more = false) => {
   const usable = () => Object.fromEntries(Object.entries(reviewable(app.state.cards)).filter(([id, c]) => c.due !== KNOWN && (bank[id] || wordOf(id))));
   const ids = pick(usable(), dayKey(), seen);
   if (!ids.length) return go('#/bac');
-  if (more !== true && !dueNow(usable()).total) return finished('Mèo con đang ngủ', `Hôm nay không còn mục nào đến hạn. Lần ôn gần nhất: ${nextTime(app.state.cards, Object.keys(usable()))}.`, '#/', 'Về trang chính', [link('Học từ mới', '#/tuvung', '.btn'), button('Ôn thêm', () => quickScreen(true), '.btn')], true, undefined, 'ngu');
+  if (more !== true && !dueNow(usable()).total) return finished('Mèo con đang ngủ', `Hôm nay không còn mục nào đến hạn. Lần ôn gần nhất: ${nextTime(app.state.cards, Object.keys(usable()))}.`, '#/', 'Về trang chính', nextLesson(), true, button('Ôn thêm', () => quickScreen(true)), 'ngu');
   // Từ quên được hỏi lại ở cuối lượt cho tới khi nhớ. Lịch và điểm chỉ tính lần trả lời đầu.
   loadImages(ids.filter(id => !bank[id]).map(wordOf));
   const queue = ids.map(id => ({ id, first: true })); let i = 0, right = 0, quiet = false; // quiet: đang không nghe được, tính cho cả lượt
@@ -346,7 +347,7 @@ export const quickScreen = async (more = false) => {
     if (!queue.length) {
       const left = dueNow(usable()).total, low = right * 2 < ids.length, stuck = dueNow(app.state.cards).total - left;
       const text = `Bạn nhớ ${right}/${ids.length} mục. ${low ? 'Mục nào quên thì mai sẽ quay lại.' : `Lần ôn lại gần nhất: ${nextTime(app.state.cards, ids)}.`}${stuck ? ` Còn ${stuck} từ chưa tải được, có mạng thì ôn tiếp.` : ''}`;
-      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', button(left ? `Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục` : 'Ôn thêm', () => quickScreen(true), '.btn'), left > 0, followButton(ids.filter(id => !bank[id])), low ? 'nghieng' : 'gio');
+      return finished(low ? 'Mai mình ôn lại nhé' : 'Xong rồi!', text, '#/', 'Về trang chính', left ? button(`Ôn tiếp, còn ${left.toLocaleString('vi-VN')} mục`, () => quickScreen(true)) : nextLesson(), true, [!left && button('Ôn thêm', () => quickScreen(true)), followButton(ids.filter(id => !bank[id]))], low ? 'nghieng' : 'gio');
     }
     const { id, first } = queue.shift(), done = ok => { if (first) { record(id, ok); if (ok) right++; } if (!ok && !bank[id]) queue.push({ id, first: false }); step(); };
     if (first) i++;
@@ -361,19 +362,29 @@ export const quickScreen = async (more = false) => {
   step();
 };
 
-/* ---------- Tìm từ đã học ---------- */
-export function bankScreen() {
-  const items = Object.keys(app.state.cards).filter(id => slot(app.state.cards, id) === id).map(id => wordOf(id) ?? PHRASES[id]).filter(Boolean);
-  if (!items.length) return finished('Chưa có từ nào', 'Từ bạn học sẽ nằm ở đây.', '#/tuvung', 'Học từ mới', link('Về trang chính', '#/', '.btn'), false, undefined, null);
-  const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' });
-  const draw = q => {
-    const found = items.filter(x => fold(plain([x.word, x.en, x.vi].join(' '))).includes(fold(q.trim())));
-    count.textContent = found.length ? `${found.length} mục` : 'Không có mục nào khớp. Thử từ ngắn hơn.';
-    list.replaceChildren(...found.map(x => h('li', {}, x.word ? [h('div.word-row', {}, h('div', {}, h('p.en', { lang: 'en' }, x.word), ipaLine(x)), iconButton(`Nghe “${x.word}”`, () => say(plain(x.en ? `${x.word}. ${x.en}` : x.word)), 'play')), h('p', {}, x.vi), x.en && h('p.vi', { lang: 'en' }, slots(x.en))] : [h('p.en', { lang: 'en' }, slots(x.en)), h('p.vi', {}, plain(x.vi))],
-      !x.word && h('div.row', {}, button('Nghe', () => say(plain(x.en)), '.btn', 'play'), link('Nói lại', `#/cau/${x.id}`, '.btn')))));
+/* ---------- Từ đã học ---------- */
+const MARKS = { dang: 'Đang học', lau: 'Nhớ lâu', biet: 'Đã biết' }, SHOWN = 60;
+const FILTERS = [['Tất cả', () => true, ''], ['Đang học', c => memory(c) === 'dang', 'Không có từ nào đang học.'], ['Nhớ lâu', c => memory(c) === 'lau', 'Chưa có từ nào. Ôn đúng thêm vài lần nữa thì từ sẽ vào đây.'], ['Hay quên', slippery, 'Không có từ nào hay quên.']];
+export async function bankScreen() {
+  const cards = app.state.cards, mine = app.view, hash = location.hash; let missing = 0;
+  if (Object.keys(cards).some(isLevelId)) { try { await loadLevels(); } catch { missing = Object.keys(cards).filter(id => isLevelId(id) && slot(cards, id) === id).length; } if (mine !== app.view || hash !== location.hash) return; }
+  const items = Object.keys(cards).filter(id => slot(cards, id) === id).map(id => ({ card: cards[id], x: wordOf(id) ?? PHRASES[id] })).filter(i => i.x);
+  if (!items.length) return missing ? failedScreen('#/') : finished('Chưa có từ nào', 'Từ bạn học sẽ nằm ở đây.', '#/', 'Về trang chính', nextLesson(), true, undefined, null);
+  const { learning, long } = wordCounts(cards), due = dueNow(cards).total, vn = n => n.toLocaleString('vi-VN');
+  const list = h('ul.bank'), count = h('p.small', { 'aria-live': 'polite' }), more = h('div.row'); let at = 0, most = SHOWN;
+  const row = ({ x, card }) => h('li', {}, h('div', {}, h('p', {}, h('b.en', { lang: 'en' }, x.word ?? slots(x.en)), ' ', x.word && [ipaOf(x) && h('span.ipa', {}, ipaText(x)), ' ', h('i.tick.inline.' + memory(card), {}, MARKS[memory(card)])]), h('p', {}, plain(x.vi)), x.word ? x.en && h('p.vi', { lang: 'en' }, slots(x.en)) : link('Nói lại', `#/cau/${x.id}`, '.text')),
+    iconButton(`Nghe “${x.word ?? plain(x.en)}”`, () => say(plain(x.word && x.en ? `${x.word}. ${x.en}` : x.word ?? x.en)), 'play'));
+  const draw = () => {
+    const q = fold(search.value.trim()), [, fits, none] = FILTERS[at], inside = items.filter(i => at === 0 || i.x.word && fits(i.card)), found = inside.filter(({ x }) => fold(plain([x.word, x.en, x.vi].join(' '))).includes(q));
+    count.textContent = found.length ? `${vn(found.length)} mục${missing ? `, còn ${vn(missing)} từ chưa tải được` : ''}` : q && inside.length ? 'Không có mục nào khớp. Thử từ ngắn hơn.' : none;
+    list.replaceChildren(...found.slice(0, most).map(row)); more.replaceChildren(...found.length > most ? [button('Xem thêm', () => { most += SHOWN; draw(); }, '.btn')] : []);
+    tabs.forEach((b, i) => b.setAttribute('aria-pressed', i === at));
   };
-  show(top('Từ đã học', '#/tuvung'), h('div.lesson', {}, h('label', {}, 'Tìm từ, gõ không dấu cũng được', h('input.field', { type: 'search', oninput: e => draw(e.target.value) })), count, list));
-  draw('');
+  const search = h('input.field', { type: 'search', placeholder: 'Tìm từ, gõ không dấu cũng được', 'aria-label': 'Tìm từ, gõ không dấu cũng được', oninput: () => { most = SHOWN; draw(); } });
+  const tabs = FILTERS.map(([name], i) => button(name, () => { at = i; most = SHOWN; draw(); }, '.chip')), act = due ? link('Ôn ngay', '#/5phut') : nextLesson(); act.className = 'btn main';
+  scenePage('tamthe', 'Từ đã học', '#/', h('article.the.het', {}, h('div', {}, h('h2.dai', {}, `Đang học ${vn(learning)} từ`), h('p', {}, long ? `Nhớ lâu ${vn(long)} từ.` : 'Ôn đúng vài lần thì từ chuyển sang nhớ lâu.')), act),
+    h('section.loc-tu', {}, h('div.chips', { role: 'group', 'aria-label': 'Lọc theo mức nhớ' }, tabs), search, count, list, more));
+  draw();
 }
 
 /* ---------- Đọc nghe thêm ---------- */

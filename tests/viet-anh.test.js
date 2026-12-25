@@ -12,7 +12,7 @@ test('khớp cả cụm đứng trên, khớp một phần đứng dưới; gõ 
   for (const q of ['', ' ', 'a', '((', '.*', 'zzzz']) assert.deepEqual(top(q), [], q);
 });
 test('từ hiếm xuống cuối, cách nói hay gặp ra đúng từ', () => {
-  const cats = top('mèo', 60); assert.equal(cats[0], 'cat'); for (const w of ['puss', 'mistress', 'kit']) assert.ok(cats.indexOf(w) > 0 && fromVietnamese('mèo', 60)[cats.indexOf(w)].rare, w);
+  const cats = top('mèo', 60); assert.equal(cats[0], 'cat'); assert.ok(!cats.includes('mistress')); for (const w of ['puss', 'kit']) assert.ok(cats.indexOf(w) > 0 && fromVietnamese('mèo', 60)[cats.indexOf(w)].rare, w);
   assert.deepEqual(top('bạn bè'), ['friend']); assert.deepEqual(top('ban be'), ['friend']);
   for (const [vi, en] of Object.entries(SAYINGS)) assert.equal(top(vi)[0]?.toLowerCase(), en, vi);
 });
