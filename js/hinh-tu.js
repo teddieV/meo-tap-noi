@@ -167,6 +167,8 @@ export const keepImages = topic => (TOPICS.find(t => t.id === topic)?.words ?? [
 export const missing = new Set();
 /** Hình để đặt lên thẻ học. Từ chỉ học bằng câu thì không có hình. */
 export const cardImage = w => { const src = w && !w.cloze ? wordImage(w) : null; return src && !missing.has(src) ? src : null; };
+/** Từ có hình nhưng hình không tải được. */
+export const brokenImage = w => !w.cloze && missing.has(wordImage(w));
 let held = [];
 /** Tải trước hình của đúng các từ trong lượt đang học. */
 export const loadImages = words => { held = [...new Set(words.filter(w => w && !w.cloze).map(wordImage).filter(Boolean))].map(src => { const i = new Image(); i.onload = () => missing.delete(src); i.onerror = () => missing.add(src); i.src = src; return i; }); };

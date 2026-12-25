@@ -17,6 +17,7 @@ Toàn bộ bài học được soạn riêng cho app. Trừ từ điển, tài l
 - Phiên âm: ipa-dict, MIT (`data/LICENSE-ipa-dict.txt`).
 - Từ theo bậc: `data/tu-theo-bac.txt`, bậc lấy từ CEFR-J 1.5 và Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0), nghĩa tự soạn. Chi tiết: `data/NGUON.md`.
 - Soát lỗi viết: Harper 3.2.0, Apache 2.0 (`lib/harper/LICENSE`). `harper.bin` là bản nén gzip của `harper_wasm_slim_bg.wasm`, không sửa gì.
+- Từ dễ gõ nhầm và từ đồng âm: `js/tu-khac.js`, tạo lại bằng `scripts/build-tu-khac.mjs` khi thêm từ mới. Độ thông dụng lấy từ wordfreq, nghĩa ngắn tự soạn ở `scripts/tu-khac-nghia.txt`.
 - Đổi file trong `data/` hoặc `lib/` thì tăng số trong `LIB` ở `sw.js`.
 
 Font Manrope (`fonts/OFL.txt`) và Baloo 2 (`fonts/OFL-Baloo2.txt`) theo giấy phép OFL.

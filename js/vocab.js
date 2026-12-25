@@ -1,4 +1,4 @@
-import { known as isKnown } from './trung.js';
+import { known as isKnown, slot } from './trung.js';
 import MORE from './vocab-more.js';
 // Từ theo chủ đề, tự soạn. {dạng cần điền} trong ví dụ. Không đổi id bộ và thứ tự từ, vì tiến độ lưu theo đó.
 const T = (id, name, rows) => ({ id, name, words: rows.map(([word, vi, en, exVi], i) => ({ id: `cd-${id}-${i + 1}`, word, vi, en, exVi })) });
@@ -108,6 +108,17 @@ export const TOPICS = [
   ...MORE.map(([id, name, rows]) => T(id, name, rows.trim().split('\n').map(r => { const [head, en, exVi] = r.split(' | '), [word, vi] = head.split(' = '); return [word, vi, en, exVi]; }))),
 ];
 export const TOPIC_WORDS = Object.fromEntries(TOPICS.flatMap(t => t.words.map(w => [w.id, w])));
+/** Trong một nhóm từ: bao nhiêu từ đã học, bao nhiêu từ bấm “Biết rồi”. */
+export function tally(cards, ids) {
+  const mine = ids.map(id => cards[slot(cards, id)]).filter(Boolean), sure = mine.filter(c => c.due === '9999-12-31').length;
+  return { learned: mine.length - sure, sure, left: ids.length - mine.length };
+}
+/** Ghi tiến độ của chủ đề, tách từ đã học với từ đã biết sẵn. */
+export function topicProgress(cards, ids) {
+  const { learned, sure, left } = tally(cards, ids);
+  if (learned && sure) return `Đã học ${learned}, đã biết ${sure}${left ? `, còn ${left} từ` : ' từ'}`;
+  return learned || sure ? `Đã ${sure ? 'biết' : 'học'} ${learned || sure}/${ids.length} từ` : `${ids.length} từ`;
+}
 /**
  * Chủ đề nên học tiếp: đang học dở và mới học gần nhất, rồi tới chủ đề đầu tiên chưa học. Học hết thì trả null.
  * Thẻ mới luôn được thêm vào cuối nên thẻ cuối cùng là từ vừa học.

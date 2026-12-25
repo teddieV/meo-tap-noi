@@ -10,6 +10,7 @@ import { GROUPS } from './nen-tang.js';
 import { learnWords, wordOf } from './study.js';
 import { ipaLine } from './look.js';
 import { dueNow, homeState } from './on-tap.js';
+import { askLevel } from './kieu-on.js';
 import { topicGrid } from './words.js';
 import { followButton } from './doc-theo.js';
 import { stopAll } from './speech.js';
@@ -24,12 +25,44 @@ export function keepVillage() {
   const img = document.querySelector('.lang img');
   if (navigator.serviceWorker?.controller && navigator.onLine && img?.currentSrc) for (const src of [img.currentSrc, ...layerImages()]) fetch(src).catch(() => {});
 }
+/** Đã chọn trình độ mà tự mở phần khác để học thì trang chính đi theo phần đó. */
+export function followPath(path) {
+  const now = app.state.path;
+  if (now && now !== 'sau' && now !== path) { app.state.path = path; persist(); }
+}
+/** Hỏi trình độ ngay trên thẻ giấy, chỉ với người chưa học gì. */
+function askCard() {
+  const pick = path => { app.state.path = path; persist(); const card = inviteCard(); document.querySelector('.lang .the').replaceWith(card); card.querySelector('.main').focus({ preventScroll: true }); loadPath(); };
+  const choice = (name, note, path) => h('button.btn', { type: 'button', onclick: () => pick(path) }, h('b', {}, name), h('small', {}, note));
+  return h('article.the.moi-on.hoi-bac', {}, h('h2', {}, 'Bạn ở mức nào?'), h('div.cac-muc', {}, choice('Mới bắt đầu', 'Từ căn bản nhất', 'A1'), choice('Biết cơ bản', 'Từ theo chủ đề', 'chu-de'), choice('Khá rồi', 'Thử từ bậc B1', 'B1')), button('Để sau', () => pick('sau'), '.text'));
+}
+/** Bộ kế tiếp của bậc đã chọn, hết bậc thì lên bậc trên. Hết cả thì trả null để quay về chủ đề. */
+function pathPack() {
+  const at = LEVELS.findIndex(l => l[0] === app.state.path);
+  if (at < 0) return null;
+  for (const [level] of LEVELS.slice(at)) { const pack = nextPack(app.state.cards, level, app.state.chua); if (pack || !levelsReady()) return { level, pack }; }
+  return null;
+}
+/** Danh sách từ theo bậc tải xong thì vẽ lại thẻ cho đúng bộ. */
+function loadPath() {
+  if (levelsReady() || !LEVELS.some(l => l[0] === app.state.path)) return;
+  const mine = app.view;
+  loadLevels().then(() => { if (mine === app.view) document.querySelector('.lang .the')?.replaceWith(inviteCard()); }, () => {});
+}
 /** Thẻ trên cảnh: mỗi lúc chỉ mời một việc. */
 function inviteCard() {
   const cards = app.state.cards, state = homeState(cards), next = nextTopic(cards), due = dueNow(cards);
   const learn = label => next ? link(label ?? `Học ${Math.min(5, next.left)} từ mới`, `#/tuvung/${next.topic.id}/hoc`, '.btn.main') : link('Học từ theo bậc', '#/bac', '.btn.main');
   const none = `Bạn đã học hết ${TOPICS.length} chủ đề.`;
   if (state === 'on') return h('article.the.moi-on', {}, h('h2', {}, [due.words && `${vn(due.words)} từ`, due.questions && `${vn(due.questions)} câu ngữ pháp`].filter(Boolean).join(' và ') + ' cần ôn'), h('p', {}, due.total > 5 ? 'Mỗi lượt 5 mục.' : 'Chỉ mất vài phút.'), link('Ôn ngay', '#/5phut', '.btn.main'));
+  if (askLevel(app.state)) return askCard();
+  const path = pathPack();
+  if (path) {
+    const { level, pack } = path, name = pack && level === 'A1' && pack.group ? pack.name : `bậc ${level}${pack ? `, ${packName(pack).toLowerCase()}` : ''}`, busy = pack && begun(pack), href = pack ? `#/tuvung/${pack.key}/hoc` : `#/bac/${level}`;
+    const text = busy ? progress(pack.known, pack.words.length) : level === 'A1' ? 'Những từ căn bản nhất. Từ nào biết rồi thì bỏ qua.' : 'Từ nào biết rồi thì bỏ qua.', act = link(busy && levelsReady() ? siftLabel(pack.words.map(w => w.id)) : 'Bắt đầu', href, '.btn.main');
+    return state === 'xong' ? h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, `${busy ? 'Học tiếp' : 'Tiếp theo'}: ${name}.`), act, link('Ôn thêm', '#/5phut/them', '.text'))
+      : h('article.the.moi-on', {}, h('h2', {}, busy ? `Học tiếp ${name}` : level === 'A1' ? `Bắt đầu với ${name}` : `Thử bậc ${level}`), h('p', {}, text), act);
+  }
   if (state === 'xong') return h('article.the.moi-on', {}, h('h2', {}, 'Hôm nay đã ôn xong'), h('p', {}, next ? `${next.known ? 'Học tiếp chủ đề' : 'Chủ đề tiếp theo:'} ${next.topic.name}.` : none), learn(), link('Ôn thêm', '#/5phut/them', '.text'));
   return h('article.the.moi-on', {}, h('h2', {}, 'Bắt đầu với 5 từ'), h('p', {}, next ? `Chủ đề ${next.topic.name}, toàn từ hay gặp.` : none), learn('Học thử'));
 }
@@ -52,7 +85,7 @@ export function homeScreen() {
         row('#/ipa', 'Bảng IPA', '46 âm giọng Mỹ, có mẹo đọc cho người Việt'),
         row('#/congthuc', 'Bảng công thức', 'Các thì, cấu trúc, động từ bất quy tắc'),
         row('#/luyenthem', 'Luyện thêm', 'Khóa 10 bài, truyện, luyện nói'))))));
-  wakeVillage();
+  wakeVillage(); loadPath();
   // Có từ theo bậc thì tải danh sách từ để đếm đúng những từ ôn được, lệch thì sửa lại thẻ
   if (levelsReady() || !ids.some(isLevelId)) return;
   const mine = app.view, before = dueNow(cards).total;
@@ -112,6 +145,7 @@ export function levelsScreen(level) {
 }
 /** Lọc: từ nào biết rồi thì bỏ qua, từ chưa biết được lưu ngay vào danh sách chờ học. Lần sau vào thì lọc nốt, lọc hết rồi thì học tiếp. */
 export function siftScreen(set, back) {
+  if (set.level) followPath(set.level);
   const queue = unsorted(set.ids), total = queue.length, waiting = () => toLearn(set.ids), done = []; // done: các lần bấm, để hoàn tác
   const learn = () => { const ids = waiting(); learnWords(back, set.name, ids, text => finished(`Xong ${set.name}`, text, set.next ?? back, set.next ? 'Bộ tiếp theo' : 'Về bộ từ', [followButton(ids), link('Xem lại bộ này', back, '.btn')])); };
   if (!total) return waiting().length ? learn() : go(back);

@@ -4,10 +4,11 @@ import { TOPIC_WORDS } from './vocab.js';
 import { GRAMMAR_IDS, GRAMMAR_TASKS, TIERS, QUIZ } from './ngu-phap.js';
 import { tokens } from './text.js';
 import { PACE, LOW, HIGH } from './nhip.js';
+import { PATHS } from './kieu-on.js';
 export const KEY = 'meo-tap-noi';
 const IDS = new Set(LESSONS.map(l => l.id)), UNIT_IDS = new Set(UNITS.map(u => u.id)), PART_IDS = PARTS.map(p => p[0]);
 const CARDS = new Set([PHRASES, WORDS, TASKS, TOPIC_WORDS, GRAMMAR_TASKS].flatMap(Object.keys));
-export const fresh = () => ({ own: [], text: '', chua: [], at: {}, parts: {}, quiz: {}, writing: {}, level: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, deep: false, sound: false, music: false, follow: { slow: false, vi: true, wait: true, pace: [...PACE], at: {} } } });
+export const fresh = () => ({ own: [], text: '', chua: [], at: {}, parts: {}, quiz: {}, writing: {}, level: null, path: null, done: [], cards: {}, progress: {}, mine: {}, settings: { rate: 1, voice: '', mic: null, vary: true, deep: false, sound: false, music: false, follow: { slow: false, vi: true, wait: true, pace: [...PACE], at: {} } } });
 const LEVEL_WORD = /^(?:bac|nen)-[\p{L}' .-]{1,40}$/u;
 const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
@@ -23,6 +24,7 @@ export function cleanWord(w) {
 export function clean(raw) {
   const s = fresh(), r = obj(raw), set = obj(r.settings);
   if (int(r.level, 1, 3)) s.level = r.level;
+  if (PATHS.includes(r.path)) s.path = r.path; // hướng học đã chọn ở trang chính
   if (Array.isArray(r.done)) s.done = [...new Set(r.done.filter(id => IDS.has(id)))];
   const mine = new Set();
   for (const w of Array.isArray(r.own) ? r.own.slice(0, 2000) : []) { const c = cleanWord(w); if (c && !mine.has(c.id)) { mine.add(c.id); s.own.push(c); } }
@@ -58,6 +60,7 @@ export function clean(raw) {
   for (const k of ['slow', 'vi', 'wait']) if (typeof f[k] === 'boolean') mine_[k] = f[k];
   if (Array.isArray(f.pace) && f.pace.length === 2 && f.pace.every(x => typeof x === 'number' && x >= LOW && x <= HIGH)) mine_.pace = [...f.pace];
   for (const [k, n] of Object.entries(obj(f.at))) if (/^([ABC][12]|[a-z-]{2,20})$/.test(k) && int(n, 0, 999)) mine_.at[k] = n;
+  if (set.vary === false) s.settings.vary = false;
   if (set.deep === true) s.settings.deep = true;
   if (typeof set.mic === 'boolean') s.settings.mic = set.mic;
   return s;

@@ -81,6 +81,15 @@ export function setCount(count) {
   const at = count.split('/').map(Number); kept = { key: location.hash, at };
   main.querySelector('.vach').replaceChildren(...[marks(at)].flat()); main.querySelector('.dau b').lastChild.data = count;
 }
+/** Thẻ từ mới có câu dài: thu hình vừa đủ để nút không che dòng cuối. Chữ giữ nguyên cỡ. */
+function fitPicture() {
+  const pic = main.querySelector('.man>.giua .the>.anh-tu.to');
+  if (!pic) return;
+  pic.style.height = '';
+  const over = pic.closest('.man').offsetHeight - innerHeight; // không tính hiệu ứng đang chạy
+  if (over > 0 && innerHeight > 480) pic.style.height = `${Math.max(pic.offsetHeight - over, 72)}px`;
+}
+addEventListener('resize', fitPicture); document.fonts?.addEventListener('loadingdone', fitPicture); // chữ tải xong thì đo lại
 export function stage({ u, name, guide, count, tag }, card, bar) {
   const m = /(\d+)\/(\d+)/.exec(count), key = location.hash, at = m ? [+m[1], +m[2]] : kept.key === key ? kept.at : null;
   kept = { key, at };
@@ -88,6 +97,7 @@ export function stage({ u, name, guide, count, tag }, card, bar) {
   card.classList.add('the'); if (tag) card.prepend(h('p.nhan', {}, tag));
   show(h('div.man', {}, h('header.dau', {}, h('a.back', { href: typeof u === 'string' ? u : u ? `#/hoc/${u.id}` : '#/', 'aria-label': 'Quay lại', html: ICON.back }), title(name, '.sr'), h('div.vach', { 'aria-hidden': 'true' }, line), m && h('b', {}, h('span.sr', {}, 'Mục '), m[0])),
     h('p.sr', {}, guide), h('div.giua', {}, peek(), h('div.chop', {}, card)), bar));
+  fitPicture();
 }
 /** Bề ngang ước chừng của một từ: m, w rộng hơn; i, l, t, r hẹp hơn. Từ quá rộng thì thu chữ để không gãy giữa từ. */
 const wide = word => word.split(/[\s-]/).some(x => [...x].reduce((n, c) => n + (/[mw]/i.test(c) ? 1.5 : /[ijltrf]/i.test(c) ? .6 : 1), 0) > 10.5);
