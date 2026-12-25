@@ -551,6 +551,12 @@ const undoSift = async () => {
     const p = await open('ok', phone, '#/tra/holiday'); await p.locator('.senses li').first().waitFor(); assert.equal(await p.locator('.senses li p').first().innerText(), 'kỳ nghỉ; ngày lễ', 'nghĩa trên thẻ không có nhãn từ loại');
     await p.getByRole('searchbox').fill('ngày nghỉ'); await p.locator('.viet button', { hasText: 'holiday' }).getByText('kỳ nghỉ; ngày lễ · ', { exact: false }).waitFor(); await p.context().close();
   };
+  // Gợi ý nghĩa khi tự thêm từ: cùng quy tắc với Tra từ
+  const hints = async () => {
+    const p = await open('ok', phone, '#/tuvung/them'), word = p.getByLabel('Từ hoặc cụm từ'), chips = p.locator('.chips li');
+    for (const [w, first] of [['land', 'đất, đất liền; hạ cánh'], ['mean', 'có nghĩa là; muốn nói; xấu tính, keo kiệt'], ['who', 'ai']]) { await word.fill(w); await p.waitForFunction(t => document.querySelector('.chips li')?.innerText === t, first).catch(async () => assert.equal(await chips.first().innerText(), first, w)); }
+    await p.context().close();
+  };
   // “Biết rồi” khi học từ theo chủ đề
   const knowWord = async () => {
     const p = await open('ok', { width: 375, height: 667 }), word = () => p.locator('.the .en').first().innerText(), far = '9999-12-31', cards = async () => (await st(p)).cards; await seed(p, { path: 'sau' }); await p.goto(url + '#/tuvung/cong-viec/hoc'); await p.locator('.the .en').first().waitFor();
@@ -623,10 +629,10 @@ const undoSift = async () => {
       await find('con mèo'); await p.locator('.viet b').first().waitFor(); const cats = await p.locator('.viet b').allInnerTexts(); assert.equal(cats[0], 'cat'); assert.ok(!cats.includes('mistress')); await find('!!!'); await p.waitForFunction(() => !document.querySelector('.tra .viet')); await find('xqzwv'); await p.getByText('Không tìm thấy').waitFor(); await p.context().close();
     }
   };
-  const parts = { course, story, tune, along, pictures, cardPictures, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull, nearMiss, kinds, askPath, knowWord, afterReview, offlinePick, earlyPick, cardFirst };
+  const parts = { course, story, tune, along, pictures, cardPictures, full, vocab, levels, grammar, reader, writer, safety, noMic, trouble, narrow, crew, sounds, noteAfter, inside, village, twins, reactions, basics, reviewMore, dueCount, undoSift, keepSift, askAgain, sentences, overnight, readings, reference, noNull, nearMiss, kinds, askPath, knowWord, afterReview, offlinePick, earlyPick, cardFirst, hints };
   if (process.env.ONLY) { for (const k of process.env.ONLY.split(',')) await parts[k]().then(() => console.log('đạt', k), e => { console.log('TRƯỢT', k, '-', e.message.split('\n').slice(0, 4).join(' '), /e2e.cjs:\d+:\d+/.exec(e.stack)?.[0]); process.exitCode = 1; }); if (errors.length) { console.log('LỖI TRANG', errors); process.exitCode = 1; } await b.close(); return server.close(); }
   // Mỗi lúc chỉ chạy vài phần, chạy hết cùng lúc thì trình duyệt tải trang quá chậm và báo hỏng oan
-  const queue = [course, along, kinds, nearMiss, askPath, offlinePick, earlyPick, cardFirst, knowWord, afterReview, cardPictures, story, crew, tune, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
+  const queue = [course, along, kinds, nearMiss, askPath, offlinePick, earlyPick, cardFirst, hints, knowWord, afterReview, cardPictures, story, crew, tune, sounds, full, vocab, levels, grammar, reader, noteAfter, inside, village, twins, reactions, basics, noNull, reviewMore, dueCount, undoSift, readings, reference, writer, safety, noMic, trouble, narrow];
   await pictures(); // đếm hình đã xin máy chủ nên phải chạy một mình
   await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await queue.shift()(); }));
   // 7. Có bản mới: đang học thì không bị cắt ngang, về trang chính thì tự tải lại

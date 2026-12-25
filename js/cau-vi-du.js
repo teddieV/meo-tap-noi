@@ -609,7 +609,7 @@ angry|He is {angry} because you broke his phone.|Anh ấy tức giận vì bạn
 discuss|Let's {discuss} this problem at the meeting.|Mình thảo luận vấn đề này trong cuộc họp nhé.
 everywhere|Her cat is always with her. It goes {everywhere}.|Con mèo luôn ở bên cô ấy, đi theo khắp nơi.
 hole|There's a {hole} in my pocket.|Túi quần mình bị thủng một lỗ.
-holiday|We went to the beach on {holiday}.|Kỳ nghỉ vừa rồi nhà mình đi biển.|vacation
+holiday|We spent the {holiday} at the beach.|Nhà mình nghỉ lễ ở biển.|vacation
 leg|He hurt his {leg} and can't walk.|Anh ấy bị đau chân, không đi được.
 lunch|We eat {lunch} at twelve o'clock.|Chúng mình ăn bữa trưa lúc mười hai giờ.
 milk|Babies drink {milk}, not coffee.|Em bé uống sữa, không uống cà phê.

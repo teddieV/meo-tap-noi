@@ -1,5 +1,5 @@
 // Tra ngược: gõ tiếng Việt, có dấu hay không dấu, ra từ tiếng Anh. Tìm trong nghĩa app tự soạn trước, rồi tới từ điển mở.
-import { allWords, cardsOf, beyond, levelsReady } from './bac.js';
+import { allWords, cardsOf, beyond, joined, levelsReady } from './bac.js';
 import { rawEntries, isForm, lookup } from './dict.js';
 import { COMMON } from './tu-hay-gap.js';
 
@@ -57,7 +57,8 @@ function search(q, max, answered = false) {
   const list = [...found.values()].map(x => ({ ...x, rare: x.rank[2] > 0 && (x.rank[2] > 1 || often(x.word) === Infinity) })), plain = answered || list.some(x => !x.rare && !x.rank[0]);
   // Từ app có dạy mà khớp ở nghĩa từ điển thì vẫn hiện nghĩa trên thẻ trước. Thứ tự không đổi.
   const shown = (word, vi, source) => {
-    const cards = source && levelsReady() ? cardsOf(word) : [];
+    if (!source) return joined(word) || vi;
+    const cards = levelsReady() ? cardsOf(word) : [];
     if (!cards.length) return vi;
     const match = cards.find(c => any.test(c)), more = !match && beyond(vi, cards);
     return match ?? (more ? `${cards[0]} · ${more}` : cards[0]);
@@ -72,7 +73,7 @@ const compare = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]
 /** Các từ tiếng Anh có nghĩa là câu gõ vào, khớp cả cụm đứng trên. whole: khớp trọn một ý. */
 export function fromVietnamese(text, max = 30) {
   const q = tidy(text); if (q.length < 2) return [];
-  const word = ACCENT.test(q) ? SAYINGS[q] : PLAIN[q], hit = word && lookup(word), known = word && (allWords().find(w => w.word.toLowerCase() === word) ?? (hit && { word: hit.word, vi: hit.senses[0].vi })), first = known ? [{ word: known.word, vi: known.vi, rare: false, whole: true }] : [];
+  const word = ACCENT.test(q) ? SAYINGS[q] : PLAIN[q], hit = word && lookup(word), known = word && (allWords().find(w => w.word.toLowerCase() === word) ?? (hit && { word: hit.word, vi: hit.senses[0].vi })), first = known ? [{ word: known.word, vi: joined(known.word) || known.vi, rare: false, whole: true }] : [];
   const hits = [...first, ...search(q, max, !!known).filter(x => x.word.toLowerCase() !== word)].slice(0, max);
   return hits.length || !ACCENT.test(q) ? hits : search(bare(q), max); // gõ thiếu vài dấu
 }

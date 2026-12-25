@@ -42,14 +42,24 @@ let index = null;
 /** Lập một lần cho mỗi lần nạp danh sách: tra tiếng Việt hỏi từng kết quả, quét cả nghìn thẻ mỗi lần thì máy yếu bị giật. */
 function byWord() {
   if (index && index.from === words) return index;
-  const topic = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w.vi])), levels = new Map();
-  if (words) for (const w of [...[...BASE.values()].map(w => ({ ...w, level: 'A1' })), ...words.values()].sort((a, b) => a.level.localeCompare(b.level))) { const k = keyOf(w.word); (levels.get(k) ?? levels.set(k, []).get(k)).push(w.vi); }
+  const topic = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w])), levels = new Map();
+  if (words) for (const w of [...[...BASE.values()].map(w => ({ ...w, level: 'A1' })), ...words.values()].sort((a, b) => a.level.localeCompare(b.level))) { const k = keyOf(w.word); (levels.get(k) ?? levels.set(k, []).get(k)).push(w); }
   return index = { from: words, topic, levels };
 }
-/** Nghĩa trên thẻ của một từ: chủ đề hay bài học trước, rồi các thẻ theo bậc từ thấp lên. Chưa tải danh sách bậc thì chỉ có chủ đề. */
+/** Dòng đầu khi tra của những từ mà nghĩa theo bậc đứng trước thẻ Nền tảng. Chỉ dùng cho tra từ, thẻ học giữ nguyên. */
+const LINES = { land: 'đất, đất liền; hạ cánh', initial: 'ban đầu; chữ cái đầu của tên', record: 'kỷ lục; bản ghi; ghi âm, ghi hình', flat: 'phẳng; căn hộ (Anh-Anh)', patient: 'kiên nhẫn; bệnh nhân', moral: 'thuộc đạo đức; bài học rút ra', shift: 'ca làm việc; dịch chuyển', stick: 'cây gậy, que; dán, dính' };
+/** Nối nghĩa của nhiều thẻ thành một dòng, ý đã có thì không nhắc lại. */
+const join = list => list.reduce((line, vi) => [line, ...vi.split(';').map(part => beyond(part, [line]))].filter(Boolean).join('; '), '');
+/** Từ có cả thẻ Nền tảng lẫn thẻ theo bậc: một dòng đủ nghĩa cả hai, Nền tảng trước. Không thì trả chuỗi rỗng. */
+export function joined(word) {
+  const key = keyOf(word), list = byWord().levels.get(key) ?? [], base = list.filter(w => BASE.has(w.id)), rest = list.filter(w => !BASE.has(w.id));
+  return base.length && rest.length ? LINES[key] ?? join([...base, ...rest].map(w => w.vi)) : '';
+}
+/** Nghĩa trên thẻ của một từ: chủ đề hay bài học trước, rồi các thẻ theo bậc từ thấp lên. Chưa tải danh sách bậc thì chỉ có chủ đề.
+    Có dòng gộp thì dòng đó đứng đầu, thẻ chủ đề cùng nghĩa với thẻ bậc không nhắc lại. */
 export function cardsOf(word) {
-  const key = keyOf(word), { topic, levels } = byWord();
-  const list = [...(topic.has(key) ? [topic.get(key)] : []), ...levels.get(key) ?? []];
+  const key = keyOf(word), { topic, levels } = byWord(), own = topic.get(key), both = joined(word), at = levels.get(key) ?? [];
+  const list = both ? [both, ...(own && !at.some(w => twin(w.id) === own.id) ? [own.vi] : [])] : [...(own ? [own.vi] : []), ...at.map(w => w.vi)];
   return list.filter((vi, i) => !list.some((other, j) => j !== i && within(vi, ideas(other)) && (j < i || !within(other, ideas(vi)))));
 }
 /** Phần của một nghĩa nói thêm điều chưa có trên thẻ. */

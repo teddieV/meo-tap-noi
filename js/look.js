@@ -1,6 +1,5 @@
 // Tra từ: trang Tra từ, chạm vào từ trong bài đọc, và đọc bài người học tự dán.
 import { ICON } from './art.js';
-import { WORDS } from './course.js';
 import { TOPIC_WORDS } from './vocab.js';
 import { IPA, FIXED } from './ipa.js';
 import { toCard } from './am.js';
@@ -18,7 +17,6 @@ import { fromVietnamese, frequency } from './viet-anh.js';
 /** Nhãn chỉ nói cách đọc, không lộ nghĩa, nên mặt trước thẻ vẫn hiện. */
 const FORMS = new Set(['nói nhanh', 'nhấn mạnh', 'trước nguyên âm']);
 const keyOf = w => tokens(w).join(' ');
-const TAUGHT = new Map(Object.values({ ...TOPIC_WORDS, ...WORDS }).map(w => [keyOf(w.word), w]));
 const own = (table, key) => Object.hasOwn(table, key) ? table[key] : '';
 /** Từ lưu từ trước có thể mang phiên âm cũ, nên bản sửa tay được ưu tiên. */
 export const ipaOf = w => ((w.id?.startsWith('toi-') && own(FIXED, w.word.toLowerCase())) || w.ipa || own(IPA, w.word))
@@ -158,9 +156,9 @@ export function meaningHints(word, vi, en) {
   let t = 0;
   const draw = async () => {
     const q = word.value.trim(); if (!q) return box.replaceChildren();
-    try { await loadDict(); } catch { return; }
+    try { await Promise.all([loadDict(), loadLevels().catch(() => {})]); } catch { return; }
     if (q !== word.value.trim()) return;
-    const hit = lookup(q), taught = TAUGHT.get(keyOf(q)), list = [...new Set([...(taught ? [taught.vi] : []), ...(hit?.senses.map(s => s.vi) ?? [])])].slice(0, 5);
+    const hit = lookup(q), list = [...new Set(withCards(hit?.word ?? q, hit?.senses ?? []).map(s => s.vi))].slice(0, 5); // cùng quy tắc với Tra từ
     box.replaceChildren(...list.map(s => h('li', {}, button(s, () => { vi.value = s; en.focus(); }, '.chip'))));
   };
   word.addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 250); });

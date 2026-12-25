@@ -8,7 +8,7 @@ App tự học tiếng Anh cho người Việt: ngữ pháp theo bậc A1–C2, 
 - **Thêm bài học:** ngữ pháp ở `js/ngu-phap-a.js`, `-b.js`, `-c.js`; từ theo chủ đề ở `js/vocab-more.js`; từ theo bậc ở `scripts/bac/` rồi chạy `scripts/build-levels.py`; bảng công thức ở `js/cong-thuc.js`; bảng IPA ở `js/am.js`; khóa 10 bài ở `js/course.js`; luyện nói ở `js/lessons.js`. Đừng đổi id hay thứ tự của từ và câu đã có, vì tiến độ của người học lưu theo id. Khi đổi file, tăng số trong `CACHE` ở `sw.js`.
 - **Đăng lên mạng:** trang thật https://teddiev.github.io/meo-tap-noi/ lấy từ nhánh `main` (GitHub Pages, thư mục gốc). Làm trên `lang-giay`, chủ app duyệt rồi mới gộp vào `main`. Vài phút sau trang tự lên bản mới, xem số trong `CACHE` ở `sw.js`.
 
-## Cách học (bản 58)
+## Cách học (bản 59)
 
 - **Lịch ôn** (`js/srs.js`): 1, 3, 7, 14, 30 ngày. Sai thì về mốc đầu. Không đổi các mốc này.
 - **Kiểu câu khi ôn** (`js/kieu-on.js`) đổi theo `step` của thẻ: 0 và 1 nhìn nghĩa, 2 nghe rồi gõ, từ 3 nhìn hình và câu. Thiếu giọng, hình hay câu thì tự về kiểu nhìn nghĩa. Tắt được trong Cài đặt.
@@ -16,7 +16,7 @@ App tự học tiếng Anh cho người Việt: ngữ pháp theo bậc A1–C2, 
 - **Trang chính mời gì** (`js/home.js`): có mục đến hạn thì ôn, không thì theo trình độ đã chọn (`path` trong tiến độ). `nextLesson()` cho nút học tiếp ở cuối lượt ôn. Quên quá nửa lượt thì nút chính là "Về trang chính".
 - **Từ đã học** (`bankScreen` trong `js/study.js`, đếm ở `js/on-tap.js`): nhớ lâu là `step` từ 3; hay quên là đang học mà sai từ hai lần; từ bấm "Biết rồi" có hạn `9999-12-31` và không tính vào hai số trên.
 - **Từ có hai khóa** (`js/trung.js`): cùng một từ ở chủ đề và ở bậc được coi là một lúc đọc, không sửa dữ liệu đã lưu.
-- **Tra từ** (`js/look.js`, `js/dict.js`, `js/viet-anh.js`): gợi ý khi sai chính tả, tách từng từ trong cụm, tra ngược tiếng Việt xếp từ hay gặp trước. Từ app dạy thì nghĩa trên thẻ đứng đầu (`withCards` ở `js/bac.js`); chưa tải được danh sách bậc thì tra như cũ.
+- **Tra từ** (`js/look.js`, `js/dict.js`, `js/viet-anh.js`): gợi ý khi sai chính tả, tách từng từ trong cụm, tra ngược tiếng Việt xếp từ hay gặp trước. Từ app dạy thì nghĩa trên thẻ đứng đầu (`withCards` ở `js/bac.js`); chưa tải được danh sách bậc thì tra như cũ. Từ có cả thẻ Nền tảng và thẻ theo bậc thì gộp một dòng, Nền tảng trước; từ nào cần bậc trước thì ghi ở `LINES`. Gợi ý nghĩa khi tự thêm từ dùng cùng quy tắc.
 - Trường mới trong tiến độ phải đi qua `clean()` ở `js/store.js`, và file tiến độ cũ vẫn phải nhập được.
 
 Thiết kế ở `thiet-ke/THIET-KE.md`. Việc còn để ngỏ và lý do các lựa chọn ở `CHO-DUYET.md`.
