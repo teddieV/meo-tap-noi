@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = new URL('../', import.meta.url), read = f => readFileSync(new URL(f, root), 'utf8');
 export const TARGET = 'js/hinh-tu.js', START = '/* máy điền: npm run hinh */\n', END = '/* hết phần máy điền */\n';
 const lines = f => read(f).split('\n').filter(l => l && !l.startsWith('#'));
-export const slug = word => word.toLowerCase().replace(/[^a-z]+/g, '-');
+export const slug = word => word.toLowerCase().replace(/['’]/g, '').replace(/[^a-z]+/g, '-');
 export const waiting = () => lines('scripts/hinh-cho-sua.txt').map(l => l.trim());
 
 export function build() {

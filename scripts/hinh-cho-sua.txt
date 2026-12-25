@@ -1,5 +1,6 @@
 # Hình đang chờ vẽ lại. File vẫn nằm trong hinh/tu/ nhưng app chưa dùng, từ hiện bảng chữ.
 # Mỗi dòng là <chủ đề hoặc bậc>/<tên file>. Sửa và duyệt xong thì xóa dòng đó rồi chạy: npm run hinh
-a1/bear
-a1/light
-a1/card
+a1/between
+a1/big
+a1/hot
+b2/inside
