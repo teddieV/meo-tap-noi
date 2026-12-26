@@ -2,9 +2,10 @@
 
 ## Hiện trạng
 - Trang thật và `main` đang ở bản 59. Đã gộp: tra từ hiện nghĩa trên thẻ lên đầu (từ có cả thẻ Nền tảng và thẻ theo bậc thì gộp một dòng), gợi ý nghĩa khi tự thêm từ theo cùng quy tắc, câu ví dụ holiday và fear khớp hình dùng chung, nghĩa ngắn cho tory, font, frost, harper, chọn trình độ xong thì tải sẵn danh sách từ theo bậc. Không còn đợt nào đang làm dở.
+- Trang giới thiệu (`README.md`, ảnh ở `docs/hinh/`) đã gộp vào `main`, không đổi app, không tăng số bản. Ảnh `docs/hinh/chia-se.png` chủ app tự tải lên GitHub (Settings, Social preview). Bản `main` ngay trước đó: commit `0ab47fc`.
 - `lang-giay` bằng `main`. Hai nhánh vẽ hình `hinh-tu-bac` và `hinh-tu-vung` đã gộp hết.
 - Bản `main` ngay trước bản 59 (bản 57): commit `2178786`. Trước bản 57 (bản 56): commit `e6526a8`. Trước bản 56 (bản 55): commit `1673336`. Muốn quay lại thì hoàn tác (revert) commit merge.
-- Cách app hoạt động: đọc `README.md` trước.
+- Cách app hoạt động: đọc `docs/PHAT-TRIEN.md` trước.
 
 ## Việc còn để ngỏ
 Cần người dùng thử:

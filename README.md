@@ -1,38 +1,103 @@
-# Mèo Học Tiếng Anh
+<p align="center">
+  <a href="https://teddiev.github.io/meo-tap-noi/"><img src="docs/hinh/bia.webp" alt="Ảnh bìa: mèo đen bằng giấy trong làng giấy, tên app Mèo Học Tiếng Anh và hai màn hình điện thoại của app" width="100%"></a>
+</p>
 
-App tự học tiếng Anh cho người Việt: ngữ pháp theo bậc A1–C2, từ vựng theo chủ đề, từ vựng theo bậc, tra từ, bảng IPA và bảng công thức. Có thêm khóa 10 bài và phần luyện nói. Miễn phí, chạy trên Chrome hoặc Edge, cài được trên Windows và Android.
+<h1 align="center">Mèo Học Tiếng Anh</h1>
 
-- **Chạy thử trên máy:** `npm start`, rồi mở http://localhost:8080
-- **Kiểm tra:** `npm test` và `npm run e2e` (cần Playwright)
-- **Kiểm tra** chạy lần lượt, đừng chạy hai bộ e2e cùng lúc vì máy chậm thì báo hỏng oan. Trọn bộ e2e mất hơn 2 phút; chạy riêng vài phần: `ONLY=kinds,afterReview node tests/e2e.cjs`.
-- **Thêm bài học:** ngữ pháp ở `js/ngu-phap-a.js`, `-b.js`, `-c.js`; từ theo chủ đề ở `js/vocab-more.js`; từ theo bậc ở `scripts/bac/` rồi chạy `scripts/build-levels.py`; bảng công thức ở `js/cong-thuc.js`; bảng IPA ở `js/am.js`; khóa 10 bài ở `js/course.js`; luyện nói ở `js/lessons.js`. Đừng đổi id hay thứ tự của từ và câu đã có, vì tiến độ của người học lưu theo id. Khi đổi file, tăng số trong `CACHE` ở `sw.js`.
-- **Đăng lên mạng:** trang thật https://teddiev.github.io/meo-tap-noi/ lấy từ nhánh `main` (GitHub Pages, thư mục gốc). Làm trên `lang-giay`, chủ app duyệt rồi mới gộp vào `main`. Vài phút sau trang tự lên bản mới, xem số trong `CACHE` ở `sw.js`.
+<p align="center">App học tiếng Anh cho người Việt: mỗi lượt vài từ có hình, rồi ôn lại cùng một chú mèo.</p>
 
-## Cách học (bản 59)
+<p align="center">
+  <a href="https://teddiev.github.io/meo-tap-noi/"><img src="docs/hinh/nut-dung-thu.png" alt="Dùng thử ngay" width="210"></a>
+</p>
 
-- **Lịch ôn** (`js/srs.js`): 1, 3, 7, 14, 30 ngày. Sai thì về mốc đầu. Không đổi các mốc này.
-- **Kiểu câu khi ôn** (`js/kieu-on.js`) đổi theo `step` của thẻ: 0 và 1 nhìn nghĩa, 2 nghe rồi gõ, từ 3 nhìn hình và câu. Thiếu giọng, hình hay câu thì tự về kiểu nhìn nghĩa. Tắt được trong Cài đặt.
-- **Chấm gần đúng** (`js/chinh-ta.js`): sai một chữ, sai dạng, cụm thiếu một từ hoặc sai giới từ thì cho gõ lại một lần. Gõ ra từ khác có thật thì sai luôn.
-- **Trang chính mời gì** (`js/home.js`): có mục đến hạn thì ôn, không thì theo trình độ đã chọn (`path` trong tiến độ). `nextLesson()` cho nút học tiếp ở cuối lượt ôn. Quên quá nửa lượt thì nút chính là "Về trang chính".
-- **Từ đã học** (`bankScreen` trong `js/study.js`, đếm ở `js/on-tap.js`): nhớ lâu là `step` từ 3; hay quên là đang học mà sai từ hai lần; từ bấm "Biết rồi" có hạn `9999-12-31` và không tính vào hai số trên.
-- **Từ có hai khóa** (`js/trung.js`): cùng một từ ở chủ đề và ở bậc được coi là một lúc đọc, không sửa dữ liệu đã lưu.
-- **Tra từ** (`js/look.js`, `js/dict.js`, `js/viet-anh.js`): gợi ý khi sai chính tả, tách từng từ trong cụm, tra ngược tiếng Việt xếp từ hay gặp trước. Từ app dạy thì nghĩa trên thẻ đứng đầu (`withCards` ở `js/bac.js`); chưa tải được danh sách bậc thì tra như cũ. Từ có cả thẻ Nền tảng và thẻ theo bậc thì gộp một dòng, Nền tảng trước; từ nào cần bậc trước thì ghi ở `LINES`. Gợi ý nghĩa khi tự thêm từ dùng cùng quy tắc.
-- Trường mới trong tiến độ phải đi qua `clean()` ở `js/store.js`, và file tiến độ cũ vẫn phải nhập được.
+<p align="center"><b>Miễn phí, không cần tài khoản.</b> Mở bằng Chrome hoặc Edge là học được.</p>
 
-Thiết kế ở `thiet-ke/THIET-KE.md`. Việc còn để ngỏ và lý do các lựa chọn ở `CHO-DUYET.md`.
+<p align="center">
+  <img src="docs/hinh/hoc-mot-tu.webp" alt="Ảnh động: xem thẻ từ bridge, gõ lại từ, mèo đen cười và nhún lên khi trả lời đúng" width="320">
+</p>
 
-Tiến độ nằm trong trình duyệt của người học và không được gửi lên đây. Nhận dạng giọng nói do trình duyệt lo và có thể gửi âm thanh tới Google hoặc Microsoft.
+## Điểm nổi bật
 
-Toàn bộ bài học được soạn riêng cho app. Trừ từ điển, tài liệu của nơi khác chỉ dẫn link. Đừng đưa sách có bản quyền, như bộ đề Cambridge IELTS, vào repo công khai này.
+- **Hình đúng nghĩa:** hình của từ được vẽ theo đúng nghĩa trong câu ví dụ.
+- **Ôn theo mức nhớ:** từ nhớ tốt thì lâu mới hỏi lại, từ quên thì mai gặp lại.
+- **Câu hỏi đổi kiểu:** càng nhớ lâu, câu hỏi càng ít gợi ý.
+- **Đọc theo:** mèo đọc từng câu, chữ sáng theo, rồi tới lượt bạn đọc.
+- **Tra từ Anh và Việt:** gõ tiếng Anh, hoặc tiếng Việt có dấu hay không dấu đều được.
+- **Học khi mất mạng:** đã mở app một lần thì mất mạng vẫn học được những phần đã tải.
 
-## Nguồn mở
+App có 370 từ theo 20 chủ đề, 4.340 từ và cụm từ theo sáu bậc A1 đến C2, và 40 bài ngữ pháp.
 
-- Từ điển Anh–Việt rút gọn: `data/tu-dien.txt`, CC BY-SA 4.0. Nguồn và những gì đã đổi: `data/NGUON.md`. Tạo lại bằng `scripts/build-dict.py`.
-- Phiên âm: ipa-dict, MIT (`data/LICENSE-ipa-dict.txt`).
-- Từ theo bậc: `data/tu-theo-bac.txt`, bậc lấy từ CEFR-J 1.5 và Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0), nghĩa tự soạn. Chi tiết: `data/NGUON.md`.
-- Soát lỗi viết: Harper 3.2.0, Apache 2.0 (`lib/harper/LICENSE`). `harper.bin` là bản nén gzip của `harper_wasm_slim_bg.wasm`, không sửa gì.
-- Từ dễ gõ nhầm và từ đồng âm: `js/tu-khac.js`, tạo lại bằng `scripts/build-tu-khac.mjs` khi thêm từ mới. Độ thông dụng lấy từ wordfreq, nghĩa ngắn tự soạn ở `scripts/tu-khac-nghia.txt`.
-- Từ hay gặp để xếp thứ tự khi tra: `js/tu-hay-gap.js`, tạo lại bằng `scripts/build-hay-gap.mjs`. Hai script này cần một file tần suất, mỗi dòng là từ, TAB, điểm zipf, lấy từ `wordfreq` của Python (`top_n_list` và `zipf_frequency`).
-- Đổi file trong `data/`, `lib/`, `nhac/` hoặc `hinh/truyen/` thì tăng số trong `LIB` ở `sw.js`, máy người học sẽ tải lại từ điển (3,5 MB) một lần. Vẽ lại hình trong `hinh/tu/` thì tăng `PICS`.
+## Trong app
 
-Font Manrope (`fonts/OFL.txt`) và Baloo 2 (`fonts/OFL-Baloo2.txt`) theo giấy phép OFL.
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/trang-chinh.webp" alt="Trang chính: cảnh làng giấy, thẻ báo số từ cần ôn và nút Ôn ngay" width="100%"><br><sub>Trang chính mời đúng một việc</sub></td>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/the-tu-moi.webp" alt="Thẻ từ mới order: hình mèo gọi món với mèo phục vụ, phiên âm, nghĩa gọi món, đặt hàng và câu ví dụ" width="100%"><br><sub>Từ mới: hình, nghĩa, câu ví dụ</sub></td>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/cau-hinh.webp" alt="Câu hỏi nhìn hình: hình lâu đài và câu tiếng Anh có chỗ trống" width="100%"><br><sub>Nhớ lâu rồi thì chỉ còn hình và câu</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/doc-theo.webp" alt="Màn Đọc theo: bảng giấy vẽ cảnh kẹt xe, câu tiếng Anh đang sáng từng từ" width="100%"><br><sub>Đọc theo mèo từng câu</sub></td>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/tra-tu.webp" alt="Màn tra từ castle: phiên âm, hình, các nghĩa và nút Lưu" width="100%"><br><sub>Tra từ, lưu lại để ôn</sub></td>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/tu-da-hoc.webp" alt="Màn Từ đã học: số từ đang học, số từ nhớ lâu và danh sách từ" width="100%"><br><sub>Xem lại những từ đã học</sub></td>
+  </tr>
+</table>
+
+<sub>Ảnh chụp từ app thật, với tiến độ mẫu.</sub>
+
+## Cách app giúp bạn nhớ từ
+
+Trả lời đúng khi đến hạn thì lần hỏi sau lùi xa hơn một mốc. Mốc càng xa, câu hỏi càng khó.
+
+<p align="center">
+  <img src="docs/hinh/cach-nho.webp" alt="Sơ đồ các mốc ôn: 1 ngày và 3 ngày hỏi bằng nghĩa để gõ từ; 7 ngày nghe rồi gõ; 14 ngày và 30 ngày nhìn hình và câu; trả lời sai thì quay về mốc 1 ngày" width="480">
+</p>
+
+Khi máy không đọc được, từ chưa có hình hoặc chưa có câu phù hợp, app hỏi lại bằng nghĩa. Bạn cũng có thể tắt việc đổi kiểu câu trong Cài đặt.
+
+## Bộ hình làng giấy
+
+<p align="center">
+  <img src="docs/hinh/bo-hinh.webp" alt="Mười hai hình từ vựng bằng giấy: mèo diễn order, lonely, crowded, full, shortcut, traffic jam, camping, astronaut; cùng peacock, castle, cottage và frog" width="640">
+</p>
+
+Cảnh làng, đàn mèo và 1.203 hình từ vựng đều là giấy cắt dựng 3D bằng Blender, viết bằng mã Python. Các hình dùng chung một kiểu giấy và ánh đèn, nên nhìn như cùng ở trong một ngôi làng.
+
+## Công nghệ
+
+- HTML, CSS, JavaScript thuần. Không framework, không bước build.
+- Không có máy chủ riêng, trang chạy trên GitHub Pages.
+- Tiến độ học lưu ngay trên máy bạn. Nếu dùng micro hoặc giọng đọc trực tuyến, trình duyệt có thể gửi âm thanh hoặc chữ cần đọc tới Google hay Microsoft.
+- Có 191 bài test tự động, thêm một kịch bản chạy thử trên trình duyệt.
+- App được làm cùng Claude Code, một công cụ AI hỗ trợ lập trình.
+
+## Chạy trên máy
+
+Cần Git, Python 3 và Node.js.
+
+```bash
+git clone https://github.com/teddieV/meo-tap-noi.git
+cd meo-tap-noi
+npm start
+```
+
+Rồi mở http://localhost:8080. Chạy test bằng:
+
+```bash
+npm test
+```
+
+Cách thêm bài học, chạy test trên trình duyệt và đưa bản mới lên mạng: xem [docs/PHAT-TRIEN.md](docs/PHAT-TRIEN.md).
+
+## Nguồn dữ liệu và giấy phép
+
+- Từ điển, phiên âm và danh sách từ theo bậc: [data/NGUON.md](data/NGUON.md)
+- Bộ soát lỗi viết Harper: [lib/harper/LICENSE](lib/harper/LICENSE)
+- Phông chữ Manrope và Baloo 2: giấy phép OFL, [fonts/OFL.txt](fonts/OFL.txt) và [fonts/OFL-Baloo2.txt](fonts/OFL-Baloo2.txt)
+
+© 2026 teddieV. Code và hình do tác giả giữ bản quyền, vui lòng không sao chép khi chưa được phép. Từ điển, danh sách từ và thư viện bên ngoài theo giấy phép riêng.
+
+---
+
+## In English
+
+Mèo Học Tiếng Anh ("Cat Learns English") is a free web app that helps Vietnamese speakers learn English vocabulary, with no account needed. Words come with paper-craft pictures rendered in Blender and are reviewed on a spaced schedule of 1, 3, 7, 14 and 30 days. It also offers read-aloud practice and English–Vietnamese lookup, and it keeps your progress on your own device. It is built with plain HTML, CSS and JavaScript, together with Claude Code. [Try it here](https://teddiev.github.io/meo-tap-noi/).
