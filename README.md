@@ -4,7 +4,7 @@
 
 <h1 align="center">Mèo Học Tiếng Anh</h1>
 
-<p align="center">App học tiếng Anh cho người Việt: học từng vài từ có hình, rồi ôn lại cùng một chú mèo.</p>
+<p align="center">App học tiếng Anh cho người Việt: mỗi lượt vài từ có hình, rồi ôn lại cùng một chú mèo.</p>
 
 <p align="center">
   <a href="https://teddiev.github.io/meo-tap-noi/"><img src="docs/hinh/nut-dung-thu.png" alt="Dùng thử ngay" width="210"></a>
