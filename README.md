@@ -32,7 +32,7 @@ App có 370 từ theo 20 chủ đề, 4.340 từ và cụm từ theo sáu bậc 
 <table>
   <tr>
     <td width="33%" align="center" valign="top"><img src="docs/hinh/trang-chinh.webp" alt="Trang chính: cảnh làng giấy, thẻ báo số từ cần ôn và nút Ôn ngay" width="100%"><br><sub>Trang chính mời đúng một việc</sub></td>
-    <td width="33%" align="center" valign="top"><img src="docs/hinh/the-tu-moi.webp" alt="Thẻ từ mới bridge: hình cây cầu, phiên âm, nghĩa và câu ví dụ" width="100%"><br><sub>Từ mới: hình, nghĩa, câu ví dụ</sub></td>
+    <td width="33%" align="center" valign="top"><img src="docs/hinh/the-tu-moi.webp" alt="Thẻ từ mới order: hình mèo gọi món với mèo phục vụ, phiên âm, nghĩa gọi món, đặt hàng và câu ví dụ" width="100%"><br><sub>Từ mới: hình, nghĩa, câu ví dụ</sub></td>
     <td width="33%" align="center" valign="top"><img src="docs/hinh/cau-hinh.webp" alt="Câu hỏi nhìn hình: hình lâu đài và câu tiếng Anh có chỗ trống" width="100%"><br><sub>Nhớ lâu rồi thì chỉ còn hình và câu</sub></td>
   </tr>
   <tr>
@@ -57,7 +57,7 @@ Khi máy không đọc được, từ chưa có hình hoặc chưa có câu phù
 ## Bộ hình làng giấy
 
 <p align="center">
-  <img src="docs/hinh/bo-hinh.webp" alt="Mười hai hình từ vựng bằng giấy: peacock, castle, cottage, camping, astronaut, monster, bridge, fox, boat, bear, balloon, frog" width="640">
+  <img src="docs/hinh/bo-hinh.webp" alt="Mười hai hình từ vựng bằng giấy: mèo diễn order, lonely, crowded, full, shortcut, traffic jam, camping, astronaut; cùng peacock, castle, cottage và frog" width="640">
 </p>
 
 Cảnh làng, đàn mèo và 1.203 hình từ vựng đều là giấy cắt dựng 3D bằng Blender, viết bằng mã Python. Các hình dùng chung một kiểu giấy và ánh đèn, nên nhìn như cùng ở trong một ngôi làng.
@@ -76,13 +76,7 @@ Cần Git, Python 3 và Node.js.
 
 ```bash
 git clone https://github.com/teddieV/meo-tap-noi.git
-```
-
-```bash
 cd meo-tap-noi
-```
-
-```bash
 npm start
 ```
 
